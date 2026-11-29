@@ -1,0 +1,126 @@
+{
+  "app_name": "Torqwave – Open-source C++20/JUCE spectral audio editor and DAW",
+  "url": "https://github.com/BobClawblaw/torqwave",
+  "scored_at": "2026-11-29T14:03:21.026Z",
+  "total_score": 39,
+  "scores": {
+    "novelty": {
+      "score": 4,
+      "justification": "The repo is only 11 days old and is not a fork, but it replicates functionality of established audio editors (Reaper, Ardour, Audacity) rather than introducing a new paradigm."
+    },
+    "system_requirements": {
+      "score": 6,
+      "justification": "Installation succeeded (true) but took 33.4 seconds, exceeding the <30 s ideal, and there is no PyPI package."
+    },
+    "current_relevance": {
+      "score": 3,
+      "justification": "As an audio‑editor tool it has limited relevance to the current LLM ecosystem trends."
+    },
+    "differentiation": {
+      "score": 2,
+      "justification": "Torqwave has 4 GitHub stars versus thousands for Reaper (2,229), Ardour (5,465) and Audacity (19,216), and the only benchmark reported is a start‑time of 1.333 s with no comparative data."
+    },
+    "community": {
+      "score": 3,
+      "justification": "The repository shows 4 stars, a single contributor, and was updated today, indicating a very small community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 2 tests passed (0 %), and while the basic run succeeded, the lack of passing tests suggests core functionality is not reliably demonstrated."
+    },
+    "ease_of_integration": {
+      "score": 4,
+      "justification": "The project provides a desktop GUI and CLI but lacks a PyPI package or documented API, and the AGPL‑3.0 license may limit commercial integration."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No explicit data on wiki, GitHub Pages, or README quality was provided, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 4,
+      "justification": "The repository is 11 days old, has 0 forks and 0 open issues, indicating an early‑stage, pre‑release status."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmarks report a peak memory of 39,492 KB and a start time of 1.333 s, but no comparative performance data are available."
+    },
+    "hn_sentiment": {
+      "score": 5,
+      "justification": "Only 2 comment(s) found — insufficient for meaningful sentiment analysis, defaulting to neutral."
+    }
+  },
+  "summary": "Torqwave is a C++20/JUCE‑based spectral audio editor and DAW offering both a desktop GUI and a CLI. It builds on the JUCE framework and runs locally without requiring any API keys. The tool targets audio engineers or hobbyist musicians who need a free, open‑source alternative to commercial DAWs. While it installs successfully, its very low star count and lack of performance comparisons make it a niche, early‑stage project.",
+  "recommendation": "skip",
+  "app_url": "https://github.com/BobClawblaw/torqwave",
+  "tool_url": "https://github.com/BobClawblaw/torqwave",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50667154",
+  "domain": "other",
+  "app_type": "audio-editor",
+  "enriched": {
+    "github": {
+      "stars": 4,
+      "forks": 0,
+      "open_issues": 0,
+      "watchers": 4,
+      "contributors": 1,
+      "license": "AGPL-3.0",
+      "language": "C++",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 11,
+      "has_wiki": false,
+      "has_pages": true,
+      "description": "Torqwave: a free, open-source audio editor and DAW in one for macOS, Windows and Linux, for sound design, music and working to picture. Spectral editing and repair, multitrack with crossfades, instruments, piano roll and automation, a Sequencer and Idea Board, video, a Sound Library, and a local AI assistant.",
+      "topics": [
+        "asio",
+        "audio-editor",
+        "audio-restoration",
+        "audio-units",
+        "daw",
+        "film-scoring",
+        "linux",
+        "lv2",
+        "macos",
+        "mastering",
+        "midi",
+        "multitrack",
+        "music-production",
+        "noise-reduction",
+        "sequencer",
+        "sound-design",
+        "spectral-editing",
+        "vst3",
+        "windows"
+      ]
+    },
+    "similar_github": [
+      {
+        "name": "Reaper",
+        "stars": 2229,
+        "repo": "punk-security/dnsReaper"
+      },
+      {
+        "name": "Ardour",
+        "stars": 5465,
+        "repo": "Ardour/ardour"
+      },
+      {
+        "name": "Audacity",
+        "stars": 19216,
+        "repo": "audacity/audacity"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 2,
+    "sentiment": {
+      "score": 5,
+      "positive_signals": [],
+      "negative_signals": [],
+      "justification": "Only 2 comment(s) found — insufficient for meaningful sentiment analysis, defaulting to neutral.",
+      "comment_count": 2,
+      "hn_points": 3
+    }
+  }
+}
