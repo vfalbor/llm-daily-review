@@ -1,0 +1,62 @@
+{
+  "app": {
+    "rank": 25,
+    "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+    "url": "https://github.com/petabyt/clanker-rkqemu",
+    "hn_url": "https://news.ycombinator.com/item?id=50685105",
+    "points": 47,
+    "comments": 18,
+    "author": "",
+    "age": "2026-11-29T04:52:21",
+    "scraped_at": "2026-11-29T14:00:02.652Z",
+    "is_reviewable": true,
+    "source_type": "tool",
+    "tool_url": "https://github.com/petabyt/clanker-rkqemu",
+    "repo_url": "https://github.com/petabyt/clanker-rkqemu",
+    "domain": "infrastructure",
+    "app_type": "infra-container",
+    "description": "A QEMU-based ARM emulator configured to run unmodified Armbian images on RK3588 hardware.",
+    "use_modes": [
+      "CLI",
+      "Docker"
+    ],
+    "similar_tools": [
+      "QEMU",
+      "Bochs",
+      "VirtualBox"
+    ],
+    "proposed_tests": [
+      {
+        "name": "Build Docker image",
+        "command": "docker build -t rkqemu ."
+      },
+      {
+        "name": "Run hello world image",
+        "command": "docker run rkqemu /bin/echo hello"
+      },
+      {
+        "name": "Measure boot time",
+        "command": "time docker run rkqemu /sbin/init"
+      },
+      {
+        "name": "Verify network connectivity",
+        "command": "docker run rkqemu ping -c 3 8.8.8.8"
+      }
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "confidence": 0.95
+  },
+  "test_results": {
+    "run_id": "llm-review-1795961002304-b7rzr",
+    "log_dir": "/tmp/llm-review-1795961002304-b7rzr",
+    "install_success": true,
+    "install_time_s": 9.6,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 2,
+    "benchmark_notes": "BENCHMARK:install_time_s:0.573\nBENCHMARK:memory_snapshot_peak_kb:7812.51\nBENCHMARK:memory_snapshot_time_ms:6.61\nBENCHMARK:test_files_count:23\nBENCHMARK:loc_count:1240\nBENCHMARK:vs_qemu_install_ratio:1.550",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.70.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.23.0-r0)\n( 9/13) Installing curl (8.23.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.54.1-r0)\n(13/13) Installing git-init-template (2.54.1-r0)\nExecuting busybox-1.37.0-r31.trigger\nOK: 26.1 MiB in 51 packages\nINSTALL_OK\nBENCHMARK:install_time_s:0.573\nINSTALL_FAIL:[notice] A new release of pip is available: 25.0.1 -> 26.3\n[notice] To update, run: pip install --upgrade pip\nERROR: file:///clanker-rkqemu does not appear to be a Python project: neither 'setup.py' nor 'pyproject.toml' found.\nTEST_SKIP:cli_help:tool not installed\nTEST_SKIP:registry_manifest:tool not installed\nBENCHMARK:memory_snapshot_peak_kb:7812.51\nBENCHMARK:memory_snapshot_time_ms:6.61\nBENCHMARK:test_files_count:23\nBENCHMARK:loc_count:1240\nBENCHMARK:vs_qemu_install_ratio:1.550\nRUN_OK\n"
+  }
+}
