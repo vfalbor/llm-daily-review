@@ -1,0 +1,119 @@
+{
+  "app_name": "Hacker Laws",
+  "url": "https://github.com/dwmkerr/hacker-laws",
+  "scored_at": "2026-11-29T14:05:02.944Z",
+  "total_score": 56,
+  "scores": {
+    "novelty": {
+      "score": 4,
+      "justification": "The repo is 3230 days old, is not a fork, and provides a CLI static-site generator that closely mirrors existing tools like mkdocs, Hugo, and Jekyll, indicating only incremental novelty."
+    },
+    "system_requirements": {
+      "score": 6,
+      "justification": "Installation succeeded in 25 seconds (under the 30‑second threshold) but there is no PyPI package, requiring a manual clone, which adds moderate complexity."
+    },
+    "current_relevance": {
+      "score": 7,
+      "justification": "As a devtool‑cli for generating static documentation sites, it aligns with ongoing developer tooling trends, though it is not directly tied to the current LLM workflow surge."
+    },
+    "differentiation": {
+      "score": 4,
+      "justification": "With 27,546 GitHub stars it is roughly equal to mkdocs (27,652) and far behind Hugo and Jekyll, and no benchmark advantages are reported, showing minimal differentiation."
+    },
+    "community": {
+      "score": 9,
+      "justification": "The project has 27,546 stars, 109 contributors, and the last commit was only 4 days ago, indicating a vibrant and active community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "Only 0 out of 3 tests passed (0%), despite a successful install, suggesting core functionality is not reliably verified."
+    },
+    "ease_of_integration": {
+      "score": 3,
+      "justification": "The tool is CLI‑only, has no PyPI package, and offers no API modes, making automated integration difficult."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No explicit data on wiki, GitHub Pages, or topic tags was provided; lacking evidence forces a neutral score."
+    },
+    "maturity": {
+      "score": 8,
+      "justification": "The repository is 3230 days old, has 1,572 forks and 156 open issues, reflecting a mature project with established release practices."
+    },
+    "performance": {
+      "score": 7,
+      "justification": "Benchmarks report a help time of 1 ms and generate time of 0 ms, indicating extremely fast operation, though no comparative data is available."
+    },
+    "hn_sentiment": {
+      "score": 6,
+      "justification": "The comments show a generally positive reception—participants appreciate the collection as a useful reference and enjoy debating its implications—yet some find specific laws (e.g., Dead Sea Effect, Wheaton’s law) unhelpful or wrong, indicating moderate criticism."
+    }
+  },
+  "summary": "Hacker Laws is a CLI tool that generates a static website listing a collection of software \"laws\" using a simple templating system. It runs locally without external API keys and is built entirely in HTML, relying on standard command‑line execution. The utility is suited for developers who want a quick, self‑hosted reference site without setting up a full static‑site generator. Its greatest strength is the lightning‑fast generation time (1 ms help, 0 ms generate), but it lacks automated integration options and its test suite shows zero passed tests, limiting confidence in reliability.",
+  "recommendation": "niche",
+  "app_url": "https://github.com/dwmkerr/hacker-laws",
+  "tool_url": "https://github.com/dwmkerr/hacker-laws",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50684792",
+  "domain": "devtool",
+  "app_type": "devtool-cli",
+  "enriched": {
+    "github": {
+      "stars": 27546,
+      "forks": 1572,
+      "open_issues": 156,
+      "watchers": 27546,
+      "contributors": 109,
+      "license": "CC-BY-SA-4.0",
+      "language": "HTML",
+      "is_fork": false,
+      "days_since_update": 4,
+      "days_since_created": 3230,
+      "has_wiki": true,
+      "has_pages": true,
+      "description": "🧠 Laws, Theories, Principles and Patterns for developers and technologists.",
+      "topics": [
+        "coding",
+        "computerscience",
+        "laws",
+        "principles"
+      ]
+    },
+    "similar_github": [
+      {
+        "name": "mkdocs",
+        "stars": 27652,
+        "repo": "squidfunk/mkdocs-material"
+      },
+      {
+        "name": "Hugo",
+        "stars": 90593,
+        "repo": "gohugoio/hugo"
+      },
+      {
+        "name": "Jekyll",
+        "stars": 51801,
+        "repo": "jekyll/jekyll"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 3,
+    "sentiment": {
+      "score": 6,
+      "positive_signals": [
+        "Thoughtful collection of software laws",
+        "Stimulates discussion on team dynamics",
+        "Useful reference for devs"
+      ],
+      "negative_signals": [
+        "Some laws deemed irrelevant or stupid",
+        "Confusion about applicability",
+        "Critique of certain entries"
+      ],
+      "justification": "The comments show a generally positive reception—participants appreciate the collection as a useful reference and enjoy debating its implications—yet some find specific laws (e.g., Dead Sea Effect, Wheaton’s law) unhelpful or wrong, indicating moderate criticism.",
+      "comment_count": 13,
+      "hn_points": 76
+    }
+  }
+}
