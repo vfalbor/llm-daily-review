@@ -1,0 +1,120 @@
+{
+  "app_name": "Borland's DOS compilers, rebuilt from their own binaries",
+  "url": "https://github.com/abedegno/borland-reborn",
+  "scored_at": "2026-11-29T14:01:13.435Z",
+  "total_score": 49,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "The repo is only 17 days old, is not a fork, and merely rebuilds legacy Borland DOS compilers, indicating an incremental improvement rather than a first‑of‑its‑kind approach."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Installation succeeded (true) in 18.8 seconds, showing a relatively quick and straightforward setup despite lacking a PyPI package."
+    },
+    "current_relevance": {
+      "score": 4,
+      "justification": "As a language‑tool for DOS compilers, it addresses a niche legacy development need and does not align closely with current LLM workflow trends."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "With 257 GitHub stars it trails similar tools (Open Watcom 1,305, DJGPP 318, FreeBASIC 1,129) and no benchmark claims are provided, offering modest differentiation."
+    },
+    "community": {
+      "score": 6,
+      "justification": "The project has 257 stars, 2 contributors, and the last commit was 8 days ago, indicating a small but active community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "Only 1 out of 5 tests passed (20%), showing limited core functionality and a low pass rate."
+    },
+    "ease_of_integration": {
+      "score": 3,
+      "justification": "The tool is only available as a CLI/Makefile interface, has no PyPI package, and provides no API, making integration difficult."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No data on wiki, GitHub Pages, or README quality was provided, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "The repository is very new (17 days) with 28 forks and 0 open issues, indicating early‑stage maturity."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "No benchmark comparisons for the compiler itself are available; only generic install timings were recorded."
+    },
+    "hn_sentiment": {
+      "score": 5,
+      "justification": "Only 1 comment(s) found — insufficient for meaningful sentiment analysis, defaulting to neutral."
+    }
+  },
+  "summary": "Borland's DOS compilers, rebuilt from their original binaries, provide a CLI and Makefile‑based environment to build DOS applications using legacy Borland tools. It runs locally without requiring an API key and is packaged as a source repository written primarily in Assembly. The tool is suited for developers maintaining or reviving classic DOS software who need a modern build workflow. While installation is quick, the limited test pass rate and lack of integration hooks reduce its practicality, and performance claims are absent.",
+  "recommendation": "niche",
+  "app_url": "https://github.com/abedegno/borland-reborn",
+  "tool_url": "https://github.com/abedegno/borland-reborn",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50687448",
+  "domain": "language",
+  "app_type": "lang-new",
+  "enriched": {
+    "github": {
+      "stars": 257,
+      "forks": 28,
+      "open_issues": 0,
+      "watchers": 257,
+      "contributors": 2,
+      "license": "NOASSERTION",
+      "language": "Assembly",
+      "is_fork": false,
+      "days_since_update": 8,
+      "days_since_created": 17,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": "Borland's DOS compilers, recovered as source that rebuilds the original binaries byte for byte. First up: Borland C++ 2.0's BCC.EXE.",
+      "topics": [
+        "borland",
+        "borland-cpp",
+        "compiler",
+        "decompilation",
+        "dos",
+        "matching-decompilation",
+        "ms-dos",
+        "retrocomputing",
+        "reverse-engineering",
+        "software-preservation",
+        "tasm",
+        "turbo-c",
+        "x86-16"
+      ]
+    },
+    "similar_github": [
+      {
+        "name": "Open Watcom",
+        "stars": 1305,
+        "repo": "open-watcom/open-watcom-v2"
+      },
+      {
+        "name": "DJGPP",
+        "stars": 318,
+        "repo": "andrewwutw/build-djgpp"
+      },
+      {
+        "name": "FreeBASIC",
+        "stars": 1129,
+        "repo": "freebasic/fbc"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 1,
+    "tests_total": 5,
+    "sentiment": {
+      "score": 5,
+      "positive_signals": [],
+      "negative_signals": [],
+      "justification": "Only 1 comment(s) found — insufficient for meaningful sentiment analysis, defaulting to neutral.",
+      "comment_count": 1,
+      "hn_points": 24
+    }
+  }
+}
