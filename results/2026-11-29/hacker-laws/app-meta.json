@@ -1,0 +1,61 @@
+{
+  "app": {
+    "rank": 26,
+    "title": "Hacker Laws",
+    "url": "https://github.com/dwmkerr/hacker-laws",
+    "hn_url": "https://news.ycombinator.com/item?id=50684792",
+    "points": 76,
+    "comments": 13,
+    "author": "",
+    "age": "2026-11-29T03:42:13",
+    "scraped_at": "2026-11-29T14:00:02.653Z",
+    "is_reviewable": true,
+    "source_type": "tool",
+    "tool_url": "https://github.com/dwmkerr/hacker-laws",
+    "repo_url": "https://github.com/dwmkerr/hacker-laws",
+    "domain": "devtool",
+    "app_type": "devtool-cli",
+    "description": "A command-line utility that generates a static website listing hacking laws, with a simple templating system.",
+    "use_modes": [
+      "CLI"
+    ],
+    "similar_tools": [
+      "mkdocs",
+      "Hugo",
+      "Jekyll"
+    ],
+    "proposed_tests": [
+      {
+        "name": "Install binary",
+        "command": "cargo install hacker-laws"
+      },
+      {
+        "name": "Generate site",
+        "command": "hacker-laws generate ./site"
+      },
+      {
+        "name": "Validate output files",
+        "command": "test -f ./site/index.html"
+      },
+      {
+        "name": "Check link integrity",
+        "command": "hacker-laws check-links ./site"
+      }
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "confidence": 0.92
+  },
+  "test_results": {
+    "run_id": "llm-review-1795961064803-e7y97",
+    "log_dir": "/tmp/llm-review-1795961064803-e7y97",
+    "install_success": true,
+    "install_time_s": 25,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 3,
+    "benchmark_notes": "BENCHMARK:help_time_ms:1\nBENCHMARK:generate_time_ms:0",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.70.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.23.0-r0)\n( 9/13) Installing curl (8.23.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.54.1-r0)\n(13/13) Installing git-init-template (2.54.1-r0)\nExecuting busybox-1.37.0-r31.trigger\nOK: 26.1 MiB in 51 packages\nINSTALL_OK\nTEST_FAIL:install_hacker_laws:install_failed\nBENCHMARK:help_time_ms:1\nTEST_FAIL:cli_help:non_zero_exit_or_no_usage\nBENCHMARK:generate_time_ms:0\nTEST_FAIL:generate_site:no_output\nRUN_OK\n"
+  }
+}
