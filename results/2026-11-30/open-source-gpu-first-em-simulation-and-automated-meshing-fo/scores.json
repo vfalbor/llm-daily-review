@@ -1,0 +1,108 @@
+{
+  "app_name": "fieldforge",
+  "url": "https://github.com/0xSufi/fieldforge",
+  "scored_at": "2026-11-30T14:04:39.091Z",
+  "total_score": 45,
+  "scores": {
+    "novelty": {
+      "score": 4,
+      "justification": "Created 125 days ago and is not a fork, but similar high‑star tools exist, indicating an incremental improvement."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Install succeeded in 16.8 seconds (<30 s) on consumer hardware, though no PyPI package is available."
+    },
+    "current_relevance": {
+      "score": 4,
+      "justification": "As a devtool‑CLI for GPU EM simulation, it addresses a niche engineering need rather than a mainstream LLM workflow."
+    },
+    "differentiation": {
+      "score": 4,
+      "justification": "Only 13 GitHub stars versus 1,640 and 1,866 stars for OpenEMS and MEEP, and no benchmark advantage is reported."
+    },
+    "community": {
+      "score": 3,
+      "justification": "The repo has 13 stars, 2 contributors, and was updated today, showing a very small community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 3 tests passed (<50%) despite successful install and basic run."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "Provides both a CLI and a Python API, is Apache‑2.0 licensed, but lacks a PyPI distribution."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No explicit wiki or GitHub Pages data found; documentation quality cannot be assessed, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 4,
+      "justification": "Repository created 125 days ago, 1 fork, and 0 open issues suggest early‑stage maturity."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "No benchmark lines were provided, so a neutral default score is used."
+    },
+    "hn_sentiment": {
+      "score": 5,
+      "justification": "Only 1 comment(s) found — insufficient for meaningful sentiment analysis, defaulting to neutral."
+    }
+  },
+  "summary": "fieldforge is a GPU‑accelerated electromagnetic simulation engine that works from the CLI or via a Python API and reads KiCad schematics. It is built as a Python project with an Apache‑2.0 license but is not published on PyPI. The tool targets engineers needing fast EM simulations integrated into hardware design workflows. It offers the advantage of GPU acceleration, yet its small community (13 stars) and lack of benchmark data limit confidence in its performance and maturity.",
+  "recommendation": "niche",
+  "app_url": "https://github.com/0xSufi/fieldforge",
+  "tool_url": "https://github.com/0xSufi/fieldforge",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50698780",
+  "domain": "devtool",
+  "app_type": "devtool-cli",
+  "enriched": {
+    "github": {
+      "stars": 13,
+      "forks": 1,
+      "open_issues": 0,
+      "watchers": 13,
+      "contributors": 2,
+      "license": "Apache-2.0",
+      "language": "Python",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 125,
+      "has_wiki": false,
+      "has_pages": false,
+      "description": "Open-source, GPU-first EM simulation + automated meshing for KiCad ",
+      "topics": [
+        "automated-meshing",
+        "em-simulation",
+        "gpu-accelerated",
+        "kicad",
+        "openems",
+        "palace"
+      ]
+    },
+    "similar_github": [
+      {
+        "name": "OpenEMS",
+        "stars": 1640,
+        "repo": "OpenEMS/openems"
+      },
+      {
+        "name": "MEEP",
+        "stars": 1866,
+        "repo": "NanoComp/meep"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 3,
+    "sentiment": {
+      "score": 5,
+      "positive_signals": [],
+      "negative_signals": [],
+      "justification": "Only 1 comment(s) found — insufficient for meaningful sentiment analysis, defaulting to neutral.",
+      "comment_count": 1,
+      "hn_points": 16
+    }
+  }
+}
