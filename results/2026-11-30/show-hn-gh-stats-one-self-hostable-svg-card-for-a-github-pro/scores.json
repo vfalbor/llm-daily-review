@@ -1,0 +1,98 @@
+{
+  "app_name": "gh-stats",
+  "url": "https://gh-stats.com/",
+  "scored_at": "2026-11-30T14:03:35.074Z",
+  "total_score": 47,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "Creation date and fork status are not provided, and similar tools exist with many stars, so we cannot assess originality and assign a neutral score."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded in 20.8 seconds despite no PyPI package, indicating a reasonably simple setup."
+    },
+    "current_relevance": {
+      "score": 7,
+      "justification": "As a devtool-cli for generating GitHub profile SVG cards, it aligns with current developer workflow trends of README enhancements."
+    },
+    "differentiation": {
+      "score": 4,
+      "justification": "Similar tools have vastly higher star counts (e.g., GitHub Stats 79,846 stars) and no clear performance advantage is shown, suggesting limited differentiation."
+    },
+    "community": {
+      "score": 2,
+      "justification": "No GitHub repository is available and Hacker News points are only 10, indicating a very small community presence."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "Zero out of two tests passed (0/2) despite a successful install, showing core functionality is not verified."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "The tool offers CLI, HTTP API, and Docker modes, providing multiple integration paths even though no PyPI package exists."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No GitHub repository data (wiki, pages, topics) is available, so we assign a neutral score due to insufficient documentation evidence."
+    },
+    "maturity": {
+      "score": 2,
+      "justification": "Without a repository and with only 10 Hacker News points, there is little evidence of maturity or stable releases."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark shows import time of 0.80 ms and memory peak of 14.56 KB, but no comparative data to similar tools, so a neutral score is given."
+    },
+    "hn_sentiment": {
+      "score": 5,
+      "justification": "The comments mention practical benefits such as a self-hostable stats card and filling a gap left by an unmaintained repo, but also report technical failures (502 errors) and a sarcastic remark about redundancy, leading to a balanced neutral sentiment."
+    }
+  },
+  "summary": "gh-stats is a self‑hostable service that generates SVG cards summarizing GitHub profile statistics for embedding in READMEs. It can be run via CLI, HTTP API, or Docker, requiring no API key. Developers who want a custom, self‑served stats badge may use it instead of third‑party services. It installs quickly but fails its functional tests, and it lacks a visible community or mature release history, though it runs with very low memory usage.",
+  "recommendation": "niche",
+  "app_url": "https://gh-stats.com/",
+  "tool_url": "https://github.com/andrewkirk/gh-stats",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50699285",
+  "domain": "devtool",
+  "app_type": "devtool-cli",
+  "enriched": {
+    "github": null,
+    "similar_github": [
+      {
+        "name": "gh-profile-card",
+        "stars": 3,
+        "repo": "mrluisfer/gh-card-profile"
+      },
+      {
+        "name": "GitHub Stats",
+        "stars": 79846,
+        "repo": "anuraghazra/github-readme-stats"
+      },
+      {
+        "name": "camo",
+        "stars": 13998,
+        "repo": "daijro/camoufox"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 2,
+    "sentiment": {
+      "score": 5,
+      "positive_signals": [
+        "self-hostable solution",
+        "comprehensive stats",
+        "alternative to unmaintained repo"
+      ],
+      "negative_signals": [
+        "technical failures (502 errors)",
+        "mild critique on redundancy"
+      ],
+      "justification": "The comments mention practical benefits such as a self-hostable stats card and filling a gap left by an unmaintained repo, but also report technical failures (502 errors) and a sarcastic remark about redundancy, leading to a balanced neutral sentiment.",
+      "comment_count": 4,
+      "hn_points": 10
+    }
+  }
+}
