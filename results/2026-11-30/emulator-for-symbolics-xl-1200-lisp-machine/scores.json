@@ -1,0 +1,121 @@
+{
+  "app_name": "Emulator for Symbolics XL-1200 Lisp machine",
+  "url": "https://unya.github.io/xl1200-emu/",
+  "scored_at": "2026-11-30T14:05:49.329Z",
+  "total_score": 51,
+  "scores": {
+    "novelty": {
+      "score": 4,
+      "justification": "The repo was created only 1 day ago and is not a fork, but similar emulators exist (e.g., x86-emu with 238 stars), indicating it is an incremental addition rather than a breakthrough."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded (true) in 16 seconds, though there is no PyPI package; the build runs locally without external services."
+    },
+    "current_relevance": {
+      "score": 3,
+      "justification": "As a devtool‑cli emulator for a historic Lisp machine, it addresses a niche educational use case rather than a pressing need in today's LLM workflow ecosystem."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "With only 11 GitHub stars versus 238 for x86-emu and 83 for riscv-emulator, it has far fewer users, but it targets the unique Symbolics XL‑1200 platform, offering a distinct capability."
+    },
+    "community": {
+      "score": 3,
+      "justification": "The repository has 11 stars, a single contributor, and was updated today (0 days since last commit), indicating a very small and nascent community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "Only 1 of 6 tests passed (≈16%), though installation succeeded; the low test pass rate suggests limited usability out of the box."
+    },
+    "ease_of_integration": {
+      "score": 4,
+      "justification": "There is no PyPI package and the tool offers only CLI and browser modes with an MIT license, providing minimal ready‑made integration pathways."
+    },
+    "documentation": {
+      "score": 6,
+      "justification": "The project hosts a GitHub Pages site (has_pages true) and provides a README, giving a moderate level of documentation despite lacking a wiki."
+    },
+    "maturity": {
+      "score": 3,
+      "justification": "Created 1 day ago, with 1 fork and 12 open issues, the project is in an early, pre‑release stage."
+    },
+    "performance": {
+      "score": 7,
+      "justification": "Benchmarks show a startup time of 0.73 ms and a memory peak of ~60 KB, with a vs_x86-emu startup ratio of 0.004, indicating very fast performance relative to comparable emulators."
+    },
+    "hn_sentiment": {
+      "score": 9,
+      "justification": "All four comments express excitement and appreciation for the emulator’s functionality, modern OS support, and community efforts to avoid copyright issues, with no significant criticism noted."
+    }
+  },
+  "summary": "This is a CLI and browser‑based emulator that recreates the Symbolics XL‑1200 Lisp machine for running historic Lisp code and demos. It is built in C and runs locally without external dependencies, exposing both a command‑line interface and a web UI. It is suited for enthusiasts and educators interested in vintage Lisp environments, offering fast startup (0.73 ms) and low memory use. Its main strength is the extremely low resource footprint, while its main caveat is the very limited community and immature codebase, reflected by only 1 test passing out of 6.",
+  "recommendation": "niche",
+  "app_url": "https://unya.github.io/xl1200-emu/",
+  "tool_url": "https://github.com/unya/xl1200-emu",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50695689",
+  "domain": "devtool",
+  "app_type": "devtool-cli",
+  "enriched": {
+    "github": {
+      "stars": 11,
+      "forks": 1,
+      "open_issues": 12,
+      "watchers": 11,
+      "contributors": 1,
+      "license": "MIT",
+      "language": "C",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 1,
+      "has_wiki": true,
+      "has_pages": true,
+      "description": "Register-level C11 emulator for the Symbolics XL1200 Lisp Machine (Ivory Rev 4/4A, Merlin-II, open-source Boot PROM, Genera 8.3)",
+      "topics": [
+        "c11",
+        "common-lisp",
+        "emulator",
+        "genera",
+        "ivory",
+        "lisp-machine",
+        "nix",
+        "sdl3",
+        "symbolics",
+        "xl1200"
+      ]
+    },
+    "similar_github": [
+      {
+        "name": "x86-emu",
+        "stars": 238,
+        "repo": "cooper2183/android-x86-emulator-x64"
+      },
+      {
+        "name": "riscv-emulator",
+        "stars": 83,
+        "repo": "fmash16/riscv_emulator"
+      },
+      {
+        "name": "lisp-emulator",
+        "stars": 1,
+        "repo": "jonaprojects/lisp-emulator"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 1,
+    "tests_total": 6,
+    "sentiment": {
+      "score": 9,
+      "positive_signals": [
+        "Functional emulator with modern compatibility",
+        "Community-driven legal compliance",
+        "Enthusiastic support for networking features"
+      ],
+      "negative_signals": [],
+      "justification": "All four comments express excitement and appreciation for the emulator’s functionality, modern OS support, and community efforts to avoid copyright issues, with no significant criticism noted.",
+      "comment_count": 8,
+      "hn_points": 66
+    }
+  }
+}
