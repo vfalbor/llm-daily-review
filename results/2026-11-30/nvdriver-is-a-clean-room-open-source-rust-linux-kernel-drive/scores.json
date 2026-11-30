@@ -1,0 +1,93 @@
+{
+  "app_name": "Nvdriver",
+  "url": "https://github.com/QuixiAI/nvdriver",
+  "scored_at": "2026-11-30T14:02:19.799Z",
+  "total_score": 57,
+  "scores": {
+    "novelty": {
+      "score": 7,
+      "justification": "Created 2 days ago, not a fork, and offers a Rust clean-room driver unlike existing C drivers, showing a meaningful improvement."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded in 22.4 seconds on consumer hardware without an API key, though it is not pip‑installable."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "As an infra‑type Linux kernel driver for Nvidia GPUs, it aligns with current open‑source driver pushes in the AI hardware stack."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "Has 534 stars versus 1,760 and 3,975 for similar projects, and its only unique aspect is the Rust implementation."
+    },
+    "community": {
+      "score": 6,
+      "justification": "The repo has 534 stars, 4 contributors, and was updated today (0 days since last commit)."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 1 tests passed (0%) and install succeeded, indicating core functionality is not verified."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "Provides a kernel module and CLI but lacks a PyPI package, license, or documented API, making integration manual."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No wiki, GitHub pages, or topic metadata were found, so documentation evidence is missing."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "Repository created 2 days ago with 44 forks and 6 open issues, indicating early‑stage development."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark reports an install time of 5.73 s, but no comparative data are available."
+    }
+  },
+  "summary": "Nvdriver is an open‑source Rust Linux kernel driver that aims to replace Nvidia's proprietary driver. It is built as a kernel module and a CLI tool, targeting Linux systems that need an open‑source GPU stack. It is suited for developers and sysadmins wanting a Rust‑based driver for Nvidia GPUs on Linux. Its main strength is the novel Rust implementation, while its immaturity and limited documentation are notable drawbacks.",
+  "recommendation": "worth-watching",
+  "app_url": "https://github.com/QuixiAI/nvdriver",
+  "tool_url": "https://github.com/QuixiAI/nvdriver",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50698903",
+  "domain": "infrastructure",
+  "app_type": "infra-others",
+  "enriched": {
+    "github": {
+      "stars": 534,
+      "forks": 44,
+      "open_issues": 6,
+      "watchers": 534,
+      "contributors": 4,
+      "license": "none",
+      "language": "Rust",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 2,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": null,
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "amdgpu",
+        "stars": 1760,
+        "repo": "Umio-Yasuno/amdgpu_top"
+      },
+      {
+        "name": "Mesa",
+        "stars": 3975,
+        "repo": "mesa/mesa"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 1,
+    "sentiment": {
+      "score": null,
+      "reason": "no_comments"
+    }
+  }
+}
