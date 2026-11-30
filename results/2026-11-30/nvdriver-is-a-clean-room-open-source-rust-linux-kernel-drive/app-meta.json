@@ -1,0 +1,50 @@
+{
+  "app": {
+    "rank": 3,
+    "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+    "url": "https://github.com/QuixiAI/nvdriver",
+    "hn_url": "https://news.ycombinator.com/item?id=50698903",
+    "points": 147,
+    "comments": 110,
+    "author": "",
+    "age": "2026-11-30T12:24:47",
+    "scraped_at": "2026-11-30T14:00:02.994Z",
+    "is_reviewable": true,
+    "source_type": "tool",
+    "tool_url": "https://github.com/QuixiAI/nvdriver",
+    "repo_url": "https://github.com/QuixiAI/nvdriver",
+    "confidence": 0.89,
+    "domain": "infrastructure",
+    "app_type": "infra-others",
+    "description": "A Rust-based Linux kernel driver for Nvidia GPUs, aiming to replace proprietary drivers with an open-source alternative.",
+    "use_modes": [
+      "Kernel Module",
+      "CLI"
+    ],
+    "similar_tools": [
+      "nvidia-driver (proprietary)",
+      "amdgpu",
+      "Mesa"
+    ],
+    "proposed_tests": [
+      "build the driver using provided makefile on a test kernel",
+      "load the module with `modprobe nvdriver` and check dmesg for success",
+      "run `nvidia-smi` style tool to verify GPU visibility",
+      "measure GPU performance with a simple compute kernel"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true
+  },
+  "test_results": {
+    "run_id": "llm-review-1796047293317-kabp4",
+    "log_dir": "/tmp/llm-review-1796047293317-kabp4",
+    "install_success": true,
+    "install_time_s": 22.4,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 1,
+    "benchmark_notes": "BENCHMARK:install_time_s:5.73",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.70.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.23.0-r0)\n( 9/13) Installing curl (8.23.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.54.1-r0)\n(13/13) Installing git-init-template (2.54.1-r0)\nExecuting busybox-1.37.0-r31.trigger\nOK: 26.1 MiB in 51 packages\nINSTALL_OK\nBENCHMARK:install_time_s:5.73\nINSTALL_FAIL:Cloning into '/tmp/nvdriver'...\nerror: unable to write file reports/checkpoints/gpu-registry-aec4c8d28c39/target/vm/vmlinuz\nerror: unable to write file reports/checkpoints/gpu-registry-aec4c8d28c39/tests/dma-mock/gpu_registry.c\nerror: unable to write file reports/checkpoints/gpu-registry-aec4c8d28c39/tests/dma-mock/gpu_registry.rs\nerror: unable to write file reports/checkpoints/gpu-registry-aec4c8d28c39/tests/vm/edu_adapter_test.c\nerror: unable to write file reports/checkpoints/gpu-registry-aec4c8d28c39/tests/vm/gpu_registry.rs\nerror: unable to write file reports/checkpoints/gpu-registry-aec4c8d28c39/tests/vm/rust_backing.rs\nerror: unable to write file reports/checkpoints/gpu-registry-aec4c8d28c39/tests/vm/test_result_gate.py\nerror: unable to write file reports/checkpoints/gpu-registry-aec4c8d28c39/tools/test_gpu_registry.sh\nerror: unable to write file reports/checkpoints/gpu-registry-aec4c8d28c39/tools/vm/guest_results.py\nerror: unable to write file reports/checkpoints/gr-images-firmware-1c42fe43f219/Makefile\nerror: unable to write file reports/checkpoints/gr-images-firmware-1c42fe43f219/kernel-open/nvidia/clock_store_adapter.c\nerror: unable to write file reports/checkpoints/gr-images-firmware-1c42fe43f219/kernel-open/nvidia/clock_store_adapter.h\nerror: unable to write file reports/checkpoints/gr-images-firmware-1c42fe43f219/reports/gpu-wpr-native-validation.json\nerror: unable to write file reports/checkpoints/gr-images-firmware-1c42fe43f219/reports/gr-images-firmware-clippy.log\nerror: unable to write file reports/checkpoints/gr-images-firmware-1c42fe43f219/reports/gr-images-firmware-live-control.log\nerror: unable to write file reports/checkpoints/gr-images-firmware-1c42fe43f219/reports/gr-images-firmware-module.log\nerror: unable to write file reports/checkpoints/gr-images-firmware-1c42fe43f219/reports/gr-images-firmware-object-validation.json\nerror: unable to write file reports/checkpoints/gr-images-firmware-1c42fe43f219/reports/gr-images-firmware-validation.json\nerror: unable to write file reports/checkpoints/gr-images-firmware-1c42fe43f219/reports/gr-images-host.log\nerror: unable to write file reports/checkpoints/gr-images-firmware-1c42fe43f219/reports/gr-images-wpr-dma-host.log\nerror: unable to write file reports/checkpoints/gr-images-firmware-1c42fe43f219/reports/native-channel-composition.json\nerror: unable to write file reports/checkpoints/gr-images-firmware-1c42fe43f219/reports/native-firmware-owner-regression.log\nerror: unable to write file reports/checkpoints/gr-images-firmware-1c42fe43f219/reports/native-firmware-unpack-regression.log\nerror: unable to write file reports/checkpoints/gr-images-firmware-1c42fe43f219/reports/native-path-codegen-validation.json\nerror: unable to write file reports/checkpoints/gr-images-firmware-1c42fe43f219/reports/native-wpr-codegen-build.log\nerror: unable to write file reports/checkpoints/gr-images-firmware-1c42fe43f219/reports/native-wpr-codegen.log\nerror: unable to write file reports/checkpoints/gr-images-firmware-1c42fe43f219/src/nvidia/Makefile\nerror: unable to write file reports/checkpoints/gr-images-firmware-1c42fe43f219/src/nvidia/kernel/codegen_audit.rs\nerror: unable to write file reports/checkpoints/gr-images-firmware-1c42fe43f219/src/nvidia/kernel/fifo_methods.rs\nerror: unable to write file reports/checkpoints/gr-images-firmware-1c42fe43f219/src/nvidi"
+  }
+}
