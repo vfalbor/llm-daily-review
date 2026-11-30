@@ -1,0 +1,125 @@
+{
+  "app_name": "Roc",
+  "url": "https://rtfeldman.com/roc-0.1.0",
+  "scored_at": "2026-11-30T14:01:31.316Z",
+  "total_score": 62,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "The repository was created 2871 days ago and is not a fork, indicating an original project but its age suggests it is not a brand‑new approach."
+    },
+    "system_requirements": {
+      "score": 9,
+      "justification": "Install succeeded in 22.4 seconds (<30 s) and the package is available on PyPI, requiring no API key."
+    },
+    "current_relevance": {
+      "score": 7,
+      "justification": "As a new language aimed at performance and safety, it aligns with current trends of building efficient tooling for LLM pipelines."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "Roc has 6,227 stars, far fewer than Zig (43,483) or Rust (132,199), and the benchmark data only lists raw compile times without comparative advantage."
+    },
+    "community": {
+      "score": 9,
+      "justification": "The project has 6,227 stars (>5k), 336 contributors, and was updated today (0 days since last commit)."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "Only 1 of 4 tests passed (25%), indicating core functionality is not reliably demonstrated despite a successful install."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "A PyPI package exists (v0.3.2) and the tool offers CLI and compiler modes, but there is no REST API or SDK, limiting seamless pipeline embedding."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No explicit data on GitHub wiki or GitHub Pages was provided, so documentation quality cannot be assessed beyond the basic repository readme."
+    },
+    "maturity": {
+      "score": 8,
+      "justification": "The project is 2871 days old, has 432 forks and 432 open issues, showing a mature codebase with active maintenance."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark output lists install, clone, and compile times, but without comparative figures against similar languages, performance cannot be judged."
+    },
+    "hn_sentiment": {
+      "score": 7,
+      "justification": "The comments praise Roc for its smooth UX, strong error handling, and comprehensive feature set, yet some users note missing details on async handling and a name conflict with Rocq, leading to a generally positive but slightly cautious reception."
+    }
+  },
+  "summary": "Roc is a programming language focused on performance and safety, compiled with a Rust‑based backend. It is distributed as a PyPI package and can be used via a CLI or as a compiler, making it suitable for developers needing a low‑level language for high‑throughput LLM tooling. The project has a strong community presence with over 6 k stars and hundreds of contributors, but its test suite shows limited reliability and documentation details are sparse. While it is mature and actively maintained, performance claims lack comparative evidence, and integration options are limited to CLI usage.",
+  "recommendation": "worth-watching",
+  "app_url": "https://rtfeldman.com/roc-0.1.0",
+  "tool_url": "https://github.com/roc-lang/roc",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50698834",
+  "domain": "language",
+  "app_type": "lang-new",
+  "enriched": {
+    "github": {
+      "stars": 6227,
+      "forks": 432,
+      "open_issues": 432,
+      "watchers": 6227,
+      "contributors": 336,
+      "license": "UPL-1.0",
+      "language": "Zig",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 2871,
+      "has_wiki": false,
+      "has_pages": false,
+      "description": "A fast, friendly, functional language.",
+      "topics": [
+        "functional-language",
+        "functional-programming",
+        "language",
+        "roc-lang"
+      ]
+    },
+    "similar_github": [
+      {
+        "name": "Zig",
+        "stars": 43483,
+        "repo": "ziglang/zig"
+      },
+      {
+        "name": "Rust",
+        "stars": 132199,
+        "repo": "rustdesk/rustdesk"
+      },
+      {
+        "name": "Nim",
+        "stars": 18377,
+        "repo": "nim-lang/Nim"
+      }
+    ],
+    "pypi": {
+      "exists": true,
+      "version": "0.3.2",
+      "summary": "XMLRPC with classes",
+      "requires_python": null,
+      "license": "BSD",
+      "home_page": "https://github.com/peterdemin/python-roc"
+    },
+    "tests_passed": 1,
+    "tests_total": 4,
+    "sentiment": {
+      "score": 7,
+      "positive_signals": [
+        "pleasant user experience",
+        "solid error handling",
+        "feature-complete design"
+      ],
+      "negative_signals": [
+        "limited details on async and effectful functions",
+        "name confusion with Rocq"
+      ],
+      "justification": "The comments praise Roc for its smooth UX, strong error handling, and comprehensive feature set, yet some users note missing details on async handling and a name conflict with Rocq, leading to a generally positive but slightly cautious reception.",
+      "comment_count": 6,
+      "hn_points": 87
+    }
+  }
+}
