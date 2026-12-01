@@ -1,0 +1,50 @@
+{
+  "app": {
+    "rank": 3,
+    "title": "Show HN: A GUI for polishing the text your coding agent writes",
+    "url": "https://draftmux.raine.dev/",
+    "hn_url": "https://news.ycombinator.com/item?id=50713581",
+    "points": 73,
+    "comments": 19,
+    "author": "",
+    "age": "2026-12-01T11:29:50",
+    "scraped_at": "2026-12-01T14:00:02.927Z",
+    "is_reviewable": true,
+    "source_type": "tool",
+    "tool_url": "https://github.com/raine/draftmux",
+    "repo_url": "https://github.com/raine/draftmux",
+    "domain": "devtool",
+    "app_type": "devtool-frontend",
+    "confidence": 0.88,
+    "description": "A web GUI that refines and formats text produced by coding agents, integrating with existing LLM workflows.",
+    "use_modes": [
+      "Web UI",
+      "REST API"
+    ],
+    "similar_tools": [
+      "Copilot Labs UI",
+      "Prompt Perfect",
+      "CodeWhisperer Studio"
+    ],
+    "proposed_tests": [
+      "Run docker compose up and verify the UI loads at /",
+      "Send a sample prompt via the API endpoint and check response formatting",
+      "Measure response latency for a 500‑character input",
+      "Test session persistence across restarts"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true
+  },
+  "test_results": {
+    "run_id": "llm-review-1796133664937-2knxv",
+    "log_dir": "/tmp/llm-review-1796133664937-2knxv",
+    "install_success": true,
+    "install_time_s": 11.2,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 4,
+    "benchmark_notes": "BENCHMARK:apk_git_install_s:0.54",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.70.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.23.0-r0)\n( 9/13) Installing curl (8.23.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.54.1-r0)\n(13/13) Installing git-init-template (2.54.1-r0)\nExecuting busybox-1.37.0-r31.trigger\nOK: 26.1 MiB in 51 packages\nINSTALL_OK\nINSTALL_FAIL:Command '['/usr/local/bin/python', '-m', 'pip', 'install', '--no-cache-dir', 'draftmux']' returned non-zero exit status 1.\nINSTALL_OK\nINSTALL_FAIL:Command '['/usr/local/bin/python', '-m', 'pip', 'install', '-e', '/tmp/draftmux_src']' returned non-zero exit status 1.\nTEST_FAIL:import_module:No module named 'draftmux'\nTEST_FAIL:minimal_prompt:name 'draftmux' is not defined\nTEST_FAIL:500char_latency:name 'draftmux' is not defined\nTEST_FAIL:session_persistence:name 'draftmux' is not defined\nBENCHMARK:apk_git_install_s:0.54\nRUN_OK\n"
+  }
+}
