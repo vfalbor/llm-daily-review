@@ -1,0 +1,92 @@
+{
+  "app_name": "Usb2shell: Root on Linux from a USB Plug-In",
+  "url": "https://usb2shell.com/",
+  "scored_at": "2026-12-01T14:04:08.902Z",
+  "total_score": 56,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "Days since creation and fork status are not provided, so novelty cannot be measured and is set to a neutral score."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Install succeeded (true) in 8.7 seconds, well under the 30‑second threshold for easy setup."
+    },
+    "current_relevance": {
+      "score": 6,
+      "justification": "As a devtool‑utility for USB‑based root access, it addresses a niche security testing need but is not a core trend in current LLM workflows."
+    },
+    "differentiation": {
+      "score": 7,
+      "justification": "Benchmarks show a latency ratio of 0.708 versus USB Rubber Ducky, indicating faster operation, while similar tools have 111 and 7,250 GitHub stars respectively."
+    },
+    "community": {
+      "score": 7,
+      "justification": "HN points are 318, placing the project in the 200–500 range, which maps to a community score of 7."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 2 tests passed (<50%) despite a successful install, indicating limited functional coverage."
+    },
+    "ease_of_integration": {
+      "score": 4,
+      "justification": "No PyPI package is available and only USB Device and Command Line use modes are listed, limiting easy programmatic integration."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No GitHub repository or explicit documentation metrics (wiki, pages, topics) were found, so a neutral score is applied."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "Without repository data, maturity is inferred from HN points (318) which suggests a moderate level of stability."
+    },
+    "performance": {
+      "score": 6,
+      "justification": "Benchmark shows minimal operation latency of 0.14 ms and a latency ratio of 0.708 versus a known tool, indicating modest performance advantage."
+    },
+    "hn_sentiment": {
+      "score": 6,
+      "justification": "Most comments are technical observations and praise for the clear script, while a few highlight worries over Linux’s device trust model and potential security risks, resulting in a generally positive but cautiously critical tone."
+    }
+  },
+  "summary": "Usb2shell is a devtool that provides a USB plug‑in delivering a root shell on Linux machines, enabling remote access without network connectivity. It operates as a USB device and offers a command‑line interface, but it lacks a PyPI package and formal API. The tool is suited for security researchers or penetration testers needing quick offline access, and its standout strength is a faster latency (0.14 ms, 0.708× the latency of a Rubber Ducky) while its main caveat is minimal test coverage (0/2 tests passed) and limited integration options. ",
+  "recommendation": "niche",
+  "app_url": "https://usb2shell.com/",
+  "tool_url": "https://github.com/usb2shell/usb2shell",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50706614",
+  "domain": "devtool",
+  "app_type": "devtool-utility",
+  "enriched": {
+    "github": null,
+    "similar_github": [
+      {
+        "name": "USB Rubber Ducky",
+        "stars": 111,
+        "repo": "JonnyBanana/Essential-USB-Rubber-Ducky-Printable-Cheat-Sheet"
+      },
+      {
+        "name": "BadUSB",
+        "stars": 7250,
+        "repo": "I-Am-Jakoby/Flipper-Zero-BadUSB"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 2,
+    "sentiment": {
+      "score": 6,
+      "positive_signals": [
+        "concise script demonstration",
+        "community engagement on security"
+      ],
+      "negative_signals": [
+        "concerns about Linux trust policy",
+        "potential vulnerability exploitation"
+      ],
+      "justification": "Most comments are technical observations and praise for the clear script, while a few highlight worries over Linux’s device trust model and potential security risks, resulting in a generally positive but cautiously critical tone.",
+      "comment_count": 30,
+      "hn_points": 318
+    }
+  }
+}
