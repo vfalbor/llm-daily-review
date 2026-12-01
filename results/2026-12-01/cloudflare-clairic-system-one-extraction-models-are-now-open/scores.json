@@ -1,0 +1,101 @@
+{
+  "app_name": "Clairic Open-Weight Extraction Models",
+  "url": "https://github.com/cloudflare/clairic",
+  "scored_at": "2026-12-01T14:02:35.062Z",
+  "total_score": 59,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "Creation date and fork status are not provided, so novelty cannot be assessed beyond the fact that similar tools like OpenAI Whisper have 113,892 stars and DeepSpeech 26,769 stars."
+    },
+    "system_requirements": {
+      "score": 9,
+      "justification": "Install succeeded (true) in 7.4 s and the package is available on PyPI, meeting the <30 s pip install rule and requiring no API key."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "As a research-model for extraction, it aligns with current LLM workflow trends such as local, open-weight models."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "No star count or benchmark data for Clairic is available; only the stars of alternatives (Whisper 113,892, DeepSpeech 26,769) are known, leaving differentiation unclear."
+    },
+    "community": {
+      "score": 7,
+      "justification": "No GitHub repo data, but Hacker News points are 220, which falls in the 200–500 range indicating a moderately active community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "No tests were defined (0/0) and the basic run failed, indicating limited functional validation."
+    },
+    "ease_of_integration": {
+      "score": 7,
+      "justification": "The tool is published on PyPI and offers both a CLI and a Python API, providing straightforward integration paths."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "GitHub repository data (wiki, pages, topics) is unavailable, and no other documentation metrics were fetched."
+    },
+    "maturity": {
+      "score": 4,
+      "justification": "The package version is 0.1.0 (pre‑1.0) and no repository metrics are present, placing it in the early‑stage category."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "No benchmark results for the model are provided; only the apk_git_install_time_s of 0.481 s is unrelated to model performance."
+    },
+    "hn_sentiment": {
+      "score": 7,
+      "justification": "Most commenters praise the open-weight extraction model and its utility in workflows, noting its lightness and potential for local deployment. Negative themes include confusion over whether the model supports general-purpose extraction versus predefined templates, some political commentary, and a lack of video support."
+    }
+  },
+  "summary": "Clairic provides open-weight extraction models released by Cloudflare and can be accessed via a CLI or Python API. It is packaged on PyPI (v0.1.0) and installs quickly without needing an API key. Researchers and engineers building lightweight local extraction pipelines may find it useful, especially given positive Hacker News sentiment about its simplicity. However, the project lacks tests, detailed benchmarks, and mature documentation, limiting confidence in its reliability.",
+  "recommendation": "worth-watching",
+  "app_url": "https://blog.cloudflare.com/open-clairic/",
+  "tool_url": "https://github.com/cloudflare/clairic",
+  "source_type": "model",
+  "hn_url": "https://news.ycombinator.com/item?id=50710269",
+  "domain": "llm-ai",
+  "app_type": "research-model",
+  "enriched": {
+    "github": null,
+    "similar_github": [
+      {
+        "name": "OpenAI Whisper",
+        "stars": 113892,
+        "repo": "openai/whisper"
+      },
+      {
+        "name": "DeepSpeech",
+        "stars": 26769,
+        "repo": "mozilla/DeepSpeech"
+      }
+    ],
+    "pypi": {
+      "exists": true,
+      "version": "0.1.0",
+      "summary": "Unofficial typed Python SDK for Cloudflare's Clairic extraction model, built on Pydantic.",
+      "requires_python": ">=3.10",
+      "license": "MIT License  Copyright (c) 2026 Vianney Mixtur  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:  The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.  THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.",
+      "home_page": null
+    },
+    "tests_passed": 0,
+    "tests_total": 0,
+    "sentiment": {
+      "score": 7,
+      "positive_signals": [
+        "Open-weight model, easy to use",
+        "Good for extraction workflows",
+        "Lightweight local deployment"
+      ],
+      "negative_signals": [
+        "Confusion about template vs general use",
+        "Some political/negative remarks",
+        "Limited support for video"
+      ],
+      "justification": "Most commenters praise the open-weight extraction model and its utility in workflows, noting its lightness and potential for local deployment. Negative themes include confusion over whether the model supports general-purpose extraction versus predefined templates, some political commentary, and a lack of video support.",
+      "comment_count": 30,
+      "hn_points": 220
+    }
+  }
+}
