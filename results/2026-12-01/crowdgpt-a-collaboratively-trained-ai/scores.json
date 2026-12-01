@@ -1,0 +1,89 @@
+{
+  "app_name": "CrowdGPT – A Collaboratively Trained AI",
+  "url": "https://www.crowdgpt.net/",
+  "scored_at": "2026-12-01T14:03:43.691Z",
+  "total_score": 60,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "No creation date or fork information is available, and no quantitative comparison to similar tools is provided, so evidence is insufficient."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded (true) in 8.3 seconds, but the tool is not available on PyPI, indicating moderate setup complexity."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "As an llm-framework for collaborative model training, it aligns with current trends in community‑driven LLM development."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "No star count or benchmark data are available for CrowdGPT, and only a single comparable tool (OpenAssistant with 432 stars) is listed, leaving differentiation unquantified."
+    },
+    "community": {
+      "score": 8,
+      "justification": "HN points are 525 with 30 comments and a sentiment score of 7/10, indicating strong community interest despite the lack of GitHub metrics."
+    },
+    "ease_of_use": {
+      "score": 5,
+      "justification": "No test suite was run (0/0 tests), though installation succeeded; insufficient quantitative test data to assess usability."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "The package is not on PyPI and no API mode or license details are provided, so integration evidence is missing."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "GitHub repository data (wiki, pages, topics) is unavailable and no documentation metrics were fetched."
+    },
+    "maturity": {
+      "score": 6,
+      "justification": "HN points exceed 300 (525) and the domain appears stable, serving as a proxy for moderate maturity in the absence of repo data."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "No benchmark lines are present in the test output, so performance cannot be evaluated quantitatively."
+    },
+    "hn_sentiment": {
+      "score": 7,
+      "justification": "The comments show enthusiasm for a community‑driven, ecologically‑friendly training model, yet raise legitimate worries about power usage, potential poisoning attacks, and the project’s current lack of a solid academic foundation. The overall tone leans positively with constructive criticism."
+    }
+  },
+  "summary": "CrowdGPT is a collaborative training platform that lets users contribute data and instruction files to shape language models. It offers both a CLI and a Python API and runs without requiring an external API key. The tool is suited for researchers or hobbyists who want to experiment with community‑driven model training. It benefits from strong Hacker News interest (525 points, sentiment 7/10) but lacks publicly available benchmarks, documentation, and package distribution, making its practical adoption uncertain.",
+  "recommendation": "worth-watching",
+  "app_url": "https://www.crowdgpt.net/",
+  "tool_url": "https://github.com/CrowdGPT/CrowdGPT",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50705136",
+  "domain": "llm-ai",
+  "app_type": "llm-framework",
+  "enriched": {
+    "github": null,
+    "similar_github": [
+      {
+        "name": "OpenAssistant",
+        "stars": 432,
+        "repo": "OpenAssistantGPT/OpenAssistantGPT"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 0,
+    "sentiment": {
+      "score": 7,
+      "positive_signals": [
+        "collaborative training excitement",
+        "ecological advantage",
+        "community potential"
+      ],
+      "negative_signals": [
+        "energy/resource concerns",
+        "security/poisoning worries",
+        "lack of established team"
+      ],
+      "justification": "The comments show enthusiasm for a community‑driven, ecologically‑friendly training model, yet raise legitimate worries about power usage, potential poisoning attacks, and the project’s current lack of a solid academic foundation. The overall tone leans positively with constructive criticism.",
+      "comment_count": 30,
+      "hn_points": 525
+    }
+  }
+}
