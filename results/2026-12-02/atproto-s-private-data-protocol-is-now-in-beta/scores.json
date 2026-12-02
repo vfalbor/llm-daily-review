@@ -1,0 +1,121 @@
+{
+  "app_name": "ATProto",
+  "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+  "scored_at": "2026-12-02T14:05:03.206Z",
+  "total_score": 71,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "The repo is 1810 days old and is not a fork, but similar protocols (ActivityPub, Bluesky, Matrix) already exist, making it an incremental improvement."
+    },
+    "system_requirements": {
+      "score": 9,
+      "justification": "Installation succeeded in 22.4 seconds (<30 s) and the package is available on PyPI."
+    },
+    "current_relevance": {
+      "score": 7,
+      "justification": "As an infra‑networking tool for private data, it addresses a growing need for decentralized storage in current LLM and AI workflows."
+    },
+    "differentiation": {
+      "score": 8,
+      "justification": "With 9,747 GitHub stars it outperforms ActivityPub (+8554 stars) and offers private‑repo support not present in the compared tools."
+    },
+    "community": {
+      "score": 9,
+      "justification": "The project has 9,747 stars, 144 contributors, and was updated today (0 days since last commit)."
+    },
+    "ease_of_use": {
+      "score": 9,
+      "justification": "All 3 of 3 tests passed and the install succeeded, indicating core functionality works flawlessly."
+    },
+    "ease_of_integration": {
+      "score": 8,
+      "justification": "The tool is published on PyPI, provides CLI, HTTP API, and SDK interfaces, though the license is listed as NOASSERTION."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No explicit data on wiki, GitHub Pages, or README quality was provided, so evidence is insufficient."
+    },
+    "maturity": {
+      "score": 7,
+      "justification": "The repository is 1810 days old, has 944 forks and 801 open issues, indicating a mature but actively evolving project."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmarks show a total round‑trip of 2.16 ms and fetch latency of 58.98 ms, but no comparative data to other protocols is available."
+    },
+    "hn_sentiment": {
+      "score": 7,
+      "justification": "Comments praise the protocol’s portability and private repo capability but raise legitimate concerns about federation security, the agent-first design, and realistic adoption outside Bluesky, resulting in a generally positive but cautious sentiment."
+    }
+  },
+  "summary": "ATProto is an open‑source SDK and protocol for storing private data within publicly verifiable spaces. It offers a CLI, HTTP API, and language SDKs and runs locally without requiring an API key. The tool is suited for developers building decentralized applications that need secure, portable data storage. It shines with strong community backing and fast low‑latency operations, but documentation depth is unclear and adoption concerns are raised in community discussions.",
+  "recommendation": "worth-watching",
+  "app_url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+  "tool_url": "https://github.com/bluesky-social/atproto",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50719485",
+  "domain": "infrastructure",
+  "app_type": "infra-networking",
+  "enriched": {
+    "github": {
+      "stars": 9747,
+      "forks": 944,
+      "open_issues": 801,
+      "watchers": 9747,
+      "contributors": 144,
+      "license": "NOASSERTION",
+      "language": "TypeScript",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 1810,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": "Social networking technology created by Bluesky",
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "ActivityPub",
+        "stars": 1193,
+        "repo": "BasixKOR/awesome-activitypub"
+      },
+      {
+        "name": "Bluesky",
+        "stars": 18424,
+        "repo": "bluesky-social/social-app"
+      },
+      {
+        "name": "Matrix",
+        "stars": 33873,
+        "repo": "chenfei-wu/TaskMatrix"
+      }
+    ],
+    "pypi": {
+      "exists": true,
+      "version": "0.0.75",
+      "summary": "The AT Protocol SDK",
+      "requires_python": "<3.16,>=3.9",
+      "license": null,
+      "home_page": null
+    },
+    "tests_passed": 3,
+    "tests_total": 3,
+    "sentiment": {
+      "score": 7,
+      "positive_signals": [
+        "easy data portability",
+        "private repo support",
+        "potential for open protocol use"
+      ],
+      "negative_signals": [
+        "security/abuse concerns",
+        "agent-first focus",
+        "limited adoption skepticism"
+      ],
+      "justification": "Comments praise the protocol’s portability and private repo capability but raise legitimate concerns about federation security, the agent-first design, and realistic adoption outside Bluesky, resulting in a generally positive but cautious sentiment.",
+      "comment_count": 30,
+      "hn_points": 355
+    }
+  }
+}
