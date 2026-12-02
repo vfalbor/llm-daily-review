@@ -1,0 +1,121 @@
+{
+  "app_name": "Ty 1.0",
+  "url": "https://github.com/astral-sh/ty",
+  "scored_at": "2026-12-02T14:02:45.231Z",
+  "total_score": 71,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "Created 578 days ago and is not a fork; it offers a faster type checker compared to established tools, but the approach is incremental rather than fundamentally new."
+    },
+    "system_requirements": {
+      "score": 9,
+      "justification": "Installation succeeded in 19.7 seconds (<30 s) and the package is available on PyPI, requiring only Python ≥3.8."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "As a devtool‑linter for Python, it aligns with current trends of using LLMs to generate code that needs rapid static checking."
+    },
+    "differentiation": {
+      "score": 8,
+      "justification": "Ty has 20,370 stars (slightly fewer than Mypy) but benchmarks show a run time of 0.047 s vs mypy's 1.651 s (ratio 0.023), indicating a >40× speed advantage."
+    },
+    "community": {
+      "score": 9,
+      "justification": "The repo has 20,370 stars, 58 contributors, and was updated 0 days ago, indicating strong and active community support."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 2 tests passed (0 % success) despite a successful install, showing core functionality is not reliably verified."
+    },
+    "ease_of_integration": {
+      "score": 7,
+      "justification": "The tool is published on PyPI, offers both CLI and LSP modes, and is released under an MIT license, making integration straightforward for most Python workflows."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No explicit data on wiki, GitHub Pages, or documentation site quality was provided; therefore a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 7,
+      "justification": "The project is 578 days old, has 361 forks and a released v1.0.0, indicating a stable, production‑ready release despite a high open‑issue count."
+    },
+    "performance": {
+      "score": 9,
+      "justification": "Benchmarks report import time of 2.09 ms and a small‑file check of 0.047 s, while mypy takes 1.651 s (ratio 0.023), demonstrating a >2× performance advantage."
+    },
+    "hn_sentiment": {
+      "score": 7,
+      "justification": "Comments praise Ty’s reliability, speed, and MIT license, while noting earlier noise from untyped fallbacks and performance concerns; overall tone is positive with constructive critique."
+    }
+  },
+  "summary": "Ty 1.0 is a fast static type checker for Python that also provides a Language Server Protocol implementation. It runs locally as a CLI or LSP server and is distributed via PyPI, requiring only Python ≥3.8. It is suited for developers who need rapid type checking of generated or hand‑written code, especially when speed is critical. The standout strength is its benchmarked speed—over 40× faster than mypy—while the main caveat is the lack of passing test cases in the current CI run.",
+  "recommendation": "worth-watching",
+  "app_url": "https://astral.sh/blog/ty-1.0",
+  "tool_url": "https://github.com/astral-sh/ty",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50717444",
+  "domain": "devtool",
+  "app_type": "devtool-linter",
+  "enriched": {
+    "github": {
+      "stars": 20370,
+      "forks": 361,
+      "open_issues": 1018,
+      "watchers": 20370,
+      "contributors": 58,
+      "license": "MIT",
+      "language": "Python",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 578,
+      "has_wiki": false,
+      "has_pages": false,
+      "description": "An extremely fast Python type checker and language server, written in Rust.",
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "Mypy",
+        "stars": 20746,
+        "repo": "python/mypy"
+      },
+      {
+        "name": "Pyright",
+        "stars": 15769,
+        "repo": "microsoft/pyright"
+      },
+      {
+        "name": "Pyre",
+        "stars": 7286,
+        "repo": "pyrefly-org/pyrefly"
+      }
+    ],
+    "pypi": {
+      "exists": true,
+      "version": "1.0.0",
+      "summary": "An extremely fast Python type checker, written in Rust.",
+      "requires_python": ">=3.8",
+      "license": null,
+      "home_page": "https://github.com/astral-sh/ty/"
+    },
+    "tests_passed": 0,
+    "tests_total": 2,
+    "sentiment": {
+      "score": 7,
+      "positive_signals": [
+        "Reliable performance",
+        "Active community support",
+        "License freedom"
+      ],
+      "negative_signals": [
+        "Some noise with Any types",
+        "Performance issues early",
+        "Competition with Pyrefly"
+      ],
+      "justification": "Comments praise Ty’s reliability, speed, and MIT license, while noting earlier noise from untyped fallbacks and performance concerns; overall tone is positive with constructive critique.",
+      "comment_count": 30,
+      "hn_points": 641
+    }
+  }
+}
