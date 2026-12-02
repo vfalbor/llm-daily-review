@@ -1,0 +1,136 @@
+{
+  "app_name": "TinyGo 0.45.0",
+  "url": "https://github.com/tinygo-org/tinygo",
+  "scored_at": "2026-12-02T14:01:41.969Z",
+  "total_score": 65,
+  "scores": {
+    "novelty": {
+      "score": 7,
+      "justification": "Created 3099 days ago and is not a fork, and it has more stars than comparable tools (e.g., +4889 over GopherJS), indicating a meaningful improvement on existing WASM compilers."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Install succeeded in 17.1 s and the tool runs locally as a CLI compiler, though it lacks a PyPI package."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "As a Go compiler targeting WebAssembly and embedded devices, it aligns with the current surge in WASM and edge‑computing workloads."
+    },
+    "differentiation": {
+      "score": 8,
+      "justification": "TinyGo holds 18,092 stars, outpacing GopherJS (13,203) and AssemblyScript (18,048) and uniquely offers Go language support for constrained platforms."
+    },
+    "community": {
+      "score": 9,
+      "justification": "The repository has 18,092 stars, 293 contributors, and was updated today (0 days since last commit), indicating a vibrant community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 2 tests passed (<50%), showing core functionality is not fully verified in the test suite."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "The tool is distributed via GitHub releases (no PyPI), provides a CLI and compiler interface, and uses a NOASSERTION license, allowing moderate integration effort."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No specific data on wiki, pages, or topic count was provided, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "The project is 3099 days old with 1,135 forks and 543 open issues, but the current version is 0.45.0 (pre‑1.0), suggesting it is still maturing."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Only an install time benchmark (7.78 s) is available and no comparative performance data were found, so a neutral score is used."
+    },
+    "hn_sentiment": {
+      "score": 7,
+      "justification": "Overall commenters praise TinyGo’s lightweight WASM and embedded capabilities, noting small binaries and active development, while a few point out GC-related performance issues, map slowness, and documentation gaps, leading to a generally positive but mixed sentiment."
+    }
+  },
+  "summary": "TinyGo is a Go compiler that emits WebAssembly and binaries for embedded devices, enabling Go code to run on highly constrained hardware. It operates as a CLI tool written in Go and is distributed via GitHub releases rather than a package manager. Developers building tiny web or microcontroller applications will find TinyGo useful for its small binary size and WASM support. Its strong community (over 18k stars) and frequent updates are offset by limited test coverage and modest documentation.",
+  "recommendation": "worth-watching",
+  "app_url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+  "tool_url": "https://github.com/tinygo-org/tinygo",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50724771",
+  "domain": "language",
+  "app_type": "lang-runtime",
+  "enriched": {
+    "github": {
+      "stars": 18092,
+      "forks": 1135,
+      "open_issues": 543,
+      "watchers": 18092,
+      "contributors": 293,
+      "license": "NOASSERTION",
+      "language": "Go",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 3099,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
+      "topics": [
+        "adafruit",
+        "arduino",
+        "arm",
+        "avr",
+        "esp32",
+        "gpio",
+        "i2c",
+        "llvm",
+        "microbit",
+        "microcontroller",
+        "nrf51",
+        "nrf52",
+        "samd21",
+        "spi",
+        "stm32",
+        "tinygo",
+        "wasi",
+        "wasm",
+        "webassembly"
+      ]
+    },
+    "similar_github": [
+      {
+        "name": "GopherJS",
+        "stars": 13203,
+        "repo": "gopherjs/gopherjs"
+      },
+      {
+        "name": "AssemblyScript",
+        "stars": 18048,
+        "repo": "AssemblyScript/assemblyscript"
+      },
+      {
+        "name": "WasmGo",
+        "stars": 193,
+        "repo": "zxh0/wasmgo-book"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 2,
+    "sentiment": {
+      "score": 7,
+      "positive_signals": [
+        "WASM support and ease of use",
+        "small executable size for embedded/web",
+        "active community and updates",
+        "good for microcontrollers"
+      ],
+      "negative_signals": [
+        "GC performance/limitations",
+        "maps slow",
+        "some unclear documentation",
+        "requires differentiation from Go"
+      ],
+      "justification": "Overall commenters praise TinyGo’s lightweight WASM and embedded capabilities, noting small binaries and active development, while a few point out GC-related performance issues, map slowness, and documentation gaps, leading to a generally positive but mixed sentiment.",
+      "comment_count": 27,
+      "hn_points": 231
+    }
+  }
+}
