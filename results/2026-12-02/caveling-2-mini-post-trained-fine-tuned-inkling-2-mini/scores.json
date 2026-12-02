@@ -1,0 +1,81 @@
+{
+  "app_name": "Caveling-2-Mini",
+  "url": "https://caveman.so/news/introducing-caveling-2-mini",
+  "scored_at": "2026-12-02T14:09:36.361Z",
+  "total_score": 51,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "Days since creation and fork status are not provided, so novelty cannot be quantified and is rated neutral."
+    },
+    "system_requirements": {
+      "score": 6,
+      "justification": "Installation succeeded (true) but took 47.8 seconds and no PyPI package exists, indicating moderate complexity."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "As an llm-model fine‑tuned for conversational AI, it aligns well with current LLM workflow trends."
+    },
+    "differentiation": {
+      "score": 4,
+      "justification": "No GitHub stars or benchmark comparisons are available, making its advantages over Inkling‑2‑Mini, Llama‑2‑7B and Mistral‑7B unclear."
+    },
+    "community": {
+      "score": 4,
+      "justification": "No GitHub repo; HN points are 136, which falls in the 100–200 range giving a modest community score."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 out of 5 tests passed (0/5) and install succeeded, indicating core functionality is not verified."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "Provides a Python API and inference server (use_modes) but lacks a PyPI package, offering reasonable but not frictionless integration."
+    },
+    "documentation": {
+      "score": 3,
+      "justification": "No GitHub wiki, pages, or topic data are available; only the project URL is present, suggesting sparse documentation."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "Without repository data, maturity is inferred from HN points (136) which places it in the neutral 100–300 range."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "No benchmark lines were reported and no performance claims are found, so a neutral score is assigned."
+    },
+    "hn_sentiment": {
+      "score": 6,
+      "justification": "Comments highlight both strengths—clear, succinct responses and good performance on NVFP4 hardware—while noting significant downsides such as overthinking, quantization noise, and benchmark regressions, leading to a generally positive but cautiously critical overall sentiment."
+    }
+  },
+  "summary": "Caveling-2-Mini is a fine‑tuned version of the Inkling‑2‑Mini language model aimed at conversational AI tasks. It is delivered via a Python API and an inference server, requiring no API key. The model suits developers who need a small, open‑source conversational model and can host it themselves. While it runs successfully in a container, it lacks benchmark evidence and comprehensive documentation, and community signals are modest.",
+  "recommendation": "niche",
+  "app_url": "https://caveman.so/news/introducing-caveling-2-mini",
+  "tool_url": "https://huggingface.co/caveman/caveling-2-mini",
+  "source_type": "model",
+  "hn_url": "https://news.ycombinator.com/item?id=50721160",
+  "domain": "llm-ai",
+  "app_type": "llm-model",
+  "enriched": {
+    "github": null,
+    "similar_github": [],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 5,
+    "sentiment": {
+      "score": 6,
+      "positive_signals": [
+        "Blunt and succinct model performance",
+        "Effective use of NVFP4 on suitable hardware"
+      ],
+      "negative_signals": [
+        "Overthinking and reasoning issues",
+        "Quantization noise and performance concerns"
+      ],
+      "justification": "Comments highlight both strengths—clear, succinct responses and good performance on NVFP4 hardware—while noting significant downsides such as overthinking, quantization noise, and benchmark regressions, leading to a generally positive but cautiously critical overall sentiment.",
+      "comment_count": 18,
+      "hn_points": 136
+    }
+  }
+}
