@@ -1,0 +1,50 @@
+{
+  "app": {
+    "rank": 19,
+    "title": "Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers",
+    "url": "https://www.microcontroland.org/en/projet.html",
+    "hn_url": "https://news.ycombinator.com/item?id=50721509",
+    "points": 98,
+    "comments": 23,
+    "author": "",
+    "age": "2026-12-01T21:47:47",
+    "scraped_at": "2026-12-02T14:00:02.455Z",
+    "tool_url": "https://github.com/microcontroland/microcontroland",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.8,
+    "domain": "hardware",
+    "app_type": "hardware-iot",
+    "description": "An open-source project that simulates a small nation using a network of ESP32 microcontrollers, demonstrating distributed sensor coordination.",
+    "use_modes": [
+      "Firmware",
+      "Simulation"
+    ],
+    "similar_tools": [
+      "ESP-IDF",
+      "Arduino",
+      "MicroPython"
+    ],
+    "proposed_tests": [
+      "clone the repo and flash firmware onto an ESP32 board",
+      "run the simulation locally and verify network topology",
+      "measure latency between two nodes when sending a simple message",
+      "check that sensor readings are logged to the central node"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/microcontroland/microcontroland"
+  },
+  "test_results": {
+    "run_id": "llm-review-1796220304659-uyg61",
+    "log_dir": "/tmp/llm-review-1796220304659-uyg61",
+    "install_success": true,
+    "install_time_s": 8.2,
+    "basic_run_success": true,
+    "tests_passed": 1,
+    "tests_total": 2,
+    "benchmark_notes": "BENCHMARK:apk_git_install_s:0.44\nBENCHMARK:src_files_count:0\nBENCHMARK:src_langs:{}\nBENCHMARK:dummy_node_latency_ms:50.11\nBENCHMARK:memory_peak_kb:39492.66",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.70.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.23.0-r0)\n( 9/13) Installing curl (8.23.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.54.1-r0)\n(13/13) Installing git-init-template (2.54.1-r0)\nExecuting busybox-1.37.0-r31.trigger\nOK: 26.1 MiB in 51 packages\nINSTALL_OK\nBENCHMARK:apk_git_install_s:0.44\nINSTALL_FAIL:git clone Command '['git', 'clone', '--depth', '1', 'https://github.com/microcontroland/microcontroland.git', '/tmp/microcontroland']' returned non-zero exit status 128.\nBENCHMARK:src_files_count:0\nBENCHMARK:src_langs:{}\nTEST_SKIP:run_python_examples:No Python examples found\nBENCHMARK:dummy_node_latency_ms:50.11\nTEST_PASS:measure_dummy_latency\nBENCHMARK:memory_peak_kb:39492.66\nRUN_OK\n"
+  }
+}
