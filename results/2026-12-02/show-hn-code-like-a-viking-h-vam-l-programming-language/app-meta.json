@@ -1,0 +1,50 @@
+{
+  "app": {
+    "rank": 12,
+    "title": "Show HN: Code like a Viking (Hávamál programming language)",
+    "url": "https://joisig.com/code-like-a-viking",
+    "hn_url": "https://news.ycombinator.com/item?id=50727375",
+    "points": 24,
+    "comments": 10,
+    "author": "",
+    "age": "2026-12-02T10:27:45",
+    "scraped_at": "2026-12-02T14:00:02.452Z",
+    "tool_url": "https://github.com/joisig/havamal",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.9,
+    "domain": "language",
+    "app_type": "lang-new",
+    "description": "A minimal esoteric programming language inspired by Norse mythology, featuring a small set of instructions and a simple compiler.",
+    "use_modes": [
+      "CLI compiler",
+      "REPL"
+    ],
+    "similar_tools": [
+      "Brainfuck",
+      "Ook",
+      "Befunge"
+    ],
+    "proposed_tests": [
+      "clone the repo and run the build script to install the compiler",
+      "compile a hello-world program and verify the output",
+      "run the REPL with a simple script and check for correct execution",
+      "measure compilation time for a 200-instruction program"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/joisig/havamal"
+  },
+  "test_results": {
+    "run_id": "llm-review-1796220166704-odek2",
+    "log_dir": "/tmp/llm-review-1796220166704-odek2",
+    "install_success": true,
+    "install_time_s": 17.3,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 6,
+    "benchmark_notes": "BENCHMARK:install_time_s:8.226\nBENCHMARK:clone_time_s:0.888",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.70.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.23.0-r0)\n( 9/13) Installing curl (8.23.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.54.1-r0)\n(13/13) Installing git-init-template (2.54.1-r0)\nExecuting busybox-1.37.0-r31.trigger\nOK: 26.1 MiB in 51 packages\nINSTALL_OK\nBENCHMARK:install_time_s:8.226\nBENCHMARK:clone_time_s:0.888\nTEST_FAIL:build:Build failed: error: could not find `Cargo.toml` in `/tmp/havamal_test/havamal` or any parent directory\n\nTEST_FAIL:discover_compiler:Compiler binary not found\nTEST_FAIL:hello_world:Compiler not available\nTEST_FAIL:repl:Compiler not available\nTEST_FAIL:200_instruction:Compiler not available\nTEST_SKIP:baseline_comparison:name 'shutil' is not defined\nRUN_OK\n"
+  }
+}
