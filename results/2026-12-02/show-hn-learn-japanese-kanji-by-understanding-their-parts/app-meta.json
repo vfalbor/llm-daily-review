@@ -1,0 +1,50 @@
+{
+  "app": {
+    "rank": 22,
+    "title": "Show HN: Learn Japanese kanji by understanding their parts",
+    "url": "https://p.migdal.pl/kanly/",
+    "hn_url": "https://news.ycombinator.com/item?id=50690132",
+    "points": 130,
+    "comments": 56,
+    "author": "",
+    "age": "2026-11-29T17:34:59",
+    "scraped_at": "2026-12-02T14:00:02.456Z",
+    "tool_url": "https://p.migdal.pl/kanly/",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.85,
+    "domain": "web",
+    "app_type": "web-frontend",
+    "description": "A web application that teaches Japanese kanji by decomposing them into components, using interactive visualizations and quizzes.",
+    "use_modes": [
+      "Web UI",
+      "API (optional)"
+    ],
+    "similar_tools": [
+      "KanjiAlive",
+      "WaniKani",
+      "KanjiLookUp"
+    ],
+    "proposed_tests": [
+      "Run the app locally and ensure the Kanji component breakdown renders correctly.",
+      "Submit a sample quiz answer and verify scoring logic.",
+      "Measure page load time for a typical kanji page.",
+      "Test API endpoint /search for kanji lookup if available."
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": null
+  },
+  "test_results": {
+    "run_id": "llm-review-1796220435348-rs4od",
+    "log_dir": "/tmp/llm-review-1796220435348-rs4od",
+    "install_success": true,
+    "install_time_s": 9.3,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 4,
+    "benchmark_notes": "BENCHMARK:import_time_ms:2\nBENCHMARK:memory_peak_kb:27\nBENCHMARK:vs_kanjialive_page_load_ratio:1.00",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.70.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.23.0-r0)\n( 9/13) Installing curl (8.23.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.54.1-r0)\n(13/13) Installing git-init-template (2.54.1-r0)\nExecuting busybox-1.37.0-r31.trigger\nOK: 26.1 MiB in 51 packages\nINSTALL_OK\nINSTALL_FAIL:git clone Command '['git', 'clone', 'https://github.com/migdal/kanly.git', '/tmp/kanly']' returned non-zero exit status 128.\nINSTALL_FAIL:npm install [Errno 2] No such file or directory: '/tmp/kanly'\nINSTALL_FAIL:start server [Errno 2] No such file or directory: '/tmp/kanly'\nTEST_FAIL:render_breakdown:'ascii' codec can't encode character '\\u65e5' in position 11: ordinal not in range(128)\nTEST_SKIP:quiz_scoring:HTTP 404\nTEST_FAIL:page_load:'ascii' codec can't encode character '\\u6728' in position 11: ordinal not in range(128)\nTEST_FAIL:search_endpoint:'ascii' codec can't encode character '\\u65e5' in position 18: ordinal not in range(128)\nBENCHMARK:import_time_ms:2\nBENCHMARK:memory_peak_kb:27\nBENCHMARK:vs_kanjialive_page_load_ratio:1.00\nRUN_OK\n"
+  }
+}
