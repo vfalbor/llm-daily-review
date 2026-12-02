@@ -1,0 +1,83 @@
+{
+  "app_name": "Kanly",
+  "url": "https://p.migdal.pl/kanly/",
+  "scored_at": "2026-12-02T14:08:22.037Z",
+  "total_score": 47,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "No creation date or fork information is available, and the tool is similar to existing kanji learners, so novelty cannot be established."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "The container install succeeded (true) in 9.3 seconds, and the app runs in a web UI without requiring a pip package."
+    },
+    "current_relevance": {
+      "score": 3,
+      "justification": "As a web‑frontend kanji learning tool, it does not address current LLM workflow needs."
+    },
+    "differentiation": {
+      "score": 4,
+      "justification": "No GitHub stars or benchmark comparisons are available; the only benchmark is an import time of 2 ms, which provides no clear advantage over similar tools."
+    },
+    "community": {
+      "score": 6,
+      "justification": "HN points are 130, indicating a modest but active community discussion."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 4 tests passed, showing less than 50% of core functionality is verified."
+    },
+    "ease_of_integration": {
+      "score": 2,
+      "justification": "The page lacks an API/SDK mention, no install command, and no PyPI package, making integration difficult."
+    },
+    "documentation": {
+      "score": 2,
+      "justification": "The website provides no docs or wiki link and its content length is only 656 characters, indicating sparse documentation."
+    },
+    "maturity": {
+      "score": 7,
+      "justification": "A version number of 1.0 is detected on the site, satisfying the proxy rule for a maturity score of 7."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark shows import_time_ms of 2 ms and a page‑load ratio of 1.00 versus KanjiAlive, indicating average performance."
+    },
+    "hn_sentiment": {
+      "score": 7,
+      "justification": "Overall comments show appreciation for the interface and component visualisations, but several users point out issues with translation accuracy, voice quality and the learning approach, leading to a generally positive but mixed reception."
+    }
+  },
+  "summary": "Kanly is a web application that teaches Japanese kanji by breaking them into component parts and offering interactive quizzes. It runs entirely in the browser and does not require any API key or installation command. The tool is suited for language learners who prefer visual decomposition of kanji, but its limited documentation and lack of integration options restrict its broader adoption. Benchmarks show an import time of 2 ms and parity with a comparable site, while community feedback is mixed, highlighting translation inaccuracies and voice quality issues.",
+  "recommendation": "niche",
+  "app_url": "https://p.migdal.pl/kanly/",
+  "tool_url": "https://p.migdal.pl/kanly/",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50690132",
+  "domain": "web",
+  "app_type": "web-frontend",
+  "enriched": {
+    "github": null,
+    "similar_github": [],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 4,
+    "sentiment": {
+      "score": 7,
+      "positive_signals": [
+        "nice UX",
+        "useful learning tool",
+        "good component graphs"
+      ],
+      "negative_signals": [
+        "translation/mnemonic inaccuracies",
+        "voice quality",
+        "methodological criticisms"
+      ],
+      "justification": "Overall comments show appreciation for the interface and component visualisations, but several users point out issues with translation accuracy, voice quality and the learning approach, leading to a generally positive but mixed reception.",
+      "comment_count": 30,
+      "hn_points": 130
+    }
+  }
+}
