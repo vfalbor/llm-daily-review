@@ -1,0 +1,99 @@
+{
+  "app_name": "Microcontrôland",
+  "url": "https://www.microcontroland.org/en/projet.html",
+  "scored_at": "2026-12-02T14:06:08.248Z",
+  "total_score": 47,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "No creation date or fork information is available and there is no GitHub repository, so novelty cannot be assessed beyond being an incremental idea."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Installation succeeded (install_success true) in 8.2 seconds, indicating a straightforward setup despite the lack of a PyPI package."
+    },
+    "current_relevance": {
+      "score": 6,
+      "justification": "As a hardware‑IoT project using ESP32 microcontrollers, it aligns moderately with current IoT interest but is not directly tied to prevailing LLM workflows."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "Without a GitHub repo or benchmark comparison, differentiation can only be guessed; the project appears similar to ESP-IDF, Arduino, and MicroPython."
+    },
+    "community": {
+      "score": 4,
+      "justification": "No public GitHub repository; HN points are 98, placing it in the 50–200 range which corresponds to a low‑moderate community score."
+    },
+    "ease_of_use": {
+      "score": 5,
+      "justification": "1 out of 2 tests passed (50%), meeting the ≥50% threshold for a moderate ease‑of‑use rating."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "No PyPI package is available and the tool only offers firmware/simulation modes, requiring manual integration."
+    },
+    "documentation": {
+      "score": 2,
+      "justification": "No GitHub repository and no documented wiki, pages, or topics were found, indicating very sparse documentation."
+    },
+    "maturity": {
+      "score": 3,
+      "justification": "With no repository data and HN points of 98 (below 100), the project shows characteristics of a fresh, low‑maturity effort."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark shows dummy node latency of 50.11 ms and memory peak of 39 492 KB, but without comparative data the performance cannot be judged."
+    },
+    "hn_sentiment": {
+      "score": 4,
+      "justification": "Most comments express confusion and frustration over unclear description and AI-generated prose, while a few note the project’s creative and educational appeal. Overall reception leans toward negative with minor positive highlights."
+    }
+  },
+  "summary": "Microcontrôland is an open‑source hardware project that simulates a tiny nation using a network of ESP32 microcontrollers. It runs as firmware on the devices and includes a simple simulation mode. The tool is suited for hobbyists or educators experimenting with distributed sensor coordination on ESP32 boards. Its main strength is a quick 8.2‑second install, while its major drawback is scarce documentation and low community engagement.",
+  "recommendation": "niche",
+  "app_url": "https://www.microcontroland.org/en/projet.html",
+  "tool_url": "https://github.com/microcontroland/microcontroland",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50721509",
+  "domain": "hardware",
+  "app_type": "hardware-iot",
+  "enriched": {
+    "github": null,
+    "similar_github": [
+      {
+        "name": "ESP-IDF",
+        "stars": 19660,
+        "repo": "espressif/esp-idf"
+      },
+      {
+        "name": "Arduino",
+        "stars": 17841,
+        "repo": "espressif/arduino-esp32"
+      },
+      {
+        "name": "MicroPython",
+        "stars": 22253,
+        "repo": "micropython/micropython"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 1,
+    "tests_total": 2,
+    "sentiment": {
+      "score": 4,
+      "positive_signals": [
+        "creative hardware experiment",
+        "learning opportunity",
+        "fun concept"
+      ],
+      "negative_signals": [
+        "confusing documentation",
+        "AI-generated text",
+        "lack of clarity"
+      ],
+      "justification": "Most comments express confusion and frustration over unclear description and AI-generated prose, while a few note the project’s creative and educational appeal. Overall reception leans toward negative with minor positive highlights.",
+      "comment_count": 22,
+      "hn_points": 98
+    }
+  }
+}
