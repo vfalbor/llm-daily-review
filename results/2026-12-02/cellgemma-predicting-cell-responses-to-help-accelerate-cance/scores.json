@@ -1,0 +1,94 @@
+{
+  "app_name": "CellGemma",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+  "scored_at": "2026-12-02T14:07:13.839Z",
+  "total_score": 55,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "No creation date or fork information is available, and only similarity to CellTypist (519 stars) and scRNA-tools (345 stars) is given, so novelty cannot be assessed beyond a neutral rating."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded (true) in 8.4 seconds, but the tool is not available on PyPI, indicating a modest setup complexity."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "As a research-model predicting cellular responses, it aligns with current AI‑driven biology trends highlighted in recent HN discussions."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "The tool has no reported star count and no benchmark data, while similar tools have 519 and 345 stars; without quantitative advantages, only a neutral score is possible."
+    },
+    "community": {
+      "score": 6,
+      "justification": "No GitHub repo is detected, but HN points are 275 with 30 comments, placing community engagement in the 5‑6 range."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 2 tests passed (<50%) and install succeeded, indicating core functionality is not verified by the test suite."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "The tool is a Python library (use mode) but lacks a PyPI package and no API or license details are provided, yielding a neutral rating."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No documentation metrics (wiki, pages, topics) are available, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "Without repository data, maturity is inferred from HN points (275), which falls into the 5‑range for maturity proxies."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "No benchmark lines are present in the test output, so performance cannot be evaluated and receives a neutral score."
+    },
+    "hn_sentiment": {
+      "score": 6,
+      "justification": "Comments show enthusiasm for AI in biology and potential medical benefits, but many express doubts about the feasibility of moving beyond protein folding and the practical impact of current models."
+    }
+  },
+  "summary": "CellGemma is a deep learning model that predicts how cells respond to treatments, aiming to speed up cancer research. It is provided as an open‑source Python library hosted on GitHub but lacks a PyPI distribution and formal documentation. Researchers interested in AI‑driven biology may try it to explore predictive modeling, though installation requires manual steps and the test suite shows no functional verification. The tool's main strength is its alignment with current AI‑biology interest, while its primary caveat is the lack of benchmarks, limited community signals, and sparse documentation.",
+  "recommendation": "niche",
+  "app_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+  "tool_url": "https://github.com/google-research/CellGemma",
+  "source_type": "research-model",
+  "hn_url": "https://news.ycombinator.com/item?id=50717614",
+  "domain": "research",
+  "app_type": "research-model",
+  "enriched": {
+    "github": null,
+    "similar_github": [
+      {
+        "name": "CellTypist",
+        "stars": 519,
+        "repo": "Teichlab/celltypist"
+      },
+      {
+        "name": "scRNA-tools",
+        "stars": 345,
+        "repo": "scRNA-tools/scRNA-tools"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 2,
+    "sentiment": {
+      "score": 6,
+      "positive_signals": [
+        "AI-driven biology breakthroughs",
+        "Excitement about new predictive models",
+        "Interest in medical impact"
+      ],
+      "negative_signals": [
+        "Skepticism on progress beyond protein folding",
+        "Concerns about data limits",
+        "Uncertainty about real-world impact"
+      ],
+      "justification": "Comments show enthusiasm for AI in biology and potential medical benefits, but many express doubts about the feasibility of moving beyond protein folding and the practical impact of current models.",
+      "comment_count": 30,
+      "hn_points": 275
+    }
+  }
+}
