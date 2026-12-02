@@ -1,0 +1,114 @@
+{
+  "app_name": "Code like a Viking (Hávamál programming language)",
+  "url": "https://joisig.com/code-like-a-viking",
+  "scored_at": "2026-12-02T14:03:55.296Z",
+  "total_score": 38,
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "justification": "The repository was created today (0 days since created) and is not a fork, but the language closely mirrors existing esoteric languages like Brainfuck, Ook, and Befunge, indicating an incremental rather than novel contribution."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Installation succeeded in 17.3 seconds, which is under the 30‑second threshold for easy setup, though there is no PyPI package."
+    },
+    "current_relevance": {
+      "score": 4,
+      "justification": "As a new esoteric programming language (type 'lang-new'), it has limited relevance to current LLM workflows which focus on practical LLM tooling."
+    },
+    "differentiation": {
+      "score": 2,
+      "justification": "The project has only 1 GitHub star, far fewer than similar tools (Brainfuck 628, Ook 1,344, Befunge 106), and no benchmark data to show any advantage."
+    },
+    "community": {
+      "score": 2,
+      "justification": "The repo has 1 star, 3 contributors, and was updated today, indicating a very small and nascent community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 6 tests passed (0/6), which is below the 50% threshold for core functionality."
+    },
+    "ease_of_integration": {
+      "score": 4,
+      "justification": "The tool is a CLI compiler and REPL with no API or package manager support, requiring manual integration."
+    },
+    "documentation": {
+      "score": 2,
+      "justification": "No wiki, GitHub Pages, or topic tags were identified, suggesting minimal documentation."
+    },
+    "maturity": {
+      "score": 2,
+      "justification": "The repository was created today (0 days since created) with 0 forks and 0 open issues, indicating an early pre‑release stage."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "No performance benchmarks were provided; default neutral score applied."
+    },
+    "hn_sentiment": {
+      "score": 6,
+      "justification": "The comments show a generally mild curiosity and some mild skepticism about the choice of Icelandic language and its practical applicability, but overall the tone is neutral with light positive engagement."
+    }
+  },
+  "summary": "Code like a Viking is an esoteric programming language with a tiny instruction set and a CLI compiler plus REPL. It is built as a JavaScript project hosted on GitHub and runs locally without external APIs. The language targets hobbyists or language‑design enthusiasts who enjoy quirky, mythology‑themed coding experiments. Its main strength is the novelty of its Norse theme, but it lacks community adoption, documentation, and performance data, making it a niche curiosity rather than a practical tool.",
+  "recommendation": "skip",
+  "app_url": "https://joisig.com/code-like-a-viking",
+  "tool_url": "https://github.com/joisig/havamal",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50727375",
+  "domain": "language",
+  "app_type": "lang-new",
+  "enriched": {
+    "github": {
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "watchers": 1,
+      "contributors": 3,
+      "license": "MIT",
+      "language": "JavaScript",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 0,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": null,
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "Brainfuck",
+        "stars": 628,
+        "repo": "fabianishere/brainfuck"
+      },
+      {
+        "name": "Ook",
+        "stars": 1344,
+        "repo": "ookii-dialogs/ookii-dialogs-wpf"
+      },
+      {
+        "name": "Befunge",
+        "stars": 106,
+        "repo": "catseye/Befunge-93"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 6,
+    "sentiment": {
+      "score": 6,
+      "positive_signals": [
+        "Cultural novelty",
+        "Community curiosity",
+        "Potential for creative exploration"
+      ],
+      "negative_signals": [
+        "Questionable relevance of modern Icelandic",
+        "Uncertain practicality",
+        "Unresolved language implementation issues"
+      ],
+      "justification": "The comments show a generally mild curiosity and some mild skepticism about the choice of Icelandic language and its practical applicability, but overall the tone is neutral with light positive engagement.",
+      "comment_count": 10,
+      "hn_points": 24
+    }
+  }
+}
