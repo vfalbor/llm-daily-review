@@ -1,0 +1,50 @@
+{
+  "app": {
+    "rank": 11,
+    "title": "Ty 1.0: Fast Python type checker and language server",
+    "url": "https://astral.sh/blog/ty-1.0",
+    "hn_url": "https://news.ycombinator.com/item?id=50717444",
+    "points": 641,
+    "comments": 145,
+    "author": "",
+    "age": "2026-12-01T16:55:20",
+    "scraped_at": "2026-12-02T14:00:02.451Z",
+    "tool_url": "https://github.com/astral-sh/ty",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.95,
+    "domain": "devtool",
+    "app_type": "devtool-linter",
+    "description": "A fast static type checker for Python that also provides a Language Server Protocol implementation.",
+    "use_modes": [
+      "CLI",
+      "LSP"
+    ],
+    "similar_tools": [
+      "Mypy",
+      "Pyright",
+      "Pyre"
+    ],
+    "proposed_tests": [
+      "pip install ty",
+      "run ty on a small Python file and check exit code",
+      "start ty as an LSP server and send a type-check request via VS Code",
+      "measure type-checking time on a 1000-line file and compare to mypy"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/astral-sh/ty"
+  },
+  "test_results": {
+    "run_id": "llm-review-1796220103447-dhlk0",
+    "log_dir": "/tmp/llm-review-1796220103447-dhlk0",
+    "install_success": true,
+    "install_time_s": 19.7,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 2,
+    "benchmark_notes": "BENCHMARK:install_time_s:3.52\nBENCHMARK:import_time_ms:2.09\nBENCHMARK:run_ty_small_file_s:0.047\nBENCHMARK:ty_check_time_s:0.037\nBENCHMARK:mypy_check_time_s:1.651\nBENCHMARK:vs_ty_vs_mypy_time_ratio:0.023\nBENCHMARK:memory_peak_kb:16.50\nBENCHMARK:loc_count:2999",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.70.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.23.0-r0)\n( 9/13) Installing curl (8.23.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.54.1-r0)\n(13/13) Installing git-init-template (2.54.1-r0)\nExecuting busybox-1.37.0-r31.trigger\nOK: 26.1 MiB in 51 packages\nINSTALL_OK\nINSTALL_OK\nBENCHMARK:install_time_s:3.52\nBENCHMARK:import_time_ms:2.09\nBENCHMARK:run_ty_small_file_s:0.047\nTEST_FAIL:run_small_file:exit=2,stderr=error: unrecognized subcommand '/tmp/hello.py'\n\nUsage: ty <COMMAND>\n\nFor more information, try '--help'.\nTEST_FAIL:lsp_initialize:no_response\nBENCHMARK:ty_check_time_s:0.037\nBENCHMARK:mypy_check_time_s:1.651\nBENCHMARK:vs_ty_vs_mypy_time_ratio:0.023\nBENCHMARK:memory_peak_kb:16.50\nBENCHMARK:loc_count:2999\nRUN_OK\n"
+  }
+}
