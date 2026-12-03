@@ -1,0 +1,118 @@
+{
+  "app_name": "misa77",
+  "url": "https://github.com/welcome-to-the-sunny-side/misa77",
+  "scored_at": "2026-12-03T14:03:51.987Z",
+  "total_score": 53,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "Created 154 days ago and is not a fork, but it builds on well‑known compressors (zstd, LZ4, Snappy) and only claims speed/ratio improvements, indicating an incremental rather than brand‑new approach."
+    },
+    "system_requirements": {
+      "score": 2,
+      "justification": "Installation failed (install_success false) after 10.4 seconds and there is no PyPI package, showing poor installability."
+    },
+    "current_relevance": {
+      "score": 7,
+      "justification": "As a data‑analytics compression library it addresses a common need in modern data pipelines, aligning with current ecosystem demands."
+    },
+    "differentiation": {
+      "score": 6,
+      "justification": "The project has 279 stars versus 28,449 for zstd and claims up to 3× faster decompression, offering a clear speed advantage despite a much smaller community."
+    },
+    "community": {
+      "score": 5,
+      "justification": "The repo has 279 stars (100–1,000 range) and only one contributor, with a recent commit 2 days ago, indicating a modest but active community."
+    },
+    "ease_of_use": {
+      "score": 1,
+      "justification": "All three tests failed (0/3) and the basic run also failed, showing the core functionality is not usable out‑of‑the‑box."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "No PyPI package is available, but the tool offers both a CLI and a library API and is MIT‑licensed, giving a neutral integration path."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No explicit data on wiki, GitHub Pages, or README quality was provided, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "The repository is 154 days old with 10 forks and 3 open issues, placing it in the early‑stage but stable range."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "No benchmark lines were emitted by the test runner, so performance cannot be evaluated beyond the project's claim."
+    },
+    "hn_sentiment": {
+      "score": 7,
+      "justification": "Comments praise the speed gains and testing rigor but raise concerns about the project’s limited backing, safety issues, and incomplete performance comparisons, leading to a generally positive yet cautiously constructive sentiment."
+    }
+  },
+  "summary": "misa77 is a Rust‑based compression library that targets binary data and advertises up to three times faster decompression than zstd while achieving better compression ratios. It provides a command‑line interface and a library API, and can be built from source but lacks a pre‑packaged installer. The tool is aimed at developers needing high‑throughput data compression in pipelines, especially those willing to compile from source. Its main strength is the reported speed advantage, but installation failures and missing package distribution make it hard to adopt.",
+  "recommendation": "niche",
+  "app_url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+  "tool_url": "https://github.com/welcome-to-the-sunny-side/misa77",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50742379",
+  "domain": "data",
+  "app_type": "data-analytics",
+  "enriched": {
+    "github": {
+      "stars": 279,
+      "forks": 10,
+      "open_issues": 3,
+      "watchers": 279,
+      "contributors": 1,
+      "license": "MIT",
+      "language": "C++",
+      "is_fork": false,
+      "days_since_update": 2,
+      "days_since_created": 154,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": "A compression library that ruthlessly prioritises decode throughput. misa77 offers much faster decompression than LZ4 and zstd, at better ratios.",
+      "topics": [
+        "compression",
+        "lz77",
+        "zstd"
+      ]
+    },
+    "similar_github": [
+      {
+        "name": "zstd",
+        "stars": 28449,
+        "repo": "meta/zstd"
+      },
+      {
+        "name": "LZ4",
+        "stars": 12947,
+        "repo": "lz4/lz4"
+      },
+      {
+        "name": "Snappy",
+        "stars": 6634,
+        "repo": "google/snappy"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 3,
+    "sentiment": {
+      "score": 7,
+      "positive_signals": [
+        "Fast decompression and competitive ratios",
+        "Extensive testing and correctness focus",
+        "Active Rust implementation"
+      ],
+      "negative_signals": [
+        "Limited adoption and single dev",
+        "Safety and security concerns",
+        "Sparse comparative data"
+      ],
+      "justification": "Comments praise the speed gains and testing rigor but raise concerns about the project’s limited backing, safety issues, and incomplete performance comparisons, leading to a generally positive yet cautiously constructive sentiment.",
+      "comment_count": 30,
+      "hn_points": 123
+    }
+  }
+}
