@@ -1,0 +1,67 @@
+{
+  "app_name": "Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)",
+  "url": "https://data.yappman.com/shelf-price-index/",
+  "scored_at": "2026-12-03T14:02:48.187Z",
+  "total_score": 49,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "No creation date or fork information is available, so novelty cannot be assessed and defaults to a neutral score."
+    },
+    "system_requirements": {
+      "score": 2,
+      "justification": "Install failed (install_success = false) and there is no PyPI package, indicating a broken or very difficult setup."
+    },
+    "current_relevance": {
+      "score": 5,
+      "justification": "The app is a data-pipeline dataset; while useful for price analysis, it does not directly address a core LLM workflow trend."
+    },
+    "differentiation": {
+      "score": 4,
+      "justification": "Benchmark shows import_time_ms = 0.01 versus OpenFoodFacts = 0.000, indicating it is slower than the closest alternative and no star counts are available for comparison."
+    },
+    "community": {
+      "score": 2,
+      "justification": "No GitHub repository was detected, so there are no stars, contributors, or recent activity to signal community health."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 6 tests passed and the install failed, placing usability below half of the required checks."
+    },
+    "ease_of_integration": {
+      "score": 7,
+      "justification": "The web page mentions an API/SDK/webhook and provides examples, giving a clear integration path despite the lack of a PyPI package."
+    },
+    "documentation": {
+      "score": 8,
+      "justification": "Docs link, examples, and a long page content (24,913 characters) indicate thorough documentation."
+    },
+    "maturity": {
+      "score": 7,
+      "justification": "The site shows a detected version 4.0 and a changelog, signalling a mature, stable release."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Import time is 0.01 ms, but without comparative benchmarks it is considered average."
+    }
+  },
+  "summary": "This is a weekly CSV dataset of UK online supermarket shelf‑price indices, hosted at data.yappman.com. It is delivered via a simple CSV download or an API, with version 4.0 and a changelog indicating a stable release. Data analysts or price‑monitoring scripts can consume it directly, especially those needing up‑to‑date price trends. The strongest point is its extensive documentation and examples, while the main drawback is the lack of a package installer and poor test results indicating integration challenges.",
+  "recommendation": "niche",
+  "app_url": "https://data.yappman.com/shelf-price-index/",
+  "tool_url": "https://data.yappman.com/shelf-price-index/",
+  "source_type": "dataset",
+  "hn_url": "https://news.ycombinator.com/item?id=50743564",
+  "domain": "data",
+  "app_type": "data-pipeline",
+  "enriched": {
+    "github": null,
+    "similar_github": [],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 6,
+    "sentiment": {
+      "score": null,
+      "reason": "no_comments"
+    }
+  }
+}
