@@ -1,0 +1,112 @@
+{
+  "app_name": "HyScribe",
+  "url": "https://github.com/hyscaler/HyScribe",
+  "scored_at": "2026-12-03T14:01:46.057Z",
+  "total_score": 55,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "Created only 8 days ago and is not a fork, but replicates existing WordPress functionality, making it an incremental improvement."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded in 16.7 seconds and cargo install completed in 0.818 s, indicating a relatively simple setup despite no PyPI package."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "As a Rust‑based drop‑in for WordPress, it targets the still‑popular web‑CMS market and aligns with current trends toward static site generation."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "HyScribe has 68 stars versus 21,576‑90,628 stars for major alternatives, offering only a modest type‑safe API advantage without benchmark evidence."
+    },
+    "community": {
+      "score": 6,
+      "justification": "The repo has 68 stars, 2 contributors, and was updated today, placing it in the 100–1k star, actively maintained tier."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "Only 0 of 3 tests passed, indicating less than 50% functional coverage despite a successful install."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "Provides CLI, API, and static‑site modes with an AGPL‑3.0 license, but lacks a PyPI package or explicit SDK, yielding moderate integration effort."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No wiki, GitHub pages, or topic data were found, so documentation quality cannot be assessed."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "The repository is only 8 days old, has 2 forks and 1 open issue, indicating early‑stage maturity."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark lines report install times (apk 5.217 s, cargo 0.818 s) but no comparative performance data, so a neutral score is applied."
+    }
+  },
+  "summary": "HyScribe is a Rust‑based replacement for WordPress that offers a type‑safe API and supports static site generation. It can be used via CLI, direct API calls, or as a static‑site generator and runs locally without needing an API key. The tool is aimed at developers wanting a fast, modern CMS alternative to WordPress, especially those comfortable with Rust. It installs quickly but fails all supplied tests, and while it has modest community activity, it lacks extensive documentation and benchmark evidence.",
+  "recommendation": "niche",
+  "app_url": "https://github.com/hyscaler/HyScribe",
+  "tool_url": "https://github.com/hyscaler/HyScribe",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50744619",
+  "domain": "web",
+  "app_type": "web-cms",
+  "enriched": {
+    "github": {
+      "stars": 68,
+      "forks": 2,
+      "open_issues": 1,
+      "watchers": 68,
+      "contributors": 2,
+      "license": "AGPL-3.0",
+      "language": "Rust",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 8,
+      "has_wiki": false,
+      "has_pages": false,
+      "description": "A Rust drop-in replacement for WordPress",
+      "topics": [
+        "agpl",
+        "block-editor",
+        "blog",
+        "cms",
+        "drop-in-replacement",
+        "gutenberg",
+        "rest-api",
+        "rust",
+        "security",
+        "self-hosted",
+        "webassembly",
+        "wordpress",
+        "wordpress-alternative"
+      ]
+    },
+    "similar_github": [
+      {
+        "name": "WordPress",
+        "stars": 21576,
+        "repo": "WordPress/WordPress"
+      },
+      {
+        "name": "Gatsby",
+        "stars": 55917,
+        "repo": "gatsbyjs/gatsby"
+      },
+      {
+        "name": "Hugo",
+        "stars": 90628,
+        "repo": "gohugoio/hugo"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 3,
+    "sentiment": {
+      "score": null,
+      "reason": "no_comments"
+    }
+  }
+}
