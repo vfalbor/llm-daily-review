@@ -1,0 +1,52 @@
+{
+  "app": {
+    "rank": 9,
+    "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+    "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+    "hn_url": "https://news.ycombinator.com/item?id=50742379",
+    "points": 123,
+    "comments": 38,
+    "author": "",
+    "age": "2026-12-03T08:07:51",
+    "scraped_at": "2026-12-03T14:00:02.713Z",
+    "is_reviewable": true,
+    "source_type": "tool",
+    "tool_url": "https://github.com/welcome-to-the-sunny-side/misa77",
+    "confidence": 0.95,
+    "domain": "data",
+    "app_type": "data-analytics",
+    "description": "A high‑performance compression library written in Rust that outperforms zstd on both speed and compression ratio for binary data.",
+    "use_modes": [
+      "CLI",
+      "Library API"
+    ],
+    "similar_tools": [
+      "zstd",
+      "LZ4",
+      "Snappy"
+    ],
+    "proposed_tests": [
+      "cargo install misa77-cli",
+      "echo 'hello world' > test.bin",
+      "misa77 compress test.bin -o test.misa",
+      "misa77 decompress test.misa -o out.bin",
+      "diff test.bin out.bin",
+      "Measure compression time and ratio compared to zstd for 1MB file"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/welcome-to-the-sunny-side/misa77"
+  },
+  "test_results": {
+    "run_id": "llm-review-1796306569780-cx9vi",
+    "log_dir": "/tmp/llm-review-1796306569780-cx9vi",
+    "install_success": false,
+    "install_time_s": 10.4,
+    "basic_run_success": false,
+    "tests_passed": 0,
+    "tests_total": 3,
+    "benchmark_notes": "",
+    "error_log": "ERROR: Could not find a version that satisfies the requirement misa77 (from versions: none)\n\n[notice] A new release of pip is available: 25.0.1 -> 26.3\n[notice] To update, run: pip install --upgrade pip\nERROR: No matching distribution found for misa77\nCloning into '/tmp/misa77_src'...\n\n[notice] A new release of pip is available: 25.0.1 -> 26.3\n[notice] To update, run: pip install --upgrade pip\nERROR:  . is not a valid editable requirement. It should either be a path to a local project or a VCS URL (beginning with bzr+http, bzr+https, bzr+ssh, bzr+sftp, bzr+ftp, bzr+lp, bzr+file, git+http, git+https, git+ssh, git+git, git+file, hg+file, hg+http, hg+https, hg+ssh, hg+static-http, svn+ssh, svn+http, svn+https, svn+svn, svn+file).\nTraceback (most recent call last):\n  File \"/app/test.py\", line 113, in <module>\n    if compress_res.returncode == 0:\n       ^^^^^^^^^^^^^^^^^^^^^^^\nAttributeError: 'FileNotFoundError' object has no attribute 'returncode'\n",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.70.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.23.0-r0)\n( 9/13) Installing curl (8.23.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.54.1-r0)\n(13/13) Installing git-init-template (2.54.1-r0)\nExecuting busybox-1.37.0-r31.trigger\nOK: 26.1 MiB in 51 packages\nOK: 26.1 MiB in 51 packages\nINSTALL_FAIL:misa77:None\nINSTALL_FAIL:-e .:None\nTEST_SKIP:install_misa77:both pip and source install failed\nTEST_FAIL:import_misa77:No module named 'misa77'\nTEST_FAIL:import_misa77:Import error\n"
+  }
+}
