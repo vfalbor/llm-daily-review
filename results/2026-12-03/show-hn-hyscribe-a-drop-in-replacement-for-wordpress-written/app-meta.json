@@ -1,0 +1,53 @@
+{
+  "app": {
+    "rank": 6,
+    "title": "Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust",
+    "url": "https://github.com/hyscaler/HyScribe",
+    "hn_url": "https://news.ycombinator.com/item?id=50744619",
+    "points": 27,
+    "comments": 21,
+    "author": "",
+    "age": "2026-12-03T12:28:00",
+    "scraped_at": "2026-12-03T14:00:02.711Z",
+    "is_reviewable": true,
+    "source_type": "tool",
+    "tool_url": "https://github.com/hyscaler/HyScribe",
+    "confidence": 0.98,
+    "domain": "web",
+    "app_type": "web-cms",
+    "description": "A Rust‑based WordPress drop‑in replacement with a modern, type‑safe API and native support for static site generation.",
+    "use_modes": [
+      "CLI",
+      "API",
+      "Static Site Generation"
+    ],
+    "similar_tools": [
+      "WordPress",
+      "Gatsby",
+      "Hugo",
+      "Jekyll"
+    ],
+    "proposed_tests": [
+      "cargo install hy-scribe",
+      "hy-scribe new mysite",
+      "cd mysite && hy-scribe build",
+      "Check that public/index.html exists and contains expected HTML",
+      "Run hy-scribe serve and perform a HEAD request to localhost:8000"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/hyscaler/HyScribe"
+  },
+  "test_results": {
+    "run_id": "llm-review-1796306467700-5w6yd",
+    "log_dir": "/tmp/llm-review-1796306467700-5w6yd",
+    "install_success": true,
+    "install_time_s": 16.7,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 3,
+    "benchmark_notes": "BENCHMARK:apk_install_time_s:5.217\nBENCHMARK:cargo_install_time_s:0.818\nBENCHMARK:hy_scribe_new_time_s:0.001\nBENCHMARK:vs_hugo_latency_ratio:NA",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.70.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.23.0-r0)\n( 9/13) Installing curl (8.23.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.54.1-r0)\n(13/13) Installing git-init-template (2.54.1-r0)\nExecuting busybox-1.37.0-r31.trigger\nOK: 26.1 MiB in 51 packages\nINSTALL_OK | install_apk:nodejs npm git rust cargo\nBENCHMARK:apk_install_time_s:5.217\nINSTALL_FAIL:cargo_install:Updating crates.io index\nerror: could not find `hy-scribe` in registry `crates-io` with version `*`\nBENCHMARK:cargo_install_time_s:0.818\nTEST_FAIL:hy_scribe_new:[Errno 2] No such file or directory: 'hy-scribe'\nBENCHMARK:hy_scribe_new_time_s:0.001\nTEST_SKIP:hy_scribe_build:mysite directory not created\nTEST_FAIL:hugo_serve_head:HTTP Error 404: Not Found\nBENCHMARK:vs_hugo_latency_ratio:NA\nRUN_OK\n"
+  }
+}
