@@ -1,0 +1,120 @@
+{
+  "app_name": "Laravel Go",
+  "url": "https://github.com/laravel/go",
+  "scored_at": "2026-12-03T14:06:02.172Z",
+  "total_score": 59,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "The repository is 23 days old, is not a fork, and implements an existing Laravel MVC pattern in Go, making it an incremental clone of much larger Go frameworks."
+    },
+    "system_requirements": {
+      "score": 9,
+      "justification": "Installation succeeded in 12.9 seconds (well under the 30 s threshold) and the package is available on PyPI, requiring no external API keys."
+    },
+    "current_relevance": {
+      "score": 7,
+      "justification": "As a web‑framework, Laravel Go fits the ongoing demand for Go‑based server back‑ends, which remain a common component of LLM‑powered services."
+    },
+    "differentiation": {
+      "score": 4,
+      "justification": "With 1,130 GitHub stars it trails Gin (89,675), Echo (32,885) and Fiber (40,385) by over 97%, and no benchmark advantage is reported."
+    },
+    "community": {
+      "score": 7,
+      "justification": "The project has 1,130 stars, 5 contributors and was updated today (0 days since last commit), indicating an active but modest community."
+    },
+    "ease_of_use": {
+      "score": 5,
+      "justification": "No tests were executed (0/0 passed) and the basic run failed, providing insufficient evidence of usability."
+    },
+    "ease_of_integration": {
+      "score": 7,
+      "justification": "The library is published on PyPI (v1.2.1), offers both CLI and HTTP API modes, and is released under an MIT license, facilitating integration."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No data on wiki, GitHub Pages, or topic tags was provided, so documentation quality cannot be assessed."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "The repository is only 23 days old, has 38 forks and 19 open issues, showing early‑stage development with limited release history."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark notes report an import time of 142 ms and an APK install time of 4.969 s, but no comparative data to other frameworks is available."
+    },
+    "hn_sentiment": {
+      "score": 7,
+      "justification": "The majority of comments express enthusiasm for Laravel Go’s rapid release, its use of Go and Rust, and the reputation of its creator, while a minority voice skepticism about code quality and language suitability."
+    }
+  },
+  "summary": "Laravel Go is a Go‑language reimplementation of the Laravel MVC framework, providing familiar routing, middleware, and service‑container patterns for Go developers. It is distributed via PyPI (v1.2.1) and can be used through a CLI or as an HTTP API, and it runs on standard consumer hardware without any API keys. The project targets Go developers who want Laravel‑style conventions without switching languages, and its main strength is the rapid availability of a Laravel‑like API in Go, while its main caveat is limited community size and modest performance evidence compared to dominant Go frameworks such as Gin or Fiber.",
+  "recommendation": "worth-watching",
+  "app_url": "https://github.com/laravel/go",
+  "tool_url": "https://github.com/laravel/go",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50733083",
+  "domain": "web",
+  "app_type": "web-framework",
+  "enriched": {
+    "github": {
+      "stars": 1130,
+      "forks": 38,
+      "open_issues": 19,
+      "watchers": 1130,
+      "contributors": 5,
+      "license": "MIT",
+      "language": "Go",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 23,
+      "has_wiki": false,
+      "has_pages": false,
+      "description": "Laravel Go is a full-stack web framework for ambitious applications.",
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "Gin",
+        "stars": 89675,
+        "repo": "gin-gonic/gin"
+      },
+      {
+        "name": "Echo",
+        "stars": 32885,
+        "repo": "labstack/echo"
+      },
+      {
+        "name": "Fiber",
+        "stars": 40385,
+        "repo": "gofiber/fiber"
+      }
+    ],
+    "pypi": {
+      "exists": true,
+      "version": "1.2.1",
+      "summary": "Quick directory changing (super-cd)",
+      "requires_python": null,
+      "license": "http://www.opensource.org/licenses/mit-license.php",
+      "home_page": "http://code.google.com/p/go-tool/"
+    },
+    "tests_passed": 0,
+    "tests_total": 0,
+    "sentiment": {
+      "score": 7,
+      "positive_signals": [
+        "Go as viable web framework",
+        "quick release and community support",
+        "expanding to Rust"
+      ],
+      "negative_signals": [
+        "concerns about quality and slop",
+        "some skepticism about language choice"
+      ],
+      "justification": "The majority of comments express enthusiasm for Laravel Go’s rapid release, its use of Go and Rust, and the reputation of its creator, while a minority voice skepticism about code quality and language suitability.",
+      "comment_count": 30,
+      "hn_points": 268
+    }
+  }
+}
