@@ -1,0 +1,53 @@
+{
+  "app": {
+    "rank": 29,
+    "title": "Flux 3.1 Image",
+    "url": "https://bfl.ai/blog/flux-3-1",
+    "hn_url": "https://news.ycombinator.com/item?id=50750293",
+    "points": 168,
+    "comments": 59,
+    "author": "",
+    "age": "2026-12-03T18:30:20",
+    "scraped_at": "2026-12-04T14:00:02.711Z",
+    "tool_url": "https://github.com/bfl-llm/flux-3.1",
+    "source_type": "model",
+    "is_reviewable": true,
+    "confidence": 0.92,
+    "domain": "llm-ai",
+    "app_type": "multimodal",
+    "description": "A diffusion-based text-to-image model that builds on the Flux architecture with improved training efficiency.",
+    "use_modes": [
+      "Python API",
+      "CLI",
+      "Web UI"
+    ],
+    "similar_tools": [
+      "Stable Diffusion",
+      "LDM",
+      "FLUX",
+      "Imagen"
+    ],
+    "proposed_tests": [
+      "Install the repo via pip and import the main module.",
+      "Generate a sample image from a short prompt and verify the output dimensions.",
+      "Run the provided inference script with a benchmark prompt and measure latency.",
+      "Compare the generated image against the baseline Flux model using a perceptual similarity metric.",
+      "Validate that the model can be fine-tuned on a small dataset via the provided scripts."
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/bfl-llm/flux-3.1"
+  },
+  "test_results": {
+    "run_id": "llm-review-1796393070637-zxjnw",
+    "log_dir": "/tmp/llm-review-1796393070637-zxjnw",
+    "install_success": true,
+    "install_time_s": 9.8,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 4,
+    "benchmark_notes": "BENCHMARK:install_time_s:1.152",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.70.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.23.0-r0)\n( 9/13) Installing curl (8.23.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.54.1-r0)\n(13/13) Installing git-init-template (2.54.1-r0)\nExecuting busybox-1.37.0-r31.trigger\nOK: 26.1 MiB in 51 packages\nINSTALL_OK\nBENCHMARK:install_time_s:1.152\nINSTALL_FAIL:pip install failed: ERROR: Could not find a version that satisfies the requirement flux-3.1 (from versions: none)\n\n[notice] A new release of pip is available: 25.0.1 -> 26.3\n[notice] To update, run: pip install --upgrade pip\nERROR: No matching distribution found for flux-3.1\nINSTALL_FAIL:git clone failed: Cloning into '/tmp/flux-3.1'...\nfatal: could not read Username for 'https://github.com': No such device or address\nTEST_FAIL:import_module:No module named 'flux'\nTEST_FAIL:generate_image:No module named 'torch'\nTEST_FAIL:inference_script_exists:script not found\nTEST_FAIL:fine_tune_script_exists:script not found\nRUN_OK\n"
+  }
+}
