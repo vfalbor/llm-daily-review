@@ -1,0 +1,105 @@
+{
+  "app_name": "ArtexPot",
+  "url": "https://github.com/NebuSec/ArtexPot",
+  "scored_at": "2026-12-04T14:04:29.193Z",
+  "total_score": 49,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "The repository is only 3 days old, is not a fork, and has a star count (720) virtually identical to the closest alternative Honeycomb (710), indicating an incremental rather than novel contribution."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded in 8.6 seconds, well under the 30‑second threshold, though the tool lacks a PyPI package, requiring Docker or direct source install."
+    },
+    "current_relevance": {
+      "score": 5,
+      "justification": "As a security scanner/honeypot framework it addresses ongoing security concerns, but it is not directly tied to the current LLM workflow trends, placing it at a moderate relevance level."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "ArtexPot has 720 stars, only 10 more than Honeycomb (710) and far fewer than OpenCanary (3,155), with no benchmark data to show a clear advantage."
+    },
+    "community": {
+      "score": 6,
+      "justification": "The project has 720 GitHub stars (100–1k range), 2 contributors, and the latest commit was 2 days ago, indicating a modest but active community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "Zero out of three automated tests passed (0/3) and while installation succeeded, the lack of passing tests suggests limited usability out of the box."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "Although there is no PyPI package, the project offers a Python SDK, CLI, and Docker mode, enabling integration with moderate effort."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No explicit data on wiki, GitHub Pages, or README quality was provided, so a neutral score is assigned due to insufficient documentation evidence."
+    },
+    "maturity": {
+      "score": 6,
+      "justification": "The repository is 3 days old, has 228 forks and only 3 open issues, suggesting early‑stage maturity with some interest from the community."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark output shows an import time of 0.64 ms but provides no comparative data, so a neutral score is given for performance."
+    },
+    "hn_sentiment": {
+      "score": 3,
+      "justification": "Most comments focus on potential legal liabilities, safety hazards, and doubt about whether the approach works, indicating a largely negative reception."
+    }
+  },
+  "summary": "ArtexPot is an open‑source honeypot framework that detects and responds to malicious automated agents via a CLI, Docker container, or Python SDK. It runs locally without requiring API keys and is built on Python with a modest set of dependencies. Security engineers looking for a quick, self‑hosted deception layer would reach for it, especially when they need a lightweight alternative to larger projects like OpenCanary. The tool installs quickly (8.6 s) but none of its three automated tests pass, and community reception on Hacker News is largely negative, reflecting concerns about legality and effectiveness.",
+  "recommendation": "niche",
+  "app_url": "https://github.com/NebuSec/ArtexPot",
+  "tool_url": "https://github.com/NebuSec/ArtexPot",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50752625",
+  "domain": "security",
+  "app_type": "sec-scanner",
+  "enriched": {
+    "github": {
+      "stars": 720,
+      "forks": 228,
+      "open_issues": 3,
+      "watchers": 720,
+      "contributors": 2,
+      "license": "NOASSERTION",
+      "language": "Python",
+      "is_fork": false,
+      "days_since_update": 2,
+      "days_since_created": 3,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": "Honeypots that hack the hacking agent back",
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "Honeycomb",
+        "stars": 710,
+        "repo": "flauwekeul/honeycomb"
+      },
+      {
+        "name": "OpenCanary",
+        "stars": 3155,
+        "repo": "thinkst/opencanary"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 3,
+    "sentiment": {
+      "score": 3,
+      "positive_signals": [],
+      "negative_signals": [
+        "Legality concerns",
+        "Safety risks",
+        "Skepticism about effectiveness"
+      ],
+      "justification": "Most comments focus on potential legal liabilities, safety hazards, and doubt about whether the approach works, indicating a largely negative reception.",
+      "comment_count": 30,
+      "hn_points": 125
+    }
+  }
+}
