@@ -1,0 +1,106 @@
+{
+  "app_name": "memtest86+",
+  "url": "https://github.com/memtest86plus/memtest86plus",
+  "scored_at": "2026-12-04T14:01:20.059Z",
+  "total_score": 57,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "The repo is 1,756 days old and is not a fork, but the only new feature is NUMA support, an incremental improvement over existing memory testers."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Installation succeeded in 15.3 seconds and the tool runs locally without an API key, though it is not available on PyPI."
+    },
+    "current_relevance": {
+      "score": 5,
+      "justification": "As a devtool‑CLI for server memory testing, it addresses a niche infrastructure need rather than a core LLM workflow."
+    },
+    "differentiation": {
+      "score": 7,
+      "justification": "It has the same 1,917 stars as MemTest86 and far more than Prime95 (+1,817%), but fewer than Stress‑ng (-32%); its unique NUMA support distinguishes it from the others."
+    },
+    "community": {
+      "score": 8,
+      "justification": "The project has 1,917 stars, 24 contributors, and was updated today (0 days since last commit), indicating an active community."
+    },
+    "ease_of_use": {
+      "score": 5,
+      "justification": "2 out of 4 tests passed (50%), meeting the minimum threshold for a modest usability rating."
+    },
+    "ease_of_integration": {
+      "score": 3,
+      "justification": "There is no PyPI package, no REST API, and the tool is only usable via USB/CD boot modes, limiting automation."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "The repository provides a basic README but no wiki, GitHub pages, or extensive documentation topics."
+    },
+    "maturity": {
+      "score": 7,
+      "justification": "The project is 1,756 days old, has 150 forks and 31 open issues, showing a stable but still evolving codebase."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmarks show install time 6.22 s and version check 0.82 ms, comparable to MemTest86's 0.86 s build time, with no clear advantage."
+    },
+    "hn_sentiment": {
+      "score": 5,
+      "justification": "There is only one comment, which is a neutral clarification about the project name and editing the title; insufficient data to rate sentiment more specifically."
+    }
+  },
+  "summary": "memtest86+ is a bootable CLI utility that runs memory tests and now supports NUMA on multi‑socket servers. It is built in C and distributed as a downloadable ISO that can be started from USB or CD/DVD. System administrators who need low‑level memory validation on large servers will find it useful, especially for NUMA‑aware testing. Its strongest point is the new NUMA capability, while the lack of package managers and limited integration options make automation harder.",
+  "recommendation": "worth-watching",
+  "app_url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+  "tool_url": "https://github.com/memtest86plus/memtest86plus",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50756380",
+  "domain": "devtool",
+  "app_type": "devtool-cli",
+  "enriched": {
+    "github": {
+      "stars": 1917,
+      "forks": 150,
+      "open_issues": 31,
+      "watchers": 1917,
+      "contributors": 24,
+      "license": "GPL-2.0",
+      "language": "C",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 1756,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": "Official repo for Memtest86+",
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "MemTest86",
+        "stars": 1917,
+        "repo": "memtest86plus/memtest86plus"
+      },
+      {
+        "name": "Prime95",
+        "stars": 100,
+        "repo": "shafferjohn/Prime95"
+      },
+      {
+        "name": "Stress-ng",
+        "stars": 2836,
+        "repo": "ColinIanKing/stress-ng"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 2,
+    "tests_total": 4,
+    "sentiment": {
+      "score": 5,
+      "positive_signals": [],
+      "negative_signals": [],
+      "justification": "There is only one comment, which is a neutral clarification about the project name and editing the title; insufficient data to rate sentiment more specifically.",
+      "comment_count": 4,
+      "hn_points": 118
+    }
+  }
+}
