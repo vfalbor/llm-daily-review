@@ -1,0 +1,114 @@
+{
+  "app_name": "MiniMax-M4",
+  "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+  "scored_at": "2026-12-04T14:02:13.998Z",
+  "total_score": 60,
+  "scores": {
+    "novelty": {
+      "score": 7,
+      "justification": "The repo is only 1 day old and not a fork, but similar multimodal tools like LLaVA have vastly more stars, indicating MiniMax-M4 is an incremental improvement rather than a brand‑new approach."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded in 9.5 seconds, showing a relatively easy setup, though no PyPI package is available."
+    },
+    "current_relevance": {
+      "score": 9,
+      "justification": "As a 35B multimodal Mixture‑of‑Experts model, it aligns closely with today’s demand for open‑weight, multimodal LLMs."
+    },
+    "differentiation": {
+      "score": 6,
+      "justification": "MiniMax-M4 has 810 stars versus LLaVA's 25,102 stars, but its unique MoE multimodal architecture gives it some advantage despite lower community traction."
+    },
+    "community": {
+      "score": 6,
+      "justification": "The repository has 810 stars, 1 contributor, and was updated today (0 days since last commit), indicating a modest but active community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "Only 1 out of 4 tests passed (25%), showing limited functional coverage despite a successful install."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "No PyPI package exists, but the model offers an inference API and local fine‑tuning; however, the lack of a license and packaging lowers integration ease."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No data on wiki, GitHub Pages, or topics was provided, so documentation quality cannot be assessed."
+    },
+    "maturity": {
+      "score": 4,
+      "justification": "The repo is 1 day old with 29 forks and 2 open issues, suggesting it is still in very early stages."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmarks show clone time 1.95 s, install time 0.61 s, and baseline latency 50.13 ms, but no comparative data is available to judge relative performance."
+    },
+    "hn_sentiment": {
+      "score": 7,
+      "justification": "The majority of comments highlight MiniMax-M4’s competitive price and open‑weight nature as positives, while several raise issues about user experience, security implications, and mixed benchmark results. Overall the reception is moderately positive with constructive criticism."
+    }
+  },
+  "summary": "MiniMax-M4 is a 35B parameter open‑weight multimodal Mixture‑of‑Experts model that can be accessed via an inference API or locally fine‑tuned. It runs on consumer hardware with a quick install (9.5 s) but lacks a PyPI package, requiring manual setup. Researchers needing a large, open‑weight multimodal model may find it useful, especially given its competitive price highlighted in HN comments. While it shows modest performance (≈50 ms latency) and a very new codebase, documentation and community support are limited.",
+  "recommendation": "worth-watching",
+  "app_url": "https://github.com/MiniMax-AI/MiniMax-M4",
+  "tool_url": "https://github.com/MiniMax-AI/MiniMax-M4",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50747624",
+  "domain": "llm-ai",
+  "app_type": "llm-model",
+  "enriched": {
+    "github": {
+      "stars": 810,
+      "forks": 29,
+      "open_issues": 2,
+      "watchers": 810,
+      "contributors": 1,
+      "license": "none",
+      "language": null,
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 1,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": null,
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "Qwen2.5-7B",
+        "stars": 12,
+        "repo": "SuleynanAuir/Distributed-Fine-Tuning-of-Qwen2.5-7B-as-HotelService-Master"
+      },
+      {
+        "name": "Mistral-7B",
+        "stars": 94,
+        "repo": "AIAnytime/Medical-RAG-using-Bio-Mistral-7B"
+      },
+      {
+        "name": "LLaVA",
+        "stars": 25102,
+        "repo": "haotian-liu/LLaVA"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 1,
+    "tests_total": 4,
+    "sentiment": {
+      "score": 7,
+      "positive_signals": [
+        "cost-effective open-weight model",
+        "competitive performance",
+        "scalable multi‑modal"
+      ],
+      "negative_signals": [
+        "complex onboarding/payment",
+        "security/consent concerns",
+        "mixed benchmark comparisons"
+      ],
+      "justification": "The majority of comments highlight MiniMax-M4’s competitive price and open‑weight nature as positives, while several raise issues about user experience, security implications, and mixed benchmark results. Overall the reception is moderately positive with constructive criticism.",
+      "comment_count": 30,
+      "hn_points": 530
+    }
+  }
+}
