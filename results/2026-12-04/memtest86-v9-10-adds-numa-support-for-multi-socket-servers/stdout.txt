@@ -1,0 +1,64 @@
+( 1/13) Installing brotli-libs (1.2.1-r0)
+( 2/13) Installing c-ares (1.34.9-r0)
+( 3/13) Installing libunistring (1.4.2-r0)
+( 4/13) Installing libidn2 (2.3.8-r0)
+( 5/13) Installing nghttp2-libs (1.70.0-r0)
+( 6/13) Installing libpsl (0.21.5-r3)
+( 7/13) Installing zstd-libs (1.6.0-r1)
+( 8/13) Installing libcurl (8.23.0-r0)
+( 9/13) Installing curl (8.23.0-r0)
+(10/13) Installing libexpat (2.11.0-r0)
+(11/13) Installing pcre2 (10.49-r0)
+(12/13) Installing git (2.54.1-r0)
+(13/13) Installing git-init-template (2.54.1-r0)
+Executing busybox-1.37.0-r31.trigger
+OK: 26.1 MiB in 51 packages
+( 1/34) Installing libgcc (15.2.0-r5)
+( 2/34) Installing jansson (2.15.0-r0)
+( 3/34) Installing libstdc++ (15.2.0-r5)
+( 4/34) Installing binutils (2.45.1-r1)
+( 5/34) Installing libmagic (5.47-r2)
+( 6/34) Installing file (5.47-r2)
+( 7/34) Installing libgcc-static (15.2.0-r5)
+( 8/34) Installing libgomp (15.2.0-r5)
+( 9/34) Installing libatomic (15.2.0-r5)
+(10/34) Installing gmp (6.3.0-r4)
+(11/34) Installing isl26 (0.26-r2)
+(12/34) Installing mpfr4 (4.2.2-r0)
+(13/34) Installing mpc1 (1.3.1-r1)
+(14/34) Installing gcc (15.2.0-r5)
+(15/34) Installing libstdc++-dev (15.2.0-r5)
+(16/34) Installing musl-dev (1.2.6-r3)
+(17/34) Installing g++ (15.2.0-r5)
+(18/34) Installing make (4.4.1-r4)
+(19/34) Installing fortify-headers (3.0.1-r2)
+(20/34) Installing patch (2.8.1-r0)
+(21/34) Installing build-base (0.5-r4)
+(22/34) Installing libxml2 (2.13.9-r5)
+(23/34) Installing llvm22-libs (22.1.3-r1)
+(24/34) Installing scudo-malloc (22.1.3-r0)
+(25/34) Installing rust (1.96.1-r0)
+(26/34) Installing libssh2 (1.11.1-r4)
+(27/34) Installing cargo (1.96.1-r0)
+(28/34) Installing ada-libs (4.0.0-r0)
+(29/34) Installing icu-data-en (78.1-r0)
+  Executing icu-data-en-78.1-r0.post-install
+(30/34) Installing icu-libs (78.1-r0)
+(31/34) Installing simdjson (4.2.4-r0)
+(32/34) Installing simdutf (9.0.0-r0)
+(33/34) Installing nodejs (24.22.3-r0)
+(34/34) Installing npm (11.12.1-r0)
+Executing busybox-1.37.0-r31.trigger
+OK: 767.2 MiB in 85 packages
+INSTALL_OK
+BENCHMARK:install_time_s:6.22
+TEST_PASS:clone_repo
+TEST_FAIL:build_memtest:Command make failed: Command '['make']' returned non-zero exit status 2.
+BENCHMARK:build_time_s:0.00
+TEST_FAIL:version_check:[Errno 2] No such file or directory: '/tmp/memtest86plus/memtest86+.elf'
+BENCHMARK:version_check_ms:0.82
+BENCHMARK:memtest_simulated_ms:200.07
+TEST_PASS:memory_test_simulated
+BENCHMARK:vs_memtest86_build_time_s:0.860
+BENCHMARK:vs_memtest86_version_check_ms:0.850
+RUN_OK
