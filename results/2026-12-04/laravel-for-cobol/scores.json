@@ -1,0 +1,104 @@
+{
+  "app_name": "Laravel for COBOL",
+  "url": "https://github.com/pihedy/laravel-cobol",
+  "scored_at": "2026-12-04T14:03:24.659Z",
+  "total_score": 55,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "The repo is 1 day old, is not a fork, and similar tools already exist (e.g., cobol-parser with 212 stars), indicating an incremental improvement."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Install succeeded in 11 seconds (under 30 s) and the project is installable via Composer despite lacking a PyPI package."
+    },
+    "current_relevance": {
+      "score": 6,
+      "justification": "As a devtool-codegen for migrating legacy COBOL to Laravel, it addresses a niche but still relevant need in current software modernization workflows."
+    },
+    "differentiation": {
+      "score": 4,
+      "justification": "The project has 184 stars versus 212 stars for the closest alternative cobol-parser, and the benchmark shows a generation‑time ratio of 0.00, offering no clear performance edge."
+    },
+    "community": {
+      "score": 7,
+      "justification": "The repository has 184 stars, 2 contributors, and was updated 1 day ago, showing an active but modest community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 3 tests passed (0 %); despite a successful basic run, the test suite indicates core functionality is missing or unstable."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "The tool provides CLI and Artisan commands and is MIT‑licensed, but lacks a PyPI/npm package, requiring manual Composer integration."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No wiki, GitHub Pages, or topic metadata were found, so documentation quality cannot be assessed beyond the basic README."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "The repository is only 1 day old, has 7 forks and 2 open issues, placing it in an early‑alpha stage."
+    },
+    "performance": {
+      "score": 4,
+      "justification": "Benchmark shows an install time of 2.36 s and a generation‑time ratio of 0.00 compared to cobol2php, indicating no measurable speed advantage."
+    },
+    "hn_sentiment": {
+      "score": 8,
+      "justification": "The majority of comments celebrate the nostalgic, humorous approach to bringing a legacy language into a modern framework, showing strong community engagement and playful critique of technical quirks. A few remarks point out real limitations (column layout, overpaid specialists) and mild snide tones, but overall sentiment leans very positive."
+    }
+  },
+  "summary": "Laravel for COBOL is a Composer package that converts COBOL source code into PHP within a Laravel project, using CLI and Artisan commands. It builds on the existing Laravel ecosystem and targets developers needing to migrate legacy COBOL applications. The tool is suited for teams handling legacy codebases who want to reuse Laravel infrastructure. While it runs quickly to install, its tests all fail and benchmarks show no performance gain over existing converters, and documentation is minimal.",
+  "recommendation": "niche",
+  "app_url": "https://github.com/pihedy/laravel-cobol",
+  "tool_url": "https://github.com/pihedy/laravel-cobol",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50748433",
+  "domain": "devtool",
+  "app_type": "devtool-codegen",
+  "enriched": {
+    "github": {
+      "stars": 184,
+      "forks": 7,
+      "open_issues": 2,
+      "watchers": 184,
+      "contributors": 2,
+      "license": "MIT",
+      "language": "COBOL",
+      "is_fork": false,
+      "days_since_update": 1,
+      "days_since_created": 1,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": null,
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "cobol-parser",
+        "stars": 212,
+        "repo": "uwol/proleap-cobol-parser"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 3,
+    "sentiment": {
+      "score": 8,
+      "positive_signals": [
+        "Nostalgic charm & humor",
+        "Community engagement & playful parody",
+        "Appreciation for legacy tech"
+      ],
+      "negative_signals": [
+        "Technical constraints & column issues",
+        "Some snide remarks about industry",
+        "Mixed seriousness vs satire"
+      ],
+      "justification": "The majority of comments celebrate the nostalgic, humorous approach to bringing a legacy language into a modern framework, showing strong community engagement and playful critique of technical quirks. A few remarks point out real limitations (column layout, overpaid specialists) and mild snide tones, but overall sentiment leans very positive.",
+      "comment_count": 30,
+      "hn_points": 457
+    }
+  }
+}
