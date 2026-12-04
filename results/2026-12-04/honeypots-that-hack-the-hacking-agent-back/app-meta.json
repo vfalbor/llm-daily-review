@@ -1,0 +1,53 @@
+{
+  "app": {
+    "rank": 26,
+    "title": "Honeypots that hack the hacking agent back",
+    "url": "https://github.com/NebuSec/ArtexPot",
+    "hn_url": "https://news.ycombinator.com/item?id=50752625",
+    "points": 125,
+    "comments": 32,
+    "author": "",
+    "age": "2026-12-03T21:20:34",
+    "scraped_at": "2026-12-04T14:00:02.710Z",
+    "tool_url": "https://github.com/NebuSec/ArtexPot",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.97,
+    "domain": "security",
+    "app_type": "sec-scanner",
+    "description": "A honeypot framework that detects and responds to malicious automated agents.",
+    "use_modes": [
+      "CLI",
+      "Docker",
+      "Python SDK"
+    ],
+    "similar_tools": [
+      "Honeycomb",
+      "Gitea-Honeypot",
+      "OpenCanary",
+      "Gitleak"
+    ],
+    "proposed_tests": [
+      "Clone the repo and run the Docker compose script.",
+      "Verify the honeypot logs show an automated attacker connecting.",
+      "Execute a scripted attack (e.g., HTTP brute force) and ensure the tool triggers the response mechanism.",
+      "Run the built-in unit tests and confirm all pass.",
+      "Measure the time between connection attempt and response trigger."
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/NebuSec/ArtexPot"
+  },
+  "test_results": {
+    "run_id": "llm-review-1796393006418-0t5xe",
+    "log_dir": "/tmp/llm-review-1796393006418-0t5xe",
+    "install_success": true,
+    "install_time_s": 8.6,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 3,
+    "benchmark_notes": "BENCHMARK:install_git_time_s:0.48\nBENCHMARK:pip_install_time_s:0.87\nBENCHMARK:import_time_ms:0.64\nBENCHMARK:import_mem_kb:1.75\nBENCHMARK:unit_test_time_s:0\nBENCHMARK:vs_opencanary_latency_ratio:NaN",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.70.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.23.0-r0)\n( 9/13) Installing curl (8.23.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.54.1-r0)\n(13/13) Installing git-init-template (2.54.1-r0)\nExecuting busybox-1.37.0-r31.trigger\nOK: 26.1 MiB in 51 packages\nINSTALL_OK\nBENCHMARK:install_git_time_s:0.48\nINSTALL_FAIL:ERROR: Could not find a version that satisfies the requirement ArtexPot (from versions: none)\n\n[notice] A new release of pip is available: 25.0.1 -> 26.3\n[notice] To update, run: pip install --upgrade pip\nERROR: No matching distribution found for ArtexPot\nBENCHMARK:pip_install_time_s:0.87\nTEST_FAIL:import_artexpot:No module named 'artexpot'\nBENCHMARK:import_time_ms:0.64\nBENCHMARK:import_mem_kb:1.75\nTEST_FAIL:functional_minimal:No module named 'artexpot'\nTEST_SKIP:unit_tests:tests directory not found\nBENCHMARK:unit_test_time_s:0\nBENCHMARK:vs_opencanary_latency_ratio:NaN\nRUN_OK\n"
+  }
+}
