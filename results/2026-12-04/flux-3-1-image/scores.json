@@ -1,0 +1,99 @@
+{
+  "app_name": "Flux 3.1 Image",
+  "url": "https://bfl.ai/blog/flux-3-1",
+  "scored_at": "2026-12-04T14:05:40.544Z",
+  "total_score": 56,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "No creation date or fork information is available, and the description says it builds on the existing Flux architecture, indicating an incremental improvement."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded (true) in 9.8 seconds, but there is no PyPI package, suggesting a modest setup complexity."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "As a multimodal diffusion model for text-to-image generation, it aligns with current interest in image generation within the LLM ecosystem."
+    },
+    "differentiation": {
+      "score": 4,
+      "justification": "The tool has no reported stars, while comparable projects like Stable Diffusion (165,415 stars) and FLUX (26,095 stars) have far higher popularity, indicating limited differentiating features."
+    },
+    "community": {
+      "score": 6,
+      "justification": "Without a GitHub repo, community signals rely on Hacker News where the post has 168 points and 30 comments, placing it in the 5–6 range."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 4 tests passed (0/4) despite a successful install, showing core functionality is not verified."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "The tool offers a Python API, CLI, and Web UI, but lacks a PyPI package, giving moderate integration capability."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No GitHub repository data (wiki, pages, topics) is available, and no other documentation metrics were found."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "Without repository metadata, maturity is inferred from Hacker News points (168), which suggests a middle‑ground readiness."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "The only benchmark reported is an install time of 1.152 seconds; no comparative performance data is provided."
+    },
+    "hn_sentiment": {
+      "score": 7,
+      "justification": "Comments highlight Flux’s strong performance, API support and speed, but also point out censorship problems, closed‑weight concerns and quality issues such as hallucinated anatomy. Overall reception is generally positive with constructive criticism."
+    }
+  },
+  "summary": "Flux 3.1 Image is an open‑source diffusion model that extends the existing Flux architecture for text‑to‑image generation. It can be accessed via a Python API, CLI, or Web UI and runs locally without an API key. It targets users needing a locally runnable, efficient image generation model, offering modest speed improvements but lacking clear differentiation from larger, more established models. While installation works quickly, the test suite fails entirely and documentation is sparse, limiting confidence in its stability.",
+  "recommendation": "niche",
+  "app_url": "https://bfl.ai/blog/flux-3-1",
+  "tool_url": "https://github.com/bfl-llm/flux-3.1",
+  "source_type": "model",
+  "hn_url": "https://news.ycombinator.com/item?id=50750293",
+  "domain": "llm-ai",
+  "app_type": "multimodal",
+  "enriched": {
+    "github": null,
+    "similar_github": [
+      {
+        "name": "Stable Diffusion",
+        "stars": 165415,
+        "repo": "AUTOMATIC1111/stable-diffusion-webui"
+      },
+      {
+        "name": "LDM",
+        "stars": 4435,
+        "repo": "limix-ldm-ai/LimiX"
+      },
+      {
+        "name": "FLUX",
+        "stars": 26095,
+        "repo": "black-forest-labs/flux"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 4,
+    "sentiment": {
+      "score": 7,
+      "positive_signals": [
+        "Solid performance & speed",
+        "Support for local & headless workflows",
+        "Open‑weight licensing"
+      ],
+      "negative_signals": [
+        "Overzealous censorship",
+        "Closed model concerns",
+        "Anatomy & hallucination issues"
+      ],
+      "justification": "Comments highlight Flux’s strong performance, API support and speed, but also point out censorship problems, closed‑weight concerns and quality issues such as hallucinated anatomy. Overall reception is generally positive with constructive criticism.",
+      "comment_count": 30,
+      "hn_points": 168
+    }
+  }
+}
