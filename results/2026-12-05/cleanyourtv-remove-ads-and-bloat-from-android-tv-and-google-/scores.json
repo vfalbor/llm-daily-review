@@ -1,0 +1,89 @@
+{
+  "app_name": "CleanYourTV",
+  "url": "https://cleanyour.tv/",
+  "scored_at": "2026-12-05T14:06:41.538Z",
+  "total_score": 53,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "The tool targets a niche (Android TV ad removal) not directly duplicated by the high‑star Magisk (64,550 stars), indicating a meaningful but incremental improvement."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Installation succeeded (true) in 16.4 seconds, well under the 30‑second threshold for easy setup despite lacking a PyPI package."
+    },
+    "current_relevance": {
+      "score": 5,
+      "justification": "As a devtool‑cli for Android TV cleanup, it has modest fit with today's dominant LLM‑centric workflows."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "Compared to Magisk's 64,550 stars, this CLI offers a unique focus on TV ad stripping but provides no benchmark or feature list that clearly outperforms existing patch tools."
+    },
+    "community": {
+      "score": 8,
+      "justification": "HN discussion shows 558 points and 30 comments with a sentiment of 7/10, indicating strong community interest."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 2 tests passed (0%), indicating core functionality is not reliably verified despite basic run success."
+    },
+    "ease_of_integration": {
+      "score": 3,
+      "justification": "Only a CLI interface is provided; there is no PyPI package, API, or SDK to embed in other pipelines."
+    },
+    "documentation": {
+      "score": 2,
+      "justification": "No GitHub repository data and no web signals (wiki, pages, or sizable docs) were found, suggesting sparse documentation."
+    },
+    "maturity": {
+      "score": 6,
+      "justification": "HN points exceed 300 (558) and the project has a stable domain, implying a moderately mature tool despite lack of release metadata."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "No explicit benchmark results were provided; only install and clone times are available, so a neutral score is used."
+    },
+    "hn_sentiment": {
+      "score": 7,
+      "justification": "Comments praise the tool’s speed, device coverage and fun customization, while a notable minority voice concerns about security, reliance on LLM prompts, and the use of curl‑bash scripts."
+    }
+  },
+  "summary": "CleanYourTV is a command‑line utility that scans Android TV and Google TV builds to strip ads and unnecessary components. It runs locally as a standalone CLI without requiring an API key or external services. The tool is best suited for developers or power users who need to customize TV firmware and want a quick, scriptable cleanup method. It scores strongly on community enthusiasm (558 HN points) but lacks thorough testing, integration hooks, and comprehensive documentation, limiting its reliability for production use.",
+  "recommendation": "niche",
+  "app_url": "https://cleanyour.tv/",
+  "tool_url": "https://github.com/cleanyourtv/cleanyourtv",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50762368",
+  "domain": "devtool",
+  "app_type": "devtool-cli",
+  "enriched": {
+    "github": null,
+    "similar_github": [
+      {
+        "name": "Magisk",
+        "stars": 64550,
+        "repo": "topjohnwu/Magisk"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 2,
+    "sentiment": {
+      "score": 7,
+      "positive_signals": [
+        "Highly efficient, fast setup",
+        "Wide device support, customization",
+        "Active community use and praise"
+      ],
+      "negative_signals": [
+        "Security concerns with LLM prompts",
+        "Unease over curl | bash approach",
+        "Lack of deterministic scripting"
+      ],
+      "justification": "Comments praise the tool’s speed, device coverage and fun customization, while a notable minority voice concerns about security, reliance on LLM prompts, and the use of curl‑bash scripts.",
+      "comment_count": 30,
+      "hn_points": 558
+    }
+  }
+}
