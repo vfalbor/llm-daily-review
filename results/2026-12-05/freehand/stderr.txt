@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/app/test.py", line 111, in <module>
+    render_time, _ = benchmark('render_1000_nodes_s', render_1000_nodes)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/test.py", line 38, in benchmark
+    result = func()
+             ^^^^^^
+  File "/app/test.py", line 104, in render_1000_nodes
+    raise RuntimeError("FreeHand module not loaded")
+RuntimeError: FreeHand module not loaded
