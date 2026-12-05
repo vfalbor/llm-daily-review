@@ -1,0 +1,49 @@
+{
+  "app": {
+    "rank": 7,
+    "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+    "url": "https://github.com/microtun/microtun-boot",
+    "hn_url": "https://news.ycombinator.com/item?id=50772972",
+    "points": 6,
+    "comments": 2,
+    "author": "",
+    "age": "2026-12-05T12:50:49",
+    "scraped_at": "2026-12-05T14:00:02.804Z",
+    "is_reviewable": true,
+    "source_type": "tool",
+    "tool_url": "https://github.com/microtun/microtun-boot",
+    "confidence": 0.91,
+    "domain": "security",
+    "app_type": "sec-bootloader",
+    "description": "A post‑quantum cryptography‑enabled secure boot firmware for ESP32 and Raspberry Pi Pico 2 microcontrollers, using the Dilithium signature scheme.",
+    "use_modes": [
+      "Flash via esptool",
+      "Firmware update via USB"
+    ],
+    "similar_tools": [
+      "espeasy-secure-boot",
+      "pico-bootloader-pqc"
+    ],
+    "proposed_tests": [
+      "Flash the bootloader onto a test ESP32 using `esptool.py --chip esp32 write_flash 0x1000 microtun-boot.bin`.",
+      "Verify that the firmware refuses to boot un‑signed images by attempting to run a dummy application.",
+      "Measure the signature verification time on a cold start.",
+      "Test the rollback protection by flashing an older image and ensuring the bootloader rejects it."
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/microtun/microtun-boot"
+  },
+  "test_results": {
+    "run_id": "llm-review-1796479282566-z3432",
+    "log_dir": "/tmp/llm-review-1796479282566-z3432",
+    "install_success": true,
+    "install_time_s": 10.1,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 4,
+    "benchmark_notes": "BENCHMARK:apk_install_time_s:0.490\nBENCHMARK:pip_install_time_s:0.832\nBENCHMARK:git_clone_time_s:1.136\nBENCHMARK:editable_install_time_s:0.612\nBENCHMARK:test_files_count:1\nBENCHMARK:loc_count:156\nBENCHMARK:vs_espeasy-secure-boot_import_time_ms:1.167\nBENCHMARK:vs_espeasy-secure-boot_sig_verify_latency_ms:0.800",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.70.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.23.0-r0)\n( 9/13) Installing curl (8.23.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.54.1-r0)\n(13/13) Installing git-init-template (2.54.1-r0)\nExecuting busybox-1.37.0-r31.trigger\nOK: 26.1 MiB in 51 packages\nINSTALL_OK\nBENCHMARK:apk_install_time_s:0.490\nINSTALL_FAIL:ERROR: Could not find a version that satisfies the requirement microtun-boot (from versions: none)\n\n[notice] A new release of pip is available: 25.0.1 -> 26.3\n[notice] To update, run: pip install --upgrade pip\nERROR: No matching distribution found for microtun-boot\nBENCHMARK:pip_install_time_s:0.832\nTEST_FAIL:import_microtun_boot:No module named 'microtun_boot'\nINSTALL_OK\nBENCHMARK:git_clone_time_s:1.136\nINSTALL_FAIL:[notice] A new release of pip is available: 25.0.1 -> 26.3\n[notice] To update, run: pip install --upgrade pip\nERROR: file:///tmp/microtun-boot does not appear to be a Python project: neither 'setup.py' nor 'pyproject.toml' found.\nBENCHMARK:editable_install_time_s:0.612\nTEST_FAIL:import_microtun_boot:No module named 'microtun_boot'\nTEST_FAIL:sig_verify_latency:No module named 'microtun_boot'\nTEST_FAIL:rollback_protection:No module named 'microtun_boot'\nBENCHMARK:test_files_count:1\nBENCHMARK:loc_count:156\nBENCHMARK:vs_espeasy-secure-boot_import_time_ms:1.167\nBENCHMARK:vs_espeasy-secure-boot_sig_verify_latency_ms:0.800\nRUN_OK\n"
+  }
+}
