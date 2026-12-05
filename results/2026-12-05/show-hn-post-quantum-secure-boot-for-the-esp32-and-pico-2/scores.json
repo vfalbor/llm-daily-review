@@ -1,0 +1,90 @@
+{
+  "app_name": "microtun-boot",
+  "url": "https://github.com/microtun/microtun-boot",
+  "scored_at": "2026-12-05T14:02:20.256Z",
+  "total_score": 47,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "Created 11 days ago, not a fork, and there are existing similar tools (espeasy-secure-boot, pico-bootloader-pqc), indicating an incremental improvement."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Installation succeeded in 10.1 seconds, showing a straightforward setup despite lacking a PyPI package."
+    },
+    "current_relevance": {
+      "score": 5,
+      "justification": "As a post‑quantum secure bootloader for ESP32 and Pico 2, it addresses niche hardware security needs rather than mainstream LLM workflows."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "The repository has only 3 stars and benchmark lines show comparable import time (1.167 ms) and signature verification latency (0.800 ms) to similar tools, offering no clear advantage."
+    },
+    "community": {
+      "score": 3,
+      "justification": "Only 3 GitHub stars, a single contributor, and the repo was created 11 days ago, indicating a very small community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 4 tests passed (0%), though the install succeeded, suggesting core functionality is not reliably verified."
+    },
+    "ease_of_integration": {
+      "score": 3,
+      "justification": "No PyPI package; integration is limited to flashing via esptool or USB updates, and the license is listed as NOASSERTION."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No wiki, GitHub Pages, or topic metadata were provided, so documentation quality cannot be assessed."
+    },
+    "maturity": {
+      "score": 4,
+      "justification": "The project is 11 days old with 1 fork and 0 open issues, indicating an early‑stage release."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark data only shows import time (1.167 ms) and signature verification latency (0.800 ms) without comparative claims, so performance is judged neutral."
+    },
+    "hn_sentiment": {
+      "score": 5,
+      "justification": "Only 2 comment(s) found — insufficient for meaningful sentiment analysis, defaulting to neutral."
+    }
+  },
+  "summary": "microtun-boot is a Rust‑based secure bootloader that adds post‑quantum Dilithium signatures to ESP32 and Raspberry Pi Pico 2 firmware. It installs quickly (10.1 s) and can be flashed via esptool or USB, but lacks a PyPI package and has minimal integration options. The project is very new (11 days) with only 3 stars and a single contributor, making it suitable for developers experimenting with PQC on microcontrollers but not for production use. Its main strength is the novel post‑quantum focus, while the lack of tests, documentation, and community support are notable drawbacks.",
+  "recommendation": "niche",
+  "app_url": "https://github.com/microtun/microtun-boot",
+  "tool_url": "https://github.com/microtun/microtun-boot",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50772972",
+  "domain": "security",
+  "app_type": "sec-bootloader",
+  "enriched": {
+    "github": {
+      "stars": 3,
+      "forks": 1,
+      "open_issues": 0,
+      "watchers": 3,
+      "contributors": 1,
+      "license": "NOASSERTION",
+      "language": "Rust",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 11,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": "A secure boot bootloader written in Rust, compatible with MCUboot.",
+      "topics": []
+    },
+    "similar_github": [],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 4,
+    "sentiment": {
+      "score": 5,
+      "positive_signals": [],
+      "negative_signals": [],
+      "justification": "Only 2 comment(s) found — insufficient for meaningful sentiment analysis, defaulting to neutral.",
+      "comment_count": 2,
+      "hn_points": 6
+    }
+  }
+}
