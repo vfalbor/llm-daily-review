@@ -1,0 +1,84 @@
+( 1/13) Installing brotli-libs (1.2.1-r0)
+( 2/13) Installing c-ares (1.34.9-r0)
+( 3/13) Installing libunistring (1.4.2-r0)
+( 4/13) Installing libidn2 (2.3.8-r0)
+( 5/13) Installing nghttp2-libs (1.70.0-r0)
+( 6/13) Installing libpsl (0.21.5-r3)
+( 7/13) Installing zstd-libs (1.6.0-r1)
+( 8/13) Installing libcurl (8.23.0-r0)
+( 9/13) Installing curl (8.23.0-r0)
+(10/13) Installing libexpat (2.11.0-r0)
+(11/13) Installing pcre2 (10.49-r0)
+(12/13) Installing git (2.54.1-r0)
+(13/13) Installing git-init-template (2.54.1-r0)
+Executing busybox-1.37.0-r31.trigger
+OK: 26.1 MiB in 51 packages
+INSTALL_OK
+BENCHMARK:install_git_time_s:0.49
+TEST_PASS:clone_repo
+BENCHMARK:clone_time_s:1.99
+BENCHMARK:repo_file_count:2274
+BENCHMARK:repo_lang_.gradle_count:49
+BENCHMARK:repo_lang_.bat_count:2
+BENCHMARK:repo_lang_.toml_count:13
+BENCHMARK:repo_lang_.md_count:19
+BENCHMARK:repo_lang_.svg_count:92
+BENCHMARK:repo_lang_.png_count:726
+BENCHMARK:repo_lang_.mp_count:1
+BENCHMARK:repo_lang_.json_count:1
+BENCHMARK:repo_lang_Python_count:2
+BENCHMARK:repo_lang_Java_count:1136
+BENCHMARK:repo_lang_.properties_count:45
+BENCHMARK:repo_lang_.ttf_count:9
+BENCHMARK:repo_lang_.txt_count:11
+BENCHMARK:repo_lang_.sfd_count:1
+BENCHMARK:repo_lang_.bin_count:2
+BENCHMARK:repo_lang_.eds_count:5
+BENCHMARK:repo_lang_.rasp_count:6
+BENCHMARK:repo_lang_.ram_count:8
+BENCHMARK:repo_lang_.g4_count:13
+BENCHMARK:repo_lang_.pdf_count:2
+BENCHMARK:repo_lang_.b_count:15
+BENCHMARK:repo_lang_.asm_count:29
+BENCHMARK:repo_lang_.inc_count:10
+BENCHMARK:repo_lang_.ssem_count:14
+BENCHMARK:repo_lang_.jar_count:4
+BENCHMARK:repo_lang_.adoc_count:5
+BENCHMARK:repo_lang_.hex_count:3
+BENCHMARK:repo_lang_.conf_count:1
+BENCHMARK:repo_lang_.sh_count:1
+BENCHMARK:repo_lang_.xml_count:1
+BENCHMARK:repo_lang_.yml_count:2
+BENCHMARK:repo_lang_.idx_count:1
+BENCHMARK:repo_lang_.rev_count:1
+BENCHMARK:repo_lang_.pack_count:1
+BENCHMARK:repo_lang_.sample_count:13
+TEST_PASS:count_files
+BENCHMARK:count_files_time_s:0.05
+TEST_FAIL:run_example:generate.py:Traceback (most recent call last):
+  File "/tmp/emustudio/resources/icons/generate.py", line 95, in <module>
+    main()
+  File "/tmp/emustudio/resources/icons/generate.py", line 29, in main
+    subprocess.run([
+  File "/usr/local/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/local/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'magick'
+BENCHMARK:example_generate.py_time_s:0.07
+TEST_FAIL:run_example:generate.py:Traceback (most recent call last):
+  File "/tmp/emustudio/plugins/device/adm3A-terminal/src/test/resources/font/generate.py", line 20, in <module>
+    import fontforge
+ModuleNotFoundError: No module named 'fontforge'
+BENCHMARK:example_generate.py_time_s:0.06
+BENCHMARK:run_python_examples_total_time_s:0.17
+TEST_FAIL:startup_jar:java fail
+BENCHMARK:startup_time_s:0.07
+BENCHMARK:startup_memory_kb:60.73
+BENCHMARK:vs_mame_install_git_time_s:1.25
+BENCHMARK:vs_mame_clone_time_s:1.12
+BENCHMARK:vs_mame_startup_time_s:1.24
+RUN_OK
