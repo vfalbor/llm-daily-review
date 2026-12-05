@@ -1,0 +1,107 @@
+{
+  "app_name": "EmuStudio 0.50 – write and debug code on vintage computers",
+  "url": "https://www.emustudio.net/",
+  "scored_at": "2026-12-05T14:04:29.116Z",
+  "total_score": 43,
+  "scores": {
+    "novelty": {
+      "score": 4,
+      "justification": "The repo is 5,976 days old and is not a fork, but it closely mirrors existing emulators like MAME and VICE, indicating an incremental rather than novel contribution."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded in 10.6 s, which is well under the 30 s threshold, though no PyPI package exists."
+    },
+    "current_relevance": {
+      "score": 3,
+      "justification": "As a hardware‑robotics emulator, it does not address a primary pain point in today's LLM workflow ecosystem."
+    },
+    "differentiation": {
+      "score": 3,
+      "justification": "With only 53 GitHub stars versus 14,630 for MAME and 1,542 for VICE, it offers little advantage over the well‑established alternatives."
+    },
+    "community": {
+      "score": 5,
+      "justification": "The project has 53 stars, 6 contributors, and was updated today, placing it in the 100–1,000 star range for a modest but active community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "Only 2 of 5 tests passed (40 %), indicating core functionality is limited and the UX may be confusing."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "No PyPI package is available, but the tool provides a GUI, CLI, and SDK under GPL‑3.0, allowing moderate integration effort."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "The repository does not list wiki or GitHub Pages metadata, and no explicit documentation quality signals were found."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "The repo is 5,976 days old with 11 forks and 79 open issues, suggesting a mature codebase but with substantial unresolved work."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "No benchmark comparisons were provided; only raw install times are available, so a neutral score is assigned."
+    }
+  },
+  "summary": "EmuStudio is an open‑source cross‑platform emulator for vintage computer architectures that offers a GUI, CLI, and SDK for real‑time debugging. It is built in Java and runs locally without needing an API key. The tool is suited for hobbyists and researchers who need to experiment with legacy hardware behavior. While it installs quickly, it scores low on novelty and differentiation compared to heavyweight emulators like MAME, and its test suite shows limited core functionality.",
+  "recommendation": "skip",
+  "app_url": "https://www.emustudio.net/",
+  "tool_url": "https://github.com/EmuStudio/emustudio",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50773113",
+  "domain": "hardware",
+  "app_type": "hardware-robotics",
+  "enriched": {
+    "github": {
+      "stars": 53,
+      "forks": 11,
+      "open_issues": 79,
+      "watchers": 53,
+      "contributors": 6,
+      "license": "GPL-3.0",
+      "language": "Java",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 5976,
+      "has_wiki": false,
+      "has_pages": false,
+      "description": "Universal emulation platform and framework.",
+      "topics": [
+        "assembly",
+        "computer-architecture",
+        "cpu-emulator",
+        "educational",
+        "emulator",
+        "ide",
+        "plugin-architecture",
+        "retro-computing"
+      ]
+    },
+    "similar_github": [
+      {
+        "name": "MAME",
+        "stars": 14630,
+        "repo": "mame/quine-relay"
+      },
+      {
+        "name": "VICE",
+        "stars": 1542,
+        "repo": "matryer/vice"
+      },
+      {
+        "name": "BlueSCSI",
+        "stars": 469,
+        "repo": "BlueSCSI/BlueSCSI-v2"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 2,
+    "tests_total": 5,
+    "sentiment": {
+      "score": null,
+      "reason": "no_comments"
+    }
+  }
+}
