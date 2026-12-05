@@ -1,0 +1,105 @@
+{
+  "app_name": "Drop the FFN – A Column Attention Transformer for TinyStories",
+  "url": "https://github.com/jiaminres/drop-the-ffn",
+  "scored_at": "2026-12-05T14:07:13.160Z",
+  "total_score": 49,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "The repo is only 3 days old and is not a fork, but it targets the same TinyStories niche as existing models, indicating an incremental improvement rather than a breakthrough."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Installation succeeded in 9.6 seconds despite lacking a PyPI package, showing the code can be built quickly on a standard machine."
+    },
+    "current_relevance": {
+      "score": 7,
+      "justification": "As an llm‑training tool for the TinyStories dataset, it aligns with current interest in lightweight, specialized transformers for finetuning."
+    },
+    "differentiation": {
+      "score": 4,
+      "justification": "The project has 0 GitHub stars compared to GPT‑Neo's 8,247 stars, and no benchmark data were provided, so its advantage over existing tools is unclear."
+    },
+    "community": {
+      "score": 3,
+      "justification": "The repository has 0 stars, a single contributor, and was updated today, indicating minimal external community engagement."
+    },
+    "ease_of_use": {
+      "score": 2,
+      "justification": "All 6 functional tests failed (0/6 passed) even though the install succeeded, showing core functionality is not usable out‑of‑the‑box."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "The package is not on PyPI but offers a Python API and CLI script, and it is licensed under Apache‑2.0, making manual integration feasible."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No information about wiki, GitHub Pages, or topic tags was provided, so a neutral score is assigned due to lack of evidence."
+    },
+    "maturity": {
+      "score": 3,
+      "justification": "The repo is only 3 days old, has 0 forks and 0 open issues, indicating an early‑stage, untested project."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "No benchmark lines were reported in the test output, so a neutral score is used."
+    }
+  },
+  "summary": "Drop the FFN is a Python‑based column‑attention transformer aimed at training on the TinyStories dataset. It provides a CLI training script and a Python API but lacks a PyPI distribution. The tool is suited for researchers experimenting with lightweight transformer variants, especially those interested in reducing feed‑forward network usage. While the installation is quick, none of the six functional tests passed, and the project has no stars or benchmark claims, indicating limited readiness and unclear performance benefits.",
+  "recommendation": "niche",
+  "app_url": "https://github.com/jiaminres/drop-the-ffn",
+  "tool_url": "https://github.com/jiaminres/drop-the-ffn",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50772813",
+  "domain": "llm-ai",
+  "app_type": "llm-training",
+  "enriched": {
+    "github": {
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "watchers": 0,
+      "contributors": 1,
+      "license": "Apache-2.0",
+      "language": "Python",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 3,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": "A 107M TinyStories Transformer with per-token column attention in place of FFNs. Checkpoint, validation loss and perplexity vs. the official TinyStories-2Layers-33M.",
+      "topics": [
+        "channel-attention",
+        "channel-mixing",
+        "deep-learning",
+        "dynamic-weights",
+        "feed-forward-network",
+        "language-model",
+        "pytorch",
+        "rope",
+        "tinystories",
+        "transformer",
+        "triton"
+      ]
+    },
+    "similar_github": [
+      {
+        "name": "GPT-Neo",
+        "stars": 8247,
+        "repo": "EleutherAI/gpt-neo"
+      },
+      {
+        "name": "EleutherAI GPT-J",
+        "stars": 0,
+        "repo": "wahab4321/EleutherAI-gpt-j-6B-flask-app"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 6,
+    "sentiment": {
+      "score": null,
+      "reason": "no_comments"
+    }
+  }
+}
