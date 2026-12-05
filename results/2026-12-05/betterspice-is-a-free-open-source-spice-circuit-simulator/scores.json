@@ -1,0 +1,99 @@
+{
+  "app_name": "BetterSPICE",
+  "url": "https://bspicesim.com/",
+  "scored_at": "2026-12-05T14:01:20.960Z",
+  "total_score": 49,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "Days since creation and fork status are not provided, so novelty cannot be quantified."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Installation succeeded (true) in 12.9 seconds, which is well under the 30‑second threshold for easy setup."
+    },
+    "current_relevance": {
+      "score": 5,
+      "justification": "A Rust‑based SPICE simulator serves a niche educational/hobbyist market, which is modestly relevant to current AI tooling trends."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "No star count is available for BetterSPICE; benchmark shows an import time of 142 ms but no comparative data to LTspice (301 stars), Ngspice (245 stars) or QUCS (1,501 stars)."
+    },
+    "community": {
+      "score": 6,
+      "justification": "HN points are 163 with 30 comments, placing it in the 100–200 range that maps to a community score of 5–6."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "Only 1 out of 4 tests passed (25%), indicating core functionality is largely failing."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "The tool offers a CLI and a Python API, but there is no PyPI package, making integration moderately effortful."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No GitHub repository data, wiki, or docs site information was found, so documentation quality cannot be assessed."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "Without repository metadata (creation date, forks, issues) maturity cannot be evaluated."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark reports an import time of 142 ms, but no comparative performance figures are available."
+    },
+    "hn_sentiment": {
+      "score": 4,
+      "justification": "Comments reveal significant skepticism about licensing and design quality, with several users labeling it as \"slop\" or criticizing the AI-generated look. While some acknowledge the tool’s usefulness and ongoing development, the overall tone is predominantly negative with recurring concerns about openness and quality."
+    }
+  },
+  "summary": "BetterSPICE is an open‑source SPICE‑compatible circuit simulator written in Rust, usable via a CLI or a Python API. It installs quickly (12.9 s) and runs on consumer hardware, but only 1 of 4 functional tests pass, indicating limited stability. The project lacks visible documentation and community signals beyond modest HN discussion (163 points), and no performance advantage over established simulators is demonstrated. It may suit hobbyists needing a lightweight Rust simulator, but its reliability and ecosystem support are limited.",
+  "recommendation": "niche",
+  "app_url": "https://bspicesim.com/",
+  "tool_url": "https://github.com/bspicesim/betterspice",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50770393",
+  "domain": "hardware",
+  "app_type": "hardware-sim",
+  "enriched": {
+    "github": null,
+    "similar_github": [
+      {
+        "name": "LTspice",
+        "stars": 301,
+        "repo": "nunobrum/PyLTSpice"
+      },
+      {
+        "name": "Ngspice",
+        "stars": 245,
+        "repo": "imr/ngspice"
+      },
+      {
+        "name": "QUCS",
+        "stars": 1501,
+        "repo": "ra3xdh/qucs_s"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 1,
+    "tests_total": 4,
+    "sentiment": {
+      "score": 4,
+      "positive_signals": [
+        "Useful open-source tool",
+        "Active development and feature roadmap",
+        "Potential for integration with other tools"
+      ],
+      "negative_signals": [
+        "License concerns and confusion",
+        "AI-generated design criticism",
+        "Mixed quality perception"
+      ],
+      "justification": "Comments reveal significant skepticism about licensing and design quality, with several users labeling it as \"slop\" or criticizing the AI-generated look. While some acknowledge the tool’s usefulness and ongoing development, the overall tone is predominantly negative with recurring concerns about openness and quality.",
+      "comment_count": 30,
+      "hn_points": 163
+    }
+  }
+}
