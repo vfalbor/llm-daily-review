@@ -1,0 +1,50 @@
+{
+  "app": {
+    "rank": 6,
+    "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+    "url": "https://bspicesim.com/",
+    "hn_url": "https://news.ycombinator.com/item?id=50770393",
+    "points": 164,
+    "comments": 56,
+    "author": "",
+    "age": "2026-12-05T04:52:49",
+    "scraped_at": "2026-12-05T14:00:02.803Z",
+    "is_reviewable": true,
+    "source_type": "tool",
+    "tool_url": "https://github.com/bspicesim/betterspice",
+    "confidence": 0.88,
+    "domain": "hardware",
+    "app_type": "hardware-sim",
+    "description": "An open‑source SPICE-compatible circuit simulation engine written in Rust, designed for educational and hobbyist use.",
+    "use_modes": [
+      "CLI",
+      "Python API"
+    ],
+    "similar_tools": [
+      "LTspice",
+      "Ngspice",
+      "QUCS"
+    ],
+    "proposed_tests": [
+      "Clone the repo and build the CLI with `cargo build --release`.",
+      "Run the sample netlist `examples/simple.cir` and compare the output voltage to the reference values.",
+      "Execute the Python API example `examples/api_demo.py` and verify it produces the expected waveforms.",
+      "Measure simulation time for a 200‑node circuit and ensure it stays below 5 seconds."
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/bspicesim/betterspice"
+  },
+  "test_results": {
+    "run_id": "llm-review-1796479242435-y180s",
+    "log_dir": "/tmp/llm-review-1796479242435-y180s",
+    "install_success": true,
+    "install_time_s": 12.9,
+    "basic_run_success": false,
+    "tests_passed": 1,
+    "tests_total": 4,
+    "benchmark_notes": "",
+    "error_log": "Cloning into 'betterspice'...\nfatal: could not read Username for 'https://github.com': No such device or address\nTraceback (most recent call last):\n  File \"/app/test.py\", line 163, in <module>\n    main()\n  File \"/app/test.py\", line 133, in main\n    pathlib.Path(large_netlist).write_text(\"\\n\".join(lines))\n  File \"/usr/local/lib/python3.12/pathlib.py\", line 1047, in write_text\n    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/pathlib.py\", line 1013, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'betterspice/examples/large_200node.cir'\n",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.70.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.23.0-r0)\n( 9/13) Installing curl (8.23.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.54.1-r0)\n(13/13) Installing git-init-template (2.54.1-r0)\nExecuting busybox-1.37.0-r31.trigger\nOK: 26.1 MiB in 51 packages\nINSTALL_OK\nINSTALL_OK\nINSTALL_OK\nTEST_PASS:clone_repo\nTEST_FAIL:build:[Errno 2] No such file or directory: 'betterspice'\nTEST_SKIP:run_sample:netlist not found\nTEST_SKIP:python_api:no example script\n"
+  }
+}
