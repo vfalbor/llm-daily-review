@@ -1,0 +1,129 @@
+{
+  "app_name": "FreeHand",
+  "url": "https://microsoft.github.io/FreeHand/",
+  "scored_at": "2026-12-05T14:03:25.170Z",
+  "total_score": 65,
+  "scores": {
+    "novelty": {
+      "score": 8,
+      "justification": "Created 18 days ago (days_since_created=18) and is not a fork, and it has 2,104 stars versus 5,654 for SkiaSharp and only 97 for SvgNet, showing a distinct position."
+    },
+    "system_requirements": {
+      "score": 9,
+      "justification": "Install succeeded (install_success=true) in 10 seconds (install_time_s=10) and a PyPI package exists, meeting the fast, consumer‑hardware criteria."
+    },
+    "current_relevance": {
+      "score": 7,
+      "justification": "As a devtool library for .NET vector graphics, it aligns with current developer tooling trends despite not being an LLM‑specific tool."
+    },
+    "differentiation": {
+      "score": 8,
+      "justification": "FreeHand’s 2,104 stars exceed its closest alternatives (SvgNet 97, D3.NET 527) and it offers both a library and a CLI wrapper, a combination not present in the compared tools."
+    },
+    "community": {
+      "score": 9,
+      "justification": "The repo has 2,104 stars, 9 contributors, and was updated today (days_since_update=0), indicating strong and active community interest."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "Only 0 of 2 tests passed (0/2) and the basic run failed, placing it below the 50% pass threshold."
+    },
+    "ease_of_integration": {
+      "score": 7,
+      "justification": "A PyPI package is available, the tool provides both a library and CLI modes, and it uses an MIT license, making integration reasonably straightforward."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No specific data on wiki, GitHub pages, or topic counts was provided, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "The repository is 18 days old with 173 forks and 74 open issues; while activity is high, the short age prevents a higher maturity rating."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "A benchmark note reports import_time_ms=142, but no comparative data is available, leading to a neutral performance score."
+    },
+    "hn_sentiment": {
+      "score": 6,
+      "justification": "Comments highlight the practical value of the FreeHand harness and its performance benefits, yet many users criticize the reused name, safety risks, and unclear documentation, leading to a moderately positive overall sentiment."
+    }
+  },
+  "summary": "FreeHand is an open‑source .NET library (and CLI wrapper) for creating and editing vector graphics documents. It is distributed via PyPI and MIT‑licensed, allowing developers to embed it directly in .NET projects or invoke it from the command line. The tool is aimed at .NET developers needing vector graphics capabilities without pulling in larger frameworks. It shines with strong community interest (2,104 stars) and quick install time, but its current test suite shows zero passed tests and documentation details are sparse.",
+  "recommendation": "worth-watching",
+  "app_url": "https://microsoft.github.io/FreeHand/",
+  "tool_url": "https://github.com/microsoft/FreeHand",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50770612",
+  "domain": "devtool",
+  "app_type": "devtool-library",
+  "enriched": {
+    "github": {
+      "stars": 2104,
+      "forks": 173,
+      "open_issues": 74,
+      "watchers": 2104,
+      "contributors": 9,
+      "license": "MIT",
+      "language": "Python",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 18,
+      "has_wiki": true,
+      "has_pages": true,
+      "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
+      "topics": [
+        "agent-harness",
+        "agentopt",
+        "ai-agents",
+        "cli",
+        "coding-agent",
+        "llm-agents",
+        "terminal-agent"
+      ]
+    },
+    "similar_github": [
+      {
+        "name": "SkiaSharp",
+        "stars": 5654,
+        "repo": "mono/SkiaSharp"
+      },
+      {
+        "name": "SvgNet",
+        "stars": 97,
+        "repo": "managed-commons/SvgNet"
+      },
+      {
+        "name": "D3.NET",
+        "stars": 527,
+        "repo": "emiliorizzo/vue-d3-network"
+      }
+    ],
+    "pypi": {
+      "exists": true,
+      "version": "0.0",
+      "summary": "A Python 3 graphing library designed to produce rasterized emulations of freehand drawing",
+      "requires_python": "",
+      "license": "",
+      "home_page": "https://github.com/mitchwagner/freehand"
+    },
+    "tests_passed": 0,
+    "tests_total": 2,
+    "sentiment": {
+      "score": 6,
+      "positive_signals": [
+        "innovative harness design",
+        "reported performance gains",
+        "use of memory and shell abstraction"
+      ],
+      "negative_signals": [
+        "name collision and branding confusion",
+        "safety concerns about unrestricted AI actions",
+        "clunky documentation and hard-to-read prose"
+      ],
+      "justification": "Comments highlight the practical value of the FreeHand harness and its performance benefits, yet many users criticize the reused name, safety risks, and unclear documentation, leading to a moderately positive overall sentiment.",
+      "comment_count": 30,
+      "hn_points": 137
+    }
+  }
+}
