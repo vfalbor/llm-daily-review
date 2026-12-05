@@ -1,0 +1,97 @@
+{
+  "app_name": "Make Me a Million-Bench",
+  "url": "https://andonlabs.com/evals/mmm-bench",
+  "scored_at": "2026-12-05T14:05:34.482Z",
+  "total_score": 54,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "No creation date or fork information is available, and similar benchmarks exist (OpenAI Eval, OpenAI Bench, MetaEval), so the novelty cannot be proven and is treated as incremental."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded (true) in 8.5 seconds, which is well under the 30‑second threshold for easy setup, despite the lack of a PyPI package."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "As a data‑pipeline benchmark for AI agents, it aligns with current LLM workflow trends that emphasize evaluation of autonomous agents."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "The tool has no GitHub stars (repo not detected) versus OpenAI Eval's 19,836 stars and OpenAI Bench's 1,812 stars, indicating limited differentiation beyond being another benchmark."
+    },
+    "community": {
+      "score": 5,
+      "justification": "With no public repository, community signals rely on HN activity: 184 points and 30 comments place it in the 100–200 range, yielding a modest community score."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "Zero out of four tests passed (0/4) and install succeeded, resulting in less than 50% test success and a low ease‑of‑use rating."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "The project offers both a CLI and a Python API (use_modes), but lacks a PyPI package, giving it moderate integration capability."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No GitHub repo data (no wiki, no GitHub Pages) is available; documentation quality cannot be assessed, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "Absent repository data forces reliance on HN points (184), which falls in the 100–300 bracket, yielding a neutral maturity rating."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark numbers are present (e.g., generate_10_samples_ms: 0.42) but there is no comparative data against other tools, so a neutral performance score is used."
+    },
+    "hn_sentiment": {
+      "score": 5,
+      "justification": "Comments show a mix of excitement about AI building businesses and skepticism about profitability and realistic timelines, leading to a neutral‑to‑slightly negative overall tone."
+    }
+  },
+  "summary": "Make Me a Million-Bench is an open‑source benchmark that generates realistic company‑building scenarios for AI agents, exposing structured data and prompts. It can be run via a CLI or a Python API and does not require an external API key. Researchers and developers building autonomous agents would use it to evaluate how well their models can plan and execute business creation tasks. The benchmark runs quickly (e.g., 0.42 ms to generate 10 samples) but lacks community adoption and comparative performance data, and its documentation and repository presence are minimal.",
+  "recommendation": "niche",
+  "app_url": "https://andonlabs.com/evals/mmm-bench",
+  "tool_url": "https://github.com/andonlabs/mmm-bench",
+  "source_type": "dataset",
+  "hn_url": "https://news.ycombinator.com/item?id=50769052",
+  "domain": "research-dataset",
+  "app_type": "data-pipeline",
+  "enriched": {
+    "github": null,
+    "similar_github": [
+      {
+        "name": "OpenAI Eval",
+        "stars": 19836,
+        "repo": "openai/evals"
+      },
+      {
+        "name": "OpenAI Bench",
+        "stars": 1812,
+        "repo": "openai/mle-bench"
+      },
+      {
+        "name": "MetaEval",
+        "stars": 9,
+        "repo": "wangzhuo0092/MetaEval"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 4,
+    "sentiment": {
+      "score": 5,
+      "positive_signals": [
+        "Optimistic about potential profits",
+        "Interest in automated startup experiments"
+      ],
+      "negative_signals": [
+        "Critique of unrealistic timeframes",
+        "Emphasis on cost and loss concerns"
+      ],
+      "justification": "Comments show a mix of excitement about AI building businesses and skepticism about profitability and realistic timelines, leading to a neutral‑to‑slightly negative overall tone.",
+      "comment_count": 30,
+      "hn_points": 184
+    }
+  }
+}
