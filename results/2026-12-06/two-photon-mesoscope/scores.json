@@ -1,0 +1,94 @@
+{
+  "app_name": "Two-Photon Mesoscope",
+  "url": "https://github.com/benkrasnow/Two_photon_mesoscope",
+  "scored_at": "2026-12-06T14:03:29.489Z",
+  "total_score": 55,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "The repository was created 6 days ago and is not a fork, but it targets a niche hardware domain with existing alternatives like SPIM microscopes, indicating an incremental improvement."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Installation succeeded in 11.6 seconds, well under the 30‑second benchmark for easy setup, and the project runs on consumer‑grade hardware without needing an API key."
+    },
+    "current_relevance": {
+      "score": 5,
+      "justification": "As a hardware‑IoT tool for two‑photon microscopy, it addresses a specialized research need rather than a broad LLM workflow, making its relevance moderate."
+    },
+    "differentiation": {
+      "score": 4,
+      "justification": "With only 38 GitHub stars compared to far more popular imaging rigs, and no benchmark advantage reported, its differentiating features are limited."
+    },
+    "community": {
+      "score": 4,
+      "justification": "The repo has 38 stars, a single contributor, and was last updated 6 days ago, indicating a small but active community."
+    },
+    "ease_of_use": {
+      "score": 5,
+      "justification": "2 of 4 tests passed (50%), meeting the threshold for basic functionality, and the install succeeded."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "The project provides Python control scripts and Arduino/STM32 modes under an MIT license, allowing moderate integration despite lacking a PyPI package."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No data on wiki, GitHub Pages, or topic tags was provided, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 4,
+      "justification": "The repository is only 6 days old, has 5 forks and zero open issues, indicating an early‑stage project."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Only a clone time of 1.438 s is reported; no performance benchmarks against alternatives are available."
+    },
+    "hn_sentiment": {
+      "score": 8,
+      "justification": "Comments praise the low-cost, benchtop nature of the two‑photon mesoscope and highlight the excitement around using commercially available femtosecond lasers and fiber splicers, with no substantive criticism noted."
+    }
+  },
+  "summary": "Two-Photon Mesoscope is an open‑source hardware and firmware platform for building a two‑photon imaging system. It combines Arduino, STM32, and Python control scripts to operate the microscope, targeting neuroscience labs that need a low‑cost, custom rig. Researchers seeking a DIY alternative to commercial microscopes will find it useful, especially given its quick installation (11.6 s) and MIT‑licensed code. Strengths include fast setup and modest community interest (38 stars), while the main drawback is its early maturity and limited performance data.",
+  "recommendation": "niche",
+  "app_url": "https://github.com/benkrasnow/Two_photon_mesoscope",
+  "tool_url": "https://github.com/benkrasnow/Two_photon_mesoscope",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50727227",
+  "domain": "hardware-iot",
+  "app_type": "hardware-iot",
+  "enriched": {
+    "github": {
+      "stars": 38,
+      "forks": 5,
+      "open_issues": 0,
+      "watchers": 38,
+      "contributors": 1,
+      "license": "MIT",
+      "language": "HTML",
+      "is_fork": false,
+      "days_since_update": 6,
+      "days_since_created": 6,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": null,
+      "topics": []
+    },
+    "similar_github": [],
+    "pypi": null,
+    "tests_passed": 2,
+    "tests_total": 4,
+    "sentiment": {
+      "score": 8,
+      "positive_signals": [
+        "impressive hardware accessibility",
+        "cost-effective components",
+        "enthusiastic community support"
+      ],
+      "negative_signals": [],
+      "justification": "Comments praise the low-cost, benchtop nature of the two‑photon mesoscope and highlight the excitement around using commercially available femtosecond lasers and fiber splicers, with no substantive criticism noted.",
+      "comment_count": 9,
+      "hn_points": 73
+    }
+  }
+}
