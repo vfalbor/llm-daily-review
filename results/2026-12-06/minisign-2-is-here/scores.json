@@ -1,0 +1,83 @@
+{
+  "app_name": "Minisign 2",
+  "url": "https://00f.net/2026/12/04/minisign2/",
+  "scored_at": "2026-12-06T14:01:23.630Z",
+  "total_score": 48,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "No creation date or fork information is available, so the novelty cannot be assessed quantitatively."
+    },
+    "system_requirements": {
+      "score": 6,
+      "justification": "Installation succeeded in 10.4 seconds, but the tool is not available on PyPI, reducing ease of setup."
+    },
+    "current_relevance": {
+      "score": 4,
+      "justification": "The app is a sec-crypto CLI tool, which is peripheral to today's dominant LLM workflow trends."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "No GitHub stars or direct benchmark comparison to similar tools (gpg, openssl) are provided; only a single benchmark value exists."
+    },
+    "community": {
+      "score": 5,
+      "justification": "There is no public repository; HN points are 121, placing the community score in the 5‑6 range per the proxy rules."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 7 tests passed (0/7) and install succeeded, indicating core functionality is not verified."
+    },
+    "ease_of_integration": {
+      "score": 3,
+      "justification": "The tool has no PyPI package, no API/SDK/webhook mention, and only CLI/Library use modes, making integration difficult."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "The web page contains 8872 characters of content (>5000) but has no docs/wiki link, giving a minimum substantive score."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "No repository or version info; HN points of 121 fall into the 100‑300 range, which maps to a maturity score of 5."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark reports a 1.28 ms sign time for 1 MiB, but without comparative data the performance is scored neutrally."
+    },
+    "hn_sentiment": {
+      "score": 6,
+      "justification": "The comments highlight positives such as concise keys, free code signing and Git hooks, while pointing out negatives like larger signatures, missing hardware support, and doubts about the trust model, leading to an overall mildly positive sentiment."
+    }
+  },
+  "summary": "Minisign 2 is a lightweight command‑line and library tool for digital signatures, built as a fast successor to the original Minisign. It runs locally without needing an API key and offers a single benchmark of 1.28 ms to sign 1 MiB of data. The tool is suited for developers needing quick, free code‑signing in scripts or small projects. Its main strength is the reported speed, while the lack of packaging, documentation, and community adoption are significant drawbacks.",
+  "recommendation": "niche",
+  "app_url": "https://00f.net/2026/12/04/minisign2/",
+  "tool_url": "https://00f.net/2026/12/04/minisign2/",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50781605",
+  "domain": "security",
+  "app_type": "sec-crypto",
+  "enriched": {
+    "github": null,
+    "similar_github": [],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 7,
+    "sentiment": {
+      "score": 6,
+      "positive_signals": [
+        "Short public keys enable easy embedding",
+        "Free Authenticode-like signing",
+        "Potential Git integration"
+      ],
+      "negative_signals": [
+        "Signature size increase",
+        "Lack of hardware support",
+        "Security/trust model concerns"
+      ],
+      "justification": "The comments highlight positives such as concise keys, free code signing and Git hooks, while pointing out negatives like larger signatures, missing hardware support, and doubts about the trust model, leading to an overall mildly positive sentiment.",
+      "comment_count": 14,
+      "hn_points": 121
+    }
+  }
+}
