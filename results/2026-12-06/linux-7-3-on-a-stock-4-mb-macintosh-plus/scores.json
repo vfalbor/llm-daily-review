@@ -1,0 +1,104 @@
+{
+  "app_name": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+  "url": "https://github.com/ActionRetro/nugget-linux",
+  "scored_at": "2026-12-06T14:02:35.450Z",
+  "total_score": 62,
+  "scores": {
+    "novelty": {
+      "score": 8,
+      "justification": "The repository is only 6 days old, is not a fork, and has 174 stars versus the closest alternative with just 1 star, indicating a highly original contribution."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded (true) in 10.1 s and the project builds without a PyPI package, showing a reasonably simple setup."
+    },
+    "current_relevance": {
+      "score": 5,
+      "justification": "As a devtool for retro Macintosh hardware, it addresses a niche need that is only modestly aligned with today’s mainstream LLM tooling trends."
+    },
+    "differentiation": {
+      "score": 8,
+      "justification": "With 174 GitHub stars compared to the nearest competitor’s 1 star and a boot‑time ratio of 0.8 versus generic Linux, it offers clear advantages in visibility and performance."
+    },
+    "community": {
+      "score": 6,
+      "justification": "The project has 174 stars, 1 contributor, and was updated 5 days ago, reflecting a small but active community."
+    },
+    "ease_of_use": {
+      "score": 5,
+      "justification": "2 out of 4 tests passed (50%) and installation succeeded, indicating core functionality works but usability is limited."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "No PyPI package is available, but the tool supports qemu and Apple II emulators and is released under GPL‑2.0, allowing manual integration with moderate effort."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "The repository provides no wiki, GitHub Pages, or listed topics, leaving documentation quality uncertain."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "Created only 6 days ago with 14 forks and 9 open issues, the project is in an early stage but shows some activity."
+    },
+    "performance": {
+      "score": 6,
+      "justification": "Benchmarks report an install time of 0.654 s, boot time of 1.200 s, and a boot‑time ratio of 0.800 versus generic Linux, indicating comparable performance."
+    },
+    "hn_sentiment": {
+      "score": 6,
+      "justification": "The majority of comments express a fondness for running Linux on the old Macintosh Plus and praise the effort, yet several commenters voice skepticism toward AI‑driven ports and note a lack of deeper engagement, leading to a moderately positive but mixed sentiment."
+    }
+  },
+  "summary": "Linux 7.3 on a stock 4 MB Macintosh Plus builds a bootable Linux image tailored for the original Macintosh Plus hardware, using QEMU or Apple II emulators to run the system. It is a low‑level devtool written in C that compiles the OS and packages an ISO for vintage machines. This tool is most useful for retro‑computing enthusiasts who need a functional Linux environment on authentic Macintosh Plus hardware. Its standout strength is the strong community interest (174 stars) and fast boot performance, while the main caveat is the limited documentation and early‑stage maturity.",
+  "recommendation": "worth-watching",
+  "app_url": "https://github.com/ActionRetro/nugget-linux",
+  "tool_url": "https://github.com/ActionRetro/nugget-linux",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50779630",
+  "domain": "infrastructure",
+  "app_type": "devtool-build",
+  "enriched": {
+    "github": {
+      "stars": 174,
+      "forks": 14,
+      "open_issues": 9,
+      "watchers": 174,
+      "contributors": 1,
+      "license": "GPL-2.0",
+      "language": "C",
+      "is_fork": false,
+      "days_since_update": 5,
+      "days_since_created": 6,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": "Mainline Linux on a stock 4 MB Macintosh Plus, from floppies: a shell, networking and a desktop",
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "macOS on QEMU",
+        "stars": 1,
+        "repo": "macOS-on-Incus/QEMU-Scriptlet"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 2,
+    "tests_total": 4,
+    "sentiment": {
+      "score": 6,
+      "positive_signals": [
+        "nostalgic achievement on vintage hardware",
+        "community effort and hands‑on debugging",
+        "appreciation for technical feasibility"
+      ],
+      "negative_signals": [
+        "criticism of AI “vibe‑porting” culture",
+        "mixed feelings about content quality",
+        "some boredom/indifference"
+      ],
+      "justification": "The majority of comments express a fondness for running Linux on the old Macintosh Plus and praise the effort, yet several commenters voice skepticism toward AI‑driven ports and note a lack of deeper engagement, leading to a moderately positive but mixed sentiment.",
+      "comment_count": 30,
+      "hn_points": 161
+    }
+  }
+}
