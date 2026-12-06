@@ -1,0 +1,28 @@
+( 1/13) Installing brotli-libs (1.2.1-r0)
+( 2/13) Installing c-ares (1.34.9-r0)
+( 3/13) Installing libunistring (1.4.2-r0)
+( 4/13) Installing libidn2 (2.3.8-r0)
+( 5/13) Installing nghttp2-libs (1.70.0-r0)
+( 6/13) Installing libpsl (0.21.5-r3)
+( 7/13) Installing zstd-libs (1.6.0-r1)
+( 8/13) Installing libcurl (8.23.0-r0)
+( 9/13) Installing curl (8.23.0-r0)
+(10/13) Installing libexpat (2.11.0-r0)
+(11/13) Installing pcre2 (10.49-r0)
+(12/13) Installing git (2.54.1-r0)
+(13/13) Installing git-init-template (2.54.1-r0)
+Executing busybox-1.37.0-r31.trigger
+OK: 26.1 MiB in 51 packages
+INSTALL_OK | INSTALL_FAIL:git:none
+INSTALL_OK | INSTALL_FAIL:pip:none
+INSTALL_OK | INSTALL_FAIL:minisign2:none
+TEST_FAIL:import_minisign2:No module named 'minisign2'
+INSTALL_OK | INSTALL_FAIL:/tmp/tmp6ra01eid:none
+TEST_FAIL:import_minisign2:No module named 'minisign2'
+TEST_FAIL:install_minisign2:git fallback failed
+TEST_FAIL:keygen:No module named 'minisign2'
+TEST_FAIL:functional_test:Key generation failed
+TEST_FAIL:sign:'NoneType' object has no attribute 'sign'
+BENCHMARK:minisign2_sign_1MiB_ms:1.28
+TEST_FAIL:gpg_sign:None
+RUN_OK
