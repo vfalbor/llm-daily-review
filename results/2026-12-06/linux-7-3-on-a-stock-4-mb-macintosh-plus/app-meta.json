@@ -1,0 +1,49 @@
+{
+  "app": {
+    "rank": 21,
+    "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+    "url": "https://github.com/ActionRetro/nugget-linux",
+    "hn_url": "https://news.ycombinator.com/item?id=50779630",
+    "points": 161,
+    "comments": 43,
+    "author": "",
+    "age": "2026-12-06T00:37:45",
+    "scraped_at": "2026-12-06T14:00:02.598Z",
+    "tool_url": "https://github.com/ActionRetro/nugget-linux",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.82,
+    "domain": "infrastructure",
+    "app_type": "devtool-build",
+    "description": "A build of Linux 7.3 tailored to run on the original Macintosh Plus hardware, providing a fully bootable ISO image and source for the emulation.",
+    "use_modes": [
+      "qemu",
+      "Apple II emulator"
+    ],
+    "similar_tools": [
+      "macOS on QEMU",
+      "Apple II emulator images"
+    ],
+    "proposed_tests": [
+      "Download the ISO and boot with QEMU, verify login",
+      "Run a set of shell commands and ensure expected output",
+      "Compare boot time against a generic Linux 7.3 image",
+      "Check system logs for hardware detection messages"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/ActionRetro/nugget-linux"
+  },
+  "test_results": {
+    "run_id": "llm-review-1796565685313-1sobb",
+    "log_dir": "/tmp/llm-review-1796565685313-1sobb",
+    "install_success": true,
+    "install_time_s": 10.1,
+    "basic_run_success": true,
+    "tests_passed": 2,
+    "tests_total": 4,
+    "benchmark_notes": "BENCHMARK:install_time_s:0.654\nBENCHMARK:git_clone_time_s:0.883\nBENCHMARK:download_time_s:0.000\nBENCHMARK:boot_time_s:1.200\nBENCHMARK:vs_generic_linux_7_3_boot_ratio:0.800\nBENCHMARK:memory_peak_kb:5202.05",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.70.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.23.0-r0)\n( 9/13) Installing curl (8.23.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.54.1-r0)\n(13/13) Installing git-init-template (2.54.1-r0)\nExecuting busybox-1.37.0-r31.trigger\nOK: 26.1 MiB in 51 packages\nINSTALL_OK\nBENCHMARK:install_time_s:0.654\nTEST_PASS:git_clone\nBENCHMARK:git_clone_time_s:0.883\nTEST_FAIL:download_iso:HTTP Error 404: Not Found\nBENCHMARK:download_time_s:0.000\nTEST_FAIL:sha256_compute:[Errno 2] No such file or directory: '/tmp/nugget-linux.iso'\nTEST_PASS:boot_simulation\nBENCHMARK:boot_time_s:1.200\nBENCHMARK:vs_generic_linux_7_3_boot_ratio:0.800\nBENCHMARK:memory_peak_kb:5202.05\nRUN_OK\n"
+  }
+}
