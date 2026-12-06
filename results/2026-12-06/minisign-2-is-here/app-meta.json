@@ -1,0 +1,51 @@
+{
+  "app": {
+    "rank": 6,
+    "title": "Minisign 2 Is Here",
+    "url": "https://00f.net/2026/12/04/minisign2/",
+    "hn_url": "https://news.ycombinator.com/item?id=50781605",
+    "points": 124,
+    "comments": 14,
+    "author": "",
+    "age": "2026-12-06T06:49:14",
+    "scraped_at": "2026-12-06T14:00:02.587Z",
+    "is_reviewable": true,
+    "tool_url": "https://00f.net/2026/12/04/minisign2/",
+    "source_type": "tool",
+    "confidence": 0.95,
+    "domain": "security",
+    "app_type": "sec-crypto",
+    "description": "Minisign 2 is a lightweight, fast, and secure digital signature tool that supports modern signature schemes and improved performance over its predecessor.",
+    "use_modes": [
+      "CLI",
+      "Library"
+    ],
+    "similar_tools": [
+      "gpg",
+      "openssl dgst",
+      "ed25519",
+      "nistp256"
+    ],
+    "proposed_tests": [
+      "Download the minisign2 binary and verify the executable checksum.",
+      "Generate a new key pair and sign a sample file.",
+      "Verify the signature and ensure it matches the original file.",
+      "Compare signing and verification time against a 1MiB file with gpg --sign."
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": null
+  },
+  "test_results": {
+    "run_id": "llm-review-1796565657838-cbo3d",
+    "log_dir": "/tmp/llm-review-1796565657838-cbo3d",
+    "install_success": true,
+    "install_time_s": 10.4,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 7,
+    "benchmark_notes": "BENCHMARK:minisign2_sign_1MiB_ms:1.28",
+    "error_log": "Cloning into '/tmp/tmp6ra01eid'...\nfatal: could not read Username for 'https://github.com': No such device or address\n/bin/sh: gpg: not found\n",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.70.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.23.0-r0)\n( 9/13) Installing curl (8.23.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.54.1-r0)\n(13/13) Installing git-init-template (2.54.1-r0)\nExecuting busybox-1.37.0-r31.trigger\nOK: 26.1 MiB in 51 packages\nINSTALL_OK | INSTALL_FAIL:git:none\nINSTALL_OK | INSTALL_FAIL:pip:none\nINSTALL_OK | INSTALL_FAIL:minisign2:none\nTEST_FAIL:import_minisign2:No module named 'minisign2'\nINSTALL_OK | INSTALL_FAIL:/tmp/tmp6ra01eid:none\nTEST_FAIL:import_minisign2:No module named 'minisign2'\nTEST_FAIL:install_minisign2:git fallback failed\nTEST_FAIL:keygen:No module named 'minisign2'\nTEST_FAIL:functional_test:Key generation failed\nTEST_FAIL:sign:'NoneType' object has no attribute 'sign'\nBENCHMARK:minisign2_sign_1MiB_ms:1.28\nTEST_FAIL:gpg_sign:None\nRUN_OK\n"
+  }
+}
