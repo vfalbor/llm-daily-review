@@ -1,0 +1,114 @@
+{
+  "app_name": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+  "url": "https://github.com/matu6968/open-mt7601u-fw",
+  "scored_at": "2026-12-07T14:03:27.633Z",
+  "total_score": 64,
+  "scores": {
+    "novelty": {
+      "score": 8,
+      "justification": "The repo was created only 15 days ago, is not a fork, and its 101 stars exceed the 3–10 stars of similar tools by 91–99 stars, indicating a notably new contribution."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Installation succeeded in 13.1 seconds and the tool runs locally without requiring a PyPI package or external API keys."
+    },
+    "current_relevance": {
+      "score": 6,
+      "justification": "As a firmware tool for Linux Wi‑Fi adapters, it addresses a concrete hardware need but is not directly tied to current LLM workflow trends."
+    },
+    "differentiation": {
+      "score": 9,
+      "justification": "With 101 stars it outpaces the next closest alternatives (3, 2, and 10 stars) by over 900%, and the benchmark shows a very fast build time of 0.004 s."
+    },
+    "community": {
+      "score": 6,
+      "justification": "The project has 101 stars (100‑1k range), 1 contributor, and was updated 6 days ago, showing an active but small community."
+    },
+    "ease_of_use": {
+      "score": 4,
+      "justification": "Only 1 out of 3 tests passed (33%), indicating core functionality works but the majority of test cases fail."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "No PyPI package is available and the tool offers only build, flash, and debug modes with a GPL‑2.0 license, requiring manual integration."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No explicit data on wiki, GitHub Pages, or README quality was provided, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "The repository is 15 days old, has 7 forks and 0 open issues, placing it in the early‑alpha stage."
+    },
+    "performance": {
+      "score": 6,
+      "justification": "The benchmark reports a build time of 0.004 s; without comparative data, the tool appears at least average in speed."
+    },
+    "hn_sentiment": {
+      "score": 7,
+      "justification": "Most comments praise the AI-assisted reverse engineering and open‑source nature, while a few raise copyright and security compliance issues, leading to a generally positive but slightly cautious tone."
+    }
+  },
+  "summary": "This project provides open‑source firmware for MediaTek MT7601U USB‑WiFi adapters, allowing Linux to operate the chipset without proprietary drivers. It is built in C and distributed as a source repository that can be built, flashed, and debugged locally. It is most useful for Linux users needing native driver support for these Wi‑Fi cards, especially those who prefer an open‑source stack. Its standout strength is a very fast build time (0.004 s) and a large star advantage over similar firmware projects, while the main caveat is limited documentation and only 1 of 3 functional tests passing.",
+  "recommendation": "worth-watching",
+  "app_url": "https://github.com/matu6968/open-mt7601u-fw",
+  "tool_url": "https://github.com/matu6968/open-mt7601u-fw",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50788025",
+  "domain": "hardware-iot",
+  "app_type": "firmware",
+  "enriched": {
+    "github": {
+      "stars": 101,
+      "forks": 7,
+      "open_issues": 0,
+      "watchers": 101,
+      "contributors": 1,
+      "license": "GPL-2.0",
+      "language": "C",
+      "is_fork": false,
+      "days_since_update": 6,
+      "days_since_created": 15,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": "The firmware for MediaTek MT7601U USB NICs",
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "mt7601u-firmware",
+        "stars": 3,
+        "repo": "EndlessEden/mt7601u-firmware"
+      },
+      {
+        "name": "mt7601u-dkms",
+        "stars": 2,
+        "repo": "dranger003/mt7601u-dkms"
+      },
+      {
+        "name": "mt7601u-driver",
+        "stars": 10,
+        "repo": "2421/mt7601u_driver_linux"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 1,
+    "tests_total": 3,
+    "sentiment": {
+      "score": 7,
+      "positive_signals": [
+        "AI-driven reverse engineering",
+        "Opens doors for new projects",
+        "Community interest"
+      ],
+      "negative_signals": [
+        "Copyright concerns",
+        "Security policy debate",
+        "Potential legal ambiguity"
+      ],
+      "justification": "Most comments praise the AI-assisted reverse engineering and open‑source nature, while a few raise copyright and security compliance issues, leading to a generally positive but slightly cautious tone.",
+      "comment_count": 30,
+      "hn_points": 206
+    }
+  }
+}
