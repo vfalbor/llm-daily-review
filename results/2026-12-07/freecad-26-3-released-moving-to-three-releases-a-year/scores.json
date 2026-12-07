@@ -1,0 +1,126 @@
+{
+  "app_name": "FreeCAD",
+  "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+  "scored_at": "2026-12-07T14:02:17.731Z",
+  "total_score": 67,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "The repository is 5202 days old and is not a fork, but it follows the same parametric CAD paradigm as existing tools, indicating an incremental rather than groundbreaking contribution."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded in 8.7 seconds, which is well under the 30‑second threshold, though there is no PyPI package, requiring a source build."
+    },
+    "current_relevance": {
+      "score": 5,
+      "justification": "As a general‑purpose CAD modeler it is moderately relevant to current AI‑driven workflows but does not target a core LLM use case."
+    },
+    "differentiation": {
+      "score": 9,
+      "justification": "FreeCAD has 36,251 stars versus 118 for BricsCAD and 640 for SketchUp, and its benchmark import time is 0.20 ms (ratio 0.002 vs BricsCAD), showing a clear advantage."
+    },
+    "community": {
+      "score": 9,
+      "justification": "The project boasts 36,251 stars, 1,119 contributors, and was updated today (0 days since last commit), indicating a strong and active community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 3 tests passed (0%), and while the basic run succeeded, the test suite shows core functionality is not reliably verified."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "FreeCAD offers a Python API and CLI, is licensed under LGPL‑2.1, but lacks a PyPI package, requiring manual integration."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No explicit data on wiki, GitHub Pages, or topic tags was provided, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 7,
+      "justification": "The repo is 5202 days old with 6,528 forks and 4,150 open issues, indicating a mature project that is still actively developed."
+    },
+    "performance": {
+      "score": 9,
+      "justification": "Benchmark shows import_time_ms of 0.20 ms and a vs_bricscad_import_time_ratio of 0.002, demonstrating a performance advantage orders of magnitude above comparable tools."
+    },
+    "hn_sentiment": {
+      "score": 7,
+      "justification": "Comments praise the new release strategy and scriptability, noting AI agents can build parts, but also highlight persistent bugs, crashes, and performance costs that temper enthusiasm."
+    }
+  },
+  "summary": "FreeCAD is an open‑source parametric 3D CAD modeler that can be used via GUI, CLI, or a Python API. It is built in C++ with a long‑standing codebase and recent bi‑annual releases, offering a highly performant import pipeline (0.20 ms, 0.2% of BricsCAD's time). It is suited for engineers and designers who need a scriptable, extensible CAD environment, especially when they value a large, active contributor base. Its standout strength is the massive community and speed advantage, while the main caveat is limited automated testing and occasional stability issues reported in the test suite.",
+  "recommendation": "worth-watching",
+  "app_url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+  "tool_url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50790663",
+  "domain": "other",
+  "app_type": "other",
+  "enriched": {
+    "github": {
+      "stars": 36251,
+      "forks": 6528,
+      "open_issues": 4150,
+      "watchers": 36251,
+      "contributors": 1119,
+      "license": "LGPL-2.1",
+      "language": "C++",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 5202,
+      "has_wiki": false,
+      "has_pages": false,
+      "description": "Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.",
+      "topics": [
+        "3d",
+        "3d-printing",
+        "architecture",
+        "bim",
+        "cad",
+        "cam",
+        "civil-engineering",
+        "coin",
+        "engineering",
+        "fem",
+        "freecad",
+        "linux",
+        "macos",
+        "mechanical-engineering",
+        "opencascade",
+        "windows"
+      ]
+    },
+    "similar_github": [
+      {
+        "name": "BricsCAD",
+        "stars": 118,
+        "repo": "alexanderwagner-star/bricscad-v24-platinum"
+      },
+      {
+        "name": "SketchUp",
+        "stars": 640,
+        "repo": "lairdubois/lairdubois-opencutlist-sketchup-extension"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 3,
+    "sentiment": {
+      "score": 7,
+      "positive_signals": [
+        "frequent releases ease testing",
+        "AI integration enhances workflow",
+        "scriptable Python API"
+      ],
+      "negative_signals": [
+        "bugs and crashes in simple operations",
+        "heavy token usage and cost",
+        "learning curve and lack of tutorials"
+      ],
+      "justification": "Comments praise the new release strategy and scriptability, noting AI agents can build parts, but also highlight persistent bugs, crashes, and performance costs that temper enthusiasm.",
+      "comment_count": 30,
+      "hn_points": 223
+    }
+  }
+}
