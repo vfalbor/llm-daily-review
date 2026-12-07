@@ -1,0 +1,52 @@
+{
+  "app": {
+    "rank": 28,
+    "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+    "url": "https://github.com/matu6968/open-mt7601u-fw",
+    "hn_url": "https://news.ycombinator.com/item?id=50788025",
+    "points": 205,
+    "comments": 71,
+    "author": "",
+    "age": "2026-12-06T21:33:36",
+    "scraped_at": "2026-12-07T14:00:03.132Z",
+    "tool_url": "https://github.com/matu6968/open-mt7601u-fw",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.95,
+    "domain": "hardware-iot",
+    "app_type": "firmware",
+    "description": "Open‑source Linux‑based firmware for MediaTek MT7601U USB Wi‑Fi adapters, enabling Linux to use the chipset directly without proprietary drivers.",
+    "use_modes": [
+      "build",
+      "flash",
+      "debug"
+    ],
+    "similar_tools": [
+      "mt7601u-firmware",
+      "mt7601u-dkms",
+      "mt7601u-driver",
+      "linux-firmware"
+    ],
+    "proposed_tests": [
+      "git clone repo and build the firmware image using provided makefile",
+      "flash the firmware onto a MT7601U USB dongle and verify link up via iwconfig",
+      "measure packet transmission rate and compare against stock firmware",
+      "run a stress test with 100 concurrent connections and record stability"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/matu6968/open-mt7601u-fw"
+  },
+  "test_results": {
+    "run_id": "llm-review-1796652139850-n2bb2",
+    "log_dir": "/tmp/llm-review-1796652139850-n2bb2",
+    "install_success": true,
+    "install_time_s": 13.1,
+    "basic_run_success": true,
+    "tests_passed": 1,
+    "tests_total": 3,
+    "benchmark_notes": "BENCHMARK:build_time_s:0.004",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.70.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.23.0-r0)\n( 9/13) Installing curl (8.23.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.54.1-r0)\n(13/13) Installing git-init-template (2.54.1-r0)\nExecuting busybox-1.37.0-r31.trigger\nOK: 26.1 MiB in 51 packages\nINSTALL_OK\nTEST_PASS:git_clone\nTEST_FAIL:pip_editable_install:[notice] A new release of pip is available: 25.0.1 -> 26.3\n[notice] To update, run: pip install --upgrade pip\nERROR: file:///tmp/open-mt7601u-fw does not appear to be a Python project: neither 'setup.py' nor 'pyproject.toml' found.\nBENCHMARK:build_time_s:0.004\nTEST_FAIL:build_firmware:make: /tmp/open-mt7601u-fw/toolchain/nds32be-elf/bin/nds32be-elf-gcc: No such file or directory\nmake: *** [Makefile:51: build/mt7601u/boot.o] Error 127\nRUN_OK\n"
+  }
+}
