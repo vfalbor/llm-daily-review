@@ -1,0 +1,90 @@
+( 1/13) Installing brotli-libs (1.2.1-r0)
+( 2/13) Installing c-ares (1.34.9-r0)
+( 3/13) Installing libunistring (1.4.2-r0)
+( 4/13) Installing libidn2 (2.3.8-r0)
+( 5/13) Installing nghttp2-libs (1.70.0-r0)
+( 6/13) Installing libpsl (0.21.5-r3)
+( 7/13) Installing zstd-libs (1.6.0-r1)
+( 8/13) Installing libcurl (8.23.0-r0)
+( 9/13) Installing curl (8.23.0-r0)
+(10/13) Installing libexpat (2.11.0-r0)
+(11/13) Installing pcre2 (10.49-r0)
+(12/13) Installing git (2.54.1-r0)
+(13/13) Installing git-init-template (2.54.1-r0)
+Executing busybox-1.37.0-r31.trigger
+OK: 26.1 MiB in 51 packages
+INSTALL_OK
+BENCHMARK:install_git_time_s:0.78
+BENCHMARK:clone_time_s:1.05
+TEST_PASS:clone_repo
+BENCHMARK:source_file_count:230
+BENCHMARK:source_langs:{"other": 124, "python": 10, "systemverilog": 50, "cpp": 6, "c": 13, "verilog": 23, "tcl": 4}
+BENCHMARK:count_files_time_s:0.01
+TEST_PASS:count_source_files
+TEST_PASS:run_example:sources.py
+BENCHMARK:sources_exec_time_s:0.05
+BENCHMARK:sources_mem_peak_kb:60.10
+TEST_FAIL:run_example:run.py:Traceback (most recent call last):
+  File "/tmp/z86_pc/tools/run.py", line 224, in <module>
+    main()
+  File "/tmp/z86_pc/tools/run.py", line 207, in main
+    subprocess.run(['make', '-C', str(ROOT), 'sdl'], check=True)
+  File "/usr/local/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/local/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'make'
+TEST_FAIL:run_example:ps2_keys.py:usage: ps2_keys.py [-h] [--chunk CHUNK] [--cycles CYCLES] start text
+ps2_keys.py: error: the following arguments are required: start, text
+TEST_FAIL:run_example:gen_state_table.py:Traceback (most recent call last):
+  File "/tmp/z86_pc/tools/gen_state_table.py", line 19, in <module>
+    obj_dir, prefix, out_path = Path(sys.argv[1]), sys.argv[2], Path(sys.argv[3])
+                                     ~~~~~~~~^^^
+IndexError: list index out of range
+TEST_FAIL:run_example:test_paged_os.py:Traceback (most recent call last):
+  File "/tmp/z86_pc/tests/test_paged_os.py", line 63, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/tmp/z86_pc/tests/test_paged_os.py", line 18, in main
+    subprocess.run(
+  File "/usr/local/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/local/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'nasm'
+TEST_FAIL:run_example:cosim_patch.py:usage: cosim_patch.py [-h] [--cpu-dir CPU_DIR] [--gen-dir GEN_DIR]
+                      source target
+cosim_patch.py: error: the following arguments are required: source, target
+TEST_PASS:run_example:br_fetch.py
+BENCHMARK:br_fetch_exec_time_s:0.11
+BENCHMARK:br_fetch_mem_peak_kb:59.48
+TEST_FAIL:run_example:br_downloads.py:List Buildroot sources missing from a download directory.
+
+Reads `make show-info` JSON on stdin and prints, for each source file not yet in
+DL_DIR/<package>/, the target path and its candidate URLs, so the files can be
+fetched by other means and dropped in place. Usage: show-info | br_downloads.py DL_DIR
+TEST_FAIL:run_example:prepare.py:usage: prepare.py [-h] --out OUT [--synth-strategy SYNTH_STRATEGY]
+                  [--impl-strategy IMPL_STRATEGY] [--board {kv260,zcu104}]
+                  [--clock {100,115,120,125,133,136,150,75,79,83}]
+                  [--define DEFINE] [--z86-dir Z86_DIR]
+prepare.py: error: the following arguments are required: --out
+TEST_FAIL:run_example:check_timing.py:usage: check_timing.py [-h] [--allow-fail] report
+check_timing.py: error: the following arguments are required: report
+BENCHMARK:vs_spinalhdl_source_file_count_ratio:0.46
+BENCHMARK:vs_spinalhdl_sources_exec_time_ratio:0.09
+BENCHMARK:vs_spinalhdl_run_exec_time_ratio:0.16
+BENCHMARK:vs_spinalhdl_ps2_keys_exec_time_ratio:0.09
+BENCHMARK:vs_spinalhdl_gen_state_table_exec_time_ratio:0.10
+BENCHMARK:vs_spinalhdl_test_paged_os_exec_time_ratio:0.15
+BENCHMARK:vs_spinalhdl_cosim_patch_exec_time_ratio:0.14
+BENCHMARK:vs_spinalhdl_br_fetch_exec_time_ratio:0.13
+BENCHMARK:vs_spinalhdl_br_downloads_exec_time_ratio:0.09
+BENCHMARK:vs_spinalhdl_prepare_exec_time_ratio:0.16
+BENCHMARK:vs_spinalhdl_check_timing_exec_time_ratio:0.12
+RUN_OK
