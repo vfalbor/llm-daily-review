@@ -1,0 +1,93 @@
+{
+  "app_name": "Z86_PC – Full PC Platform and FPGA SoC for Z86",
+  "url": "https://github.com/nand2mario/z86_pc",
+  "scored_at": "2026-12-07T14:01:29.315Z",
+  "total_score": 50,
+  "scores": {
+    "novelty": {
+      "score": 7,
+      "justification": "The repository is only 6 days old, is not a fork, and targets a niche FPGA‑based PC platform unlike the much larger SpinalHDL projects."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Installation succeeded in 10.9 seconds and required no API key, meeting the <30 s simple‑install criterion despite lacking a PyPI package."
+    },
+    "current_relevance": {
+      "score": 6,
+      "justification": "As a hardware‑robotics tool for FPGA SoC development, it aligns with current hardware prototyping trends but serves a relatively narrow audience."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "With 60 GitHub stars versus similar tools that have tens of thousands of stars, Z86_PC offers a unique Z86 CPU but provides no clear performance advantage in the benchmark data."
+    },
+    "community": {
+      "score": 6,
+      "justification": "The project has 60 stars, 1 contributor, and was updated 2 days ago, indicating a small but active community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "Only 4 out of 12 tests passed (33%), showing limited core functionality and notable friction."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "The tool offers CLI, synthesis, and debug interfaces but lacks a package manager distribution and has an ambiguous license (NOASSERTION)."
+    },
+    "documentation": {
+      "score": 2,
+      "justification": "No wiki, GitHub Pages, or topic tags were found, resulting in very sparse documentation."
+    },
+    "maturity": {
+      "score": 3,
+      "justification": "The repository is only 6 days old, has 4 forks and 0 open issues, indicating an early‑stage project."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark lines report raw execution times (e.g., sources_exec_time_s 0.05 s) but no comparative data against alternatives, so a neutral score is assigned."
+    },
+    "hn_sentiment": {
+      "score": 5,
+      "justification": "The comments provide helpful technical references and resources without expressing criticism or enthusiasm, resulting in a neutral sentiment."
+    }
+  },
+  "summary": "Z86_PC is an open‑source FPGA platform that emulates a full PC using the custom Z86 CPU, providing a CLI, synthesis toolchain, and debug interface for firmware and OS development. It runs locally on FPGA hardware and is built with a C codebase, requiring no external API keys. The project targets hardware engineers who need a compact, FPGA‑based PC prototype. While the recent 6‑day‑old repo shows quick updates and a small but active community, its documentation is minimal and only a third of the test suite passes, limiting immediate usability.",
+  "recommendation": "niche",
+  "app_url": "https://github.com/nand2mario/z86_pc",
+  "tool_url": "https://github.com/nand2mario/z86_pc",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50723401",
+  "domain": "hardware-robotics",
+  "app_type": "hardware-robotics",
+  "enriched": {
+    "github": {
+      "stars": 60,
+      "forks": 4,
+      "open_issues": 0,
+      "watchers": 60,
+      "contributors": 1,
+      "license": "NOASSERTION",
+      "language": "C",
+      "is_fork": false,
+      "days_since_update": 2,
+      "days_since_created": 6,
+      "has_wiki": false,
+      "has_pages": false,
+      "description": "FPGA PC with Pentium Pro-class performance",
+      "topics": []
+    },
+    "similar_github": [],
+    "pypi": null,
+    "tests_passed": 4,
+    "tests_total": 12,
+    "sentiment": {
+      "score": 5,
+      "positive_signals": [
+        "Technical clarification",
+        "Resource sharing"
+      ],
+      "negative_signals": [],
+      "justification": "The comments provide helpful technical references and resources without expressing criticism or enthusiasm, resulting in a neutral sentiment.",
+      "comment_count": 3,
+      "hn_points": 21
+    }
+  }
+}
