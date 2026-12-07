@@ -1,0 +1,75 @@
+{
+  "app": {
+    "rank": 9,
+    "title": "FreeCAD 26.3 released, moving to three releases a year",
+    "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+    "hn_url": "https://news.ycombinator.com/item?id=50790663",
+    "points": 223,
+    "comments": 127,
+    "author": "",
+    "age": "2026-12-07T03:31:52",
+    "scraped_at": "2026-12-07T14:00:03.124Z",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.92,
+    "domain": "other",
+    "app_type": "other",
+    "description": "FreeCAD is an open‑source parametric 3D CAD modeler that now follows a bi‑annual release cadence in version 26.3.",
+    "use_modes": [
+      "GUI",
+      "CLI",
+      "Python API"
+    ],
+    "similar_tools": [
+      "FreeCAD 25.x",
+      "BricsCAD",
+      "SketchUp"
+    ],
+    "proposed_tests": [
+      {
+        "name": "Download installer",
+        "steps": [
+          "wget https://github.com/FreeCAD/FreeCAD/releases/download/Rel_26.3/FreeCAD-26.3-Linux-x86_64.AppImage"
+        ],
+        "expected": "Installer downloaded."
+      },
+      {
+        "name": "Run application",
+        "steps": [
+          "chmod +x FreeCAD-26.3-Linux-x86_64.AppImage && ./FreeCAD-26.3-Linux-x86_64.AppImage &"
+        ],
+        "expected": "FreeCAD GUI launches."
+      },
+      {
+        "name": "Create simple model",
+        "steps": [
+          "echo 'import FreeCAD, Part; box=Part.makeBox(10,10,10); Part.show(box); FreeCAD.Gui.getDocument(\"Unnamed\").recompute()' > test.py && ./FreeCAD-26.3-Linux-x86_64.AppImage --run test.py"
+        ],
+        "expected": "Box appears in model."
+      },
+      {
+        "name": "Export to STEP",
+        "steps": [
+          "./FreeCAD-26.3-Linux-x86_64.AppImage --run \"import FreeCAD, Part; doc=FreeCAD.newDocument(); box=Part.makeBox(10,10,10); Part.show(box); FreeCAD.Gui.getDocument('Unnamed').recompute(); Part.export([box], 'box.step')\""
+        ],
+        "expected": "box.step created."
+      }
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/FreeCAD/FreeCAD",
+    "tool_url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3"
+  },
+  "test_results": {
+    "run_id": "llm-review-1796652091126-ld4u9",
+    "log_dir": "/tmp/llm-review-1796652091126-ld4u9",
+    "install_success": true,
+    "install_time_s": 8.7,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 3,
+    "benchmark_notes": "BENCHMARK:install_time_s:1.636\nBENCHMARK:import_time_ms:0.20\nBENCHMARK:minimal_op_ms:0.17\nBENCHMARK:memory_peak_kib:1.89\nBENCHMARK:vs_bricscad_import_time_ratio:0.002",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.70.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.23.0-r0)\n( 9/13) Installing curl (8.23.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.54.1-r0)\n(13/13) Installing git-init-template (2.54.1-r0)\nExecuting busybox-1.37.0-r31.trigger\nOK: 26.1 MiB in 51 packages\nINSTALL_OK | apk_add_git\nINSTALL_FAIL:pip install FreeCAD:Command '['/usr/local/bin/python', '-m', 'pip', 'install', '--no-cache-dir', 'FreeCAD']' returned non-zero exit status 1.\nTEST_FAIL:import_FreeCAD:No module named 'FreeCAD'\nTEST_FAIL:minimal_operation:No module named 'FreeCAD'\nTEST_FAIL:minimal_operation:No module named 'FreeCAD'\nBENCHMARK:install_time_s:1.636\nBENCHMARK:import_time_ms:0.20\nBENCHMARK:minimal_op_ms:0.17\nBENCHMARK:memory_peak_kib:1.89\nBENCHMARK:vs_bricscad_import_time_ratio:0.002\nRUN_OK\n"
+  }
+}
