@@ -1,0 +1,52 @@
+{
+  "app": {
+    "rank": 15,
+    "title": "Clx 0.6.0: Lua native compiler passes Lua 5.5.1 test suite",
+    "url": "https://news.ycombinator.com/item?id=50782864",
+    "hn_url": "https://news.ycombinator.com/item?id=50782864",
+    "points": 42,
+    "comments": 5,
+    "author": "",
+    "age": "2026-12-06T11:01:42",
+    "scraped_at": "2026-12-08T14:00:02.750Z",
+    "tool_url": "https://github.com/clx-lang/clx",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.92,
+    "domain": "devtool",
+    "app_type": "devtool-build",
+    "description": "Clx is a native Lua compiler that targets LLVM, enabling Lua scripts to be compiled into efficient machine code. It claims full compatibility with Lua 5.5.1 and provides a command‑line interface and a Rust library API.",
+    "use_modes": [
+      "CLI",
+      "Library API"
+    ],
+    "similar_tools": [
+      "LuaJIT",
+      "LuaJIT’s FFI",
+      "Luau",
+      "Metalua",
+      "LuaC"
+    ],
+    "proposed_tests": [
+      "Run `clx --version` to verify CLI installation.",
+      "Compile a simple Lua hello‑world program using `clx hello.lua` and execute the produced binary to confirm output.",
+      "Measure the execution time of a CPU‑bound Lua script before and after compilation to evaluate performance gain.",
+      "Import the Clx library in a Rust project and compile a Lua snippet via the API, then run the resulting binary."
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/clx-lang/clx"
+  },
+  "test_results": {
+    "run_id": "llm-review-1796738441576-trrfq",
+    "log_dir": "/tmp/llm-review-1796738441576-trrfq",
+    "install_success": false,
+    "install_time_s": 20.5,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 4,
+    "benchmark_notes": "BENCHMARK:test1_version_ms:0.919\nBENCHMARK:hello_compile_ms:0.700\nBENCHMARK:baseline_lua_ms:0.256\nBENCHMARK:compiled_clx_ms:0.571\nBENCHMARK:vs_luajit_ratio:2.228\nBENCHMARK:rust_api_ms:197.943\nBENCHMARK:vs_luajit_ratio:0.003",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.23.0-r0)\n( 9/13) Installing curl (8.23.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.5 MiB in 51 packages\nINSTALL_FAIL:git clone\nTEST_FAIL:version:'FileNotFoundError' object has no attribute 'returncode'\nTEST_FAIL:hello_compile:binary not created\nTEST_FAIL:perf_gain:no gain\nTEST_FAIL:rust_api:unexpected output\nBENCHMARK:test1_version_ms:0.919\nBENCHMARK:hello_compile_ms:0.700\nBENCHMARK:baseline_lua_ms:0.256\nBENCHMARK:compiled_clx_ms:0.571\nBENCHMARK:vs_luajit_ratio:2.228\nBENCHMARK:rust_api_ms:197.943\nBENCHMARK:vs_luajit_ratio:0.003\nRUN_OK\n"
+  }
+}
