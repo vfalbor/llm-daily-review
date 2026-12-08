@@ -1,0 +1,100 @@
+{
+  "app_name": "Clx 0.6.0: Lua native compiler passes Lua 5.5.1 test suite",
+  "url": "https://github.com/clx-lang/clx",
+  "scored_at": "2026-12-08T14:01:25.025Z",
+  "total_score": 45,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "Creation date and fork status are not provided, so quantitative novelty cannot be assessed; we assign a neutral score."
+    },
+    "system_requirements": {
+      "score": 2,
+      "justification": "Install failed (install_success false) and took 20.5 s; despite a PyPI package existing, the broken install puts it in the 1‑2 range."
+    },
+    "current_relevance": {
+      "score": 5,
+      "justification": "The tool is a devtool‑build for Lua compilation; without specific ecosystem trend data we give a neutral score."
+    },
+    "differentiation": {
+      "score": 4,
+      "justification": "No star count is available for Clx, while comparable tools have 5,869 and 6,210 stars; benchmark ratios (vs_luajit_ratio 2.228 and 0.003) provide mixed signals, leading to a modest differentiation score."
+    },
+    "community": {
+      "score": 2,
+      "justification": "No GitHub repository is detected; HN points are 42 with 5 comments, which falls below the 50‑point threshold for a higher community rating."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 4 tests passed (0/4) and install failed, placing usability in the <50 % pass bracket."
+    },
+    "ease_of_integration": {
+      "score": 7,
+      "justification": "A PyPI package (v0.0.1) exists and the tool offers both CLI and Library API use modes, indicating relatively easy integration."
+    },
+    "documentation": {
+      "score": 2,
+      "justification": "No GitHub repo, wiki, or GitHub Pages information was found; lack of any documented resources yields a low score."
+    },
+    "maturity": {
+      "score": 3,
+      "justification": "With no repository data and only 42 HN points, the project appears fresh with limited maturity signals."
+    },
+    "performance": {
+      "score": 4,
+      "justification": "Benchmarks show various timings (e.g., test1_version_ms 0.919, rust_api_ms 197.943) and a vs_luajit_ratio of 2.228, but no clear advantage over alternatives, resulting in a below‑average performance rating."
+    },
+    "hn_sentiment": {
+      "score": 8,
+      "justification": "The majority of comments praise the project’s impressiveness and potential to simplify distribution, while a couple express curiosity about performance against LuaJIT and the lack of LuaJIT FFI support."
+    }
+  },
+  "summary": "Clx is a native Lua compiler that translates Lua 5.5.1 scripts to LLVM machine code and provides both a CLI and a Rust library API. It is packaged on PyPI (v0.0.1) and targets developers who need faster Lua execution without relying on LuaJIT. The tool’s standout strength is its ability to compile Lua to native code, but the broken installation and lack of documentation make it hard to adopt. Performance benchmarks are provided but do not demonstrate a clear win over existing LuaJIT solutions, and community interest is modest with only 42 HN points.",
+  "recommendation": "niche",
+  "app_url": "https://news.ycombinator.com/item?id=50782864",
+  "tool_url": "https://github.com/clx-lang/clx",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50782864",
+  "domain": "devtool",
+  "app_type": "devtool-build",
+  "enriched": {
+    "github": null,
+    "similar_github": [
+      {
+        "name": "LuaJIT",
+        "stars": 5869,
+        "repo": "LuaJIT/LuaJIT"
+      },
+      {
+        "name": "Luau",
+        "stars": 6210,
+        "repo": "luau-lang/luau"
+      }
+    ],
+    "pypi": {
+      "exists": true,
+      "version": "0.0.1",
+      "summary": "",
+      "requires_python": "",
+      "license": "Apache 2.0",
+      "home_page": "https://github.com/rapidsai/dask-cuda"
+    },
+    "tests_passed": 0,
+    "tests_total": 4,
+    "sentiment": {
+      "score": 8,
+      "positive_signals": [
+        "Very impressive project",
+        "Easier distribution of Lua CLI tools",
+        "Benchmarks provided"
+      ],
+      "negative_signals": [
+        "Performance vs LuaJIT unclear",
+        "Need for LuaJIT FFI support"
+      ],
+      "justification": "The majority of comments praise the project’s impressiveness and potential to simplify distribution, while a couple express curiosity about performance against LuaJIT and the lack of LuaJIT FFI support.",
+      "comment_count": 5,
+      "hn_points": 42
+    }
+  }
+}
