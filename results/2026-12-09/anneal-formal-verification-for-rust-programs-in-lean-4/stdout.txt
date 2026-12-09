@@ -1,0 +1,98 @@
+( 1/13) Installing brotli-libs (1.2.1-r0)
+( 2/13) Installing c-ares (1.34.9-r0)
+( 3/13) Installing libunistring (1.4.2-r0)
+( 4/13) Installing libidn2 (2.3.8-r0)
+( 5/13) Installing nghttp2-libs (1.71.0-r0)
+( 6/13) Installing libpsl (0.21.5-r3)
+( 7/13) Installing zstd-libs (1.6.0-r1)
+( 8/13) Installing libcurl (8.23.0-r0)
+( 9/13) Installing curl (8.23.0-r0)
+(10/13) Installing libexpat (2.11.0-r0)
+(11/13) Installing pcre2 (10.49-r0)
+(12/13) Installing git (2.56.1-r0)
+(13/13) Installing git-init-template (2.56.1-r0)
+Executing busybox-1.38.0-r9.trigger
+OK: 26.5 MiB in 51 packages
+INSTALL_OK
+BENCHMARK:apk_git_install_time_s:0.63
+INSTALL_FAIL:pip anneal error error: subprocess-exited-with-error
+  
+  × Preparing metadata (pyproject.toml) did not run successfully.
+  │ exit code: 1
+  ╰─> [57 lines of output]
+      Python reports SOABI: cpython-312-x86_64-linux-musl
+      Computed rustc target triple: x86_64-unknown-linux-musl
+      Installation directory: /root/.cache/puccinialin
+      Downloading rustup-init from https://static.rust-lang.org/rustup/dist/x86_64-unknown-linux-musl/rustup-init
+      Checking for Rust toolchain....
+      Rust not found, installing into a temporary directory
+      
+      Downloading rustup-init:   0%|          | 0.00/21.8M [00:00<?, ?B/s]
+      Downloading rustup-init:  24%|██▍       | 5.19M/21.8M [00:00<00:00, 51.8MB/s]
+      Downloading rustup-init:  57%|█████▋    | 12.5M/21.8M [00:00<00:00, 64.1MB/s]
+      Downloading rustup-init:  91%|█████████ | 19.7M/21.8M [00:00<00:00, 68.1MB/s]
+      Downloading rustup-init: 100%|██████████| 21.8M/21.8M [00:00<00:00, 67.1MB/s]
+      Installing rust to /root/.cache/puccinialin/rustup
+      info: profile set to minimal
+      info: setting default host tuple to x86_64-unknown-linux-musl
+      info: syncing channel updates for stable-x86_64-unknown-linux-musl
+      info: latest update on 2026-11-27 for version 1.100.1 (20ddd0171 2026-11-25)
+      info: downloading 3 components
+      info: default toolchain set to stable-x86_64-unknown-linux-musl
+      warn: no default linker (`cc`) was found in your PATH
+      warn: many Rust crates require a system C toolchain to build
+      Checking if cargo is installed
+      Error loading shared library libgcc_s.so.1: No such file or directory (needed by /root/.cache/puccinialin/rustup/toolchains/stable-x86_64-unknown-linux-musl/bin/cargo)
+      Error relocating /root/.cache/puccinialin/rustup/toolchains/stable-x86_64-unknown-linux-musl/bin/cargo: _Unwind_Resume: symbol not found
+      Error relocating /root/.cache/puccinialin/rustup/toolchains/stable-x86_64-unknown-linux-musl/bin/cargo: _Unwind_GetIPInfo: symbol not found
+      Error relocating /root/.cache/puccinialin/rustup/toolchains/stable-x86_64-unknown-linux-musl/bin/cargo: _Unwind_GetDataRelBase: symbol not found
+      Error relocating /root/.cache/puccinialin/rustup/toolchains/stable-x86_64-unknown-linux-musl/bin/cargo: _Unwind_GetRegionStart: symbol not found
+      Error relocating /root/.cache/puccinialin/rustup/toolchains/stable-x86_64-unknown-linux-musl/bin/cargo: _Unwind_SetGR: symbol not found
+      Error relocating /root/.cache/puccinialin/rustup/toolchains/stable-x86_64-unknown-linux-musl/bin/cargo: _Unwind_FindEnclosingFunction: symbol not found
+      Error relocating /root/.cache/puccinialin/rustup/toolchains/stable-x86_64-unknown-linux-musl/bin/cargo: _Unwind_GetTextRelBase: symbol not found
+      Error relocating /root/.cache/puccinialin/rustup/toolchains/stable-x86_64-unknown-linux-musl/bin/cargo: _Unwind_DeleteException: symbol not found
+      Error relocating /root/.cache/puccinialin/rustup/toolchains/stable-x86_64-unknown-linux-musl/bin/cargo: _Unwind_RaiseException: symbol not found
+      Error relocating /root/.cache/puccinialin/rustup/toolchains/stable-x86_64-unknown-linux-musl/bin/cargo: _Unwind_GetIP: symbol not found
+      Error relocating /root/.cache/puccinialin/rustup/toolchains/stable-x86_64-unknown-linux-musl/bin/cargo: _Unwind_Backtrace: symbol not found
+      Error relocating /root/.cache/puccinialin/rustup/toolchains/stable-x86_64-unknown-linux-musl/bin/cargo: _Unwind_GetCFA: symbol not found
+      Error relocating /root/.cache/puccinialin/rustup/toolchains/stable-x86_64-unknown-linux-musl/bin/cargo: _Unwind_GetLanguageSpecificData: symbol not found
+      Error relocating /root/.cache/puccinialin/rustup/toolchains/stable-x86_64-unknown-linux-musl/bin/cargo: _Unwind_SetIP: symbol not found
+      Traceback (most recent call last):
+        File "/usr/local/lib/python3.12/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 389, in <module>
+          main()
+        File "/usr/local/lib/python3.12/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 373, in main
+          json_out["return_val"] = hook(**hook_input["kwargs"])
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "/usr/local/lib/python3.12/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 175, in prepare_metadata_for_build_wheel
+          return hook(metadata_directory, config_settings)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "/tmp/pip-build-env-kheggia2/overlay/lib/python3.12/site-packages/maturin/__init__.py", line 200, in prepare_metadata_for_build_wheel
+          env = _get_env()
+                ^^^^^^^^^^
+        File "/tmp/pip-build-env-kheggia2/overlay/lib/python3.12/site-packages/maturin/__init__.py", line 83, in _get_env
+          extra_env = setup_rust()
+                      ^^^^^^^^^^^^
+        File "/tmp/pip-build-env-kheggia2/normal/lib/python3.12/site-packages/puccinialin/_setup_rust.py", line 158, in setup_rust
+          check_call([cargo, "--version"], env={**os.environ, **extra_env})
+        File "/usr/local/lib/python3.12/subprocess.py", line 413, in check_call
+          raise CalledProcessError(retcode, cmd)
+      subprocess.CalledProcessError: Command '['/root/.cache/puccinialin/cargo/bin/cargo', '--version']' returned non-zero exit status 127.
+      [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: pip install --upgrade pip
+error: metadata-generation-failed
+
+× Encountered error while generating package metadata.
+╰─> See above for output.
+
+note: This is an issue with the package mentioned above, not pip.
+hint: See above for details.
+BENCHMARK:pip_anneal_install_time_s:22.57
+TEST_FAIL:import_anneal:No module named 'anneal'
+TEST_SKIP:anneal_verify:anneal CLI not found
+TEST_SKIP:kani_verify:kani CLI not installed, using dummy
+BENCHMARK:kani_verify_time_s:0.05
+RUN_OK
