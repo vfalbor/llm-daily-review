@@ -1,0 +1,126 @@
+{
+  "app_name": "Anneal – Formal verification for Rust programs in Lean 4",
+  "url": "https://github.com/google/anneal",
+  "scored_at": "2026-12-09T14:01:42.246Z",
+  "total_score": 63,
+  "scores": {
+    "novelty": {
+      "score": 7,
+      "justification": "Created 14 days ago, not a fork, and introduces a Lean 4 based verification approach unlike existing tools such as kani and prusti."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Install succeeded in 31 seconds and the package is available on PyPI, requiring only Python >=3.10."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "As a devtool-testing framework for Rust, it aligns with current industry focus on Rust safety and formal verification."
+    },
+    "differentiation": {
+      "score": 6,
+      "justification": "Has 2,028 stars, slightly more than prusti (+178) but far fewer than kani (-13,717), offering a unique Lean‑4 based angle but limited performance data."
+    },
+    "community": {
+      "score": 7,
+      "justification": "The repository has 2,028 stars, 4 contributors, and was updated today (0 days since last commit)."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 3 tests passed (0%) indicating core functionality is not yet reliable despite successful install."
+    },
+    "ease_of_integration": {
+      "score": 8,
+      "justification": "Published on PyPI, provides both CLI and library modes, and uses an Apache‑2.0 license, facilitating straightforward integration."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No explicit data on wiki, GitHub Pages, or topic tags was provided, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 4,
+      "justification": "The repo is only 14 days old, has 50 forks and a large open‑issue count (533), indicating early-stage development."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark lines report install times (e.g., pip install 22.57 s) but no comparative performance data against similar tools."
+    },
+    "hn_sentiment": {
+      "score": 7,
+      "justification": "Comments largely praise the idea of extending formal verification to Rust and C, noting community support, while some critics question the practicality, legacy language replacement, and AI implications, leading to a generally positive but tempered reception."
+    }
+  },
+  "summary": "Anneal is a devtool that leverages Lean 4 to formally verify Rust programs, offering both a CLI and a library interface. It targets Rust developers who need provable correctness and builds on the recent surge in interest around formal verification. The framework is fresh (14 days old) and benefits from strong community interest, but its core functionality is still unstable as none of the three automated tests passed. While integration is easy via PyPI and the Apache‑2.0 license, documentation is sparse and performance claims are unverified.",
+  "recommendation": "worth-watching",
+  "app_url": "https://github.com/google/anneal",
+  "tool_url": "https://github.com/google/anneal",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50818064",
+  "domain": "devtool",
+  "app_type": "devtool-testing",
+  "enriched": {
+    "github": {
+      "stars": 2028,
+      "forks": 50,
+      "open_issues": 533,
+      "watchers": 2028,
+      "contributors": 4,
+      "license": "Apache-2.0",
+      "language": "Lean",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 14,
+      "has_wiki": false,
+      "has_pages": true,
+      "description": "Formal verification for Rust programs in Lean 4",
+      "topics": [
+        "formal-verification",
+        "lean4",
+        "rust",
+        "verification"
+      ]
+    },
+    "similar_github": [
+      {
+        "name": "kani",
+        "stars": 15745,
+        "repo": "GoogleContainerTools/kaniko"
+      },
+      {
+        "name": "prusti",
+        "stars": 1850,
+        "repo": "prusti/prusti"
+      },
+      {
+        "name": "rust-verify",
+        "stars": 48,
+        "repo": "jedisct1/rust-minisign-verify"
+      }
+    ],
+    "pypi": {
+      "exists": true,
+      "version": "0.11.1",
+      "summary": "A package for various annealing and quenching techniques",
+      "requires_python": ">=3.10",
+      "license": null,
+      "home_page": null
+    },
+    "tests_passed": 0,
+    "tests_total": 3,
+    "sentiment": {
+      "score": 7,
+      "positive_signals": [
+        "Formal verification expands Rust safety",
+        "C can be verified too",
+        "Community interest in Lean 4"
+      ],
+      "negative_signals": [
+        "Skepticism about replacing legacy languages",
+        "Concerns over AI-driven rewrites",
+        "Complexity and resource cost of verification"
+      ],
+      "justification": "Comments largely praise the idea of extending formal verification to Rust and C, noting community support, while some critics question the practicality, legacy language replacement, and AI implications, leading to a generally positive but tempered reception.",
+      "comment_count": 30,
+      "hn_points": 495
+    }
+  }
+}
