@@ -1,0 +1,106 @@
+{
+  "app_name": "Cloudflare CLI",
+  "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+  "scored_at": "2026-12-09T14:02:44.384Z",
+  "total_score": 62,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "No creation date or fork information is available and similar tools (cfcli, cloudflared) already exist, so the novelty cannot be proven."
+    },
+    "system_requirements": {
+      "score": 9,
+      "justification": "Install succeeded in 24.5 seconds (under 30 s) and the package is on PyPI, indicating a straightforward setup."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "As a devtool‑cli for managing Cloudflare services, it aligns with the current trend of command‑line infrastructure automation."
+    },
+    "differentiation": {
+      "score": 7,
+      "justification": "The benchmark shows a pages‑list latency ratio of 0.004 versus cfcli, indicating a substantial speed advantage over the closest alternative."
+    },
+    "community": {
+      "score": 7,
+      "justification": "No GitHub data, but Hacker News generated 222 points from 30 comments with a sentiment of 7/10, placing it in the 200‑500 point range."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 4 tests passed (0 %), indicating core functionality is not reliably demonstrated."
+    },
+    "ease_of_integration": {
+      "score": 3,
+      "justification": "Only a CLI mode is provided, with no REST API or SDK listed, and the license is unspecified."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No repository metadata (wiki, pages, topics) is available and no documentation signals were found, so evidence is insufficient."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "With no repository data, the 222 Hacker News points serve as the only proxy, fitting the 100‑300 point band for a neutral maturity rating."
+    },
+    "performance": {
+      "score": 8,
+      "justification": "Benchmark line \"vs_cfcli_pages_list_latency_ratio:0.004\" shows the CLI is over 200× faster than the comparable cfcli tool."
+    },
+    "hn_sentiment": {
+      "score": 7,
+      "justification": "The comments largely praise the CLI’s broad feature set and integration into developer workflows, with many users already adopting it. However, some respondents point out gaps in feature parity with the dashboard or Terraform, express preference for Terraform, and question browser compatibility, indicating constructive criticism."
+    }
+  },
+  "summary": "The Cloudflare CLI is a command‑line tool that lets developers manage DNS, workers, pages, and other Cloudflare services. It runs locally via a simple Python package on PyPI and requires an API key for authentication. It is suited for engineers who prefer scriptable, terminal‑based workflows over the web dashboard. The standout strength is its very low latency (0.004 × the pages‑list time of cfcli), while the main caveat is the lack of passing tests (0 % of functional tests succeeded).",
+  "recommendation": "worth-watching",
+  "app_url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+  "tool_url": "https://github.com/cloudflare/cloudflare-cli",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50814250",
+  "domain": "devtool",
+  "app_type": "devtool-cli",
+  "enriched": {
+    "github": null,
+    "similar_github": [
+      {
+        "name": "cfcli",
+        "stars": 71,
+        "repo": "cloudfoundry/go-cfclient"
+      },
+      {
+        "name": "cloudflared",
+        "stars": 17016,
+        "repo": "cloudflare/cloudflared"
+      },
+      {
+        "name": "cloudflare-api-cli",
+        "stars": 7,
+        "repo": "princemaple/elixir-cloudflare-api-client"
+      }
+    ],
+    "pypi": {
+      "exists": true,
+      "version": "0.4",
+      "summary": "A command line tool for managing vCenter and ESXi servers",
+      "requires_python": "",
+      "license": "BSD",
+      "home_page": "http://github.com/Moshe-Immerman/cloudflare-cli"
+    },
+    "tests_passed": 0,
+    "tests_total": 4,
+    "sentiment": {
+      "score": 7,
+      "positive_signals": [
+        "Comprehensive CLI coverage of Cloudflare features",
+        "Ease of use and workflow integration",
+        "Developer enthusiasm and adoption"
+      ],
+      "negative_signals": [
+        "Limited feature parity with dashboard/terraform",
+        "Concerns about browser use and bundling",
+        "Skepticism about CLI replacing dashboards"
+      ],
+      "justification": "The comments largely praise the CLI’s broad feature set and integration into developer workflows, with many users already adopting it. However, some respondents point out gaps in feature parity with the dashboard or Terraform, express preference for Terraform, and question browser compatibility, indicating constructive criticism.",
+      "comment_count": 30,
+      "hn_points": 222
+    }
+  }
+}
