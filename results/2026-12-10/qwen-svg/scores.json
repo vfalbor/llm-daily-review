@@ -1,0 +1,109 @@
+{
+  "app_name": "Qwen-SVG",
+  "url": "https://github.com/QwenLM/Qwen-SVG",
+  "scored_at": "2026-12-10T14:01:25.526Z",
+  "total_score": 53,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "The repository was created 1 day ago and is not a fork, but it targets the same text‑to‑image space as well‑established models like Stable Diffusion and Imagen, indicating an incremental improvement."
+    },
+    "system_requirements": {
+      "score": 6,
+      "justification": "Installation succeeded (true) in 12.4 seconds, which is under the 30‑second threshold, but there is no PyPI package, requiring a manual install."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "As an llm‑model for generating SVG and raster images, it aligns with the current surge in multimodal LLM applications."
+    },
+    "differentiation": {
+      "score": 4,
+      "justification": "Qwen‑SVG has 465 GitHub stars, far fewer than Stable Diffusion (165,425) and Imagen (8,430), and no benchmark advantage is reported."
+    },
+    "community": {
+      "score": 6,
+      "justification": "The project has 465 stars, 4 contributors, and was updated today (0 days since last commit), showing modest but active interest."
+    },
+    "ease_of_use": {
+      "score": 2,
+      "justification": "0 of 5 tests passed (0/5) despite a successful basic run, indicating core functionality is not verified."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "The tool offers a Python API and CLI but lacks a PyPI package and has no declared license, making integration moderately effortful."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No explicit data on wiki, GitHub pages, or topics was provided, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 4,
+      "justification": "The repository is 1 day old with 14 forks and 0 open issues, indicating an early‑stage project."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark reports an import time of 142 ms, but no comparative data against alternatives is available."
+    },
+    "hn_sentiment": {
+      "score": 7,
+      "justification": "Comments praise the creative demos and potential use cases, while several note the lack of performance data, missing evaluation tables, and the existence of older competing models."
+    }
+  },
+  "summary": "Qwen‑SVG is an open‑source text‑to‑image model that generates both SVG and raster outputs using the Qwen architecture. It provides a Python API and a CLI, running locally without requiring an API key. The tool is suited for developers exploring multimodal generation who need vector graphics directly from prompts. While the demo is praised for creativity, the project is brand‑new, has modest community interest, and lacks performance benchmarks against established models.",
+  "recommendation": "niche",
+  "app_url": "https://github.com/QwenLM/Qwen-SVG",
+  "tool_url": "https://github.com/QwenLM/Qwen-SVG",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50837516",
+  "domain": "llm-ai",
+  "app_type": "llm-model",
+  "enriched": {
+    "github": {
+      "stars": 465,
+      "forks": 14,
+      "open_issues": 0,
+      "watchers": 465,
+      "contributors": 4,
+      "license": "none",
+      "language": null,
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 1,
+      "has_wiki": false,
+      "has_pages": false,
+      "description": null,
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "Stable Diffusion",
+        "stars": 165425,
+        "repo": "AUTOMATIC1111/stable-diffusion-webui"
+      },
+      {
+        "name": "Imagen",
+        "stars": 8430,
+        "repo": "lucidrains/imagen-pytorch"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 5,
+    "sentiment": {
+      "score": 7,
+      "positive_signals": [
+        "Impressive demo results and creative possibilities",
+        "Potential for integration in CAD and other tools",
+        "Open‑weight model with text and audio outputs"
+      ],
+      "negative_signals": [
+        "Missing benchmarks and comparison to existing models",
+        "Performance concerns on non‑Chrome browsers",
+        "Criticism that older specialized models already exist"
+      ],
+      "justification": "Comments praise the creative demos and potential use cases, while several note the lack of performance data, missing evaluation tables, and the existence of older competing models.",
+      "comment_count": 21,
+      "hn_points": 108
+    }
+  }
+}
