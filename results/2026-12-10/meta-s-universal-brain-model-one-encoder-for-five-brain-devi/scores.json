@@ -1,0 +1,116 @@
+{
+  "app_name": "Meta's Universal Brain Model",
+  "url": "https://github.com/facebookresearch/universal-brain",
+  "scored_at": "2026-12-10T14:03:29.700Z",
+  "total_score": 65,
+  "scores": {
+    "novelty": {
+      "score": 8,
+      "justification": "Created only 1 day ago and is not a fork, offering a unified encoder for five brain devices, which is a new approach compared to existing tools."
+    },
+    "system_requirements": {
+      "score": null,
+      "justification": "N/A for this app type (research-model)."
+    },
+    "current_relevance": {
+      "score": 7,
+      "justification": "As a research-model for neural recordings, it aligns with current interest in multimodal brain‑AI interfaces and fits the LLM ecosystem trend of cross‑modal encoders."
+    },
+    "differentiation": {
+      "score": 7,
+      "justification": "The project has 931 stars versus 31,506 and 34,722 stars for PyTorch Lightning and OpenAI CLIP, and provides a unique cross‑device brain encoder not present in those tools."
+    },
+    "community": {
+      "score": 6,
+      "justification": "The repo has 931 stars (100–1k range), 1 contributor, and was updated today (0 days since last commit), indicating an active but small community."
+    },
+    "ease_of_use": {
+      "score": null,
+      "justification": "N/A for this app type (research-model)."
+    },
+    "ease_of_integration": {
+      "score": null,
+      "justification": "N/A for this app type (research-model)."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "GitHub metadata does not indicate a wiki or GitHub Pages site; no explicit documentation quality data was found, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "The repository was created 1 day ago, has 99 forks and 9 open issues, suggesting early‑stage development with some interest but limited stability."
+    },
+    "performance": {
+      "score": 7,
+      "justification": "Benchmark shows inference latency of 0.7083 ms, indicating very fast inference compared to typical brain‑model runtimes."
+    },
+    "hn_sentiment": {
+      "score": 6,
+      "justification": "The comments show enthusiasm for the model’s potential applications and research value, but are tempered by strong concerns about privacy, security, and the ethical implications of brain‑wave reading."
+    }
+  },
+  "summary": "Meta's Universal Brain Model is a research‑level encoder that can process data from five different brain‑reading devices. It is delivered as a Python package with a command‑line interface and runs locally without an API key. Researchers interested in cross‑device neural inference would use it to explore unified brain representations. Its standout strength is the extremely low inference latency (0.708 ms), while its main caveat is the very early stage of the project—only one day old with minimal community support.",
+  "recommendation": "worth-watching",
+  "app_url": "https://github.com/facebookresearch/universal-brain",
+  "tool_url": "https://github.com/facebookresearch/universal-brain",
+  "source_type": "research-model",
+  "hn_url": "https://news.ycombinator.com/item?id=50832741",
+  "domain": "research",
+  "app_type": "research-model",
+  "enriched": {
+    "github": {
+      "stars": 931,
+      "forks": 99,
+      "open_issues": 9,
+      "watchers": 931,
+      "contributors": 1,
+      "license": "MIT",
+      "language": "Jupyter Notebook",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 1,
+      "has_wiki": false,
+      "has_pages": false,
+      "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "PyTorch Lightning",
+        "stars": 31506,
+        "repo": "Lightning-AI/pytorch-lightning"
+      },
+      {
+        "name": "OpenAI CLIP",
+        "stars": 34722,
+        "repo": "openai/CLIP"
+      }
+    ],
+    "pypi": {
+      "exists": true,
+      "version": "0.1.1",
+      "summary": "Universal Brain Model: one foundation model for EEG, MEG, iEEG, fMRI and fNIRS recordings",
+      "requires_python": ">=3.12",
+      "license": null,
+      "home_page": null
+    },
+    "tests_passed": 0,
+    "tests_total": 2,
+    "sentiment": {
+      "score": 6,
+      "positive_signals": [
+        "Potential for brain‑device integration and VR",
+        "Interesting research model",
+        "Possible future applications"
+      ],
+      "negative_signals": [
+        "Privacy and security concerns",
+        "Ethical misuse fears",
+        "Skepticism about practical feasibility"
+      ],
+      "justification": "The comments show enthusiasm for the model’s potential applications and research value, but are tempered by strong concerns about privacy, security, and the ethical implications of brain‑wave reading.",
+      "comment_count": 30,
+      "hn_points": 274
+    }
+  }
+}
