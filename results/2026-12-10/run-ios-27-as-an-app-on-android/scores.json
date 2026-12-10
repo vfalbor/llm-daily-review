@@ -1,0 +1,112 @@
+{
+  "app_name": "Run iOS 27 as an App on Android",
+  "url": "https://github.com/tiann/iDroid",
+  "scored_at": "2026-12-10T14:02:19.808Z",
+  "total_score": 61,
+  "scores": {
+    "novelty": {
+      "score": 8,
+      "justification": "Created only 1 day ago and is not a fork, while similar tools have far fewer stars (345 and 1,583), indicating a genuinely new approach."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Installation succeeded in 8.1 s (<30 s) and runs on consumer Android hardware; no API key is required."
+    },
+    "current_relevance": {
+      "score": 6,
+      "justification": "As a mobile‑cross emulation tool it addresses a niche need for running iOS binaries on Android, which aligns modestly with current cross‑platform trends."
+    },
+    "differentiation": {
+      "score": 9,
+      "justification": "The repo has 3,718 stars, outpacing Apportable (345) and Xamarin.iOS (1,583) by large margins, and benchmark latency is 0.02 ms with a 0.25× ratio versus Xamarin, showing clear advantage."
+    },
+    "community": {
+      "score": 7,
+      "justification": "The project has 3,718 GitHub stars, 11 contributors, and was updated today (0 days since last commit), indicating an active but still growing community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 2 tests passed (0 % pass rate) despite a successful install, showing core functionality is not reliably demonstrated."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "No PyPI package, but the project provides an Android APK and a CLI wrapper, and is licensed under GPL‑3.0, allowing moderate integration effort."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No explicit data on wiki, GitHub pages, or README quality was provided, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 4,
+      "justification": "The repository was created 1 day ago, indicating very early stage despite 486 forks and 40 open issues."
+    },
+    "performance": {
+      "score": 7,
+      "justification": "Benchmarks report import time of 0.76 ms, core operation latency of 0.02 ms, and a latency ratio of 0.25 versus Xamarin.iOS, suggesting a measurable performance benefit."
+    },
+    "hn_sentiment": {
+      "score": 4,
+      "justification": "Many commenters express skepticism about AI involvement and point out significant bugs and usability problems, while a few note that the project demonstrates a functional demo and potential for future improvement."
+    }
+  },
+  "summary": "Run iOS 27 as an App on Android is an open‑source Android application that emulates iOS 27 binaries, letting iOS apps run natively on Android devices via an APK or CLI wrapper. It is built in C++ and leverages a custom runtime layer, with the repository freshly created but already attracting 3,718 stars. The tool is suited for developers who need to prototype iOS apps on Android without a full emulator, offering fast import (0.76 ms) and low operation latency (0.02 ms). Its standout strength is the high community interest and performance advantage over comparable projects, while its main caveat is the lack of passing functional tests and very recent release status.",
+  "recommendation": "worth-watching",
+  "app_url": "https://github.com/tiann/iDroid",
+  "tool_url": "https://github.com/tiann/iDroid",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50833569",
+  "domain": "mobile",
+  "app_type": "mobile-cross",
+  "enriched": {
+    "github": {
+      "stars": 3718,
+      "forks": 486,
+      "open_issues": 40,
+      "watchers": 3718,
+      "contributors": 11,
+      "license": "GPL-3.0",
+      "language": "C++",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 1,
+      "has_wiki": false,
+      "has_pages": true,
+      "description": "Open an app. You're in iOS.",
+      "topics": [
+        "android",
+        "ios",
+        "virtual-machine"
+      ]
+    },
+    "similar_github": [
+      {
+        "name": "Apportable",
+        "stars": 345,
+        "repo": "apportable/Foundation"
+      },
+      {
+        "name": "Xamarin.iOS",
+        "stars": 1583,
+        "repo": "xamarin/ios-samples"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 2,
+    "sentiment": {
+      "score": 4,
+      "positive_signals": [
+        "demo shows iOS runs on Android",
+        "potential for future development"
+      ],
+      "negative_signals": [
+        "concerns about AI involvement",
+        "technical bugs and usability issues",
+        "skepticism over authenticity"
+      ],
+      "justification": "Many commenters express skepticism about AI involvement and point out significant bugs and usability problems, while a few note that the project demonstrates a functional demo and potential for future improvement.",
+      "comment_count": 30,
+      "hn_points": 375
+    }
+  }
+}
