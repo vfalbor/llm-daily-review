@@ -1,0 +1,51 @@
+{
+  "app": {
+    "rank": 8,
+    "title": "Run iOS 27 as an App on Android",
+    "url": "https://github.com/tiann/iDroid",
+    "hn_url": "https://news.ycombinator.com/item?id=50833569",
+    "points": 375,
+    "comments": 132,
+    "author": "",
+    "age": "2026-12-10T04:39:10",
+    "scraped_at": "2026-12-10T14:00:03.114Z",
+    "tool_url": "https://github.com/tiann/iDroid",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.93,
+    "domain": "mobile",
+    "app_type": "mobile-cross",
+    "description": "An Android application that emulates iOS 27 binaries, allowing iOS apps to run natively on Android devices.",
+    "use_modes": [
+      "Android APK",
+      "CLI wrapper"
+    ],
+    "similar_tools": [
+      "iOS on Android Emulator",
+      "Apportable",
+      "Xamarin.iOS"
+    ],
+    "proposed_tests": [
+      "Download the latest APK from releases",
+      "Install on an Android device/emulator",
+      "Launch the bundled sample iOS app",
+      "Verify the app renders correctly and responds to touch input",
+      "Measure launch time and memory usage"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/tiann/iDroid"
+  },
+  "test_results": {
+    "run_id": "llm-review-1796911287577-ur05v",
+    "log_dir": "/tmp/llm-review-1796911287577-ur05v",
+    "install_success": true,
+    "install_time_s": 8.1,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 2,
+    "benchmark_notes": "BENCHMARK:install_time_s:0.99\nBENCHMARK:import_time_ms:0.76\nBENCHMARK:core_op_latency_ms:0.02\nBENCHMARK:vs_xamarin_ios_latency_ratio:0.25\nBENCHMARK:loc_count:118\nBENCHMARK:test_files_count:1\nBENCHMARK:dummy_metric:42",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.23.0-r0)\n( 9/13) Installing curl (8.23.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.5 MiB in 51 packages\nINSTALL_OK\nBENCHMARK:install_time_s:0.99\nINSTALL_OK\nBENCHMARK:import_time_ms:0.76\nTEST_FAIL:import:No module named 'iDroid'\nBENCHMARK:core_op_latency_ms:0.02\nTEST_FAIL:core_operation:name 'iDroid' is not defined\nBENCHMARK:vs_xamarin_ios_latency_ratio:0.25\nBENCHMARK:loc_count:118\nBENCHMARK:test_files_count:1\nBENCHMARK:dummy_metric:42\nRUN_OK\n"
+  }
+}
