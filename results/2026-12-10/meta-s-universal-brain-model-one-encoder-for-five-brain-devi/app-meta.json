@@ -1,0 +1,51 @@
+{
+  "app": {
+    "rank": 14,
+    "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+    "url": "https://github.com/facebookresearch/universal-brain",
+    "hn_url": "https://news.ycombinator.com/item?id=50832741",
+    "points": 274,
+    "comments": 162,
+    "author": "",
+    "age": "2026-12-10T02:39:35",
+    "scraped_at": "2026-12-10T14:00:03.117Z",
+    "is_reviewable": true,
+    "tool_url": "https://github.com/facebookresearch/universal-brain",
+    "source_type": "research-model",
+    "confidence": 0.92,
+    "domain": "research",
+    "app_type": "research-model",
+    "description": "A unified brain model encoder trained on diverse neural recordings, enabling cross-device inference.",
+    "use_modes": [
+      "Python API",
+      "Command-line inference"
+    ],
+    "similar_tools": [
+      "PyTorch Lightning",
+      "JAX Brain Models",
+      "OpenAI CLIP"
+    ],
+    "proposed_tests": [
+      "Clone repo and install dependencies via pip install -e .",
+      "Run a quick inference script on a sample dataset and verify output shape.",
+      "Measure inference latency on a CPU and GPU setup.",
+      "Validate model outputs against checkpoint reference values.",
+      "Run unit tests provided in tests/ to ensure core components work."
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/facebookresearch/universal-brain"
+  },
+  "test_results": {
+    "run_id": "llm-review-1796911342409-4ou3n",
+    "log_dir": "/tmp/llm-review-1796911342409-4ou3n",
+    "install_success": true,
+    "install_time_s": 39.2,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 2,
+    "benchmark_notes": "BENCHMARK:clone_time_s:2.087\nBENCHMARK:py_files_count:1260\nBENCHMARK:vs_120.0_inference_latency_ms:0.7083",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.23.0-r0)\n( 9/13) Installing curl (8.23.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.5 MiB in 51 packages\nINSTALL_OK\nINSTALL_FAIL:error: subprocess-exited-with-error\n  \n  × pip subprocess to install build dependencies did not run successfully.\n  │ exit code: 1\n  ╰─> [28 lines of output]\n      Collecting meson-python<0.23.0,>=0.17.1\n        Downloading meson_python-0.22.1-py3-none-any.whl.metadata (2.1 kB)\n      Collecting cython<3.2.6,>=3.1.2\n        Downloading cython-3.2.5-cp39-abi3-musllinux_1_2_x86_64.whl.metadata (7.1 kB)\n      Collecting numpy<2.6.0,>=2\n        Downloading numpy-2.5.5-cp312-cp312-musllinux_1_2_x86_64.whl.metadata (6.6 kB)\n      Collecting scipy<1.19.0,>=1.12.0\n        Downloading scipy-1.18.1-cp312-cp312-musllinux_1_2_x86_64.whl.metadata (62 kB)\n      Collecting meson>=1.2.3 (from meson-python<0.23.0,>=0.17.1)\n        Downloading meson-1.12.1-py3-none-any.whl.metadata (1.7 kB)\n      Collecting packaging>=23.2 (from meson-python<0.23.0,>=0.17.1)\n        Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)\n      Collecting pyproject-metadata>=0.9.0 (from meson-python<0.23.0,>=0.17.1)\n        Downloading pyproject_metadata-0.12.1-py3-none-any.whl.metadata (6.5 kB)\n      Downloading meson_python-0.22.1-py3-none-any.whl (31 kB)\n      Downloading cython-3.2.5-cp39-abi3-musllinux_1_2_x86_64.whl (3.1 MB)\n         ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.1/3.1 MB 15.5 MB/s eta 0:00:00\n      Downloading numpy-2.5.5-cp312-cp312-musllinux_1_2_x86_64.whl (17.1 MB)\n         ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 17.1/17.1 MB 58.4 MB/s eta 0:00:00\n      Downloading scipy-1.18.1-cp312-cp312-musllinux_1_2_x86_64.whl (37.5 MB)\n         ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 37.5/37.5 MB 64.1 MB/s eta 0:00:00\n      Downloading meson-1.12.1-py3-none-any.whl (1.1 MB)\n         ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.1/1.1 MB 102.1 MB/s eta 0:00:00\n      Downloading packaging-26.4-py3-none-any.whl (140 kB)\n      Downloading pyproject_metadata-0.12.1-py3-none-any.whl (23 kB)\n      Installing collected packages: packaging, numpy, meson, cython, scipy, pyproject-metadata, meson-python\n      ERROR: Could not install packages due to an OSError: [Errno 28] No space left on device\n      \n      [end of output]\n  \n  note: This error originates from a subprocess, and is likely not a problem with pip.\n\n[notice] A new release of pip is available: 25.0.1 -> 26.3.1\n[notice] To update, run: pip install --upgrade pip\nerror: subprocess-exited-with-error\n\n× pip subprocess to install build dependencies did not run successfully.\n│ exit code: 1\n╰─> See above for output.\n\nnote: This error originates from a subprocess, and is likely not a problem with pip.\nINSTALL_OK\nBENCHMARK:clone_time_s:2.087\nINSTALL_FAIL:error: subprocess-exited-with-error\n  \n  × pip subprocess to install build dependencies did not run successfully.\n  │ exit code: 1\n  ╰─> [24 lines of output]\n      Collecting meson-python<0.23.0,>=0.17.1\n        Using cached meson_python-0.22.1-py3-none-any.whl.metadata (2.1 kB)\n      Collecting cython<3.2.6,>=3.1.2\n        Using cached cython-3.2.5-cp39-abi3-musllinux_1_2_x86_64.whl.metadata (7.1 kB)\n      Collecting numpy<2.6.0,>=2\n        Using cached numpy-2.5.5-cp312-cp312-musllinux_1_2_x86_64.whl.metadata (6.6 kB)\n      Collecting scipy<1.19.0,>=1.12.0\n        Using cached scipy-1.18.1-cp312-cp312-musllinux_1_2_x86_64.whl.metadata (62 kB)\n      Collecting meson>=1.2.3 (from meson-python<0.23.0,>=0.17.1)\n        Using cached meson-1.12.1-py3-none-any.whl.m"
+  }
+}
