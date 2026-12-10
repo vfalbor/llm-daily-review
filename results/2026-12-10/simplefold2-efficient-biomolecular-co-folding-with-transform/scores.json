@@ -1,0 +1,98 @@
+{
+  "app_name": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+  "url": "https://github.com/apple-aiml-research/ml-simplefold",
+  "scored_at": "2026-12-10T14:04:39.627Z",
+  "total_score": 58,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "The repo was created 443 days ago, is not a fork, and tackles biomolecular co‑folding, which is an incremental improvement over existing tools rather than a brand‑new approach."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded in 7.6 seconds (well under 30 s) and runs locally, but there is no PyPI package, requiring install from source."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "As an llm‑framework for scientific protein folding, it addresses a hot area in current LLM‑driven research pipelines."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "With 1,073 stars it is far less popular than Alphafold (14,977) or RoseTTAFold (2,276), and no benchmark advantage is reported."
+    },
+    "community": {
+      "score": 7,
+      "justification": "The project has 1,073 stars, 8 contributors, and was updated 2 days ago, indicating an active but moderately sized community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 3 tests passed (0 % success) despite a successful install, showing core functionality is not verified."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "Provides a Python API, CLI, and Docker image, and is MIT‑licensed, though the lack of a PyPI distribution adds some friction."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No data on wiki, GitHub pages, or topic tags was supplied, so a neutral default is used."
+    },
+    "maturity": {
+      "score": 6,
+      "justification": "Created 443 days ago, with 102 forks and 39 open issues, suggesting a moderately mature project."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "No benchmark results were provided; only install timings are available, so a neutral score is applied."
+    }
+  },
+  "summary": "Simplefold2 is an open‑source transformer model that performs efficient co‑folding of biomolecules, offering a Python API, CLI, and Docker container for inference. It builds on the same transformer stack used by larger protein‑folding tools but aims for a lighter footprint. Researchers needing fast, local folding predictions would benefit most, especially when avoiding heavy cloud dependencies. Its main strength is the lightweight design, while the lack of benchmark data and incomplete test coverage limit confidence in performance and reliability.",
+  "recommendation": "worth-watching",
+  "app_url": "https://github.com/apple-aiml-research/ml-simplefold",
+  "tool_url": "https://github.com/apple-aiml-research/ml-simplefold",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50834275",
+  "domain": "llm-ai",
+  "app_type": "llm-framework",
+  "enriched": {
+    "github": {
+      "stars": 1073,
+      "forks": 102,
+      "open_issues": 39,
+      "watchers": 1073,
+      "contributors": 8,
+      "license": "MIT",
+      "language": "Python",
+      "is_fork": false,
+      "days_since_update": 2,
+      "days_since_created": 443,
+      "has_wiki": false,
+      "has_pages": false,
+      "description": null,
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "Alphafold",
+        "stars": 14977,
+        "repo": "google-deepmind/alphafold"
+      },
+      {
+        "name": "RoseTTAFold",
+        "stars": 2276,
+        "repo": "RosettaCommons/RoseTTAFold"
+      },
+      {
+        "name": "Mamba",
+        "stars": 19052,
+        "repo": "state-spaces/mamba"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 3,
+    "sentiment": {
+      "score": null,
+      "reason": "no_comments"
+    }
+  }
+}
