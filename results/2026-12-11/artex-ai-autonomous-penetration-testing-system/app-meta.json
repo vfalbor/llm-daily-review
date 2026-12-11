@@ -1,0 +1,52 @@
+{
+  "app": {
+    "rank": 28,
+    "title": "Artex: AI autonomous penetration testing system",
+    "url": "https://github.com/BaaRai/ARTEX",
+    "hn_url": "https://news.ycombinator.com/item?id=50846892",
+    "points": 172,
+    "comments": 59,
+    "author": "",
+    "age": "2026-12-11T00:31:36",
+    "scraped_at": "2026-12-11T14:00:02.462Z",
+    "tool_url": "https://github.com/BaaRai/ARTEX",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.95,
+    "domain": "security",
+    "app_type": "sec-scanner",
+    "description": "An AI‑powered penetration testing system that automatically discovers and exploits vulnerabilities in target hosts.",
+    "use_modes": [
+      "CLI",
+      "API"
+    ],
+    "similar_tools": [
+      "Metasploit",
+      "Cobalt Strike",
+      "Nmap",
+      "OpenVAS"
+    ],
+    "proposed_tests": [
+      "Clone the repo and install dependencies with pip install -r requirements.txt",
+      "Run the CLI with --help to confirm availability of commands",
+      "Execute a scan against a local test VM and capture the report output",
+      "Measure the time taken to identify a known CVE on the test machine",
+      "Validate that the tool can output results in JSON and CSV formats"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/BaaRai/ARTEX"
+  },
+  "test_results": {
+    "run_id": "llm-review-1796997667492-kihvw",
+    "log_dir": "/tmp/llm-review-1796997667492-kihvw",
+    "install_success": true,
+    "install_time_s": 10.5,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 2,
+    "benchmark_notes": "BENCHMARK:nmap_scan_s:0.0080\nBENCHMARK:nmap_scan_mem_kb:60.07",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.23.0-r0)\n( 9/13) Installing curl (8.23.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.5 MiB in 51 packages\nINSTALL_OK\nINSTALL_FAIL:pip install -e . failed: [notice] A new release of pip is available: 25.0.1 -> 26.3.1\n[notice] To update, run: pip install --upgrade pip\nERROR: file:///tmp/tmpa35p_7dy/ARTEX does not appear to be a Python project: neither 'setup.py' nor 'pyproject.toml' found.\nTEST_FAIL:cli_help:CLI help failed: [Errno 2] No such file or directory: 'artex'\nTEST_FAIL:import:No module named 'artex'\nBENCHMARK:nmap_scan_s:0.0080\nBENCHMARK:nmap_scan_mem_kb:60.07\nRUN_OK\n"
+  }
+}
