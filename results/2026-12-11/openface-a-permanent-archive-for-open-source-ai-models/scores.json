@@ -1,0 +1,110 @@
+{
+  "app_name": "OpenFace – a permanent archive for open-source AI models",
+  "url": "https://openface.co/",
+  "scored_at": "2026-12-11T14:01:05.764Z",
+  "total_score": 49,
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "justification": "The repository is only 1 day old and is not a fork, but it offers a similar model registry functionality to existing tools like HuggingFace Hub, indicating an incremental improvement rather than a novel approach."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Installation succeeded in 10.1 seconds (well under the 30 s threshold) and the package is available on PyPI, requiring only Python ≥3.7."
+    },
+    "current_relevance": {
+      "score": 7,
+      "justification": "As a data‑pipeline tool for archiving open‑source AI model weights, it aligns with current LLM workflow needs for model versioning and discoverability."
+    },
+    "differentiation": {
+      "score": 4,
+      "justification": "OpenFace has 44 GitHub stars versus 4,123 stars for the closest alternative (HuggingFace Hub), and the benchmark shows only a tiny import‑time advantage (0.001 ms) without clear functional differentiation."
+    },
+    "community": {
+      "score": 6,
+      "justification": "The repository has 44 stars, 1 contributor, and was updated today (0 days since last commit), indicating a small but active community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "Only 0 out of 2 tests passed (<50 %), indicating core functionality is not fully verified by the test suite."
+    },
+    "ease_of_integration": {
+      "score": 7,
+      "justification": "The project is published on PyPI, provides both a CLI and a REST API, and uses an MIT license, making integration straightforward."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No explicit data on wiki, GitHub Pages, or documentation topics was provided; therefore a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 4,
+      "justification": "The repository is 1 day old, has only 2 forks and 0 open issues, placing it in an early‑alpha stage."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmarks report import times of 0.001 ms versus HuggingFace, but no comparative performance claims are available, so a neutral score is used."
+    },
+    "hn_sentiment": {
+      "score": 4,
+      "justification": "The majority of comments express skepticism about the project’s utility and design, noting it only hosts torrent links rather than models, and criticize its UX and perceived lack of transparency, while a few praise the backend options and logo. The overall tone leans towards negative with minor constructive remarks."
+    }
+  },
+  "summary": "OpenFace is a CLI and REST‑API tool that archives and indexes open‑source AI model weights, acting as a permanent model registry. It is built in Go and distributed via PyPI, requiring only Python ≥3.7 and no API key. The tool is aimed at developers who need a searchable, self‑hosted alternative to services like HuggingFace Hub for storing model artifacts. While it installs quickly, its test suite shows no passed tests and community interest is modest, with only 44 stars and mixed Hacker News sentiment.",
+  "recommendation": "niche",
+  "app_url": "https://openface.co/",
+  "tool_url": "https://github.com/openface-ai/openface",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50850418",
+  "domain": "llm-ai",
+  "app_type": "data-pipeline",
+  "enriched": {
+    "github": {
+      "stars": 44,
+      "forks": 2,
+      "open_issues": 0,
+      "watchers": 44,
+      "contributors": 1,
+      "license": "MIT",
+      "language": "Go",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 1,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": null,
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "HuggingFace Hub",
+        "stars": 4123,
+        "repo": "huggingface/huggingface_hub"
+      }
+    ],
+    "pypi": {
+      "exists": true,
+      "version": "0.0.0",
+      "summary": "openface is a Python API of OpenFace, https://github.com/TadasBaltrusaitis/OpenFace",
+      "requires_python": ">=3.7",
+      "license": "",
+      "home_page": ""
+    },
+    "tests_passed": 0,
+    "tests_total": 2,
+    "sentiment": {
+      "score": 4,
+      "positive_signals": [
+        "mentions IPFS/maidsafe integration",
+        "positive feedback on logo emoji"
+      ],
+      "negative_signals": [
+        "criticizes lack of actual models, design flaws",
+        "negative tone about LLM-generated sites and site trust",
+        "concerns about restricting open models"
+      ],
+      "justification": "The majority of comments express skepticism about the project’s utility and design, noting it only hosts torrent links rather than models, and criticize its UX and perceived lack of transparency, while a few praise the backend options and logo. The overall tone leans towards negative with minor constructive remarks.",
+      "comment_count": 27,
+      "hn_points": 107
+    }
+  }
+}
