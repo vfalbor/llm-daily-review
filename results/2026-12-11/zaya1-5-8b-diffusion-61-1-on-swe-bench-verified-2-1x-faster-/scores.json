@@ -1,0 +1,89 @@
+{
+  "app_name": "ZAYA1.5-8B-Diffusion",
+  "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+  "scored_at": "2026-12-11T14:02:41.364Z",
+  "total_score": 58,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "No creation date or fork information is available, so the novelty cannot be quantified and defaults to a neutral score."
+    },
+    "system_requirements": {
+      "score": 2,
+      "justification": "Install failed (install_success=false) and there is no PyPI package, indicating high setup difficulty."
+    },
+    "current_relevance": {
+      "score": 7,
+      "justification": "As a multimodal diffusion model, it aligns with current AI trends around generative image models."
+    },
+    "differentiation": {
+      "score": 7,
+      "justification": "Benchmark notes claim 2.1x faster decoding and 61.1% SWE‑bench accuracy, a clear speed advantage over typical diffusion models."
+    },
+    "community": {
+      "score": 6,
+      "justification": "HN points are 161 (100–200 range) and 20 comments were analyzed, indicating a modest but active community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "No tests passed (0/0) and installation failed, meaning core functionality is not usable out‑of‑the‑box."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "The tool provides a Python API, CLI, and ONNX export, but lacks a PyPI package and license details, giving a middling integration ease."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No GitHub repository data, wiki, or GitHub Pages were found, so documentation quality cannot be assessed."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "Without repository metadata (creation date, forks, issues) there is insufficient evidence of maturity."
+    },
+    "performance": {
+      "score": 9,
+      "justification": "Benchmark line shows 2.1x faster decoding, exceeding the >2× improvement threshold for top performance scores."
+    },
+    "hn_sentiment": {
+      "score": 6,
+      "justification": "Comments highlight impressive speed and SWE benchmark results, yet many users note quality issues, bias, and difficulties in running the model, leading to a generally positive but cautious sentiment."
+    }
+  },
+  "summary": "ZAYA1.5-8B-Diffusion is an open‑source 8‑billion‑parameter diffusion model that claims 61.1% accuracy on the SWE‑bench and 2.1× faster decoding than typical diffusion models. It can be accessed via a Python API, CLI, or exported to ONNX, and does not require an API key. The model is suited for developers needing rapid image generation with a lightweight footprint, but installation fails and documentation is sparse. Its standout strength is the reported speed boost, while the main caveat is the lack of a reliable install path and limited community resources.",
+  "recommendation": "worth-watching",
+  "app_url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+  "tool_url": "https://github.com/zyphra/ZAYA1.5-8B-Diffusion",
+  "source_type": "model",
+  "hn_url": "https://news.ycombinator.com/item?id=50843159",
+  "domain": "llm-ai",
+  "app_type": "multimodal",
+  "enriched": {
+    "github": null,
+    "similar_github": [
+      {
+        "name": "Stable Diffusion",
+        "stars": 165425,
+        "repo": "AUTOMATIC1111/stable-diffusion-webui"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 0,
+    "sentiment": {
+      "score": 6,
+      "positive_signals": [
+        "High decoding speed",
+        "Strong SWE benchmark performance",
+        "Positive community reception"
+      ],
+      "negative_signals": [
+        "Model quality concerns",
+        "Bias and political issues",
+        "Technical running challenges"
+      ],
+      "justification": "Comments highlight impressive speed and SWE benchmark results, yet many users note quality issues, bias, and difficulties in running the model, leading to a generally positive but cautious sentiment.",
+      "comment_count": 20,
+      "hn_points": 161
+    }
+  }
+}
