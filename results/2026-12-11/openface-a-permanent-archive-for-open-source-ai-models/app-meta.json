@@ -1,0 +1,66 @@
+{
+  "app": {
+    "rank": 8,
+    "title": "OpenFace – a permanent archive for open-source AI models",
+    "url": "https://openface.co/",
+    "hn_url": "https://news.ycombinator.com/item?id=50850418",
+    "points": 106,
+    "comments": 27,
+    "author": "",
+    "age": "2026-12-11T08:57:01",
+    "scraped_at": "2026-12-11T14:00:02.450Z",
+    "is_reviewable": true,
+    "source_type": "tool",
+    "tool_url": "https://github.com/openface-ai/openface",
+    "repo_url": "https://github.com/openface-ai/openface",
+    "confidence": 0.97,
+    "domain": "llm-ai",
+    "app_type": "data-pipeline",
+    "description": "OpenFace provides a permanent, searchable archive and registry for open‑source AI model weights and training data. It exposes a CLI and a REST API for uploading, searching, and downloading models, and automatically generates metadata and license compliance reports.",
+    "use_modes": [
+      "CLI",
+      "REST API"
+    ],
+    "similar_tools": [
+      "Weights & Biases Model Registry",
+      "HuggingFace Hub",
+      "TensorBoard Model Explorer"
+    ],
+    "proposed_tests": [
+      {
+        "name": "Install OpenFace CLI via pip",
+        "steps": "pip install openface-ai/openface",
+        "expected_output": "Successfully installed openface"
+      },
+      {
+        "name": "Upload a dummy model to a local OpenFace instance",
+        "steps": "openface upload --model-path /tmp/dummy.pth --model-name test-model --no-prompt",
+        "expected_output": "Model \"test-model\" uploaded successfully"
+      },
+      {
+        "name": "Search for the uploaded model via API",
+        "steps": "curl -s http://localhost:8000/models?name=test-model | jq '.'",
+        "expected_output": "Contains \"test-model\" in results"
+      },
+      {
+        "name": "Download the model and verify checksum",
+        "steps": "openface download --model-name test-model --output /tmp/downloaded.pth",
+        "expected_output": "Checksum matches"
+      }
+    ],
+    "requires_api_key": false,
+    "is_open_source": true
+  },
+  "test_results": {
+    "run_id": "llm-review-1796997636079-4njfa",
+    "log_dir": "/tmp/llm-review-1796997636079-4njfa",
+    "install_success": true,
+    "install_time_s": 10.1,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 2,
+    "benchmark_notes": "BENCHMARK:install_time_s:0.434\nBENCHMARK:pip_install_openface-ai_s:0.944\nBENCHMARK:git_clone_s:0.941\nBENCHMARK:pip_install_editable_s:0.626\nBENCHMARK:import_memory_kb:1.71\nBENCHMARK:vs_huggingface_import_time_ms:0.001\nBENCHMARK:vs_huggingface_upload_latency_ms:0.001",
+    "error_log": "Traceback (most recent call last):\n  File \"/app/test.py\", line 78, in functional_test\n    import openface  # type: ignore\n    ^^^^^^^^^^^^^^^\nModuleNotFoundError: No module named 'openface'\n",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.23.0-r0)\n( 9/13) Installing curl (8.23.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.5 MiB in 51 packages\nINSTALL_OK\nBENCHMARK:install_time_s:0.434\nINSTALL_FAIL:pip install openface-ai failed\nBENCHMARK:pip_install_openface-ai_s:0.944\nINSTALL_OK\nBENCHMARK:git_clone_s:0.941\nINSTALL_FAIL:pip install -e /tmp/openface failed\nBENCHMARK:pip_install_editable_s:0.626\nTEST_FAIL:import_openface:No module named 'openface'\nBENCHMARK:import_memory_kb:1.71\nTEST_FAIL:functional:No module named 'openface'\nBENCHMARK:vs_huggingface_import_time_ms:0.001\nBENCHMARK:vs_huggingface_upload_latency_ms:0.001\nRUN_OK\n"
+  }
+}
