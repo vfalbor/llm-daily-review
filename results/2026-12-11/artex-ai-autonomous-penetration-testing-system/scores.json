@@ -1,0 +1,135 @@
+{
+  "app_name": "Artex: AI autonomous penetration testing system",
+  "url": "https://github.com/BaaRai/ARTEX",
+  "scored_at": "2026-12-11T14:02:09.093Z",
+  "total_score": 67,
+  "scores": {
+    "novelty": {
+      "score": 7,
+      "justification": "Created 63 days ago and is not a fork; while it targets the same domain as Metasploit and Nmap, its AI‑driven approach adds a meaningful improvement over existing tools."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Installation succeeded in 10.5 seconds and required no API key; despite lacking a PyPI package, the install was fast and straightforward."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "As a sec‑scanner leveraging AI, it aligns with current trends of automating penetration testing in the LLM‑driven security landscape."
+    },
+    "differentiation": {
+      "score": 7,
+      "justification": "Artex has 37,575 stars, only 2,225 fewer than Metasploit, and far more than Cobalt Strike (+33,099) and Nmap (+23,334); its benchmark shows an nmap scan in 0.008 s with 60 KB memory, indicating a speed advantage in that operation."
+    },
+    "community": {
+      "score": 9,
+      "justification": "The repository holds 37,575 stars, 138 contributors, and was updated today (0 days since last commit), reflecting a large and active community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "Only 0 of 2 tests passed (0%), though the basic run succeeded; the low test pass rate indicates core functionality is not fully reliable."
+    },
+    "ease_of_integration": {
+      "score": 7,
+      "justification": "The project provides both CLI and API modes and is licensed under AGPL‑3.0, making integration feasible despite the absence of a PyPI package."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No explicit data on wiki, GitHub Pages, or topic count was provided, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 8,
+      "justification": "The repo is 63 days old, has 13,585 forks and 209 open issues, indicating rapid adoption and ongoing development."
+    },
+    "performance": {
+      "score": 6,
+      "justification": "Benchmark reports an nmap scan taking 0.008 s and using 60 KB memory; without comparative data, the performance is considered average to good."
+    },
+    "hn_sentiment": {
+      "score": 6,
+      "justification": "The comments reflect a mix of enthusiasm for Artex’s modularity and effectiveness, balanced by strong caution about solo use, potential damage, and the necessity of professional oversight."
+    }
+  },
+  "summary": "Artex is an open‑source AI‑powered penetration testing tool that automatically discovers and exploits vulnerabilities via both CLI and API interfaces. Built in Go and released 63 days ago, it leverages a modular harness to run locally without requiring external API keys. Security engineers looking for automated, AI‑driven scanning will find it useful, especially given its fast nmap‑scan benchmark of 0.008 s. It benefits from a large, active community (37 k stars, 138 contributors) but its current test suite shows only 0% pass rate, indicating reliability issues that need attention.",
+  "recommendation": "worth-watching",
+  "app_url": "https://github.com/BaaRai/ARTEX",
+  "tool_url": "https://github.com/BaaRai/ARTEX",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50846892",
+  "domain": "security",
+  "app_type": "sec-scanner",
+  "enriched": {
+    "github": {
+      "stars": 37575,
+      "forks": 13585,
+      "open_issues": 209,
+      "watchers": 37575,
+      "contributors": 138,
+      "license": "AGPL-3.0",
+      "language": "Go",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 63,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "artex",
+        "autonomous-agents",
+        "bug-bounty",
+        "docker",
+        "golang",
+        "linux",
+        "llm",
+        "mcp",
+        "nextjs",
+        "penetration-testing",
+        "pentest",
+        "postgresql",
+        "rea",
+        "red-team",
+        "security",
+        "security-automation",
+        "sqlite",
+        "typescript"
+      ]
+    },
+    "similar_github": [
+      {
+        "name": "Metasploit",
+        "stars": 39800,
+        "repo": "rapid7/metasploit-framework"
+      },
+      {
+        "name": "Cobalt Strike",
+        "stars": 4476,
+        "repo": "zer0yu/Awesome-CobaltStrike"
+      },
+      {
+        "name": "Nmap",
+        "stars": 14241,
+        "repo": "nmap/nmap"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 2,
+    "sentiment": {
+      "score": 6,
+      "positive_signals": [
+        "modular harness",
+        "good results",
+        "easy to run locally"
+      ],
+      "negative_signals": [
+        "risk of solo misuse",
+        "need for professional oversight",
+        "concerns about damage"
+      ],
+      "justification": "The comments reflect a mix of enthusiasm for Artex’s modularity and effectiveness, balanced by strong caution about solo use, potential damage, and the necessity of professional oversight.",
+      "comment_count": 30,
+      "hn_points": 172
+    }
+  }
+}
