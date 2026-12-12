@@ -1,0 +1,51 @@
+{
+  "app": {
+    "rank": 10,
+    "title": "Cosmopolitan v5.0",
+    "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+    "hn_url": "https://news.ycombinator.com/item?id=50860580",
+    "points": 340,
+    "comments": 82,
+    "author": "",
+    "age": "2026-12-11T23:10:41",
+    "scraped_at": "2026-12-12T14:00:03.630Z",
+    "tool_url": "https://github.com/jart/cosmopolitan",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.89,
+    "domain": "devtool",
+    "app_type": "devtool-compiler",
+    "description": "Cosmopolitan is a portable C runtime library that provides a Windows-compatible ABI for building 64‑bit applications that run on Windows, Linux, and macOS without modification.",
+    "use_modes": [
+      "CLI",
+      "C/C++ Build"
+    ],
+    "similar_tools": [
+      "mingw-w64",
+      "Cygwin",
+      "MSYS2",
+      "libffi"
+    ],
+    "proposed_tests": [
+      "Clone the repository and run `make` to build the runtime library.",
+      "Compile a simple C hello‑world program using Cosmopolitan's `cl` wrapper and link against the library.",
+      "Execute the binary on Windows, Linux, and macOS to verify cross‑platform compatibility.",
+      "Benchmark the startup time of a 1 MB binary compiled with Cosmopolitan versus a native Linux binary."
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/jart/cosmopolitan"
+  },
+  "test_results": {
+    "run_id": "llm-review-1797084088595-xb6f6",
+    "log_dir": "/tmp/llm-review-1797084088595-xb6f6",
+    "install_success": true,
+    "install_time_s": 24.1,
+    "basic_run_success": false,
+    "tests_passed": 0,
+    "tests_total": 1,
+    "benchmark_notes": "BENCHMARK:build_runtime:1.0397",
+    "error_log": "OSError: [Errno 28] No space left on device\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/app/test.py\", line 95, in <module>\n    with open(hello_path, \"w\") as f:\n         ^^^^^^^^^^^^^^^^^^^^^\nOSError: [Errno 28] No space left on device\n",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.23.0-r0)\n( 9/13) Installing curl (8.23.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.5 MiB in 51 packages\nINSTALL_OK\nINSTALL_OK\nINSTALL_OK\nINSTALL_OK\nINSTALL_OK\nINSTALL_OK\nINSTALL_FAIL:Cloning into '/tmp/cosmopolitan'...\nUpdating files:  52% (9420/18088)\nUpdating files:  53% (9587/18088)\nUpdating files:  54% (9768/18088)\nUpdating files:  55% (9949/18088)\nUpdating files:  56% (10130/18088)\nUpdating files:  57% (10311/18088)\nUpdating files:  58% (10492/18088)\nUpdating files:  59% (10672/18088)\nUpdating files:  60% (10853/18088)\nUpdating files:  61% (11034/18088)\nUpdating files:  62% (11215/18088)\nUpdating files:  63% (11396/18088)\nUpdating files:  64% (11577/18088)\nUpdating files:  65% (11758/18088)\nerror: unable to write file third_party/python/Lib/test/decimaltestdata/ddLogB.decTest\nerror: unable to write file third_party/python/Lib/test/decimaltestdata/ddMax.decTest\nerror: unable to write file third_party/python/Lib/test/decimaltestdata/ddMaxMag.decTest\nerror: unable to write file third_party/python/Lib/test/decimaltestdata/ddMin.decTest\nerror: unable to write file third_party/python/Lib/test/decimaltestdata/ddMinMag.decTest\nerror: unable to write file third_party/python/Lib/test/decimaltestdata/ddMinus.decTest\nerror: unable to write file third_party/python/Lib/test/decimaltestdata/ddMultiply.decTest\nerror: unable to write file third_party/python/Lib/test/decimaltestdata/ddNextMinus.decTest\nerror: unable to write file third_party/python/Lib/test/decimaltestdata/ddNextPlus.decTest\nerror: unable to write file third_party/python/Lib/test/decimaltestdata/ddNextToward.decTest\nerror: unable to write file third_party/python/Lib/test/decimaltestdata/ddOr.decTest\nerror: unable to write file third_party/python/Lib/test/decimaltestdata/ddPlus.decTest\nerror: unable to write file third_party/python/Lib/test/decimaltestdata/ddQuantize.decTest\nerror: unable to write file third_party/python/Lib/test/decimaltestdata/ddReduce.decTest\nerror: unable to write file third_party/python/Lib/test/decimaltestdata/ddRemainder.decTest\nerror: unable to write file third_party/python/Lib/test/decimaltestdata/ddRemainderNear.decTest\nerror: unable to write file third_party/python/Lib/test/decimaltestdata/ddRotate.decTest\nerror: unable to write file third_party/python/Lib/test/decimaltestdata/ddSameQuantum.decTest\nerror: unable to write file third_party/python/Lib/test/decimaltestdata/ddScaleB.decTest\nerror: unable to write file third_party/python/Lib/test/decimaltestdata/ddShift.decTest\nerror: unable to write file third_party/python/Lib/test/decimaltestdata/ddSubtract.decTest\nerror: unable to write file third_party/python/Lib/test/decimaltestdata/ddToIntegral.decTest\nerror: unable to write file third_party/python/Lib/test/decimaltestdata/ddXor.decTest\nerror: unable to write file third_party/python/Lib/test/decimaltestdata/decDouble.decTest\nerror: unable to write file third_party/python/Lib/test/decimaltestdata/decQuad.decTest\nerror: unable to write file third_party/python/Lib/test/decimaltestdata/decSingle.decTest\nerror: unable to write file third_party/python/Lib/test/decimaltestdata/divide.decTest\nerror: unable to write file third_party/python/Lib/test/decimaltestdata/divideint.decTest\nerror: unable to write file third_party/python/Lib/test/decimaltestdata/dqAbs.decTest\nerror: unable to write file third_party/python/Lib/test/decimaltestdata/dqAdd.decTest\nerror: unable to write file third_party/python/Lib/test/decimaltestdata/dqAnd.decTest\nerror: unable to write file third_party/python/Lib/t"
+  }
+}
