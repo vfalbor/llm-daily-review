@@ -1,0 +1,106 @@
+{
+  "app_name": "Jank (renamed to ClojureNative)",
+  "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+  "scored_at": "2026-12-12T14:03:31.172Z",
+  "total_score": 61,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "No data on creation date or fork status was provided, so novelty cannot be assessed and is given a neutral score."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Installation succeeded in 14.9 seconds and the package is available on PyPI (v0.1.1), indicating a straightforward setup."
+    },
+    "current_relevance": {
+      "score": 7,
+      "justification": "As a new Clojure‑inspired language targeting native compilation, it aligns with current interest in high‑performance languages for LLM tooling."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "No star counts or benchmark comparisons to similar tools (Clojure, ClojureScript, Rust) were available, so a neutral score is assigned."
+    },
+    "community": {
+      "score": 7,
+      "justification": "HN points are 403 with 30 comments and a sentiment score of 8/10, indicating strong community interest despite lacking GitHub metrics."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 5 tests passed (0/5) and only basic run succeeded, showing core functionality is not yet reliable."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "The tool is published on PyPI and offers CLI, REPL, and native binary modes, allowing moderate integration effort."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No GitHub repo data (wiki, pages, or topics) was available; without other documentation signals a neutral score is used."
+    },
+    "maturity": {
+      "score": 6,
+      "justification": "HN points of 403 provide a proxy for maturity, suggesting the project is beyond early experimentation."
+    },
+    "performance": {
+      "score": 6,
+      "justification": "Benchmark shows a moderate compile time of 1 ms and total test time of 0.28 s, indicating reasonable performance though no comparative data exists."
+    },
+    "hn_sentiment": {
+      "score": 8,
+      "justification": "The majority of comments express enthusiasm for the rebranding to ClojureNative and praise for the project’s direction, with only a few mild concerns about the name and trademark issues or comparisons to other languages."
+    }
+  },
+  "summary": "ClojureNative is a new language that mimics Clojure syntax while targeting native binaries via JIT and LLVM backends. It is distributed as a PyPI package and can be used through a CLI, REPL, or compiled binaries. Developers seeking a Clojure‑like experience with native performance may find it useful, especially given its recent rebranding and community buzz. The tool installs quickly but fails all functional tests, and documentation is sparse, while community sentiment on HN is strongly positive.",
+  "recommendation": "worth-watching",
+  "app_url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+  "tool_url": "https://github.com/clojure-native/jank",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50857365",
+  "domain": "language",
+  "app_type": "lang-new",
+  "enriched": {
+    "github": null,
+    "similar_github": [
+      {
+        "name": "Clojure",
+        "stars": 10992,
+        "repo": "clojure/clojure"
+      },
+      {
+        "name": "ClojureScript",
+        "stars": 9390,
+        "repo": "clojure/clojurescript"
+      },
+      {
+        "name": "Rust",
+        "stars": 134838,
+        "repo": "rustdesk/rustdesk"
+      }
+    ],
+    "pypi": {
+      "exists": true,
+      "version": "0.1.1",
+      "summary": "A game engine using Pyglet and Pymunk.",
+      "requires_python": ">=3.6",
+      "license": "LICENSE",
+      "home_page": "https://github.com/LennyPhoenix/Jank-Engine"
+    },
+    "tests_passed": 0,
+    "tests_total": 5,
+    "sentiment": {
+      "score": 8,
+      "positive_signals": [
+        "exciting name change and adoption",
+        "strong community support and praise",
+        "positive reception of new name and direction"
+      ],
+      "negative_signals": [
+        "concerns over trademark and name clarity",
+        "questions about performance versus other languages",
+        "minor nitpicks on naming conventions"
+      ],
+      "justification": "The majority of comments express enthusiasm for the rebranding to ClojureNative and praise for the project’s direction, with only a few mild concerns about the name and trademark issues or comparisons to other languages.",
+      "comment_count": 30,
+      "hn_points": 403
+    }
+  }
+}
