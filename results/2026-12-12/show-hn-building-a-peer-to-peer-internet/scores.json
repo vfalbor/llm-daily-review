@@ -1,0 +1,121 @@
+{
+  "app_name": "pwb",
+  "url": "https://github.com/plainprince/pwb",
+  "scored_at": "2026-12-12T14:01:27.147Z",
+  "total_score": 57,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "Created 56 days ago, not a fork, and targets a decentralized networking layer unlike the much older libp2p (6,917 stars) and go-ipfs (490 stars), indicating a modestly new approach."
+    },
+    "system_requirements": {
+      "score": 9,
+      "justification": "Install succeeded in 15 seconds (under 30s) and the package is available on PyPI, requiring only Python >=3.10."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "As an infra-networking tool for peer-to-peer name resolution, it aligns with current trends toward decentralized internet infrastructure."
+    },
+    "differentiation": {
+      "score": 3,
+      "justification": "The project has only 40 GitHub stars compared to libp2p (6,917), go-ipfs (490) and DHT (2,768), and no benchmark advantage is reported."
+    },
+    "community": {
+      "score": 6,
+      "justification": "The repo has 40 stars (100–1k range), 6 contributors, and was updated today (0 days since last commit), showing a small but active community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 3 tests passed (<50%) despite successful installation, indicating core functionality is not verified."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "A PyPI package exists, the project offers both CLI and Library API modes, and it is released under GPL‑3.0, facilitating moderate integration effort."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No data on wiki, GitHub Pages, or topic tags was provided, so documentation quality cannot be assessed."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "The repository is 56 days old with 5 forks and zero open issues, indicating early‑stage maturity."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmarks report a clone time of 1.348 s and build time of 0.005 s, but no comparative data is available to gauge performance relative to alternatives."
+    },
+    "hn_sentiment": {
+      "score": 7,
+      "justification": "Comments show optimism about a decentralized, serverless future but raise realistic barriers such as one-click install, NAT traversal, and the need for human-readable DNS. Overall tone is constructive with moderate skepticism, leading to a 7 on the scale."
+    }
+  },
+  "summary": "pwb is an open‑source peer‑to‑peer networking stack that provides lightweight distributed name resolution and routing. It is written in Rust and can be used via a CLI or as a library API, distributed through PyPI. The tool targets developers building decentralized, serverless applications that need a custom networking layer. While its install is straightforward, the lack of passing tests and modest community size limit its current reliability.",
+  "recommendation": "skip",
+  "app_url": "https://github.com/plainprince/pwb",
+  "tool_url": "https://github.com/plainprince/pwb",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50864434",
+  "domain": "infrastructure",
+  "app_type": "infra-networking",
+  "enriched": {
+    "github": {
+      "stars": 40,
+      "forks": 5,
+      "open_issues": 0,
+      "watchers": 40,
+      "contributors": 6,
+      "license": "GPL-3.0",
+      "language": "Rust",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 56,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": "PlainWeb: a Rust-based decentralized, serverless web stack: onion routed domains, peer-attested credit economy, blind-signature privacy, CRDT-based gossip network merge and a browser for custom compressed .pwb bundles",
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "libp2p",
+        "stars": 6917,
+        "repo": "libp2p/go-libp2p"
+      },
+      {
+        "name": "go-ipfs",
+        "stars": 490,
+        "repo": "ipfs/go-ds-crdt"
+      },
+      {
+        "name": "DHT",
+        "stars": 2768,
+        "repo": "yann-shi/dht"
+      }
+    ],
+    "pypi": {
+      "exists": true,
+      "version": "0.0.1",
+      "summary": "Alias of paperswithbacktest: installs the `pwb` namespace of Papers With Backtest.",
+      "requires_python": ">=3.10",
+      "license": "Apache-2.0",
+      "home_page": null
+    },
+    "tests_passed": 0,
+    "tests_total": 3,
+    "sentiment": {
+      "score": 7,
+      "positive_signals": [
+        "Decentralization potential",
+        "Use-case for serverless apps",
+        "Emphasis on usability"
+      ],
+      "negative_signals": [
+        "Lack of clear use case",
+        "Skepticism about adoption",
+        "DNS centralization concerns"
+      ],
+      "justification": "Comments show optimism about a decentralized, serverless future but raise realistic barriers such as one-click install, NAT traversal, and the need for human-readable DNS. Overall tone is constructive with moderate skepticism, leading to a 7 on the scale.",
+      "comment_count": 22,
+      "hn_points": 42
+    }
+  }
+}
