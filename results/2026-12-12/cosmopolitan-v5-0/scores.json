@@ -1,0 +1,127 @@
+{
+  "app_name": "Cosmopolitan v5.0",
+  "url": "https://github.com/jart/cosmopolitan",
+  "scored_at": "2026-12-12T14:02:24.159Z",
+  "total_score": 67,
+  "scores": {
+    "novelty": {
+      "score": 8,
+      "justification": "The repo is 2370 days old, is not a fork, and its 21,669 stars dwarf similar tools (e.g., mingw-w64 with 1,063 stars), indicating a genuinely new approach to cross‑platform C runtimes."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded in 24.1 s, but the tool lacks a PyPI package, requiring a full C build, which adds moderate complexity."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "As a devtool‑compiler providing a single portable ABI for Windows, Linux, and macOS, it aligns well with today’s need for cross‑platform binary distribution."
+    },
+    "differentiation": {
+      "score": 8,
+      "justification": "Cosmopolitan’s 21,669 stars are far above mingw‑w64 (1,063), Cygwin (417), and MSYS2 (3,371), and its benchmark shows a build runtime of 1.0397 s, a concrete speed claim."
+    },
+    "community": {
+      "score": 9,
+      "justification": "The project has 21,669 stars, 97 contributors, and was updated 0 days ago, reflecting a very active and large community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "Only 0 of 1 test passed and the basic run failed, indicating core functionality is not reliably usable out of the box."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "There is no PyPI package; the tool is used via CLI and C/C++ build modes with an ISC license, providing limited but usable integration hooks."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "GitHub metadata does not specify wiki or GitHub Pages presence; without explicit docs signals we assign a neutral score."
+    },
+    "maturity": {
+      "score": 7,
+      "justification": "The repository is 2370 days old, has 798 forks and 230 open issues, indicating a mature project that is still actively maintained."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "A single benchmark line (build_runtime:1.0397) is provided without comparative data, so we assign a neutral performance score."
+    },
+    "hn_sentiment": {
+      "score": 7,
+      "justification": "The comments show general enthusiasm for Cosmopolitan’s cross-platform, efficient nature, yet raise practical concerns about TLS support and certain architecture incompatibilities."
+    }
+  },
+  "summary": "Cosmopolitan v5.0 is a portable C runtime library that lets developers compile 64‑bit binaries that run unmodified on Windows, Linux, and macOS. It is built as a CLI tool and C/C++ build helper, leveraging a single ABI to avoid separate toolchains. The library is ideal for developers who need a single binary distribution across the three major OSes without managing multiple compilers. Its standout strength is the massive community backing (21,669 stars) and clear cross‑platform advantage, while the main caveat is poor out‑of‑the‑box usability, as evidenced by 0 / 1 test passing and a failed basic run.",
+  "recommendation": "worth-watching",
+  "app_url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+  "tool_url": "https://github.com/jart/cosmopolitan",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50860580",
+  "domain": "devtool",
+  "app_type": "devtool-compiler",
+  "enriched": {
+    "github": {
+      "stars": 21669,
+      "forks": 798,
+      "open_issues": 230,
+      "watchers": 21669,
+      "contributors": 97,
+      "license": "ISC",
+      "language": "C",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 2370,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": "build-once run-anywhere c library",
+      "topics": [
+        "bios",
+        "containers",
+        "darwin",
+        "efi",
+        "freebsd",
+        "libc",
+        "linux",
+        "netbsd",
+        "openbsd",
+        "polyglot",
+        "windows",
+        "zip"
+      ]
+    },
+    "similar_github": [
+      {
+        "name": "mingw-w64",
+        "stars": 1063,
+        "repo": "mingw-w64/mingw-w64.github.io"
+      },
+      {
+        "name": "Cygwin",
+        "stars": 417,
+        "repo": "cygwin/cygwin"
+      },
+      {
+        "name": "MSYS2",
+        "stars": 3371,
+        "repo": "msys2/msys2.github.io"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 1,
+    "sentiment": {
+      "score": 7,
+      "positive_signals": [
+        "All-platform portability",
+        "Efficient and low-cost runtime",
+        "Extends to many languages"
+      ],
+      "negative_signals": [
+        "Missing native TLS support",
+        "Architecture compatibility concerns",
+        "Some critics point to limited features"
+      ],
+      "justification": "The comments show general enthusiasm for Cosmopolitan’s cross-platform, efficient nature, yet raise practical concerns about TLS support and certain architecture incompatibilities.",
+      "comment_count": 30,
+      "hn_points": 337
+    }
+  }
+}
