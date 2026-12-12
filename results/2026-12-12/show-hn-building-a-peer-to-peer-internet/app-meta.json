@@ -1,0 +1,50 @@
+{
+  "app": {
+    "rank": 5,
+    "title": "Show HN: Building a Peer to Peer \"Internet\"",
+    "url": "https://github.com/plainprince/pwb",
+    "hn_url": "https://news.ycombinator.com/item?id=50864434",
+    "points": 45,
+    "comments": 22,
+    "author": "",
+    "age": "2026-12-12T10:35:10",
+    "scraped_at": "2026-12-12T14:00:03.626Z",
+    "tool_url": "https://github.com/plainprince/pwb",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.94,
+    "domain": "infrastructure",
+    "app_type": "infra-networking",
+    "description": "A peer-to-peer networking stack that implements a lightweight, distributed name resolution and routing protocol, aiming to create a decentralized internet layer.",
+    "use_modes": [
+      "CLI",
+      "Library API"
+    ],
+    "similar_tools": [
+      "libp2p",
+      "go-ipfs",
+      "DHT"
+    ],
+    "proposed_tests": [
+      "Clone the repo and run `make build` to compile the binaries.",
+      "Execute `pwb --help` to confirm CLI availability.",
+      "Start a small P2P network with three nodes and verify that they can resolve each other's addresses.",
+      "Measure the latency of a simple ping message across the network."
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/plainprince/pwb"
+  },
+  "test_results": {
+    "run_id": "llm-review-1797084055109-0yu64",
+    "log_dir": "/tmp/llm-review-1797084055109-0yu64",
+    "install_success": true,
+    "install_time_s": 15,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 3,
+    "benchmark_notes": "BENCHMARK:clone_time_s:1.348\nBENCHMARK:build_time_s:0.005",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.23.0-r0)\n( 9/13) Installing curl (8.23.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.5 MiB in 51 packages\nINSTALL_OK | git\nINSTALL_OK | curl\nINSTALL_OK | make\nINSTALL_OK | gcc\nINSTALL_OK | musl-dev\nBENCHMARK:clone_time_s:1.348\nBENCHMARK:build_time_s:0.005\nINSTALL_FAIL:pip_editable:[notice] A new release of pip is available: 25.0.1 -> 26.3.1\n[notice] To update, run: pip install --upgrade pip\nERROR: file:///tmp/pwb does not appear to be a Python project: neither 'setup.py' nor 'pyproject.toml' found.\nTEST_FAIL:cli_help:[Errno 2] No such file or directory: '/tmp/pwb/pwb'\nTEST_FAIL:p2p_resolution:[Errno 2] No such file or directory: '/tmp/pwb/pwb'\nTEST_FAIL:ping_latency:[Errno 2] No such file or directory: '/tmp/pwb/pwb'\nRUN_OK\n"
+  }
+}
