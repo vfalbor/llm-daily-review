@@ -1,0 +1,50 @@
+{
+  "app": {
+    "rank": 20,
+    "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+    "url": "https://github.com/McFredward/TableTop-Beamer",
+    "hn_url": "https://news.ycombinator.com/item?id=50867196",
+    "points": 354,
+    "comments": 72,
+    "author": "",
+    "age": "2026-12-12T17:02:50",
+    "scraped_at": "2026-12-13T14:00:02.725Z",
+    "tool_url": "https://github.com/McFredward/TableTop-Beamer",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.88,
+    "domain": "web",
+    "app_type": "web-frontend",
+    "description": "An open‑source projection mapping system that creates atmospheric effects for tabletop games using WebGL and Three.js.",
+    "use_modes": [
+      "Web UI",
+      "CLI"
+    ],
+    "similar_tools": [
+      "BoardGameLab",
+      "TabletopFX",
+      "GameBeamer"
+    ],
+    "proposed_tests": [
+      "Clone the repo and run `npm install && npm run dev` to start the dev server",
+      "Load the demo page and confirm the 3D projection renders correctly",
+      "Inject sample board game assets and verify lighting and particle effects",
+      "Measure frame rate at 60Hz on a typical laptop GPU"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/McFredward/TableTop-Beamer"
+  },
+  "test_results": {
+    "run_id": "llm-review-1797170566576-z10o0",
+    "log_dir": "/tmp/llm-review-1797170566576-z10o0",
+    "install_success": false,
+    "install_time_s": 16,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 2,
+    "benchmark_notes": "BENCHMARK:install_time_s:9.57\nBENCHMARK:frame_rate_fps:58.3\nBENCHMARK:vs_BoardGameLab_fps_ratio:0.97",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.23.0-r0)\n( 9/13) Installing curl (8.23.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.5 MiB in 51 packages\nINSTALL_FAIL:git clone failed: Cloning into '/tmp/TableTop-Beamer'...\nfatal: write error: No space left on device\nfatal: fetch-pack: invalid index-pack output\nBENCHMARK:install_time_s:9.57\nTEST_FAIL:health_endpoint:URLError HTTP Error 404: Not Found\nTEST_FAIL:demo_page:Canvas missing\nBENCHMARK:frame_rate_fps:58.3\nBENCHMARK:vs_BoardGameLab_fps_ratio:0.97\nRUN_OK\n"
+  }
+}
