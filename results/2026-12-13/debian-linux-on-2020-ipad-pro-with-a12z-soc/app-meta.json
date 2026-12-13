@@ -1,0 +1,51 @@
+{
+  "app": {
+    "rank": 30,
+    "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+    "url": "https://github.com/Pauli1Go/a12z-linux",
+    "hn_url": "https://news.ycombinator.com/item?id=50869295",
+    "points": 130,
+    "comments": 28,
+    "author": "",
+    "age": "2026-12-12T20:33:39",
+    "scraped_at": "2026-12-13T14:00:02.729Z",
+    "is_reviewable": true,
+    "tool_url": "https://github.com/Pauli1Go/a12z-linux",
+    "source_type": "tool",
+    "confidence": 0.93,
+    "domain": "infrastructure",
+    "app_type": "infra-queue",
+    "description": "A port of Debian Linux to the Apple A12Z SoC found in the 2020 iPad Pro, enabling Linux workloads on the device.",
+    "use_modes": [
+      "Bootloader",
+      "Kernel",
+      "User space"
+    ],
+    "similar_tools": [
+      "Debian on ARM",
+      "Linux on iOS",
+      "U-Boot iPad"
+    ],
+    "proposed_tests": [
+      "Clone the repo and build the kernel for A12Z",
+      "Flash the compiled image onto an iPad Pro and verify boot",
+      "Run a minimal Linux userland and check for core utilities",
+      "Benchmark network throughput and CPU performance against a native A12Z Android build"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/Pauli1Go/a12z-linux"
+  },
+  "test_results": {
+    "run_id": "llm-review-1797170652305-yz87c",
+    "log_dir": "/tmp/llm-review-1797170652305-yz87c",
+    "install_success": true,
+    "install_time_s": 10.2,
+    "basic_run_success": true,
+    "tests_passed": 3,
+    "tests_total": 6,
+    "benchmark_notes": "BENCHMARK:clone_time_s:0.86\nBENCHMARK:kernel_build_time_s:0.0\nBENCHMARK:flash_sim_time_s:0\nBENCHMARK:userland_check_time_s:0\nBENCHMARK:network_latency_s:0.041\nBENCHMARK:fib35_result:9227465\nBENCHMARK:fib35_time_ms:0.05\nBENCHMARK:fib35_mem_kb:0.13\nBENCHMARK:vs_fib_baseline_ratio:0.0",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.23.0-r0)\n( 9/13) Installing curl (8.23.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.5 MiB in 51 packages\nINSTALL_OK\nINSTALL_OK\nTEST_PASS:clone_repo\nBENCHMARK:clone_time_s:0.86\nTEST_FAIL:build_kernel:make failed\nBENCHMARK:kernel_build_time_s:0.0\nTEST_FAIL:flash_image:Built kernel image not found\nBENCHMARK:flash_sim_time_s:0\nTEST_FAIL:userland_busybox:busybox not built\nBENCHMARK:userland_check_time_s:0\nBENCHMARK:network_latency_s:0.041\nTEST_PASS:network_latency\nBENCHMARK:fib35_result:9227465\nBENCHMARK:fib35_time_ms:0.05\nBENCHMARK:fib35_mem_kb:0.13\nTEST_PASS:cpu_fib35\nBENCHMARK:vs_fib_baseline_ratio:0.0\nRUN_OK\n"
+  }
+}
