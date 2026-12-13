@@ -1,0 +1,114 @@
+{
+  "app_name": "RScode: A VSCode Clone in Rust",
+  "url": "https://github.com/rokartur/rscode",
+  "scored_at": "2026-12-13T14:02:44.984Z",
+  "total_score": 54,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "Created 18 days ago and is not a fork, but mirrors existing VSCode-like editors, making it an incremental improvement."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Install succeeded in 19.4 seconds (under 30s) with no reported failures, though it lacks a PyPI package."
+    },
+    "current_relevance": {
+      "score": 6,
+      "justification": "As a devtool-editor it serves developers, which remains useful but is not a core LLM workflow component."
+    },
+    "differentiation": {
+      "score": 4,
+      "justification": "RScode has 3,074 stars, far fewer than Helix (47,325) and Zed (96,722), and provides no unique benchmark advantage."
+    },
+    "community": {
+      "score": 8,
+      "justification": "The repository has 3,074 stars, 3,348 contributors, and was updated today (0 days since last commit)."
+    },
+    "ease_of_use": {
+      "score": 6,
+      "justification": "1 out of 2 tests passed (50%) and install succeeded, indicating core functionality works but half the tests fail."
+    },
+    "ease_of_integration": {
+      "score": 3,
+      "justification": "No PyPI package and the app is a desktop-only tool with no API modes; only the Apache-2.0 license is noted."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No information on wiki, GitHub Pages, or README quality was provided, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "The project is 18 days old with 172 forks and 72 open issues, indicating early-stage activity but some community involvement."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark output only contains generic dummy metrics and no comparative performance data."
+    },
+    "hn_sentiment": {
+      "score": 6,
+      "justification": "Comments praise RSCode’s speed, lightweight architecture, and functional extensions, but many users question its long‑term maintenance, point out the $10,000 price tag, and warn about possible copyright problems."
+    }
+  },
+  "summary": "RScode is a lightweight, cross‑platform code editor built in Rust that mimics VSCode's interface. It runs as a desktop application with no external API and is distributed via a GitHub repository. The tool targets developers who want a fast, Rust‑based editor without the overhead of VSCode. It benefits from a sizable contributor base but lacks unique performance claims and offers limited integration options.",
+  "recommendation": "niche",
+  "app_url": "https://github.com/rokartur/rscode",
+  "tool_url": "https://github.com/rokartur/rscode",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50872936",
+  "domain": "devtool",
+  "app_type": "devtool-editor",
+  "enriched": {
+    "github": {
+      "stars": 3074,
+      "forks": 172,
+      "open_issues": 72,
+      "watchers": 3074,
+      "contributors": 3348,
+      "license": "Apache-2.0",
+      "language": "Rust",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 18,
+      "has_wiki": false,
+      "has_pages": false,
+      "description": "Visual Studio Code, rebuilt in Rust",
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "Helix",
+        "stars": 47325,
+        "repo": "helix-editor/helix"
+      },
+      {
+        "name": "Zed",
+        "stars": 96722,
+        "repo": "zed-industries/zed"
+      },
+      {
+        "name": "Sublime Text",
+        "stars": 2811,
+        "repo": "kemayo/sublime-text-git"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 1,
+    "tests_total": 2,
+    "sentiment": {
+      "score": 6,
+      "positive_signals": [
+        "good performance, low resource use",
+        "extension support works",
+        "no webviews"
+      ],
+      "negative_signals": [
+        "maintenance and future support doubts",
+        "high cost concerns",
+        "potential copyright/legal issues"
+      ],
+      "justification": "Comments praise RSCode’s speed, lightweight architecture, and functional extensions, but many users question its long‑term maintenance, point out the $10,000 price tag, and warn about possible copyright problems.",
+      "comment_count": 30,
+      "hn_points": 118
+    }
+  }
+}
