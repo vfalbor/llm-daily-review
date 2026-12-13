@@ -1,0 +1,109 @@
+{
+  "app_name": "TableTop-Beamer",
+  "url": "https://github.com/McFredward/TableTop-Beamer",
+  "scored_at": "2026-12-13T14:03:39.256Z",
+  "total_score": 52,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "Created 262 days ago and is not a fork, but similar tools exist, giving it an incremental improvement rather than a breakthrough."
+    },
+    "system_requirements": {
+      "score": 2,
+      "justification": "Install failed (false) after 16 s and there is no PyPI package, indicating a difficult setup."
+    },
+    "current_relevance": {
+      "score": 4,
+      "justification": "As a web‑frontend projection tool for tabletop games, it addresses a niche outside the primary LLM workflow trends."
+    },
+    "differentiation": {
+      "score": 8,
+      "justification": "It has 392 GitHub stars versus 0‑1 stars for BoardGameLab and TabletopFX, and its benchmark shows 58.3 fps (0.97× BoardGameLab), offering strong community advantage."
+    },
+    "community": {
+      "score": 6,
+      "justification": "The repo has 392 stars, 1 contributor, and was updated today (0 days since last commit), fitting the 100–1k stars tier."
+    },
+    "ease_of_use": {
+      "score": 1,
+      "justification": "0 of 2 tests passed and the install failed, showing core functionality is not usable out of the box."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "The project provides a CLI and Web UI and is licensed GPL‑3.0, but lacks a PyPI package, giving a neutral integration score."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No explicit data on wiki, GitHub Pages, or README quality was provided, so a neutral default is used."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "The repository is 262 days old with 17 forks and zero open issues, indicating a moderately mature project."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark shows 58.3 fps and a 0.97× speed ratio to BoardGameLab, which is comparable but not a clear advantage."
+    },
+    "hn_sentiment": {
+      "score": 7,
+      "justification": "Comments highlight excitement about immersive projection and AI‑assisted DMing, yet raise concerns over the heavy prep work, reliance on AI art, and difficulty for newcomers, yielding a generally positive but somewhat cautious reception."
+    }
+  },
+  "summary": "TableTop-Beamer is an open‑source projection‑mapping system that adds atmospheric effects to tabletop board games using WebGL and Three.js. It runs as a web UI and also offers a CLI, without requiring any external API keys. The tool is aimed at hobbyist game hosts who want immersive visual enhancements for their sessions. It stands out with a strong community presence (392 stars) but suffers from installation failures and limited documentation, making initial adoption cumbersome.",
+  "recommendation": "niche",
+  "app_url": "https://github.com/McFredward/TableTop-Beamer",
+  "tool_url": "https://github.com/McFredward/TableTop-Beamer",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50867196",
+  "domain": "web",
+  "app_type": "web-frontend",
+  "enriched": {
+    "github": {
+      "stars": 392,
+      "forks": 17,
+      "open_issues": 0,
+      "watchers": 392,
+      "contributors": 1,
+      "license": "GPL-3.0",
+      "language": "JavaScript",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 262,
+      "has_wiki": false,
+      "has_pages": false,
+      "description": "Atmospheric projection mapping for tabletop board games.",
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "BoardGameLab",
+        "stars": 0,
+        "repo": "MariuszWilk/boardgamelab"
+      },
+      {
+        "name": "TabletopFX",
+        "stars": 1,
+        "repo": "Xelvonar/tabletopfx"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 2,
+    "sentiment": {
+      "score": 7,
+      "positive_signals": [
+        "immersive visuals",
+        "automation of DM tasks",
+        "high adaptability to game flow"
+      ],
+      "negative_signals": [
+        "prep and asset creation burden",
+        "AI art and automation concerns",
+        "potential complexity for new users"
+      ],
+      "justification": "Comments highlight excitement about immersive projection and AI‑assisted DMing, yet raise concerns over the heavy prep work, reliance on AI art, and difficulty for newcomers, yielding a generally positive but somewhat cautious reception.",
+      "comment_count": 30,
+      "hn_points": 354
+    }
+  }
+}
