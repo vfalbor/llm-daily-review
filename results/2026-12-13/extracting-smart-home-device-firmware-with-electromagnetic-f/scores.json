@@ -1,0 +1,114 @@
+{
+  "app_name": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+  "url": "https://github.com/vegantransistor/BoschSmartHome",
+  "scored_at": "2026-12-13T14:01:10.762Z",
+  "total_score": 46,
+  "scores": {
+    "novelty": {
+      "score": 4,
+      "justification": "Created 1356 days ago, not a fork, and offers only an incremental electromagnetic fault injection method compared to established tools like flashrom (1,214 stars)."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Install succeeded in 10.2 s and runs locally; however there is no PyPI package, so installation requires building from source."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "As a sec‑scanner for firmware extraction, it addresses a current security research need in smart‑home device analysis."
+    },
+    "differentiation": {
+      "score": 3,
+      "justification": "The project has 49 stars versus flashrom's 1,214 stars and the benchmark shows an infinite time ratio versus flashrom, indicating no clear performance advantage."
+    },
+    "community": {
+      "score": 3,
+      "justification": "GitHub shows 49 stars, a single contributor, and the last commit was 1,215 days ago, indicating a very small and inactive community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "Only 0 of 1 tests passed (0 %); installation succeeded but functional verification failed."
+    },
+    "ease_of_integration": {
+      "score": 2,
+      "justification": "The tool is CLI‑only, has no PyPI package, provides no API modes, and lacks a license, making integration difficult."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No wiki or GitHub Pages information is available; only a README was found, giving insufficient documentation detail."
+    },
+    "maturity": {
+      "score": 4,
+      "justification": "The repository is 1,356 days old, has 3 forks and 1 open issue, but no release tags or versioning indicating limited maturity."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark provides only an install time of 0.55 s and an undefined vs_flashrom ratio, offering no concrete performance comparison."
+    },
+    "hn_sentiment": {
+      "score": 6,
+      "justification": "The comments largely focus on technical details and shared knowledge, giving the project a constructive tone (score 6). Some users express worries about security implications and the economics of using paid services, adding mild negative signals."
+    }
+  },
+  "summary": "This is a CLI framework that extracts firmware from smart‑home devices using electromagnetic fault injection. It runs locally on consumer hardware and is built in C, but requires manual build since no package manager distribution exists. Security researchers needing low‑level firmware access may find it useful, though its primary strength is the novel fault‑injection approach, while its main caveat is poor community support, outdated code, and lack of integration options. ",
+  "recommendation": "skip",
+  "app_url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+  "tool_url": "https://github.com/vegantransistor/BoschSmartHome",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50872883",
+  "domain": "security",
+  "app_type": "sec-scanner",
+  "enriched": {
+    "github": {
+      "stars": 49,
+      "forks": 3,
+      "open_issues": 1,
+      "watchers": 49,
+      "contributors": 1,
+      "license": "none",
+      "language": "C",
+      "is_fork": false,
+      "days_since_update": 1215,
+      "days_since_created": 1356,
+      "has_wiki": false,
+      "has_pages": false,
+      "description": "Bosch Smart Home Hacks",
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "flashrom",
+        "stars": 1214,
+        "repo": "flashrom/flashrom"
+      },
+      {
+        "name": "firmware-hammer",
+        "stars": 0,
+        "repo": "omnisurfer/TwinHammersLEDController_firmware_PICC"
+      },
+      {
+        "name": "openFIRMWARE",
+        "stars": 125,
+        "repo": "openbios/openfirmware"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 1,
+    "sentiment": {
+      "score": 6,
+      "positive_signals": [
+        "Practical advice on fault injection and device security",
+        "Community sharing of tools and resources",
+        "Encouragement for technical curiosity"
+      ],
+      "negative_signals": [
+        "Concerns about security and physical extraction risks",
+        "Criticism of paid services and market dynamics",
+        "Skepticism about easy availability of low‑cost hardware"
+      ],
+      "justification": "The comments largely focus on technical details and shared knowledge, giving the project a constructive tone (score 6). Some users express worries about security implications and the economics of using paid services, adding mild negative signals.",
+      "comment_count": 19,
+      "hn_points": 131
+    }
+  }
+}
