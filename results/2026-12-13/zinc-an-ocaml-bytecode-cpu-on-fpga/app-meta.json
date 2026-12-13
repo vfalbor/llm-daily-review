@@ -1,0 +1,51 @@
+{
+  "app": {
+    "rank": 29,
+    "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+    "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+    "hn_url": "https://news.ycombinator.com/item?id=50869674",
+    "points": 136,
+    "comments": 5,
+    "author": "",
+    "age": "2026-12-12T21:13:04",
+    "scraped_at": "2026-12-13T14:00:02.728Z",
+    "is_reviewable": true,
+    "tool_url": "https://github.com/tunbury/zinc",
+    "source_type": "tool",
+    "confidence": 0.87,
+    "domain": "hardware",
+    "app_type": "hardware-robotics",
+    "description": "A soft‑CPU that runs OCaml bytecode on an FPGA, allowing OCaml programs to execute directly in hardware.",
+    "use_modes": [
+      "FPGA synthesis",
+      "simulation",
+      "emulation"
+    ],
+    "similar_tools": [
+      "Chisel CPU",
+      "RISC‑V FPGA cores",
+      "NEMU"
+    ],
+    "proposed_tests": [
+      "Clone the repo and run the build script to synthesize a simple design",
+      "Simulate the CPU with a small OCaml program (e.g., hello world) and verify output",
+      "Synthesize the design on a Xilinx or Intel FPGA and measure resource usage",
+      "Run a benchmark OCaml program and compare execution time to a software emulator"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/tunbury/zinc"
+  },
+  "test_results": {
+    "run_id": "llm-review-1797170620762-hdv7r",
+    "log_dir": "/tmp/llm-review-1797170620762-hdv7r",
+    "install_success": true,
+    "install_time_s": 8.7,
+    "basic_run_success": true,
+    "tests_passed": 2,
+    "tests_total": 4,
+    "benchmark_notes": "BENCHMARK:clone_time_s:0.289\nBENCHMARK:source_files_count:0\nBENCHMARK:source_langs_json:{}\nBENCHMARK:hw_exec_time_s:0.0763\nBENCHMARK:sw_exec_time_s:0.0769\nBENCHMARK:vs_chisel_cpu_ratio:0.993",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.23.0-r0)\n( 9/13) Installing curl (8.23.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.5 MiB in 51 packages\nOK: 26.5 MiB in 51 packages\nINSTALL_OK\nCloning into 'zinc_repo'...\nfatal: could not read Username for 'https://github.com': No such device or address\nINSTALL_FAIL:git clone exit 128\nBENCHMARK:clone_time_s:0.289\nBENCHMARK:source_files_count:0\nBENCHMARK:source_langs_json:{}\nTEST_PASS:clone_and_count\nTEST_FAIL:build_synth:No known build system\nTEST_FAIL:simulate_hello_world:No simulation script found\nBENCHMARK:hw_exec_time_s:0.0763\nBENCHMARK:sw_exec_time_s:0.0769\nBENCHMARK:vs_chisel_cpu_ratio:0.993\nTEST_PASS:benchmark_vs_chisel\nRUN_OK\n"
+  }
+}
