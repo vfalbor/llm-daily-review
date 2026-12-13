@@ -1,0 +1,100 @@
+{
+  "app_name": "Zinc: An OCaml Bytecode CPU on FPGA",
+  "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+  "scored_at": "2026-12-13T14:04:10.593Z",
+  "total_score": 56,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "No creation date or fork information is provided, so novelty cannot be assessed beyond a neutral assumption."
+    },
+    "system_requirements": {
+      "score": 9,
+      "justification": "Install succeeded in 8.7 s (well under 30 s) and the package is available on PyPI, meeting the easy‑setup criteria."
+    },
+    "current_relevance": {
+      "score": 4,
+      "justification": "The tool is a hardware‑focused FPGA soft‑CPU (type: hardware-robotics), which is peripheral to the current LLM workflow focus."
+    },
+    "differentiation": {
+      "score": 6,
+      "justification": "Compared to similar projects (Chisel CPU 71 ★ and NEMU 1,138 ★) the benchmark shows a vs_chisel_cpu_ratio of 0.993, indicating roughly comparable performance but no clear unique advantage."
+    },
+    "community": {
+      "score": 6,
+      "justification": "With no GitHub repo, HN points are 136, placing the project in the 5–6 community band per the HN proxy rules."
+    },
+    "ease_of_use": {
+      "score": 5,
+      "justification": "2 out of 4 tests passed (50 %), meeting the minimum threshold for a 5–6 score on ease of use."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "The package exists on PyPI and supports FPGA synthesis, simulation, and emulation, but no REST API or SDK is described, so integration requires manual glue code."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No GitHub wiki, pages, or topic data were available; the only source is the article URL, providing insufficient quantitative documentation evidence."
+    },
+    "maturity": {
+      "score": 7,
+      "justification": "The PyPI version is 2026.12.3, indicating a released, versioned package and suggesting a mature, production‑ready state."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmarks report a vs_chisel_cpu_ratio of 0.993, showing performance essentially on par with a comparable CPU and no clear advantage."
+    },
+    "hn_sentiment": {
+      "score": 6,
+      "justification": "Comments reference earlier successful FPGA bytecode projects and potential use in GCC bootstrapping, showing enthusiasm, while one comment notes limitations of CIL and stack design, indicating some concerns but overall a generally positive tone."
+    }
+  },
+  "summary": "Zinc is a soft‑CPU that runs OCaml bytecode directly on an FPGA, letting OCaml programs execute in hardware. It is delivered as an open‑source project with a PyPI package and supports synthesis, simulation, and emulation modes. The tool targets FPGA developers who need a hardware implementation of OCaml semantics, especially those interested in bootstrapping compilers. It installs quickly (8.7 s) and runs at comparable speed to a Chisel CPU (ratio 0.993), but the lack of extensive documentation and modest community signals keep it from being a breakout solution.",
+  "recommendation": "niche",
+  "app_url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+  "tool_url": "https://github.com/tunbury/zinc",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50869674",
+  "domain": "hardware",
+  "app_type": "hardware-robotics",
+  "enriched": {
+    "github": null,
+    "similar_github": [
+      {
+        "name": "Chisel CPU",
+        "stars": 71,
+        "repo": "rhysd/riscv32-cpu-chisel"
+      },
+      {
+        "name": "NEMU",
+        "stars": 1138,
+        "repo": "NJU-ProjectN/nemu"
+      }
+    ],
+    "pypi": {
+      "exists": true,
+      "version": "2026.12.3",
+      "summary": null,
+      "requires_python": "<4.0,>=3.10",
+      "license": null,
+      "home_page": null
+    },
+    "tests_passed": 2,
+    "tests_total": 4,
+    "sentiment": {
+      "score": 6,
+      "positive_signals": [
+        "Prior FPGA implementation of bytecode machine",
+        "Potential to bootstrap GCC with OCaml/Haskell",
+        "Nostalgic connection to classic projects"
+      ],
+      "negative_signals": [
+        "Untyped nature of CIL hampers feasibility",
+        "Stack-only architecture limits register access"
+      ],
+      "justification": "Comments reference earlier successful FPGA bytecode projects and potential use in GCC bootstrapping, showing enthusiasm, while one comment notes limitations of CIL and stack design, indicating some concerns but overall a generally positive tone.",
+      "comment_count": 5,
+      "hn_points": 136
+    }
+  }
+}
