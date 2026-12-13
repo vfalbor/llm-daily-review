@@ -1,0 +1,109 @@
+{
+  "app_name": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+  "url": "https://github.com/Pauli1Go/a12z-linux",
+  "scored_at": "2026-12-13T14:04:46.052Z",
+  "total_score": 54,
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "justification": "The repo was created today (0 days since creation) and is not a fork, but similar projects exist (Debian on ARM with 5 stars and Linux on iOS with 46 stars), indicating it is a near-duplicate effort."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Installation succeeded in 10.2 seconds, runs on consumer hardware, and requires no API key, meeting the simple‑setup criteria."
+    },
+    "current_relevance": {
+      "score": 6,
+      "justification": "As an infrastructure tool that ports Debian to an Apple A12Z iPad, it aligns with the current interest in running Linux on ARM devices, though the use case is niche."
+    },
+    "differentiation": {
+      "score": 7,
+      "justification": "The project has 88 GitHub stars, outpacing comparable tools (5 and 46 stars), providing a clear advantage in community interest."
+    },
+    "community": {
+      "score": 6,
+      "justification": "The repository has 88 stars, 1 contributor, and was updated today (0 days since last commit), indicating a modest but active community."
+    },
+    "ease_of_use": {
+      "score": 6,
+      "justification": "3 out of 6 tests passed (50%) and install succeeded, showing core functionality works but with noticeable gaps."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "There is no PyPI package and no documented API; integration relies on manual bootloader, kernel, and user‑space steps, providing only basic glue code."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No wiki, GitHub Pages, or explicit documentation signals were found, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 3,
+      "justification": "The repository was created today (0 days old) with only 1 fork and no release history, indicating an early‑stage project."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark shows a fib35 calculation in 0.05 ms, but no comparative baseline is provided, so a neutral score is used."
+    },
+    "hn_sentiment": {
+      "score": 6,
+      "justification": "Comments highlight excitement about the technical achievement and reuse of old iPads, but also express legitimate concerns about security, battery life, and usability, leading to a moderately positive overall sentiment."
+    }
+  },
+  "summary": "This project ports Debian Linux to the Apple A12Z SoC found in the 2020 iPad Pro, allowing the device to run Linux workloads. It builds the bootloader, kernel, and user space directly on the iPad without requiring an external API. The tool is suited for hobbyists and developers who want to repurpose old iPads for Linux experimentation. While it garners modest community interest (88 stars) and installs quickly, its documentation and integration pathways are minimal, and the codebase is brand new with limited maturity.",
+  "recommendation": "niche",
+  "app_url": "https://github.com/Pauli1Go/a12z-linux",
+  "tool_url": "https://github.com/Pauli1Go/a12z-linux",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50869295",
+  "domain": "infrastructure",
+  "app_type": "infra-queue",
+  "enriched": {
+    "github": {
+      "stars": 88,
+      "forks": 1,
+      "open_issues": 0,
+      "watchers": 88,
+      "contributors": 1,
+      "license": "none",
+      "language": "Shell",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 0,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": "Linux (Debian 13, GNOME) on the iPad Pro 2020 (A12Z): patch stacks, build, install and boot scripts, documentation",
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "Debian on ARM",
+        "stars": 5,
+        "repo": "jmpesp/debian-on-arm-chromebook"
+      },
+      {
+        "name": "Linux on iOS",
+        "stars": 46,
+        "repo": "SRAYANSH-GUPTA/Blackburn---Ios-Dev-on-linux"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 3,
+    "tests_total": 6,
+    "sentiment": {
+      "score": 6,
+      "positive_signals": [
+        "progress on running Debian on A12Z",
+        "potential for repurposing old iPads",
+        "community enthusiasm for unlocking hardware"
+      ],
+      "negative_signals": [
+        "security and malware concerns",
+        "battery life and power efficiency doubts",
+        "limitations of user experience on touch interface"
+      ],
+      "justification": "Comments highlight excitement about the technical achievement and reuse of old iPads, but also express legitimate concerns about security, battery life, and usability, leading to a moderately positive overall sentiment.",
+      "comment_count": 28,
+      "hn_points": 130
+    }
+  }
+}
