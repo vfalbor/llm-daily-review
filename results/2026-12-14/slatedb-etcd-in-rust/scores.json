@@ -1,0 +1,129 @@
+{
+  "app_name": "Slatedb",
+  "url": "https://github.com/slatedb/slatedb",
+  "scored_at": "2026-12-14T14:06:00.405Z",
+  "total_score": 62,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "Created 992 days ago and is not a fork, but implements an existing etcd protocol where many mature alternatives exist, making it an incremental improvement."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Install succeeded in 16.8 seconds (<30s) and a PyPI package exists (v0.18.1), indicating easy setup on consumer hardware."
+    },
+    "current_relevance": {
+      "score": 7,
+      "justification": "As a Rust‑based distributed key‑value store compatible with etcd, it addresses a common need in modern cloud‑native stacks, aligning with current infrastructure trends."
+    },
+    "differentiation": {
+      "score": 6,
+      "justification": "With 3,868 stars it has far fewer stars than etcd (52,726) and Consul (30,153), but offers a lightweight Rust implementation and a build_time of 0.001 s, giving some performance edge."
+    },
+    "community": {
+      "score": 8,
+      "justification": "The repository has 3,868 stars, 133 contributors, and was updated 2 days ago, showing an active and sizable community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "Only 0 of 1 test passed (0%) despite a successful install, indicating core functionality is not verified by the test suite."
+    },
+    "ease_of_integration": {
+      "score": 8,
+      "justification": "Provides PyPI package, gRPC and HTTP APIs, a CLI, and is licensed Apache‑2.0, making integration straightforward."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "Documentation details such as wiki, GitHub Pages, or topic count were not provided, so evidence is insufficient."
+    },
+    "maturity": {
+      "score": 7,
+      "justification": "The project is 992 days old, has 365 forks and 241 open issues, indicating a mature codebase with ongoing maintenance."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark reports only a build_time of 0.001 s with no comparative data to similar databases, so performance cannot be judged."
+    },
+    "hn_sentiment": {
+      "score": 6,
+      "justification": "Comments reveal a generally positive reception focused on performance and transparency, but also notable confusion and criticism regarding etcd compatibility and durability guarantees."
+    }
+  },
+  "summary": "Slatedb is a lightweight, distributed key‑value store written in Rust that implements the etcd protocol and offers gRPC, HTTP, and CLI interfaces. It runs locally via a simple PyPI install and builds in 0.001 seconds, targeting developers who need a Rust‑native etcd‑compatible store. The project is actively maintained with 3,868 stars and recent commits, but its test suite shows no passed tests and documentation details are sparse. Its main strength is the Rust implementation promising low‑latency performance, while the lack of comprehensive tests and limited documentation are notable drawbacks.",
+  "recommendation": "worth-watching",
+  "app_url": "https://github.com/slatedb/slatedb",
+  "tool_url": "https://github.com/slatedb/slatedb",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50788156",
+  "domain": "database",
+  "app_type": "database-nosql",
+  "enriched": {
+    "github": {
+      "stars": 3868,
+      "forks": 365,
+      "open_issues": 241,
+      "watchers": 3868,
+      "contributors": 133,
+      "license": "Apache-2.0",
+      "language": "Rust",
+      "is_fork": false,
+      "days_since_update": 2,
+      "days_since_created": 992,
+      "has_wiki": false,
+      "has_pages": true,
+      "description": "A cloud native embedded storage engine built on object storage.",
+      "topics": [
+        "database",
+        "embedded-database",
+        "lsm-tree",
+        "object-storage",
+        "rocksdb",
+        "rust",
+        "storage-engine"
+      ]
+    },
+    "similar_github": [
+      {
+        "name": "etcd",
+        "stars": 52726,
+        "repo": "etcd-io/etcd"
+      },
+      {
+        "name": "Consul",
+        "stars": 30153,
+        "repo": "hashicorp/consul"
+      },
+      {
+        "name": "ZooKeeper",
+        "stars": 12848,
+        "repo": "apache/zookeeper"
+      }
+    ],
+    "pypi": {
+      "exists": true,
+      "version": "0.18.1",
+      "summary": "A cloud native embedded storage engine built on object storage.",
+      "requires_python": ">=3.10",
+      "license": null,
+      "home_page": "https://slatedb.io"
+    },
+    "tests_passed": 0,
+    "tests_total": 1,
+    "sentiment": {
+      "score": 6,
+      "positive_signals": [
+        "Performance trade‑offs openly discussed",
+        "Low‑latency durability features",
+        "Rust implementation appealing"
+      ],
+      "negative_signals": [
+        "Confusion over etcd compatibility",
+        "Durability concerns with object storage",
+        "Mixed use‑case expectations"
+      ],
+      "justification": "Comments reveal a generally positive reception focused on performance and transparency, but also notable confusion and criticism regarding etcd compatibility and durability guarantees.",
+      "comment_count": 15,
+      "hn_points": 95
+    }
+  }
+}
