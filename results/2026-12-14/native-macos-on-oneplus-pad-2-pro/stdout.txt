@@ -1,0 +1,715 @@
+( 1/13) Installing brotli-libs (1.2.1-r0)
+( 2/13) Installing c-ares (1.34.9-r0)
+( 3/13) Installing libunistring (1.4.2-r0)
+( 4/13) Installing libidn2 (2.3.8-r0)
+( 5/13) Installing nghttp2-libs (1.71.0-r0)
+( 6/13) Installing libpsl (0.21.5-r3)
+( 7/13) Installing zstd-libs (1.6.0-r1)
+( 8/13) Installing libcurl (8.23.0-r0)
+( 9/13) Installing curl (8.23.0-r0)
+(10/13) Installing libexpat (2.11.0-r0)
+(11/13) Installing pcre2 (10.49-r0)
+(12/13) Installing git (2.56.1-r0)
+(13/13) Installing git-init-template (2.56.1-r0)
+Executing busybox-1.38.0-r9.trigger
+OK: 26.5 MiB in 51 packages
+INSTALL_OK
+BENCHMARK:install_git_time_s:0.477
+TEST_PASS:clone_repo
+BENCHMARK:clone_time_s:2.535
+BENCHMARK:source_file_count:678
+BENCHMARK:source_langs:{".c": 144, ".sh": 14, ".py": 176, ".cpp": 335, ".rs": 9}
+BENCHMARK:count_files_time_s:0.026
+TEST_FAIL:run_python_example:userland/usb-shell/test_relay.py:usage: test_relay.py [-h] [--sanitize] source
+test_relay.py: error: the following arguments are required: source
+BENCHMARK:python_example_test_relay.py_time_s:0.173
+BENCHMARK:python_example_test_relay.py_mem_peak_bytes:61627
+TEST_FAIL:run_python_example:userland/usb-shell/build.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/userland/usb-shell/build.py", line 31, in <module>
+    build(Path(sys.argv[1]))
+               ~~~~~~~~^^^
+IndexError: list index out of range
+BENCHMARK:python_example_build.py_time_s:0.062
+BENCHMARK:python_example_build.py_mem_peak_bytes:61571
+TEST_FAIL:run_python_example:userland/thermald/build.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/userland/thermald/build.py", line 34, in <module>
+    build(Path(sys.argv[1]))
+               ~~~~~~~~^^^
+IndexError: list index out of range
+BENCHMARK:python_example_build.py_time_s:0.055
+BENCHMARK:python_example_build.py_mem_peak_bytes:61531
+TEST_FAIL:run_python_example:userland/osk/build.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/userland/osk/build.py", line 40, in <module>
+    build(Path(sys.argv[1]))
+               ~~~~~~~~^^^
+IndexError: list index out of range
+BENCHMARK:python_example_build.py_time_s:0.073
+BENCHMARK:python_example_build.py_mem_peak_bytes:61491
+TEST_FAIL:run_python_example:userland/metal/prepare-bundle.py:usage: prepare-bundle.py [-h] [--signer SIGNER] template plugin turnip output
+prepare-bundle.py: error: the following arguments are required: template, plugin, turnip, output
+BENCHMARK:python_example_prepare-bundle.py_time_s:0.076
+BENCHMARK:python_example_prepare-bundle.py_mem_peak_bytes:61451
+TEST_FAIL:run_python_example:userland/menubar/make-icon.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/userland/menubar/make-icon.py", line 13, in <module>
+    from PIL import Image, ImageDraw, ImageFilter
+ModuleNotFoundError: No module named 'PIL'
+BENCHMARK:python_example_make-icon.py_time_s:0.045
+BENCHMARK:python_example_make-icon.py_mem_peak_bytes:61387
+TEST_FAIL:run_python_example:userland/menubar/build.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/userland/menubar/build.py", line 87, in <module>
+    build(Path(sys.argv[1]))
+               ~~~~~~~~^^^
+IndexError: list index out of range
+BENCHMARK:python_example_build.py_time_s:0.080
+BENCHMARK:python_example_build.py_mem_peak_bytes:61347
+TEST_FAIL:run_python_example:userland/camera/trust.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/userland/camera/trust.py", line 53, in <module>
+    Path(sys.argv[3]).write_bytes(merge(Path(sys.argv[1]).read_bytes(), sys.argv[2]))
+         ~~~~~~~~^^^
+IndexError: list index out of range
+BENCHMARK:python_example_trust.py_time_s:0.056
+BENCHMARK:python_example_trust.py_mem_peak_bytes:61307
+TEST_FAIL:run_python_example:userland/camera/build.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/userland/camera/build.py", line 48, in <module>
+    build(Path(sys.argv[1]).resolve())
+               ~~~~~~~~^^^
+IndexError: list index out of range
+BENCHMARK:python_example_build.py_time_s:0.072
+BENCHMARK:python_example_build.py_mem_peak_bytes:61267
+TEST_FAIL:run_python_example:userland/bt-probe/build.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/userland/bt-probe/build.py", line 37, in <module>
+    build(Path(sys.argv[1]))
+               ~~~~~~~~^^^
+IndexError: list index out of range
+BENCHMARK:python_example_build.py_time_s:0.061
+BENCHMARK:python_example_build.py_mem_peak_bytes:61211
+TEST_FAIL:run_python_example:userland/bench/build.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/userland/bench/build.py", line 9, in <module>
+    out=Path(sys.argv[1]); out.mkdir(parents=True,exist_ok=True)
+             ~~~~~~~~^^^
+IndexError: list index out of range
+BENCHMARK:python_example_build.py_time_s:0.061
+BENCHMARK:python_example_build.py_mem_peak_bytes:61179
+TEST_FAIL:run_python_example:tools/uefi-ufs-stage.py:usage: uefi-ufs-stage.py [-h] --tree TREE --esp-name ESP_NAME
+                         --linux-rootfs-name LINUX_ROOTFS_NAME
+uefi-ufs-stage.py: error: the following arguments are required: --tree, --esp-name, --linux-rootfs-name
+BENCHMARK:python_example_uefi-ufs-stage.py_time_s:0.055
+BENCHMARK:python_example_uefi-ufs-stage.py_mem_peak_bytes:61112
+TEST_FAIL:run_python_example:tools/uefi-ufs-read-result.py:usage: uefi-ufs-read-result.py [-h] [--console-offset CONSOLE_OFFSET] snapshot
+uefi-ufs-read-result.py: error: the following arguments are required: snapshot
+BENCHMARK:python_example_uefi-ufs-read-result.py_time_s:0.052
+BENCHMARK:python_example_uefi-ufs-read-result.py_mem_peak_bytes:61171
+TEST_FAIL:run_python_example:tools/stock-inputs.py:usage: stock-inputs.py [-h] --inputs INPUTS --ssh USER@TABLET
+stock-inputs.py: error: the following arguments are required: --inputs, --ssh
+BENCHMARK:python_example_stock-inputs.py_time_s:0.126
+BENCHMARK:python_example_stock-inputs.py_mem_peak_bytes:61112
+TEST_FAIL:run_python_example:tools/read-sleep-forensics.py:
+BENCHMARK:python_example_read-sleep-forensics.py_time_s:0.088
+BENCHMARK:python_example_read-sleep-forensics.py_mem_peak_bytes:61171
+TEST_PASS:run_python_example:tools/project_identity.py
+BENCHMARK:python_example_project_identity.py_time_s:0.075
+BENCHMARK:python_example_project_identity.py_mem_peak_bytes:61112
+TEST_FAIL:run_python_example:tools/gen-picker-assets.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tools/gen-picker-assets.py", line 17, in <module>
+    from PIL import Image, ImageDraw, ImageFont
+ModuleNotFoundError: No module named 'PIL'
+BENCHMARK:python_example_gen-picker-assets.py_time_s:0.065
+BENCHMARK:python_example_gen-picker-assets.py_mem_peak_bytes:61171
+TEST_FAIL:run_python_example:tools/fw-stage-profile.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tools/fw-stage-profile.py", line 7, in <module>
+    root, diag, secpart = map(Path, sys.argv[1:])
+    ^^^^^^^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 3, got 0)
+BENCHMARK:python_example_fw-stage-profile.py_time_s:0.046
+BENCHMARK:python_example_fw-stage-profile.py_mem_peak_bytes:61112
+TEST_FAIL:run_python_example:tools/fw-prepare-diagnostic.py:usage: fw-prepare-diagnostic.py [-h] --uefi UEFI --secpart SECPART --output
+                                OUTPUT [--unixnu UNIXNU] [--ext4 EXT4]
+fw-prepare-diagnostic.py: error: the following arguments are required: --uefi, --secpart, --output
+BENCHMARK:python_example_fw-prepare-diagnostic.py_time_s:0.087
+BENCHMARK:python_example_fw-prepare-diagnostic.py_mem_peak_bytes:61171
+TEST_FAIL:run_python_example:tools/fw-extract-stock-uefi.py:usage: fw-extract-stock-uefi.py [-h] --stock-uefi STOCK_UEFI --output OUTPUT
+                                [--fd-base FD_BASE] [--fd-size FD_SIZE]
+fw-extract-stock-uefi.py: error: the following arguments are required: --stock-uefi, --output
+BENCHMARK:python_example_fw-extract-stock-uefi.py_time_s:0.076
+BENCHMARK:python_example_fw-extract-stock-uefi.py_mem_peak_bytes:61171
+TEST_FAIL:run_python_example:tools/framebuffer-decode.py:usage: framebuffer-decode.py [-h] --boot-tag BOOT_TAG snapshot output
+framebuffer-decode.py: error: the following arguments are required: snapshot, output, --boot-tag
+BENCHMARK:python_example_framebuffer-decode.py_time_s:0.062
+BENCHMARK:python_example_framebuffer-decode.py_mem_peak_bytes:61112
+TEST_FAIL:run_python_example:tools/fetch-inputs.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tools/fetch-inputs.py", line 46, in <module>
+    import apple_aea  # noqa: E402
+    ^^^^^^^^^^^^^^^^
+  File "/tmp/onepluspad_repo/tools/apple_aea.py", line 28, in <module>
+    from cryptography.hazmat.primitives import serialization
+ModuleNotFoundError: No module named 'cryptography'
+BENCHMARK:python_example_fetch-inputs.py_time_s:0.201
+BENCHMARK:python_example_fetch-inputs.py_mem_peak_bytes:61171
+TEST_FAIL:run_python_example:tools/erhai-memory.py:usage: erhai-memory.py [-h] --fdt FDT --output OUTPUT
+erhai-memory.py: error: the following arguments are required: --fdt, --output
+BENCHMARK:python_example_erhai-memory.py_time_s:0.064
+BENCHMARK:python_example_erhai-memory.py_mem_peak_bytes:61171
+TEST_PASS:run_python_example:tools/check-docs.py
+BENCHMARK:python_example_check-docs.py_time_s:0.305
+BENCHMARK:python_example_check-docs.py_mem_peak_bytes:61112
+TEST_FAIL:run_python_example:tools/boot-stage-darwin.py:usage: boot-stage-darwin.py [-h] [--board-config BOARD_CONFIG] --memory-map
+                            MEMORY_MAP --esp-name ESP_NAME
+                            firmware
+boot-stage-darwin.py: error: the following arguments are required: firmware, --memory-map, --esp-name
+BENCHMARK:python_example_boot-stage-darwin.py_time_s:0.080
+BENCHMARK:python_example_boot-stage-darwin.py_mem_peak_bytes:61171
+TEST_FAIL:run_python_example:tools/boot-hook.py:usage: boot-hook.py [-h] (--android ANDROID | --no-android) --stage0 STAGE0
+                    --uefi UEFI [--dtb DTB] [--board BOARD] [--gop GOP]
+                    [--avbtool AVBTOOL] [--bundle BUNDLE]
+                    [--boot-manager BOOT_MANAGER] -o OUTPUT
+boot-hook.py: error: the following arguments are required: --stage0, --uefi, -o/--output
+BENCHMARK:python_example_boot-hook.py_time_s:0.110
+BENCHMARK:python_example_boot-hook.py_mem_peak_bytes:61112
+TEST_FAIL:run_python_example:tools/boot-build-kc.py:usage: boot-build-kc.py [-h] --kc KC --fd FD --dtb DTB --output OUTPUT
+                        [--adt-tools ADT_TOOLS] [--board-config BOARD_CONFIG]
+                        [--root-volume-uuid ROOT_VOLUME_UUID]
+                        [--abl-splash-region] [--esp-bundle ESP_BUNDLE]
+                        [--boot-args BOOT_ARGS] [--data-seed DATA_SEED]
+                        [--project-image PROJECT_IMAGE]
+                        [--trust-cache TRUST_CACHE] [--root-image ROOT_IMAGE]
+                        [--trust-inventory TRUST_INVENTORY] --memory-map
+                        MEMORY_MAP [--unique-chip-id HEX]
+boot-build-kc.py: error: the following arguments are required: --kc, --fd, --dtb, --output, --memory-map
+BENCHMARK:python_example_boot-build-kc.py_time_s:0.103
+BENCHMARK:python_example_boot-build-kc.py_mem_peak_bytes:61171
+TEST_FAIL:run_python_example:tools/boot-build-diagnostics.py:usage: boot-build-diagnostics.py [-h] --fd FD --dtb DTB --output OUTPUT
+                                 [--ramoops-base RAMOOPS_BASE]
+                                 [--sequence SEQUENCE] [--bark BARK]
+                                 [--bite BITE]
+boot-build-diagnostics.py: error: the following arguments are required: --fd, --dtb, --output
+BENCHMARK:python_example_boot-build-diagnostics.py_time_s:0.096
+BENCHMARK:python_example_boot-build-diagnostics.py_mem_peak_bytes:61112
+TEST_FAIL:run_python_example:tools/apple_aea.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tools/apple_aea.py", line 28, in <module>
+    from cryptography.hazmat.primitives import serialization
+ModuleNotFoundError: No module named 'cryptography'
+BENCHMARK:python_example_apple_aea.py_time_s:0.123
+BENCHMARK:python_example_apple_aea.py_mem_peak_bytes:61171
+TEST_PASS:run_python_example:tools/installer/transport.py
+BENCHMARK:python_example_transport.py_time_s:0.073
+BENCHMARK:python_example_transport.py_mem_peak_bytes:61171
+TEST_PASS:run_python_example:tools/installer/sparse.py
+BENCHMARK:python_example_sparse.py_time_s:0.059
+BENCHMARK:python_example_sparse.py_mem_peak_bytes:61171
+TEST_PASS:run_python_example:tools/installer/sensors.py
+BENCHMARK:python_example_sensors.py_time_s:0.073
+BENCHMARK:python_example_sensors.py_mem_peak_bytes:61171
+TEST_FAIL:run_python_example:tools/installer/main.py:usage: main.py [-h] --serial SERIAL [--bundle BUNDLE]
+               [--layout {macos,android-macos,linux-macos,android-linux-macos}]
+               [--android-gib ANDROID_GIB] [--linux-gib LINUX_GIB]
+               [--keep-android-linux] [--next-boot {macos,linux,android}]
+               [--work WORK] [--backup BACKUP]
+               [--android-backup ANDROID_BACKUP]
+               [--installer-image INSTALLER_IMAGE]
+               [--memory-output MEMORY_OUTPUT] [--port PORT]
+               [--fastboot FASTBOOT] [--erase-android] [--execute]
+               [{inspect,install,resume,update,restore-android}]
+main.py: error: the following arguments are required: --serial
+BENCHMARK:python_example_main.py_time_s:0.212
+BENCHMARK:python_example_main.py_mem_peak_bytes:61171
+TEST_PASS:run_python_example:tools/installer/layout.py
+BENCHMARK:python_example_layout.py_time_s:0.125
+BENCHMARK:python_example_layout.py_mem_peak_bytes:61171
+TEST_PASS:run_python_example:tools/installer/identity.py
+BENCHMARK:python_example_identity.py_time_s:0.061
+BENCHMARK:python_example_identity.py_mem_peak_bytes:61112
+TEST_FAIL:run_python_example:tools/build-support/wifi.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tools/build-support/wifi.py", line 165, in <module>
+    compile_services()
+  File "/tmp/onepluspad_repo/tools/build-support/wifi.py", line 75, in compile_services
+    subprocess.run(['/usr/bin/ccache', cc, '-target', 'arm64-apple-macos14.0', '-isysroot', sdk, '-O2',
+  File "/usr/local/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/local/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/usr/bin/ccache'
+BENCHMARK:python_example_wifi.py_time_s:0.117
+BENCHMARK:python_example_wifi.py_mem_peak_bytes:61171
+TEST_FAIL:run_python_example:tools/build-support/wifi-kexts.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tools/build-support/wifi-kexts.py", line 13, in <module>
+    driver = runpy.run_path(str(PROJECT / 'tools/build-support/drivers.py'))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 286, in run_path
+  File "<frozen runpy>", line 254, in _get_code_from_file
+FileNotFoundError: [Errno 2] No such file or directory: '/project/tools/build-support/drivers.py'
+BENCHMARK:python_example_wifi-kexts.py_time_s:0.073
+BENCHMARK:python_example_wifi-kexts.py_mem_peak_bytes:61171
+TEST_PASS:run_python_example:tools/build-support/volumes.py
+BENCHMARK:python_example_volumes.py_time_s:0.116
+BENCHMARK:python_example_volumes.py_mem_peak_bytes:61171
+TEST_FAIL:run_python_example:tools/build-support/utilities.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tools/build-support/utilities.py", line 184, in <module>
+    _container_compile()
+  File "/tmp/onepluspad_repo/tools/build-support/utilities.py", line 92, in _container_compile
+    sdk = os.environ['MACOS_SDK']
+          ~~~~~~~~~~^^^^^^^^^^^^^
+  File "<frozen os>", line 715, in __getitem__
+KeyError: 'MACOS_SDK'
+BENCHMARK:python_example_utilities.py_time_s:0.109
+BENCHMARK:python_example_utilities.py_mem_peak_bytes:61171
+TEST_FAIL:run_python_example:tools/build-support/turnip.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tools/build-support/turnip.py", line 221, in <module>
+    main()
+  File "/tmp/onepluspad_repo/tools/build-support/turnip.py", line 158, in main
+    sdk = Path(os.environ['MACOS_SDK'])
+               ~~~~~~~~~~^^^^^^^^^^^^^
+  File "<frozen os>", line 715, in __getitem__
+KeyError: 'MACOS_SDK'
+BENCHMARK:python_example_turnip.py_time_s:0.086
+BENCHMARK:python_example_turnip.py_mem_peak_bytes:61171
+TEST_PASS:run_python_example:tools/build-support/trustcache.py
+BENCHMARK:python_example_trustcache.py_time_s:0.050
+BENCHMARK:python_example_trustcache.py_mem_peak_bytes:61171
+TEST_FAIL:run_python_example:tools/build-support/rotate.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tools/build-support/rotate.py", line 131, in <module>
+    _container_compile()
+  File "/tmp/onepluspad_repo/tools/build-support/rotate.py", line 63, in _container_compile
+    sdk = os.environ['MACOS_SDK']
+          ~~~~~~~~~~^^^^^^^^^^^^^
+  File "<frozen os>", line 715, in __getitem__
+KeyError: 'MACOS_SDK'
+BENCHMARK:python_example_rotate.py_time_s:0.093
+BENCHMARK:python_example_rotate.py_mem_peak_bytes:61112
+TEST_PASS:run_python_example:tools/build-support/product_cache.py
+BENCHMARK:python_example_product_cache.py_time_s:0.064
+BENCHMARK:python_example_product_cache.py_mem_peak_bytes:61171
+TEST_PASS:run_python_example:tools/build-support/preflight.py
+BENCHMARK:python_example_preflight.py_time_s:0.097
+BENCHMARK:python_example_preflight.py_mem_peak_bytes:61171
+TEST_FAIL:run_python_example:tools/build-support/normalize-bluetooth-codeless.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tools/build-support/normalize-bluetooth-codeless.py", line 72, in <module>
+    normalize(Path(sys.argv[1]), Path(sys.argv[2]))
+                   ~~~~~~~~^^^
+IndexError: list index out of range
+BENCHMARK:python_example_normalize-bluetooth-codeless.py_time_s:0.050
+BENCHMARK:python_example_normalize-bluetooth-codeless.py_mem_peak_bytes:61171
+TEST_FAIL:run_python_example:tools/build-support/metal.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tools/build-support/metal.py", line 167, in <module>
+    main()
+  File "/tmp/onepluspad_repo/tools/build-support/metal.py", line 141, in main
+    list(pool.map(_compile_objc, units))
+  File "/usr/local/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/usr/local/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/onepluspad_repo/tools/build-support/metal.py", line 60, in _compile_objc
+    run('/usr/bin/ccache', '/usr/lib/llvm-21/bin/clang++', '-target', 'arm64e-apple-macos14.0', '-isysroot', SDK,
+  File "/tmp/onepluspad_repo/tools/build-support/metal.py", line 22, in run
+    subprocess.run([str(a) for a in args], check=True, **kwargs)
+  File "/usr/local/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/local/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/usr/bin/ccache'
+BENCHMARK:python_example_metal.py_time_s:0.105
+BENCHMARK:python_example_metal.py_mem_peak_bytes:61171
+TEST_FAIL:run_python_example:tools/build-support/kernel.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tools/build-support/kernel.py", line 21, in <module>
+    PIN = tomllib.loads((PROJECT / 'pins/kernel-build.lock.toml').read_text())
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/project/pins/kernel-build.lock.toml'
+BENCHMARK:python_example_kernel.py_time_s:0.089
+BENCHMARK:python_example_kernel.py_mem_peak_bytes:61171
+TEST_FAIL:run_python_example:tools/build-support/kdk-headers.py:usage: kdk-headers.py [-h] (--dmg DMG | --url URL) [--sha256 SHA256]
+                      [--cache CACHE]
+                      output
+kdk-headers.py: error: the following arguments are required: output
+BENCHMARK:python_example_kdk-headers.py_time_s:0.142
+BENCHMARK:python_example_kdk-headers.py_mem_peak_bytes:61171
+TEST_FAIL:run_python_example:tools/build-support/graphics.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tools/build-support/graphics.py", line 15, in <module>
+    SDK = Path(os.environ['MACOS_SDK'])
+               ~~~~~~~~~~^^^^^^^^^^^^^
+  File "<frozen os>", line 715, in __getitem__
+KeyError: 'MACOS_SDK'
+BENCHMARK:python_example_graphics.py_time_s:0.059
+BENCHMARK:python_example_graphics.py_mem_peak_bytes:61171
+TEST_FAIL:run_python_example:tools/build-support/drivers.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tools/build-support/drivers.py", line 31, in <module>
+    PIN = tomllib.loads((PROJECT / 'pins/kernel-build.lock.toml').read_text())
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/project/pins/kernel-build.lock.toml'
+BENCHMARK:python_example_drivers.py_time_s:0.103
+BENCHMARK:python_example_drivers.py_mem_peak_bytes:61171
+TEST_PASS:run_python_example:tools/build-support/desktop.py
+BENCHMARK:python_example_desktop.py_time_s:0.101
+BENCHMARK:python_example_desktop.py_mem_peak_bytes:61171
+TEST_FAIL:run_python_example:tools/build-support/decompress-kernelcache.py:usage: decompress-kernelcache.py [-h] [--sha256 SHA256] input output
+decompress-kernelcache.py: error: the following arguments are required: input, output
+BENCHMARK:python_example_decompress-kernelcache.py_time_s:0.077
+BENCHMARK:python_example_decompress-kernelcache.py_mem_peak_bytes:61171
+TEST_PASS:run_python_example:tools/build-support/deb_extract.py
+BENCHMARK:python_example_deb_extract.py_time_s:0.066
+BENCHMARK:python_example_deb_extract.py_mem_peak_bytes:61112
+TEST_FAIL:run_python_example:tools/build-support/darling_macos.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tools/build-support/darling_macos.py", line 188, in <module>
+    sys.exit(relay(sys.argv[1:]))
+             ^^^^^^^^^^^^^^^^^^^
+  File "/tmp/onepluspad_repo/tools/build-support/darling_macos.py", line 93, in relay
+    with socketserver.UnixStreamServer('/link-service/ld.sock', Handler) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/socketserver.py", line 457, in __init__
+    self.server_bind()
+  File "/usr/local/lib/python3.12/socketserver.py", line 478, in server_bind
+    self.socket.bind(self.server_address)
+FileNotFoundError: [Errno 2] No such file or directory
+BENCHMARK:python_example_darling_macos.py_time_s:0.090
+BENCHMARK:python_example_darling_macos.py_mem_peak_bytes:61171
+TEST_PASS:run_python_example:tools/build-support/darling.py
+BENCHMARK:python_example_darling.py_time_s:0.094
+BENCHMARK:python_example_darling.py_mem_peak_bytes:61171
+TEST_PASS:run_python_example:tools/build-support/compile_cache.py
+BENCHMARK:python_example_compile_cache.py_time_s:0.050
+BENCHMARK:python_example_compile_cache.py_mem_peak_bytes:61171
+TEST_FAIL:run_python_example:tools/build-support/compact-kc-linkedit.py:A kernel collection's shared __LINKEDIT reduced to what its entries use.
+
+  compact-kc-linkedit.py IN.bin OUT.bin
+
+The KC builder keeps the base collection's whole __LINKEDIT and appends the kernel's symbols and the chained fixups. 27.3's mac17j
+collection keeps full symbol tables for all of its 370 kexts (one 17.5 MB string pool), of which ours keeps 48: about 25 MB of the
+built collection is the symbols of kexts it dropped, and the RAM image has to stay under the UEFI's 256 MiB kernel region
+(tooling/bootimg/build-ram-images.py IMAGE_MAX_BYTES; docs/k273-line.md §4).
+
+The new __LINKEDIT starts where the entries' __LINKEDIT starts (after the __LINKINFO segments, which stay where they are) and holds,
+per entry: its symbol table (nlists), the strings those name (one new pool for the Apple kexts, which share one; the kernel keeps
+its own table), its indirect symbol table and its function starts; then the top-level chained fixups. Every LC_SYMTAB,
+LC_DYSYMTAB, LC_FUNCTION_STARTS, LC_DYLD_CHAINED_FIXUPS and __LINKEDIT segment command is rewritten for the new offsets; symbols
+keep their values, types, sections and order (indirect tables and dysymtab ranges index them). Nothing outside __LINKEDIT moves.
+The file is a flat image (file offset = vmaddr - base), so it simply ends earlier. Checked after writing: every entry's symbols read
+back with the same names and values as in IN.
+BENCHMARK:python_example_compact-kc-linkedit.py_time_s:0.052
+BENCHMARK:python_example_compact-kc-linkedit.py_mem_peak_bytes:61171
+TEST_FAIL:run_python_example:tools/build-support/collection.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tools/build-support/collection.py", line 463, in <module>
+    main()
+  File "/tmp/onepluspad_repo/tools/build-support/collection.py", line 403, in main
+    keep = KEEP.read_text().split()
+           ^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/project/kernel/config/desktop-kc-keep.txt'
+BENCHMARK:python_example_collection.py_time_s:0.100
+BENCHMARK:python_example_collection.py_mem_peak_bytes:61171
+TEST_FAIL:run_python_example:tools/build-support/coalesce-weak.py:usage: coalesce-weak.py [-h] [--report] objects out
+coalesce-weak.py: error: the following arguments are required: objects, out
+BENCHMARK:python_example_coalesce-weak.py_time_s:0.071
+BENCHMARK:python_example_coalesce-weak.py_mem_peak_bytes:61171
+TEST_FAIL:run_python_example:tools/build-support/check-family-abi.py:Are the Apple family classes our native kexts derive from the same in two kernel collections?
+
+  check-family-abi.py REFERENCE_KC TARGET_KC [CLASS ...]      (default: the IOMobileGraphicsFamily, IOGPUFamily-free set below)
+
+For each class: the vtable (slot count, every slot's PAC diversity and the symbol it holds) and the instance size its OSMetaClass
+constructor passes. The native kexts' generated declarations (the k27 tree's scripts/gen-iomfb-abi.py, run by
+tooling/k27/build-native-gop-display.sh) and the subclass layouts are made from one collection; this says whether they hold for the
+other. The 27.3 line uses it to take the IOMobileFramebuffer declarations generated from the 27.0.1 vma2 collection (whose
+AppleParavirtDisplay names the pure virtual slots) for 27.3's mac17j collection, which has no IOMobileFramebufferLegacy subclass.
+Exit 0 when every class matches, 1 otherwise (each difference printed). --vtables-only: exit 0 when the vtables match, whatever
+the instance sizes (then printed as `size CLASS REFERENCE TARGET`, for a caller that lays the subclass out by the target's size).
+Reads the k27 tree's scripts (SM8750_K27_TREE).
+BENCHMARK:python_example_check-family-abi.py_time_s:0.067
+BENCHMARK:python_example_check-family-abi.py_mem_peak_bytes:61112
+TEST_FAIL:run_python_example:tools/build-support/avbtool.py:
+BENCHMARK:python_example_avbtool.py_time_s:0.142
+BENCHMARK:python_example_avbtool.py_mem_peak_bytes:61171
+TEST_PASS:run_python_example:tools/build-support/audio.py
+BENCHMARK:python_example_audio.py_time_s:0.075
+BENCHMARK:python_example_audio.py_mem_peak_bytes:61171
+TEST_PASS:run_python_example:tools/build-support/kc/ptrauth_disc.py
+BENCHMARK:python_example_ptrauth_disc.py_time_s:0.023
+BENCHMARK:python_example_ptrauth_disc.py_mem_peak_bytes:61171
+TEST_PASS:run_python_example:tools/build-support/kc/kc_reloc.py
+BENCHMARK:python_example_kc_reloc.py_time_s:0.031
+BENCHMARK:python_example_kc_reloc.py_mem_peak_bytes:61171
+TEST_PASS:run_python_example:tools/build-support/kc/kc_native.py
+BENCHMARK:python_example_kc_native.py_time_s:0.036
+BENCHMARK:python_example_kc_native.py_mem_peak_bytes:61171
+TEST_FAIL:run_python_example:tools/build-support/kc/kc27-layout.py:usage: kc27-layout.py [-h] [--write WRITE] --keep-file KEEP_FILE --natives
+                      NATIVES
+                      kc kernel
+kc27-layout.py: error: the following arguments are required: kc, kernel, --keep-file, --natives
+BENCHMARK:python_example_kc27-layout.py_time_s:0.072
+BENCHMARK:python_example_kc27-layout.py_mem_peak_bytes:61171
+TEST_FAIL:run_python_example:tools/build-support/kc/kc-vtable.py:usage: kc-vtable.py [-h] [--base BASE] kc cls
+kc-vtable.py: error: the following arguments are required: kc, cls
+BENCHMARK:python_example_kc-vtable.py_time_s:0.077
+BENCHMARK:python_example_kc-vtable.py_mem_peak_bytes:61112
+TEST_FAIL:run_python_example:tools/build-support/kc/kc-build273.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tools/build-support/kc/kc-build273.py", line 84, in <module>
+    main()
+  File "/tmp/onepluspad_repo/tools/build-support/kc/kc-build273.py", line 48, in main
+    layout = json.loads(Path(os.environ['KC_SEGADDRS_JSON']).read_text())
+                             ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "<frozen os>", line 715, in __getitem__
+KeyError: 'KC_SEGADDRS_JSON'
+BENCHMARK:python_example_kc-build273.py_time_s:0.112
+BENCHMARK:python_example_kc-build273.py_mem_peak_bytes:61171
+TEST_FAIL:run_python_example:tools/build-support/kc/kc-build.py:usage: kc-build.py [-h] [--keep [KEEP ...]] [--native [NATIVE ...]]
+                   kc kernel output
+kc-build.py: error: the following arguments are required: kc, kernel, output
+BENCHMARK:python_example_kc-build.py_time_s:0.094
+BENCHMARK:python_example_kc-build.py_mem_peak_bytes:61171
+TEST_FAIL:run_python_example:tools/build-support/kc/gen-iomfb-abi.py:usage: gen-iomfb-abi.py [-h] kc output
+gen-iomfb-abi.py: error: the following arguments are required: kc, output
+BENCHMARK:python_example_gen-iomfb-abi.py_time_s:0.077
+BENCHMARK:python_example_gen-iomfb-abi.py_mem_peak_bytes:61171
+TEST_PASS:run_python_example:tools/build-support/kc/fileset_kc.py
+BENCHMARK:python_example_fileset_kc.py_time_s:0.041
+BENCHMARK:python_example_fileset_kc.py_mem_peak_bytes:61171
+TEST_FAIL:run_python_example:tools/boot-switch/build.py:usage: build.py [--host OUT_BIN [BOARD_TOML] [CFLAGS...]] | OUTPUT_DIR [BOARD_TOML]
+BENCHMARK:python_example_build.py_time_s:0.075
+BENCHMARK:python_example_build.py_mem_peak_bytes:61171
+TEST_FAIL:run_python_example:tests/turnip/test_export_tool.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tests/turnip/test_export_tool.py", line 8, in <module>
+    from tests.turnip.test_builtin_shader_pack import REPO, SOURCE_ID, TURNIP, embedded_bytes, pack_body, with_digest
+ModuleNotFoundError: No module named 'tests'
+BENCHMARK:python_example_test_export_tool.py_time_s:0.097
+BENCHMARK:python_example_test_export_tool.py_mem_peak_bytes:61171
+TEST_PASS:run_python_example:tests/turnip/test_builtin_shader_pack.py
+BENCHMARK:python_example_test_builtin_shader_pack.py_time_s:4.802
+BENCHMARK:python_example_test_builtin_shader_pack.py_mem_peak_bytes:61171
+TEST_FAIL:run_python_example:tests/turnip/test_autotune_mode.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tests/turnip/test_autotune_mode.py", line 11, in <module>
+    root = Path(sys.argv[1])
+                ~~~~~~~~^^^
+IndexError: list index out of range
+BENCHMARK:python_example_test_autotune_mode.py_time_s:0.053
+BENCHMARK:python_example_test_autotune_mode.py_mem_peak_bytes:61171
+TEST_FAIL:run_python_example:tests/turnip/run_builtin_variant_test.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tests/turnip/run_builtin_variant_test.py", line 87, in <module>
+    main()
+  File "/tmp/onepluspad_repo/tests/turnip/run_builtin_variant_test.py", line 27, in main
+    out = Path(os.environ['OUT']).resolve()
+               ~~~~~~~~~~^^^^^^^
+  File "<frozen os>", line 715, in __getitem__
+KeyError: 'OUT'
+BENCHMARK:python_example_run_builtin_variant_test.py_time_s:0.089
+BENCHMARK:python_example_run_builtin_variant_test.py_mem_peak_bytes:61171
+TEST_PASS:run_python_example:tests/tools/test_xnu_tree.py
+BENCHMARK:python_example_test_xnu_tree.py_time_s:1.873
+BENCHMARK:python_example_test_xnu_tree.py_mem_peak_bytes:61171
+TEST_PASS:run_python_example:tests/tools/test_read_sleep_forensics.py
+BENCHMARK:python_example_test_read_sleep_forensics.py_time_s:0.298
+BENCHMARK:python_example_test_read_sleep_forensics.py_mem_peak_bytes:61203
+TEST_PASS:run_python_example:tests/tools/test_pr_check.py
+BENCHMARK:python_example_test_pr_check.py_time_s:10.373
+BENCHMARK:python_example_test_pr_check.py_mem_peak_bytes:61144
+TEST_PASS:run_python_example:tests/tools/test_apple_sdk.py
+BENCHMARK:python_example_test_apple_sdk.py_time_s:0.222
+BENCHMARK:python_example_test_apple_sdk.py_mem_peak_bytes:61203
+TEST_FAIL:run_python_example:tests/metal/test_texture_view_descriptor.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tests/metal/test_texture_view_descriptor.py", line 10, in <module>
+    out, sdk = map(Path, sys.argv[1:])
+    ^^^^^^^^
+ValueError: not enough values to unpack (expected 2, got 0)
+BENCHMARK:python_example_test_texture_view_descriptor.py_time_s:0.054
+BENCHMARK:python_example_test_texture_view_descriptor.py_mem_peak_bytes:61203
+TEST_FAIL:run_python_example:tests/metal/test_texture_layout_protocol.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tests/metal/test_texture_layout_protocol.py", line 10, in <module>
+    out, sdk = map(Path, sys.argv[1:])
+    ^^^^^^^^
+ValueError: not enough values to unpack (expected 2, got 0)
+BENCHMARK:python_example_test_texture_layout_protocol.py_time_s:0.054
+BENCHMARK:python_example_test_texture_layout_protocol.py_mem_peak_bytes:61203
+TEST_FAIL:run_python_example:tests/metal/test_texture_hazard_mode.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tests/metal/test_texture_hazard_mode.py", line 10, in <module>
+    out, sdk = map(Path, sys.argv[1:])
+    ^^^^^^^^
+ValueError: not enough values to unpack (expected 2, got 0)
+BENCHMARK:python_example_test_texture_hazard_mode.py_time_s:0.055
+BENCHMARK:python_example_test_texture_hazard_mode.py_mem_peak_bytes:61203
+TEST_FAIL:run_python_example:tests/metal/test_resource_group_membership.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tests/metal/test_resource_group_membership.py", line 10, in <module>
+    out, sdk = map(Path, sys.argv[1:])
+    ^^^^^^^^
+ValueError: not enough values to unpack (expected 2, got 0)
+BENCHMARK:python_example_test_resource_group_membership.py_time_s:0.056
+BENCHMARK:python_example_test_resource_group_membership.py_mem_peak_bytes:61203
+TEST_FAIL:run_python_example:tests/metal/test_pipeline_facts.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tests/metal/test_pipeline_facts.py", line 10, in <module>
+    out, sdk = map(Path, sys.argv[1:])
+    ^^^^^^^^
+ValueError: not enough values to unpack (expected 2, got 0)
+BENCHMARK:python_example_test_pipeline_facts.py_time_s:0.053
+BENCHMARK:python_example_test_pipeline_facts.py_mem_peak_bytes:61203
+TEST_FAIL:run_python_example:tests/metal/test_indirect_argument_layout_bridge.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tests/metal/test_indirect_argument_layout_bridge.py", line 10, in <module>
+    out = Path(sys.argv[1])
+               ~~~~~~~~^^^
+IndexError: list index out of range
+BENCHMARK:python_example_test_indirect_argument_layout_bridge.py_time_s:0.053
+BENCHMARK:python_example_test_indirect_argument_layout_bridge.py_mem_peak_bytes:61203
+TEST_FAIL:run_python_example:tests/metal/test_indirect_argument_layout.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tests/metal/test_indirect_argument_layout.py", line 9, in <module>
+    out, sdk = map(Path, sys.argv[1:])
+    ^^^^^^^^
+ValueError: not enough values to unpack (expected 2, got 0)
+BENCHMARK:python_example_test_indirect_argument_layout.py_time_s:0.057
+BENCHMARK:python_example_test_indirect_argument_layout.py_mem_peak_bytes:61203
+TEST_FAIL:run_python_example:tests/metal/test_heap_allocated_size.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tests/metal/test_heap_allocated_size.py", line 10, in <module>
+    out = Path(sys.argv[1])
+               ~~~~~~~~^^^
+IndexError: list index out of range
+BENCHMARK:python_example_test_heap_allocated_size.py_time_s:0.053
+BENCHMARK:python_example_test_heap_allocated_size.py_mem_peak_bytes:61203
+TEST_FAIL:run_python_example:tests/metal/test_function_attribute_classes.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tests/metal/test_function_attribute_classes.py", line 10, in <module>
+    out, sdk = map(Path, sys.argv[1:])
+    ^^^^^^^^
+ValueError: not enough values to unpack (expected 2, got 0)
+BENCHMARK:python_example_test_function_attribute_classes.py_time_s:0.060
+BENCHMARK:python_example_test_function_attribute_classes.py_mem_peak_bytes:61203
+TEST_FAIL:run_python_example:tests/metal/test_device_query_abi.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tests/metal/test_device_query_abi.py", line 11, in <module>
+    out, sdk = map(Path, sys.argv[1:])
+    ^^^^^^^^
+ValueError: not enough values to unpack (expected 2, got 0)
+BENCHMARK:python_example_test_device_query_abi.py_time_s:0.071
+BENCHMARK:python_example_test_device_query_abi.py_mem_peak_bytes:61203
+TEST_FAIL:run_python_example:tests/metal/test_coreml_mps_spi.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tests/metal/test_coreml_mps_spi.py", line 9, in <module>
+    out, sdk = map(Path, sys.argv[1:])
+    ^^^^^^^^
+ValueError: not enough values to unpack (expected 2, got 0)
+BENCHMARK:python_example_test_coreml_mps_spi.py_time_s:0.054
+BENCHMARK:python_example_test_coreml_mps_spi.py_mem_peak_bytes:61203
+TEST_FAIL:run_python_example:tests/metal/test_command_queue_descriptor.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tests/metal/test_command_queue_descriptor.py", line 10, in <module>
+    frontend = frontend_source()
+               ^^^^^^^^^^^^^^^^^
+  File "/tmp/onepluspad_repo/tests/metal/submit_frontend.py", line 11, in frontend_source
+    return (NATIVE_METAL / 'NativeBridgeMetalFrontend.mm').read_text()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'userland/metal/NativeMetal/NativeBridgeMetalFrontend.mm'
+BENCHMARK:python_example_test_command_queue_descriptor.py_time_s:0.073
+BENCHMARK:python_example_test_command_queue_descriptor.py_mem_peak_bytes:61203
+TEST_FAIL:run_python_example:tests/metal/submit_frontend.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tests/metal/submit_frontend.py", line 62, in <module>
+    emit(frontend_source(), Path(sys.argv[1]))
+         ^^^^^^^^^^^^^^^^^
+  File "/tmp/onepluspad_repo/tests/metal/submit_frontend.py", line 11, in frontend_source
+    return (NATIVE_METAL / 'NativeBridgeMetalFrontend.mm').read_text()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'userland/metal/NativeMetal/NativeBridgeMetalFrontend.mm'
+BENCHMARK:python_example_submit_frontend.py_time_s:0.046
+BENCHMARK:python_example_submit_frontend.py_mem_peak_bytes:61203
+TEST_FAIL:run_python_example:tests/metal/submit_expressions.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tests/metal/submit_expressions.py", line 6, in <module>
+    inner = Path(sys.argv[1]).read_text().splitlines()
+                 ~~~~~~~~^^^
+IndexError: list index out of range
+BENCHMARK:python_example_submit_expressions.py_time_s:0.043
+BENCHMARK:python_example_submit_expressions.py_mem_peak_bytes:61203
+TEST_FAIL:run_python_example:tests/metal/simdgroup_matrix_expressions.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tests/metal/simdgroup_matrix_expressions.py", line 30, in <module>
+    patch = Path(sys.argv[1]).read_text()
+                 ~~~~~~~~^^^
+IndexError: list index out of range
+BENCHMARK:python_example_simdgroup_matrix_expressions.py_time_s:0.054
+BENCHMARK:python_example_simdgroup_matrix_expressions.py_mem_peak_bytes:61203
+TEST_FAIL:run_python_example:tests/metal/host_tile_store_bounds.py:Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tests/metal/host_tile_store_bounds.py", line 63, in <module>
+    main()
+  File "/tmp/onepluspad_repo/tests/metal/host_tile_store_bounds.py", line 40, in main
+    patch_path = Path(sys.argv[1])
+                      ~~~~~~~~^^^
+IndexError: list index out of range
+BENCHMARK:python_example_host_tile_store_bounds.py_time_s:0.044
+BENCHMARK:python_example_host_tile_store_bounds.py_mem_peak_bytes:61203
+TEST_PASS:run_python_example:tests/linux_uefi/test_linux_uefi.py
+BENCHMARK:python_example_test_linux_uefi.py_time_s:0.610
+BENCHMARK:python_example_test_linux_uefi.py_mem_peak_bytes:61203
+TEST_PASS:run_python_example:tests/kernel/test_darwin26_abi.py
+BENCHMARK:python_example_test_darwin26_abi.py_time_s:0.085
+BENCHMARK:python_example_test_darwin26_abi.py_mem_peak_bytes:61203
+TEST_FAIL:run_python_example:tests/installer/test_transport.py:E.....E
+======================================================================
+ERROR: test_fastboot_executable_records_exact_argv (__main__.TransportTest.test_fastboot_executable_records_exact_argv)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tests/installer/test_transport.py", line 193, in test_fastboot_executable_records_exact_argv
+    self.assertEqual(fb.variable('current-slot'), 'a')
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/onepluspad_repo/tools/installer/transport.py", line 256, in variable
+    out = self.run('getvar', name)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/onepluspad_repo/tools/installer/transport.py", line 247, in run
+    result = subprocess.run(command, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/local/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+PermissionError: [Errno 13] Permission denied: '/tmp/tmph9gfjbqu/fake-fastboot'
+
+======================================================================
+ERROR: test_serial_roundtrip_and_exit_status (__main__.TransportTest.test_serial_roundtrip_and_exit_status)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/onepluspad_repo/tests/installer/test_transport.py", line 64, in test_serial_roundtrip_and_exit_status
+    process = subprocess.Popen(command,
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/local/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'bash'
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.055s
+
+FAILED (errors=2)
+BENCHMARK:python_example_test_transport.py_time_s:0.218
+BENCHMARK:python_example_test_transport.py_mem_peak_bytes:61203
