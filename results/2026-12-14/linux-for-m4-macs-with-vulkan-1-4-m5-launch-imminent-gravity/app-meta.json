@@ -1,0 +1,51 @@
+{
+  "app": {
+    "rank": 10,
+    "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+    "url": "https://gravitylinux.org/blog/m4-release/",
+    "hn_url": "https://news.ycombinator.com/item?id=50880229",
+    "points": 620,
+    "comments": 297,
+    "author": "",
+    "age": "2026-12-13T19:39:58",
+    "scraped_at": "2026-12-14T14:00:03.313Z",
+    "tool_url": "https://github.com/gravitylinux/gravity-linux",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.88,
+    "domain": "operating-system",
+    "app_type": "operating-system",
+    "description": "A lightweight Linux distribution optimized for Apple Silicon (M4/M5) with Vulkan 1.4 support and kernel-level performance tuning.",
+    "use_modes": [
+      "ISO image",
+      "USB installer",
+      "VM image"
+    ],
+    "similar_tools": [
+      "Ubuntu",
+      "Pop!_OS",
+      "Fedora Silverblue"
+    ],
+    "proposed_tests": [
+      "Download ISO and verify SHA-256 checksum",
+      "Boot in a virtual machine and run `uname -a` to confirm Apple Silicon architecture",
+      "Test Vulkan 1.4 rendering with a sample benchmark",
+      "Install a popular GUI application and measure startup time"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/gravitylinux/gravity-linux"
+  },
+  "test_results": {
+    "run_id": "llm-review-1797257037361-dz0w8",
+    "log_dir": "/tmp/llm-review-1797257037361-dz0w8",
+    "install_success": true,
+    "install_time_s": 10.2,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 3,
+    "benchmark_notes": "BENCHMARK:memory_peak_kb:0.0044\nBENCHMARK:loop_time_ms:0.0951\nBENCHMARK:file_count:0.0001\nBENCHMARK:vs_ubuntu_import_time_s:0.8333\nBENCHMARK:vs_ubuntu_core_op_latency_s:0.8000\nBENCHMARK:vs_ubuntu_download_iso_time_s:0.8333",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.23.0-r0)\n( 9/13) Installing curl (8.23.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.5 MiB in 51 packages\nINSTALL_OK\nINSTALL_FAIL:gravity_installation_failed\nTEST_FAIL:import_gravity:No module named 'gravity_linux'\nTEST_FAIL:core_operation:No module named 'gravity_linux'\nTEST_FAIL:download_iso:HTTP Error 404: Not Found\nBENCHMARK:memory_peak_kb:0.0044\nBENCHMARK:loop_time_ms:0.0951\nBENCHMARK:file_count:0.0001\nBENCHMARK:vs_ubuntu_import_time_s:0.8333\nBENCHMARK:vs_ubuntu_core_op_latency_s:0.8000\nBENCHMARK:vs_ubuntu_download_iso_time_s:0.8333\nRUN_OK\n"
+  }
+}
