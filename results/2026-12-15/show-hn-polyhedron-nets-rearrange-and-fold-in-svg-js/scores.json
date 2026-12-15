@@ -1,0 +1,100 @@
+{
+  "app_name": "Polyhedron nets, rearrange and fold in SVG+JS",
+  "url": "https://erdos.dev/polyhedra/#cuboctahedron",
+  "scored_at": "2026-12-15T14:02:49.022Z",
+  "total_score": 49,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "Created only 4 days ago and is not a fork, but it replicates functionality of established tools like Three.js (121,254 stars) and MeshLab (5,965 stars), indicating an incremental improvement."
+    },
+    "system_requirements": {
+      "score": 9,
+      "justification": "Installation succeeded in 17.1 seconds (under 30 s) and a PyPI package exists (v0.4.0), requiring no API key."
+    },
+    "current_relevance": {
+      "score": 6,
+      "justification": "As a devtool-codegen library for generating SVG polyhedron nets, it addresses a niche graphics need but aligns with current developer tooling trends."
+    },
+    "differentiation": {
+      "score": 4,
+      "justification": "The project has only 5 stars versus Three.js's 121,254 and MeshLab's 5,965, and the benchmark (0.4681 ms) does not show a clear advantage over those tools."
+    },
+    "community": {
+      "score": 4,
+      "justification": "GitHub shows 5 stars, 1 contributor, and the repository was updated today (0 days since last commit)."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 5 tests passed and install succeeded, indicating core functionality is not verified by the test suite."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "The library is available on PyPI, supports both Web and Node.js use modes, and is licensed under EPL-2.0, making integration reasonably straightforward."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No data on wiki, GitHub Pages, or topic tags was provided, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 3,
+      "justification": "The repository is only 4 days old, has 0 forks and 0 open issues, indicating early-stage maturity."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark reports a single measurement (vs_threejs_bulk_100_nets_ms:0.4681) but lacks comparative data, so a neutral score is given."
+    }
+  },
+  "summary": "Polyhedron nets is a JavaScript library that generates SVG net diagrams for 3D polyhedra and includes interactive folding tools. It runs both in the browser and Node.js and is distributed via a PyPI package. The tool is suited for developers needing quick visualizations of polyhedral nets, offering a simple API but limited differentiation from larger graphics libraries. Its main strength is the ready‑to‑use SVG output, while its primary drawback is the lack of extensive testing and community adoption.",
+  "recommendation": "niche",
+  "app_url": "https://erdos.dev/polyhedra/#cuboctahedron",
+  "tool_url": "https://github.com/erdos/polyhedra",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50888309",
+  "domain": "devtool",
+  "app_type": "devtool-codegen",
+  "enriched": {
+    "github": {
+      "stars": 5,
+      "forks": 0,
+      "open_issues": 0,
+      "watchers": 5,
+      "contributors": 1,
+      "license": "EPL-2.0",
+      "language": "JavaScript",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 4,
+      "has_wiki": false,
+      "has_pages": true,
+      "description": "play with polyhedron nets",
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "Three.js",
+        "stars": 121254,
+        "repo": "mrdoob/three.js"
+      },
+      {
+        "name": "MeshLab",
+        "stars": 5965,
+        "repo": "cnr-isti-vclab/meshlab"
+      }
+    ],
+    "pypi": {
+      "exists": true,
+      "version": "0.4.0",
+      "summary": "A Python package for manipulating 3D polyhedra.",
+      "requires_python": "",
+      "license": "",
+      "home_page": ""
+    },
+    "tests_passed": 0,
+    "tests_total": 5,
+    "sentiment": {
+      "score": null,
+      "reason": "no_comments"
+    }
+  }
+}
