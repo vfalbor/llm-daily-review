@@ -1,0 +1,50 @@
+{
+  "app": {
+    "rank": 10,
+    "title": "MacBooks can feel what you type: read keystrokes from the built‑in motion sensor",
+    "url": "https://github.com/ds-kimi/keytremor",
+    "hn_url": "https://news.ycombinator.com/item?id=50896804",
+    "points": 387,
+    "comments": 126,
+    "author": "",
+    "age": "2026-12-14T20:43:21",
+    "scraped_at": "2026-12-15T14:00:04.310Z",
+    "is_reviewable": true,
+    "tool_url": "https://github.com/ds-kimi/keytremor",
+    "source_type": "tool",
+    "confidence": 0.93,
+    "domain": "security",
+    "app_type": "sec-secrets",
+    "description": "A lightweight daemon that reads keystrokes from the built‑in motion sensor of MacBooks to detect user input patterns.",
+    "use_modes": [
+      "CLI",
+      "Daemon"
+    ],
+    "similar_tools": [
+      "keylogger",
+      "KeystrokeDB",
+      "MacOS sensor API tools"
+    ],
+    "proposed_tests": [
+      "Build and run keytremor on a test MacBook, verify daemon starts.",
+      "Simulate keystroke input via virtual device, ensure keystrokes are captured.",
+      "Run a baseline test without keytremor, compare CPU usage to baseline.",
+      "Check output logs for expected key codes and timestamps."
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/ds-kimi/keytremor"
+  },
+  "test_results": {
+    "run_id": "llm-review-1797343254674-m3cbf",
+    "log_dir": "/tmp/llm-review-1797343254674-m3cbf",
+    "install_success": true,
+    "install_time_s": 29.3,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 2,
+    "benchmark_notes": "BENCHMARK:script_runtime_s:0.11\nBENCHMARK:env_memory_mb:7894.09",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nINSTALL_FAIL:Command '['/usr/local/bin/python', '-m', 'pip', 'install', '--no-cache-dir', 'keytremor']' returned non-zero exit status 1.\nINSTALL_OK\nTEST_FAIL:import_keytremor:No module named 'keytremor'\nTEST_FAIL:dummy_operation_latency:No module named 'keytremor'\nBENCHMARK:script_runtime_s:0.11\nBENCHMARK:env_memory_mb:7894.09\nRUN_OK\n"
+  }
+}
