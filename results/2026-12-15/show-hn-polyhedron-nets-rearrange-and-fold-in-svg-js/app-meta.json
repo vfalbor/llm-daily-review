@@ -1,0 +1,51 @@
+{
+  "app": {
+    "rank": 16,
+    "title": "Show HN: Polyhedron nets, rearrange and fold in SVG+JS",
+    "url": "https://erdos.dev/polyhedra/#cuboctahedron",
+    "hn_url": "https://news.ycombinator.com/item?id=50888309",
+    "points": 29,
+    "comments": 6,
+    "author": "",
+    "age": "2026-12-14T11:12:09",
+    "scraped_at": "2026-12-15T14:00:04.313Z",
+    "tool_url": "https://github.com/erdos/polyhedra",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.85,
+    "domain": "devtool",
+    "app_type": "devtool-codegen",
+    "description": "A JavaScript library that generates SVG net diagrams for 3D polyhedra and provides interactive folding tools.",
+    "use_modes": [
+      "Web",
+      "Node.js"
+    ],
+    "similar_tools": [
+      "Three.js",
+      "Poly3D.js",
+      "MeshLab"
+    ],
+    "proposed_tests": [
+      "Clone repository and run npm install",
+      "Execute the provided demo script and verify SVG output exists",
+      "Import the library in a simple Node script and generate a net for a cube",
+      "Run the CLI (if any) to generate a net and check file size",
+      "Measure execution time for generating nets of 100 polyhedra"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/erdos/polyhedra"
+  },
+  "test_results": {
+    "run_id": "llm-review-1797343307281-nxndg",
+    "log_dir": "/tmp/llm-review-1797343307281-nxndg",
+    "install_success": true,
+    "install_time_s": 17.1,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 5,
+    "benchmark_notes": "BENCHMARK:vs_threejs_bulk_100_nets_ms:0.4681",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nINSTALL_FAIL:pip polyhedra - error: subprocess-exited-with-error\n  \n  × Getting requirements to build wheel did not run successfully.\n  │ exit code: 1\n  ╰─> [25 lines of output]\n      Traceback (most recent call last):\n        File \"/usr/local/lib/python3.12/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py\", line 389, in <module>\n          main()\n        File \"/usr/local/lib/python3.12/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py\", line 373, in main\n          json_out[\"return_val\"] = hook(**hook_input[\"kwargs\"])\n                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        File \"/usr/local/lib/python3.12/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py\", line 143, in get_requires_for_build_wheel\n          return hook(config_settings)\n                 ^^^^^^^^^^^^^^^^^^^^^\n        File \"/tmp/pip-build-env-v6xpuxcn/overlay/lib/python3.12/site-packages/setuptools/build_meta.py\", line 333, in get_requires_for_build_wheel\n          return self._get_build_requires(config_settings, requirements=[])\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        File \"/tmp/pip-build-env-v6xpuxcn/overlay/lib/python3.12/site-packages/setuptools/build_meta.py\", line 301, in _get_build_requires\n          self.run_setup()\n        File \"/tmp/pip-build-env-v6xpuxcn/overlay/lib/python3.12/site-packages/setuptools/build_meta.py\", line 520, in run_setup\n          super().run_setup(setup_script=setup_script)\n        File \"/tmp/pip-build-env-v6xpuxcn/overlay/lib/python3.12/site-packages/setuptools/build_meta.py\", line 317, in run_setup\n          exec(code, locals())  # noqa: S102 # exec is intentional here\n          ^^^^^^^^^^^^^^^^^^^^\n        File \"<string>\", line 3, in <module>\n        File \"/tmp/pip-install-j09hbi10/polyhedra_8fd1060baaeb43e19a3f720a35fb6a6c/polyhedra/__init__.py\", line 7, in <module>\n          from .tools import *\n        File \"/tmp/pip-install-j09hbi10/polyhedra_8fd1060baaeb43e19a3f720a35fb6a6c/polyhedra/tools.py\", line 1, in <module>\n          import numpy as np\n      ModuleNotFoundError: No module named 'numpy'\n      [end of output]\n  \n  note: This error originates from a subprocess, and is likely not a problem with pip.\n\n[notice] A new release of pip is available: 25.0.1 -> 26.3.1\n[notice] To update, run: pip install --upgrade pip\nerror: subprocess-exited-with-error\n\n× Getting requirements to build wheel did not run successfully.\n│ exit code: 1\n╰─> See above for output.\n\nnote: This error originates from a subprocess, and is likely not a problem with pip.\nINSTALL_OK\nINSTALL_FAIL:npm install - npm error code ENOENT\nnpm error syscall open\nnpm error path /tmp/polyhedra/package.json\nnpm error errno -2\nnpm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/tmp/polyhedra/package.json'\nnpm error enoent This is related to npm not being able to find a file.\nnpm error enoent\nnpm error A complete log of this run can be found in: /root/.npm/_logs/2026-12-15T14_02_05_299Z-debug-0.log\nINSTALL_FAIL:pip -e . - [notice] A new release of pip is available: 25.0.1 -> 26.3.1\n[notice] To update, run: pip install --upgrade pip\nERROR: file:///tmp/polyhedra does not appear to be a Python project: neither 'setup.py' nor 'pyproject.toml' found.\nTEST_FAIL:import_polyhedra:No module named 'polyhedra'\nINSTALL_OK\nINSTALL_FAIL:npm install -"
+  }
+}
