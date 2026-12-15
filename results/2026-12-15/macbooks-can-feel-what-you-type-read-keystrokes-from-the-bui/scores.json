@@ -1,0 +1,101 @@
+{
+  "app_name": "keytremor",
+  "url": "https://github.com/ds-kimi/keytremor",
+  "scored_at": "2026-12-15T14:01:45.616Z",
+  "total_score": 52,
+  "scores": {
+    "novelty": {
+      "score": 7,
+      "justification": "Created 1 day ago, not a fork, and uses a unique MacBook motion sensor approach unlike the 2,921-star keylogger, indicating a meaningful new angle."
+    },
+    "system_requirements": {
+      "score": 6,
+      "justification": "Install succeeded in 29.3 seconds but no PyPI package exists, requiring manual setup."
+    },
+    "current_relevance": {
+      "score": 5,
+      "justification": "A security‑secrets daemon for MacBooks; relevant to niche sensor‑based security use cases but not a broad LLM workflow."
+    },
+    "differentiation": {
+      "score": 7,
+      "justification": "Has 379 stars versus 2,921 stars for the closest keylogger, and its benchmark shows a script runtime of 0.11 s, suggesting speed advantage."
+    },
+    "community": {
+      "score": 6,
+      "justification": "The repo has 379 stars, 1 contributor, and was updated today (0 days since last commit)."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 2 tests passed despite successful install, indicating core functionality is not reliably verified."
+    },
+    "ease_of_integration": {
+      "score": 4,
+      "justification": "Only a CLI/Daemon interface is provided, no PyPI package or REST API, making automation harder."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No data on wiki, GitHub pages, or topic tags was provided, so evidence is insufficient."
+    },
+    "maturity": {
+      "score": 3,
+      "justification": "Repository created 1 day ago, 31 forks, and zero open issues indicate an early-stage project."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark reports a script runtime of 0.11 s, but no comparative data to similar tools is available."
+    }
+  },
+  "summary": "keytremor is a lightweight daemon that reads keystrokes from a MacBook's built‑in motion sensor. It runs as a CLI or background daemon written in Python and does not require an API key. The tool targets security researchers or developers needing sensor‑based key detection on macOS. It stands out for its novel use of motion data and a fast 0.11 s runtime, but its immature codebase and lack of integration hooks limit broader adoption.",
+  "recommendation": "niche",
+  "app_url": "https://github.com/ds-kimi/keytremor",
+  "tool_url": "https://github.com/ds-kimi/keytremor",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50896804",
+  "domain": "security",
+  "app_type": "sec-secrets",
+  "enriched": {
+    "github": {
+      "stars": 379,
+      "forks": 31,
+      "open_issues": 0,
+      "watchers": 379,
+      "contributors": 1,
+      "license": "MIT",
+      "language": "Python",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 1,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
+      "topics": [
+        "accelerometer",
+        "apple-silicon",
+        "gyroscope",
+        "keystroke-inference",
+        "macbook",
+        "machine-learning",
+        "macos",
+        "privacy",
+        "pytorch",
+        "security-research",
+        "side-channel",
+        "swift"
+      ]
+    },
+    "similar_github": [
+      {
+        "name": "keylogger",
+        "stars": 2921,
+        "repo": "aydinnyunus/Keylogger"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 2,
+    "sentiment": {
+      "score": null,
+      "reason": "no_comments"
+    }
+  }
+}
