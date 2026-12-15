@@ -1,0 +1,129 @@
+( 1/13) Installing brotli-libs (1.2.1-r0)
+( 2/13) Installing c-ares (1.34.9-r0)
+( 3/13) Installing libunistring (1.4.2-r0)
+( 4/13) Installing libidn2 (2.3.8-r0)
+( 5/13) Installing nghttp2-libs (1.71.0-r0)
+( 6/13) Installing libpsl (0.21.5-r3)
+( 7/13) Installing zstd-libs (1.6.0-r1)
+( 8/13) Installing libcurl (8.24.0-r0)
+( 9/13) Installing curl (8.24.0-r0)
+(10/13) Installing libexpat (2.11.0-r0)
+(11/13) Installing pcre2 (10.49-r0)
+(12/13) Installing git (2.56.1-r0)
+(13/13) Installing git-init-template (2.56.1-r0)
+Executing busybox-1.38.0-r9.trigger
+OK: 26.6 MiB in 51 packages
+INSTALL_OK
+INSTALL_FAIL:pip polyhedra - error: subprocess-exited-with-error
+  
+  × Getting requirements to build wheel did not run successfully.
+  │ exit code: 1
+  ╰─> [25 lines of output]
+      Traceback (most recent call last):
+        File "/usr/local/lib/python3.12/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 389, in <module>
+          main()
+        File "/usr/local/lib/python3.12/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 373, in main
+          json_out["return_val"] = hook(**hook_input["kwargs"])
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "/usr/local/lib/python3.12/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 143, in get_requires_for_build_wheel
+          return hook(config_settings)
+                 ^^^^^^^^^^^^^^^^^^^^^
+        File "/tmp/pip-build-env-v6xpuxcn/overlay/lib/python3.12/site-packages/setuptools/build_meta.py", line 333, in get_requires_for_build_wheel
+          return self._get_build_requires(config_settings, requirements=[])
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "/tmp/pip-build-env-v6xpuxcn/overlay/lib/python3.12/site-packages/setuptools/build_meta.py", line 301, in _get_build_requires
+          self.run_setup()
+        File "/tmp/pip-build-env-v6xpuxcn/overlay/lib/python3.12/site-packages/setuptools/build_meta.py", line 520, in run_setup
+          super().run_setup(setup_script=setup_script)
+        File "/tmp/pip-build-env-v6xpuxcn/overlay/lib/python3.12/site-packages/setuptools/build_meta.py", line 317, in run_setup
+          exec(code, locals())  # noqa: S102 # exec is intentional here
+          ^^^^^^^^^^^^^^^^^^^^
+        File "<string>", line 3, in <module>
+        File "/tmp/pip-install-j09hbi10/polyhedra_8fd1060baaeb43e19a3f720a35fb6a6c/polyhedra/__init__.py", line 7, in <module>
+          from .tools import *
+        File "/tmp/pip-install-j09hbi10/polyhedra_8fd1060baaeb43e19a3f720a35fb6a6c/polyhedra/tools.py", line 1, in <module>
+          import numpy as np
+      ModuleNotFoundError: No module named 'numpy'
+      [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+error: subprocess-exited-with-error
+
+× Getting requirements to build wheel did not run successfully.
+│ exit code: 1
+╰─> See above for output.
+
+note: This error originates from a subprocess, and is likely not a problem with pip.
+INSTALL_OK
+INSTALL_FAIL:npm install - npm error code ENOENT
+npm error syscall open
+npm error path /tmp/polyhedra/package.json
+npm error errno -2
+npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/tmp/polyhedra/package.json'
+npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+npm error A complete log of this run can be found in: /root/.npm/_logs/2026-12-15T14_02_05_299Z-debug-0.log
+INSTALL_FAIL:pip -e . - [notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+ERROR: file:///tmp/polyhedra does not appear to be a Python project: neither 'setup.py' nor 'pyproject.toml' found.
+TEST_FAIL:import_polyhedra:No module named 'polyhedra'
+INSTALL_OK
+INSTALL_FAIL:npm install - npm error code ENOENT
+npm error syscall open
+npm error path /tmp/polyhedra_repo/package.json
+npm error errno -2
+npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/tmp/polyhedra_repo/package.json'
+npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+npm error A complete log of this run can be found in: /root/.npm/_logs/2026-12-15T14_02_07_501Z-debug-0.log
+TEST_SKIP:demo_script:demo.js not found
+TEST_FAIL:node_generate_cube:node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'polyhedra'
+Require stack:
+- /tmp/polyhedra_repo/cube_test.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.require (node:internal/modules/cjs/loader:1713:12)
+    at require (node:internal/modules/helpers:332:16)
+    at Object.<anonymous> (/tmp/polyhedra_repo/cube_test.js:2:25)
+    at Module._compile (node:internal/modules/cjs/loader:1968:14) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [ '/tmp/polyhedra_repo/cube_test.js' ]
+}
+
+Node.js v26.15.0
+TEST_SKIP:cli:CLI script not found
+TEST_FAIL:bulk_generation:node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'polyhedra'
+Require stack:
+- /tmp/polyhedra_repo/bulk_test.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.require (node:internal/modules/cjs/loader:1713:12)
+    at require (node:internal/modules/helpers:332:16)
+    at Object.<anonymous> (/tmp/polyhedra_repo/bulk_test.js:2:25)
+    at Module._compile (node:internal/modules/cjs/loader:1968:14) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [ '/tmp/polyhedra_repo/bulk_test.js' ]
+}
+
+Node.js v26.15.0
+BENCHMARK:vs_threejs_bulk_100_nets_ms:0.4681
+RUN_OK
