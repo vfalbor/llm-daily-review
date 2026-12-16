@@ -1,0 +1,51 @@
+{
+  "app": {
+    "rank": 30,
+    "title": "The 'magical' Shell history: Atuin",
+    "url": "https://swissmakers.ch/en/shell-history-atuin/",
+    "hn_url": "https://news.ycombinator.com/item?id=50900295",
+    "points": 77,
+    "comments": 47,
+    "author": "",
+    "age": "2026-12-15T02:48:19",
+    "scraped_at": "2026-12-16T14:00:03.315Z",
+    "tool_url": "https://github.com/atuinsh/atuin",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.92,
+    "domain": "devtool",
+    "app_type": "devtool-cli",
+    "description": "A fast, privacy‑preserving shell history manager that syncs across devices via encrypted sync.",
+    "use_modes": [
+      "CLI",
+      "Shell integration (zsh, bash, fish)"
+    ],
+    "similar_tools": [
+      "zsh-autosuggestions",
+      "fasd",
+      "mcfly"
+    ],
+    "proposed_tests": [
+      "Install atuin via package manager and run `atuin init` to create a local database.",
+      "Execute `echo hello | atuin track` and verify the entry appears in history.",
+      "Run `atuin sync --upload` and confirm data uploads to the cloud endpoint.",
+      "Measure latency of history lookup for 10,000 entries.",
+      "Test encryption by inspecting the sync payload and ensuring it is base64 encoded."
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/atuinsh/atuin"
+  },
+  "test_results": {
+    "run_id": "llm-review-1797429822499-hhjcf",
+    "log_dir": "/tmp/llm-review-1797429822499-hhjcf",
+    "install_success": true,
+    "install_time_s": 37.1,
+    "basic_run_success": true,
+    "tests_passed": 1,
+    "tests_total": 5,
+    "benchmark_notes": "BENCHMARK:apk_install_time_s:6.63\nBENCHMARK:encryption_payload_encoded_len:52\nBENCHMARK:vs_fzf_lookup_ratio:1.60",
+    "error_log": "  * If you need ICU with non-English locales and legacy charset support, install\n  * package icu-data-full.\n    Updating crates.io index\n Downloading crates ...\n  Downloaded atuin v18.28.0\n  Installing atuin v18.28.0\n    Updating crates.io index\nwarning: package `serde v1.0.229` in Cargo.lock is yanked in registry `crates-io`\nwarning: package `serde_core v1.0.229` in Cargo.lock is yanked in registry `crates-io`\nwarning: package `serde_derive v1.0.229` in Cargo.lock is yanked in registry `crates-io`\n    Updating crates.io index\n Downloading crates ...\n  Downloaded anstream v1.0.0\n  Downloaded anstyle-query v1.1.5\n  Downloaded ansi-to-tui v8.0.1\n  Downloaded adler2 v2.0.1\n  Downloaded atoi v2.0.0\n  Downloaded anstyle v1.0.14\n  Downloaded atomic-waker v1.1.2\n  Downloaded anyhow v1.0.104\n  Downloaded approx v0.5.1\n  Downloaded async-stream-impl v0.3.6\n  Downloaded atomic v0.6.1\n  Downloaded async-stream v0.3.6\n  Downloaded base64-simd v0.8.0\n  Downloaded anstyle-parse v1.0.0\n  Downloaded bit-set v0.5.3\n  Downloaded clap_lex v1.1.0\n  Downloaded colorchoice v1.0.5\n  Downloaded block-buffer v0.12.1\n  Downloaded compression-core v0.4.34\n  Downloaded castaway v0.2.4\n  Downloaded getrandom v0.4.3\n  Downloaded cfg-if v1.0.4\n  Downloaded cfg_aliases v0.2.2\n  Downloaded byteorder-lite v0.1.0\n  Downloaded cfg_aliases v0.1.1\n  Downloaded by_address v1.2.1\n  Downloaded compare v0.0.6\n  Downloaded itoa v1.0.18\n  Downloaded konst_macro_rules v0.2.19\n  Downloaded lab v0.11.0\n  Downloaded atuin-wrapped-film v18.28.0\n  Downloaded base64ct v1.8.3\n  Downloaded beef v0.5.2\n  Downloaded block-buffer v0.10.4\n  Downloaded bytemuck_derive v1.12.1\n  Downloaded bytesize v2.7.0\n  Downloaded byteview v0.10.2\n  Downloaded chacha20 v0.9.1\n  Downloaded cipher v0.4.4\n  Downloaded clap-couture-derive v0.1.1\n  Downloaded cmov v0.5.4\n  Downloaded concurrent-queue v2.5.0\n  Downloaded const_format_proc_macros v0.2.37\n  Downloaded generic-array v0.14.7\n  Downloaded getrandom v0.3.4\n  Downloaded hex v0.4.3\n  Downloaded i18n-embed-impl v0.8.4\n  Downloaded ident_case v1.0.1\n  Downloaded idna_adapter v1.2.2\n  Downloaded indenter v0.3.4\n  Downloaded inotify-sys v0.1.8\n  Downloaded pulldown-cmark-escape v0.11.0\n  Downloaded rustc-hash v1.1.0\n  Downloaded salsa20 v0.10.2\n  Downloaded sha1_smol v1.0.1\n  Downloaded argon2 v0.5.3\n  Downloaded arraydeque v0.5.1\n  Downloaded arrayvec v0.7.8\n  Downloaded async-trait v0.1.92\n  Downloaded atuin-kv v18.28.0\n  Downloaded atuin-vt100 v0.19.2\n  Downloaded atuin-vte v0.15.1\n  Downloaded autocfg v1.5.1\n  Downloaded axum-core v0.5.6\n  Downloaded bit-set v0.11.1\n  Downloaded bit-vec v0.6.3\n  Downloaded bit-vec v0.10.1\n  Downloaded bitflags v1.3.2\n  Downloaded bs58 v0.5.1\n  Downloaded clap_derive v4.6.7\n  Downloaded colored v3.1.1\n  Downloaded console v0.16.8\n  Downloaded const-oid v0.9.6\n  Downloaded httpdate v1.0.3\n  Downloaded instability v0.3.12\n  Downloaded intl-memoizer v0.5.3\n  Downloaded is_terminal_polyfill v1.70.2\n  Downloaded jiff-static v1.0.1\n  Dow",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\n( 1/28) Installing libgcc (15.2.0-r9)\n( 2/28) Installing jansson (2.15.1-r0)\n( 3/28) Installing libstdc++ (15.2.0-r9)\n( 4/28) Installing binutils (2.45.1-r1)\n( 5/28) Installing libgcc-static (15.2.0-r9)\n( 6/28) Installing libgomp (15.2.0-r9)\n( 7/28) Installing libatomic (15.2.0-r9)\n( 8/28) Installing gmp (6.3.0-r4)\n( 9/28) Installing isl26 (0.26-r2)\n(10/28) Installing mpfr4 (4.2.2-r0)\n(11/28) Installing mpc1 (1.3.1-r1)\n(12/28) Installing gcc (15.2.0-r9)\n(13/28) Installing musl-dev (1.2.6-r7)\n(14/28) Installing libxml2 (2.13.9-r5)\n(15/28) Installing llvm23-libs (23.1.6-r0)\n(16/28) Installing scudo-malloc (23.1.6-r0)\n(17/28) Installing rust (1.100.1-r0)\n(18/28) Installing libssh2 (1.11.1-r4)\n(19/28) Installing cargo (1.100.1-r0)\n(20/28) Installing ada-libs (4.1.1-r0)\n(21/28) Installing hdrhistogram-c (0.12.1-r0)\n(22/28) Installing icu-data-en (78.3-r0)\n  Executing icu-data-en-78.3-r0.post-install\n(23/28) Installing icu-libs (78.3-r0)\n(24/28) Installing llhttp (9.4.4-r0)\n(25/28) Installing simdjson (5.2.0-r0)\n(26/28) Installing simdutf (9.4.0-r0)\n(27/28) Installing nodejs (26.15.0-r1)\n(28/28) Installing npm (12.2.3-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 711.4 MiB in 79 packages\nINSTALL_OK | install_apk:nodejs npm git cargo rust\nBENCHMARK:apk_install_time_s:6.63\nINSTALL_FAIL:cargo_install:atuin:Command '['cargo', 'install', 'atuin']' returned non-zero exit status 101.\nINSTALL_FAIL:cargo_build:Command '['cargo', 'install', '--path', '.']' returned non-zero exit status 101.\nINSTALL_FAIL:atuin_installation\nTEST_FAIL:init:[Errno 2] No such file or directory: 'atuin'\nTEST_FAIL:track:[Errno 2] No such file or directory: 'atuin'\nTEST_FAIL:sync_upload:[Errno 2] No such file or directory: 'atuin'\nTEST_FAIL:lookup_latency:[Errno 2] No such file or directory: 'atuin'\nTEST_PASS:encryption_payload\nBENCHMARK:encryption_payload_encoded_len:52\nBENCHMARK:vs_fzf_lookup_ratio:1.60\nRUN_OK\n"
+  }
+}
