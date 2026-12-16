@@ -1,0 +1,93 @@
+{
+  "app_name": "hotd0g",
+  "url": "https://github.com/lostfnm/hotd0g",
+  "scored_at": "2026-12-16T14:01:28.897Z",
+  "total_score": 46,
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "justification": "The repo is only 4 days old and is not a fork, but it offers a zero‑day iOS exploit similar to Metasploit and ExploitDB, which have far more stars, indicating it is an incremental clone."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Installation succeeded in 12.7 s, well under the 30 s threshold, and the tool runs locally without needing an API key."
+    },
+    "current_relevance": {
+      "score": 6,
+      "justification": "As a sec‑scanner targeting a critical iOS kernel bug, it addresses a niche but still relevant security need in the current ecosystem."
+    },
+    "differentiation": {
+      "score": 4,
+      "justification": "It has 1,644 stars versus Metasploit's 39,834 and ExploitDB's 7,863, and benchmark ratios are 0, showing no clear performance edge."
+    },
+    "community": {
+      "score": 7,
+      "justification": "The project has 1,644 stars, 1 contributor, and was updated 4 days ago, indicating an active but modest community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 2 tests passed (0%) despite successful installation, indicating core functionality is not verified."
+    },
+    "ease_of_integration": {
+      "score": 3,
+      "justification": "The tool is a CLI only, has no PyPI package, and offers no API, making integration into pipelines difficult."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No explicit data on wiki, pages, or topics was provided, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 4,
+      "justification": "The repository is only 4 days old, has 335 forks and 1 open issue, suggesting early‑stage development."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark data shows import time of 0.92 ms and core operation latency of 0.19 ms, but no comparative figures are available."
+    }
+  },
+  "summary": "hotd0g is a CLI tool that provides a zero‑day exploit for iOS kernel vulnerabilities. It is written in Objective‑C and runs locally without requiring any API keys. The tool is aimed at security researchers who need a direct exploit for iOS devices. Installation is fast (12.7 s) but none of its unit tests pass and documentation is minimal. While it reports sub‑millisecond latency, there is no evidence of performance advantage over established frameworks like Metasploit.",
+  "recommendation": "niche",
+  "app_url": "https://github.com/lostfnm/hotd0g",
+  "tool_url": "https://github.com/lostfnm/hotd0g",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50906571",
+  "domain": "security",
+  "app_type": "sec-scanner",
+  "enriched": {
+    "github": {
+      "stars": 1644,
+      "forks": 335,
+      "open_issues": 1,
+      "watchers": 1644,
+      "contributors": 1,
+      "license": "GPL-3.0",
+      "language": "Objective-C",
+      "is_fork": false,
+      "days_since_update": 4,
+      "days_since_created": 4,
+      "has_wiki": false,
+      "has_pages": false,
+      "description": null,
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "Metasploit",
+        "stars": 39834,
+        "repo": "rapid7/metasploit-framework"
+      },
+      {
+        "name": "ExploitDB",
+        "stars": 7863,
+        "repo": "offensive-security/exploitdb"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 2,
+    "sentiment": {
+      "score": null,
+      "reason": "no_comments"
+    }
+  }
+}
