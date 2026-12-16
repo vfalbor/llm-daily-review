@@ -1,0 +1,124 @@
+{
+  "app_name": "OpenPilot 1.0",
+  "url": "https://blog.comma.ai/openpilot1.0/",
+  "scored_at": "2026-12-16T14:02:34.057Z",
+  "total_score": 69,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "The repository is 3674 days old and is not a fork, indicating it is an established project rather than a brand‑new approach; similar tools exist with comparable functionality."
+    },
+    "system_requirements": {
+      "score": 9,
+      "justification": "Installation succeeded in 13.8 seconds (<30 s) and the package is available on PyPI, requiring no API key."
+    },
+    "current_relevance": {
+      "score": 7,
+      "justification": "As a devtool for self‑driving stacks, it addresses ongoing interest in autonomous‑vehicle AI, fitting current industry trends."
+    },
+    "differentiation": {
+      "score": 8,
+      "justification": "With 64,748 stars it trails Apollo (77,515) but outperforms Autoware (+425%) and nuPlan (+6020%), showing a clear advantage in community adoption."
+    },
+    "community": {
+      "score": 9,
+      "justification": "The project has 64,748 stars, 757 contributors, and was updated today (0 days since last commit), reflecting a very active community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 4 tests passed (0%), indicating core functionality is not verified despite a successful install."
+    },
+    "ease_of_integration": {
+      "score": 8,
+      "justification": "A PyPI package exists, the tool offers CLI, Web UI, and SDK modes, and it is released under MIT license, making integration straightforward."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No explicit data on wiki, GitHub pages, or topic tags was provided, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 8,
+      "justification": "The repo is 3674 days old, has 11,529 forks and 196 open issues, indicating a mature, production‑ready project."
+    },
+    "performance": {
+      "score": 7,
+      "justification": "Benchmark shows an import time of 0.941 s and an infinite import‑ratio versus Apollo, suggesting a performance advantage though exact numbers are not quantified."
+    },
+    "hn_sentiment": {
+      "score": 7,
+      "justification": "The majority of comments praise OpenPilot’s 1.0 release as a significant achievement and highlight its impressive performance, but a notable portion raises legitimate questions about the adequacy of training data and legal/insurance implications."
+    }
+  },
+  "summary": "OpenPilot 1.0 is an open‑source self‑driving stack that provides perception, planning, and control through a modular architecture. It is distributed as a Python package on PyPI and can be accessed via CLI, a web UI, or an SDK. The tool is aimed at automotive engineers and researchers building autonomous‑vehicle prototypes who need a ready‑made stack. Its large community and long‑standing maturity are strong points, while the lack of passing functional tests reveals usability gaps.",
+  "recommendation": "worth-watching",
+  "app_url": "https://blog.comma.ai/openpilot1.0/",
+  "tool_url": "https://github.com/commaai/openpilot",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50909348",
+  "domain": "other",
+  "app_type": "devtool",
+  "enriched": {
+    "github": {
+      "stars": 64748,
+      "forks": 11529,
+      "open_issues": 196,
+      "watchers": 64748,
+      "contributors": 757,
+      "license": "MIT",
+      "language": "Python",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 3674,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "topics": [
+        "advanced-driver-assistance-systems",
+        "driver-assistance-systems",
+        "robotics"
+      ]
+    },
+    "similar_github": [
+      {
+        "name": "Apollo",
+        "stars": 77515,
+        "repo": "chrislgarry/Apollo-11"
+      },
+      {
+        "name": "Autoware",
+        "stars": 12322,
+        "repo": "autowarefoundation/autoware"
+      },
+      {
+        "name": "nuPlan",
+        "stars": 1058,
+        "repo": "motional/nuplan-devkit"
+      }
+    ],
+    "pypi": {
+      "exists": true,
+      "version": "0.1",
+      "summary": "openpilot by commaai",
+      "requires_python": null,
+      "license": "MIT",
+      "home_page": "https://github.com/commaai/openpilot"
+    },
+    "tests_passed": 0,
+    "tests_total": 4,
+    "sentiment": {
+      "score": 7,
+      "positive_signals": [
+        "accomplishment",
+        "impressive",
+        "innovation"
+      ],
+      "negative_signals": [
+        "data sufficiency concerns",
+        "legal/insurance worries"
+      ],
+      "justification": "The majority of comments praise OpenPilot’s 1.0 release as a significant achievement and highlight its impressive performance, but a notable portion raises legitimate questions about the adequacy of training data and legal/insurance implications.",
+      "comment_count": 30,
+      "hn_points": 965
+    }
+  }
+}
