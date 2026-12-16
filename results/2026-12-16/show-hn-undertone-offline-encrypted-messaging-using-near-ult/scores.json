@@ -1,0 +1,116 @@
+{
+  "app_name": "Undertone",
+  "url": "https://sparkyniner.github.io/undertone/",
+  "scored_at": "2026-12-16T14:03:40.216Z",
+  "total_score": 54,
+  "scores": {
+    "novelty": {
+      "score": 7,
+      "justification": "The repo was created 1 day ago, is not a fork, and implements a unique near‑ultrasonic offline messaging approach unlike the high‑star tools Keybase (9,274 stars) and Silent Phone (126 stars)."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded (true) in 35.4 seconds and the package is available on PyPI (v0.3.0), indicating a fairly straightforward setup."
+    },
+    "current_relevance": {
+      "score": 6,
+      "justification": "As a devtool‑cli for offline encrypted messaging, it addresses niche security needs but aligns with current interest in privacy‑preserving communication."
+    },
+    "differentiation": {
+      "score": 6,
+      "justification": "With only 17 GitHub stars versus Keybase's 9,274, Undertone offers a distinct modality (ultrasonic sound) that no listed alternative provides, though no benchmark advantage is shown."
+    },
+    "community": {
+      "score": 3,
+      "justification": "The repository has 17 stars, a single contributor, and was last updated today, indicating a very small and nascent community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 4 tests passed (0/4) and while the basic run succeeded, the lack of passing tests suggests core usability issues."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "The tool is published on PyPI and offers CLI, Desktop GUI, and WebAssembly modes, but it lacks a license and provides no explicit API, requiring manual glue code."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No wiki or GitHub Pages information is provided; documentation details are unavailable, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 3,
+      "justification": "The repository is 1 day old, has 0 forks and 0 open issues, indicating an early‑stage alpha release."
+    },
+    "performance": {
+      "score": 3,
+      "justification": "Benchmark output shows a help latency of 10,742 ms and a clone time of 1.20 s, but without comparative data the performance appears average."
+    },
+    "hn_sentiment": {
+      "score": 8,
+      "justification": "HN comments yield a sentiment score of 8/10 with 91 points across 15 comments, highlighting praise for the novel ultrasonic approach despite some technical concerns."
+    }
+  },
+  "summary": "Undertone is a lightweight offline encrypted messaging tool that transmits data between devices using near‑ultrasonic sound. It is built as a CLI, desktop Electron app, and WebAssembly module and is distributed via a PyPI package. It suits developers or hobbyists needing network‑less secure communication, especially for IoT or educational demos. The standout strength is its novel ultrasonic transmission method, while the main caveat is the immature codebase with no passing tests and very limited community support.",
+  "recommendation": "niche",
+  "app_url": "https://sparkyniner.github.io/undertone/",
+  "tool_url": "https://github.com/sparkyniner/undertone",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50914988",
+  "domain": "devtool",
+  "app_type": "devtool-cli",
+  "enriched": {
+    "github": {
+      "stars": 17,
+      "forks": 0,
+      "open_issues": 0,
+      "watchers": 17,
+      "contributors": 1,
+      "license": "none",
+      "language": "HTML",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 1,
+      "has_wiki": true,
+      "has_pages": true,
+      "description": "Send encrypted texts between phones and laptops using sound. Works offline in the browser, with no Bluetooth, app install or extra hardware.",
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "Keybase",
+        "stars": 9274,
+        "repo": "keybase/client"
+      },
+      {
+        "name": "Silent Phone",
+        "stars": 126,
+        "repo": "SilentCircle/silent-phone-android"
+      }
+    ],
+    "pypi": {
+      "exists": true,
+      "version": "0.3.0",
+      "summary": "Voice typing for Linux. Talk it. Type it. Ship it.",
+      "requires_python": ">=3.10",
+      "license": null,
+      "home_page": null
+    },
+    "tests_passed": 0,
+    "tests_total": 4,
+    "sentiment": {
+      "score": 8,
+      "positive_signals": [
+        "Innovative use of near‑ultrasonic audio",
+        "Potential for IoT/education applications",
+        "Community praise and support"
+      ],
+      "negative_signals": [
+        "Android microphone permission issues",
+        "Low data transfer rate and audible noise",
+        "Limited adoption due to existing solutions"
+      ],
+      "justification": "Comments overwhelmingly praise the novel approach and highlight potential uses, while a few users note technical hurdles such as Android permissions and slow transfer speeds, indicating generally positive reception with minor concerns.",
+      "comment_count": 15,
+      "hn_points": 91
+    }
+  }
+}
