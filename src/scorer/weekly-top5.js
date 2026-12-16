@@ -34,13 +34,17 @@ const WEIGHTS = {
 };
 
 export async function runWeeklyTop5() {
-  // Window: last 7 days ending now (covers Sat+Sun of previous week through Friday)
+  // Window: previous Saturday and Sunday (the weekend before this Friday)
   const now = new Date();
-  const weekEnd = new Date(now);
-  weekEnd.setHours(23, 59, 59, 999);
-  const weekStart = new Date(now);
-  weekStart.setDate(now.getDate() - 6);
-  weekStart.setHours(0, 0, 0, 0);
+  // From Friday: Saturday was -6 days, Sunday was -5 days
+  const saturday = new Date(now);
+  saturday.setDate(now.getDate() - 6);
+  saturday.setHours(0, 0, 0, 0);
+  const sunday = new Date(now);
+  sunday.setDate(now.getDate() - 5);
+  sunday.setHours(23, 59, 59, 999);
+  const weekStart = saturday;
+  const weekEnd = sunday;
 
   const weekLabel = getISOWeek(weekStart);
 

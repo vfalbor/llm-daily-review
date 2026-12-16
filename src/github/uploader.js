@@ -76,7 +76,11 @@ export async function uploadToGitHub(app, testResults) {
     }
   }
 
-  log.info(`Uploaded to GitHub: ${basePath}/ [${uploads.join(', ')}]`);
+  if (uploads.length > 0) {
+    log.info(`Uploaded to GitHub: ${basePath}/ [${uploads.join(', ')}]`);
+  } else {
+    log.warn(`GitHub upload: 0 files uploaded for ${basePath} — all attempts failed (see errors above)`);
+  }
 
   // Clean up local temp files to free disk space
   try {

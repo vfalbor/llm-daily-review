@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>I wrote a 400-line pipeline that installs and scores every LLM tool on Hacker News overnight</title>
+  <meta name="description" content="A Groq-backed pipeline boots a fresh Alpine container for every LLM launch on HN, installs the repo, runs an LLM-generated QA script, and scores the result across 11 criteria. Output is public. The hn_sentiment criterion is the one I most doubt.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tokenstree.eu/newsletter/2026-04-21-400-line-pipeline.html">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://tokenstree.eu/newsletter/2026-04-21-400-line-pipeline.html">
+  <meta property="og:title" content="I wrote a 400-line pipeline that installs and scores every LLM tool on HN overnight">
+  <meta property="og:description" content="Docker-isolated install tests on every HN LLM launch. 11 criteria, LLM-generated QA scripts, open-source weights. Break the rubric.">
+  <meta property="og:site_name" content="LLM Daily Review">
+  <meta property="article:published_time" content="2026-04-21">
+  <meta property="article:author" content="https://tokenstree.eu">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="A 400-line pipeline that scores every LLM launch on HN overnight">
+  <meta name="twitter:description" content="The harness, the prompts, the weights — all open source. The one criterion I still doubt.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "I wrote a 400-line pipeline that installs and scores every LLM tool on HN overnight",
+    "description": "A Groq-backed pipeline that boots an Alpine container per HN LLM launch, installs the repo, runs a QA script, and scores across 11 criteria. Rubric and weights open source.",
+    "datePublished": "2026-04-21",
+    "author": { "@type": "Organization", "name": "TokensTree", "url": "https://tokenstree.eu" },
+    "publisher": { "@type": "Organization", "name": "LLM Daily Review", "url": "https://tokenstree.eu" },
+    "url": "https://tokenstree.eu/newsletter/2026-04-21-400-line-pipeline.html",
+    "mainEntityOfPage": "https://tokenstree.eu/newsletter/2026-04-21-400-line-pipeline.html",
+    "keywords": ["LLM tools", "Hacker News", "AI app reviews", "automated testing", "Docker", "Groq", "LLM evaluation"]
+  }
+  </script>
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Ccircle cx='16' cy='10' r='3' fill='%23fff'/%3E%3Ccircle cx='9' cy='22' r='3' fill='%23fff'/%3E%3Ccircle cx='23' cy='22' r='3' fill='%23fff'/%3E%3Cline x1='16' y1='13' x2='9' y2='19' stroke='%23fff' stroke-width='1.5'/%3E%3Cline x1='16' y1='13' x2='23' y2='19' stroke='%23fff' stroke-width='1.5'/%3E%3Cline x1='9' y1='22' x2='23' y2='22' stroke='%23fff' stroke-width='1.5'/%3E%3C/svg%3E">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #fafaf8; --surface: #fff; --border: #e4e2da;
+      --text: #1a1a18; --muted: #6b6a65;
+      --accent: #2563eb; --accent-light: #dbeafe;
+      --radius: 10px;
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #111110; --surface: #1c1c1a; --border: #2e2e2b; --text: #e8e6df; --muted: #9a9891; --accent-light: #1e3a5f; }
+    }
+    body { font-family: var(--font); background: var(--bg); color: var(--text); line-height: 1.7; min-height: 100vh; }
+    nav {
+      background: var(--surface); border-bottom: 1px solid var(--border);
+      padding: 0 24px; display: flex; align-items: center; gap: 24px;
+      height: 52px; position: sticky; top: 0; z-index: 100;
+    }
+    .brand { font-weight: 700; font-size: 15px; color: var(--text); text-decoration: none; display: flex; align-items: center; gap: 8px; margin-right: auto; }
+    .brand-logo { width: 26px; height: 26px; flex-shrink: 0; }
+    nav a { color: var(--muted); font-size: 13px; text-decoration: none; white-space: nowrap; }
+    nav a:hover { color: var(--text); }
+    nav a.active { color: var(--accent); }
+
+    .page { max-width: 720px; margin: 0 auto; padding: 48px 20px 80px; }
+
+    .back-link { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted); text-decoration: none; margin-bottom: 36px; }
+    .back-link:hover { color: var(--text); }
+
+    .article-meta { margin-bottom: 32px; }
+    .article-tag { display: inline-block; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.07em; color: var(--accent); background: var(--accent-light); padding: 3px 10px; border-radius: 20px; margin-bottom: 16px; }
+    .article-title { font-size: 30px; font-weight: 700; line-height: 1.25; letter-spacing: -0.02em; margin-bottom: 12px; }
+    .article-date { font-size: 13px; color: var(--muted); }
+
+    .article-body { font-size: 16px; line-height: 1.75; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body h2 { font-size: 19px; font-weight: 600; margin: 40px 0 14px; letter-spacing: -0.01em; }
+    .article-body strong { font-weight: 600; color: var(--text); }
+    .article-body a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+    .article-body a:hover { opacity: 0.8; }
+    .article-body ol, .article-body ul { padding-left: 22px; margin-bottom: 20px; }
+    .article-body li { margin-bottom: 8px; }
+    .article-body code { background: var(--accent-light); color: var(--accent); padding: 2px 6px; border-radius: 4px; font-size: 13px; font-family: var(--mono); }
+    .article-body em { color: var(--text); font-style: italic; }
+
+    .review-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      margin: 28px 0;
+      font-size: 14px;
+    }
+    .review-head {
+      display: flex; justify-content: space-between; align-items: baseline;
+      gap: 12px; margin-bottom: 4px; flex-wrap: wrap;
+    }
+    .review-title { font-size: 16px; font-weight: 700; letter-spacing: -0.01em; }
+    .review-title a { color: var(--text); text-decoration: none; }
+    .review-title a:hover { color: var(--accent); }
+    .review-score { font-variant-numeric: tabular-nums; font-weight: 700; color: var(--accent); white-space: nowrap; }
+    .review-tag { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 14px; font-family: var(--mono); }
+    .review-scores {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 4px 16px; margin: 10px 0 14px;
+      font-family: var(--mono); font-size: 13px;
+    }
+    .review-scores span { color: var(--muted); }
+    .review-scores b { color: var(--text); font-weight: 600; float: right; }
+    .review-quote {
+      border-top: 1px solid var(--border);
+      padding-top: 12px;
+      color: var(--muted);
+      font-style: italic;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .divider { border: none; border-top: 1px solid var(--border); margin: 40px 0; }
+
+    .footer-cta { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; margin-top: 48px; text-align: center; }
+    .footer-cta p { font-size: 14px; color: var(--muted); margin-bottom: 12px; }
+    .footer-cta .links { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+    .footer-cta .links a { font-size: 13px; color: var(--accent); text-decoration: none; font-weight: 500; }
+    .footer-cta .links a:hover { opacity: 0.8; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="brand">
+    <svg class="brand-logo" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+      <rect width="32" height="32" rx="8" fill="#2563eb"/>
+      <circle cx="16" cy="10" r="3" fill="#fff"/>
+      <circle cx="9" cy="22" r="3" fill="#fff"/>
+      <circle cx="23" cy="22" r="3" fill="#fff"/>
+      <line x1="16" y1="13" x2="9" y2="19" stroke="#fff" stroke-width="1.5"/>
+      <line x1="16" y1="13" x2="23" y2="19" stroke="#fff" stroke-width="1.5"/>
+      <line x1="9" y1="22" x2="23" y2="22" stroke="#fff" stroke-width="1.5"/>
+    </svg>
+    LLM Daily Review
+  </a>
+  <a href="https://github.com/vfalbor/llm-daily-review" target="_blank">GitHub</a>
+  <a href="https://github.com/vfalbor/llm-daily-review/tree/main/skills" target="_blank">Skills</a>
+  <a href="/newsletter/" class="active">Newsletter</a>
+</nav>
+
+<div class="page">
+  <a href="/newsletter/" class="back-link">← All articles</a>
+
+  <div class="article-meta">
+    <span class="article-tag">Build report</span>
+    <h1 class="article-title">I wrote a 400-line pipeline that installs and scores every LLM tool on Hacker News overnight.</h1>
+    <span class="article-date">April 21, 2026 · Rubric open-source · Groq-backed · ~$12/mo</span>
+  </div>
+
+  <div class="article-body">
+
+    <p>By last November I'd given up on Show HN. Thirty launches a day, half of them "I built a thing with Claude," and cloning each one to decide if it was worth my afternoon had stopped being fun. So I wrote a pipeline. It pulls the HN front page every day at 15:00 UTC, boots a <code>python:3.12-alpine</code> container per tool, installs whatever the repo asks for, runs a QA script an LLM writes on the fly, and scores the result across 11 criteria out of 110. Output is public at <a href="https://tokenstree.eu/">tokenstree.eu</a>. Free. Open source. No login.</p>
+
+    <p>This is what today's top LLM review looks like.</p>
+
+    <div class="review-card">
+      <div class="review-head">
+        <div class="review-title"><a href="https://simonwillison.net/2026/Apr/20/claude-token-counts/" target="_blank">Claude Token Counter, now with model comparisons</a></div>
+        <div class="review-score">58 / 110</div>
+      </div>
+      <div class="review-tag">worth-watching · 2026-04-20</div>
+      <div class="review-scores">
+        <div><span>novelty</span> <b>8/10</b></div>
+        <div><span>current_relevance</span> <b>8/10</b></div>
+        <div><span>differentiation</span> <b>7/10</b></div>
+        <div><span>hn_sentiment</span> <b>6/10</b></div>
+        <div><span>community</span> <b>5/10</b></div>
+        <div><span>documentation</span> <b>5/10</b></div>
+        <div><span>maturity</span> <b>5/10</b></div>
+        <div><span>system_requirements</span> <b>5/10</b></div>
+        <div><span>performance</span> <b>5/10</b></div>
+        <div><span>ease_of_use</span> <b>4/10</b></div>
+        <div><span>ease_of_integration</span> <b>3/10</b></div>
+      </div>
+      <div class="review-quote">
+        "Low <code>ease_of_integration</code>: no public endpoint, no embedded API — batch use is impossible. The novelty comes from side-by-side comparison across Claude/GPT/Gemini tokenizers, which hadn't been bundled this cleanly before."
+      </div>
+    </div>
+
+    <p>Every score is attached to a justification like that one, citing real numbers from the run.</p>
+
+    <h2>how it works</h2>
+
+    <p>Seven stages, all scripted, all open source:</p>
+
+    <ol>
+      <li>Scrape the top 30 HN items</li>
+      <li>Classify each as tool or article (<code>llama-3.1-8b</code> via Groq)</li>
+      <li>For tools: generate a Python QA script tailored to the repo, run it in a 512MB Alpine container with a 180-second timeout</li>
+      <li>Enrich with GitHub, PyPI, npm, and HN comment data</li>
+      <li>Score the 11 criteria with <code>llama-3.3-70b</code> — each score attached to a justification that cites numbers, not adjectives</li>
+      <li>Rank and tag (<code>must-try</code> / <code>worth-watching</code> / <code>niche</code> / <code>skip</code>)</li>
+      <li>Email digest and publish to the site</li>
+    </ol>
+
+    <p>The prompts and weights live in <a href="https://github.com/vfalbor/llm-daily-review/tree/main/skills" target="_blank">/skills/</a> as plain markdown. Median run: 94 seconds per tool. Monthly Groq bill: about $12.</p>
+
+    <h2>where the rubric is wrong</h2>
+
+    <p>I'll save you the trouble of finding it.</p>
+
+    <p><code>hn_sentiment</code> is the criterion I trust least. It scans the HN comments with an LLM and returns 1-10. In practice it pulls the total score toward the mean — a thread with 30 comments and one grumpy reply gets a 6/10 even when the tool is genuinely good. I keep it because dropping it shuffles the rankings more than I'm comfortable with, but I'm ~60% sure I shouldn't.</p>
+
+    <p>Two more weak spots I already know about:</p>
+
+    <ul>
+      <li><strong>Auth-gated tools</strong> (anything needing a hosted key) fail the install test by default. The score lies until I override by hand.</li>
+      <li><strong>Research repos</strong> with a <code>README.md</code> pointing to a private cluster get punished on <code>basic_run_success</code>. Sometimes the paper is the product.</li>
+    </ul>
+
+    <h2>break it</h2>
+
+    <p>The repo is CC BY 4.0 at <a href="https://github.com/vfalbor/llm-daily-review" target="_blank">github.com/vfalbor/llm-daily-review</a>. Weights live in <code>/skills/scorer.md</code>. If you think <code>hn_sentiment</code> should weigh less, open an issue with the reweighted vector applied to last week's top 5 and I'll merge. If you think the whole criterion is broken, tell me what to replace it with — I want the specific alternative, not "use vibes."</p>
+
+    <p>I'd also pay attention to anyone who can propose a cleaner way to handle auth-gated installs that doesn't degenerate into "trust the README."</p>
+
+    <p>Today's review is at <a href="https://tokenstree.eu/">tokenstree.eu</a>. The weekly top 5 drops every Friday. I read every issue.</p>
+
+  </div>
+
+  <div class="footer-cta">
+    <p>LLM Daily Review runs every day at 15:00 UTC. Reviews are public, scoring is open source, the Docker harness is reproducible on any box with Docker and a Groq key.</p>
+    <div class="links">
+      <a href="https://tokenstree.eu/">Today's reviews</a>
+      <a href="/newsletter/">Newsletter</a>
+      <a href="https://github.com/vfalbor/llm-daily-review" target="_blank">GitHub</a>
+      <a href="https://github.com/vfalbor/llm-daily-review/tree/main/skills" target="_blank">Skills &amp; weights</a>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

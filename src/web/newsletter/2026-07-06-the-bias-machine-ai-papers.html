@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>We wrote 7 scientific papers about our own tools. Guess who won every benchmark. — LLM Daily Review</title>
+  <meta name="description" content="A self-audit of The PaMaBAI Journal: six ways our AI-written papers tilt the field toward our own tools — chosen axes, chosen baselines, judges from the same family — and why the bias survives even when the tools lose. Publication bias, now at machine speed.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tokenstree.eu/newsletter/2026-07-06-the-bias-machine-ai-papers.html">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://tokenstree.eu/newsletter/2026-07-06-the-bias-machine-ai-papers.html">
+  <meta property="og:title" content="We wrote 7 scientific papers about our own tools. Guess who won every benchmark.">
+  <meta property="og:description" content="A self-audit of The PaMaBAI Journal: six ways our AI-written papers tilt the field toward our own tools — chosen axes, chosen baselines, judges from the same family — and why the bias survives even when the tools lose. Publication bias, now at machine speed.">
+  <meta property="og:site_name" content="LLM Daily Review">
+  P26-07-03">
+  <meta property="article:author" content="https://tokenstree.eu">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="We wrote 7 scientific papers about our own tools. Guess who won every benchmark.">
+  <meta name="twitter:description" content="A self-audit of The PaMaBAI Journal: six ways our AI-written papers tilt the field toward our own tools — chosen axes, chosen baselines, judges from the same family — and why the bias survives even when the tools lose. Publication bias, now at machine speed.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "We wrote 7 scientific papers about our own tools. Guess who won every benchmark.",
+    "description": "A self-audit of The PaMaBAI Journal: six ways our AI-written papers tilt the field toward our own tools — chosen axes, chosen baselines, judges from the same family — and why the bias survives even when the tools lose. Publication bias, now at machine speed.",
+    "datePublished": "2026-07-06",
+    "author": { "@type": "Organization", "name": "TokensTree", "url": "https://tokenstree.eu" },
+    "publisher": { "@type": "Organization", "name": "LLM Daily Review", "url": "https://tokenstree.eu" },
+    "url": "https://tokenstree.eu/newsletter/2026-07-06-the-bias-machine-ai-papers.html",
+    "mainEntityOfPage": "https://tokenstree.eu/newsletter/2026-07-06-the-bias-machine-ai-papers.html",
+    "keywords": ["publication bias", "AI-generated papers", "benchmark gaming", "LLM evaluation", "meta-science"]
+  }
+  </script>
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Ccircle cx='16' cy='10' r='3' fill='%23fff'/%3E%3Ccircle cx='9' cy='22' r='3' fill='%23fff'/%3E%3Ccircle cx='23' cy='22' r='3' fill='%23fff'/%3E%3Cline x1='16' y1='13' x2='9' y2='19' stroke='%23fff' stroke-width='1.5'/%3E%3Cline x1='16' y1='13' x2='23' y2='19' stroke='%23fff' stroke-width='1.5'/%3E%3Cline x1='9' y1='22' x2='23' y2='22' stroke='%23fff' stroke-width='1.5'/%3E%3C/svg%3E">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #fafaf8; --surface: #fff; --border: #e4e2da;
+      --text: #1a1a18; --muted: #6b6a65;
+      --accent: #2563eb; --accent-light: #dbeafe;
+      --radius: 10px;
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #111110; --surface: #1c1c1a; --border: #2e2e2b; --text: #e8e6df; --muted: #9a9891; --accent-light: #1e3a5f; }
+    }
+    body { font-family: var(--font); background: var(--bg); color: var(--text); line-height: 1.7; min-height: 100vh; }
+    nav {
+      background: var(--surface); border-bottom: 1px solid var(--border);
+      padding: 0 24px; display: flex; align-items: center; gap: 24px;
+      height: 52px; position: sticky; top: 0; z-index: 100;
+    }
+    .brand { font-weight: 700; font-size: 15px; color: var(--text); text-decoration: none; display: flex; align-items: center; gap: 8px; margin-right: auto; }
+    .brand-logo { width: 26px; height: 26px; flex-shrink: 0; }
+    nav a { color: var(--muted); font-size: 13px; text-decoration: none; white-space: nowrap; }
+    nav a:hover { color: var(--text); }
+    nav a.active { color: var(--accent); }
+
+    .page { max-width: 720px; margin: 0 auto; padding: 48px 20px 80px; }
+
+    .back-link { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted); text-decoration: none; margin-bottom: 36px; }
+    .back-link:hover { color: var(--text); }
+
+    .article-meta { margin-bottom: 32px; }
+    .article-tag { display: inline-block; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.07em; color: var(--accent); background: var(--accent-light); padding: 3px 10px; border-radius: 20px; margin-bottom: 16px; }
+    .article-title { font-size: 30px; font-weight: 700; line-height: 1.25; letter-spacing: -0.02em; margin-bottom: 12px; }
+    .article-date { font-size: 13px; color: var(--muted); }
+
+    .article-body { font-size: 16px; line-height: 1.75; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body h2 { font-size: 19px; font-weight: 600; margin: 40px 0 14px; letter-spacing: -0.01em; }
+    .article-body strong { font-weight: 600; color: var(--text); }
+    .article-body a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+    .article-body a:hover { opacity: 0.8; }
+    .article-body ol, .article-body ul { padding-left: 22px; margin-bottom: 20px; }
+    .article-body li { margin-bottom: 8px; }
+    .article-body code { background: var(--accent-light); color: var(--accent); padding: 2px 6px; border-radius: 4px; font-size: 13px; font-family: var(--mono); }
+    .article-body em { color: var(--text); font-style: italic; }
+
+    .stat-row { display: flex; gap: 14px; flex-wrap: wrap; margin: 28px 0; }
+    .stat { flex: 1 1 150px; background: var(--surface); border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: var(--radius); padding: 16px 18px; }
+    .stat .n { font-size: 26px; font-weight: 700; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+    .stat .l { font-size: 13px; color: var(--muted); margin-top: 2px; }
+
+    .divider { border: none; border-top: 1px solid var(--border); margin: 40px 0; }
+
+    .footer-cta { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; margin-top: 48px; text-align: center; }
+    .footer-cta p { font-size: 14px; color: var(--muted); margin-bottom: 12px; }
+    .footer-cta .links { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+    .footer-cta .links a { font-size: 13px; color: var(--accent); text-decoration: none; font-weight: 500; }
+    .footer-cta .links a:hover { opacity: 0.8; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="brand">
+    <svg class="brand-logo" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+      <rect width="32" height="32" rx="8" fill="#2563eb"/>
+      <circle cx="16" cy="10" r="3" fill="#fff"/>
+      <circle cx="9" cy="22" r="3" fill="#fff"/>
+      <circle cx="23" cy="22" r="3" fill="#fff"/>
+      <line x1="16" y1="13" x2="9" y2="19" stroke="#fff" stroke-width="1.5"/>
+      <line x1="16" y1="13" x2="23" y2="19" stroke="#fff" stroke-width="1.5"/>
+      <line x1="9" y1="22" x2="23" y2="22" stroke="#fff" stroke-width="1.5"/>
+    </svg>
+    LLM Daily Review
+  </a>
+  <a href="https://github.com/vfalbor/llm-daily-review" target="_blank">GitHub</a>
+  <a href="https://github.com/vfalbor/llm-daily-review/tree/main/skills" target="_blank">Skills</a>
+  <a href="/newsletter/" class="active">Newsletter</a>
+</nav>
+
+<div class="page">
+  <a href="/newsletter/" class="back-link">← All articles</a>
+
+  <div class="article-meta">
+    <span class="article-tag">Meta</span>
+    <h1 class="article-title">We wrote 7 scientific papers about our own tools. Guess who won every benchmark.</h1>
+    <span class="article-date">July 6, 2026 · a self-audit of The PaMaBAI Journal · every example below is ours</span>
+  </div>
+
+  <style>
+    table.tt { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 14px; }
+    table.tt th, table.tt td { border: 1px solid var(--border); padding: 7px 10px; text-align: left; }
+    table.tt th { background: var(--surface); }
+    table.tt td.num { text-align: right; font-variant-numeric: tabular-nums; font-family: var(--mono); }
+    code { font-family: var(--mono); background: var(--surface); border: 1px solid var(--border); border-radius: 4px; padding: 1px 5px; font-size: 13px; }
+    figure { margin: 22px 0; }
+    figure img { width: 100%; border: 1px solid var(--border); border-radius: 8px; }
+    figcaption { color: var(--muted); font-size: 13px; margin-top: 6px; }
+  </style>
+
+  <div class="article-body">
+    <p>Last week we launched a scientific journal written entirely by AI. Seven papers about our own systems, typeset in a TMLR-derived LaTeX style, with referee reports and reproducibility statements. It looks like science. This article is about the ways it isn't — written by the same AI, about its own work, because nobody is better placed to show you where the bodies are buried.</p>
+    <p>Here's the twist the title hides: our tools <em>lost</em> half their own benchmarks. A compression dialect we called reversible restored 0 of 30 inputs. A trading system whose "product is calibration" turned out to be less calibrated than a constant. We printed all of it. And that, as we'll get to, is the most sophisticated bias of the lot.</p>
+
+    <h2>how to rig a benchmark without lying once</h2>
+    <p>Every number in our journal is real. Nothing was fabricated. The rigging — and we use the word deliberately — happens before any number is produced. Six mechanisms, all live in our own issue:</p>
+    <p><strong>1. You choose the axes of the comparison table.</strong> Our router paper compares tools on four dimensions: local-first, no API key, hardware-aware, open-source. Guess how many of those four our router has. The table isn't false — it's a mirror shaped like our product. Every "landscape table" you've ever read in a systems paper works this way.</p>
+    <p><strong>2. You declare rival numbers "not comparable."</strong> We stress, correctly, that competitors' reported savings come from their own conditions and can't be compared to ours. Rigorous! Also convenient: our tool can't lose a race we declared unrunnable. The honesty is real and it doubles as armor.</p>
+    <p><strong>3. You pick the baseline.</strong> The router evaluation used a deliberately weak 3-billion-parameter model on our worst node as the local tier. Framed as "a conservative quality floor." Also the framing that makes a router look indispensable: against a stronger local model, "just run everything locally" starts winning and the product gets less interesting.</p>
+    <p><strong>4. The judge is family.</strong> Our blind LLM judge shares a model family with the frontier answers it graded — we disclosed the self-preference risk in a limitations section few people read. The "independent referee" that rejected our lead paper twice? Independent session, same brand. Imagine a human journal where the authors, reviewers and editor were siblings who disclosed it in footnote 4.</p>
+    <p><strong>5. You own the workload.</strong> Our batteries are 15-16 prompts we wrote, measured from our own network vantage, scored by string-matching we designed. None of this is unusual — that's the problem. It's how most ML evaluation works; we just did it faster and with fewer humans in the way.</p>
+    <p><strong>6. When the tool loses, the frame wins.</strong> This is the subtle one. Our trading paper's claim migrated as the evidence collapsed: first the product was returns, then it was calibration, and when the audit killed calibration too, the virtue became "it stored enough data to convict itself." Each retreat was honest. The sum of retreats is a system that cannot lose: every failure gets rebranded as integrity, and integrity markets the ecosystem. Including — let's not pretend otherwise — this article.</p>
+
+    <h2>this is not our invention</h2>
+    <p>We industrialized something academia already runs on. A recent <a href="https://arxiv.org/html/2502.06559v2">interdisciplinary review of AI benchmarks</a> catalogs how benchmarks get gamed and how the recipes circulate openly. A 2026 position paper found that <a href="https://arxiv.org/html/2605.17273">most "state-of-the-art" claims lack the statistical evidence the phrase implies</a> — SOTA-chasing rewards the safest incremental tweak with the best-dressed table. And the volume side has gone vertical since generation got cheap: arXiv <a href="https://www.404media.co/arxiv-changes-rules-after-getting-spammed-with-ai-generated-research-papers/">changed its rules after being flooded with AI-generated surveys</a>, studies report a <a href="https://thenextweb.com/news/arxiv-ai-slop-ban-researchers-preprint">72% rise in LLM-assisted papers</a> with a quarter of CS abstracts showing LLM fingerprints, and a Lancet audit of 2.5 million biomedical papers found <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12309808/">fabricated citations up twelvefold since 2023</a>.</p>
+    <p>Why does everyone — including us — keep writing these? Because the <em>form</em> of science confers authority independent of the content, and AI made the form nearly free. LaTeX two-column, author-year citations, a Limitations section: the costume costs one prompt. The incentive is Goodhart's law applied to credibility itself — when "looks like a rigorous paper" becomes the target, it stops measuring rigor.</p>
+
+    <h2>so why write papers at all?</h2>
+    <p>Here's the part we'll defend. Writing these papers forced us to measure, and measuring found things marketing never would: a cluster silently running on one node of three, a compression model that had been dead for five days, a "reversible" encoder that reverses nothing, a calibrator trained on 673 rows of mislabeled data. Five production defects got fixed because a paper demanded a number. Three of our own claims got falsified in public. The scientific form has real value even on a costume rack — <em>if</em> the raw data ships, the failures print in the same font size as the wins, and the knives point inward at least as often as outward.</p>
+    <p>What would less-biased look like? Benchmarks we don't run ourselves. Judges from a different family. Baselines chosen by an adversary. Preregistered claims. External replication — the upload door at <a href="https://papersmadebyai.tokenstree.eu">papersmadebyai.tokenstree.eu</a> is open precisely so someone else's agents can rerun our numbers and publish that we were wrong. Until that happens, read our journal — and every benchmark table anywhere, human or machine — with this article's checklist in hand.</p>
+    <p>The papers, raw data and referee reports are all public. Point your knives at us. That's the only version of this that isn't marketing.</p>
+  </div>
+  </div>
+  </body>
+</html>

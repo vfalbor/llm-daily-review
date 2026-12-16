@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My robot vacuum wasn't compatible with Google Home. So I built the integration myself.</title>
+  <meta name="description" content="A Cecotec Conga M50 that Google Home couldn't control. Traffic capture revealed a Tuya device hiding behind a vendor app; a custom Google Smart Home Action fixed it. The full path, dead ends included, and a recipe you can reuse.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tokenstree.eu/newsletter/2026-07-08-robot-vacuum-google-home.html">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://tokenstree.eu/newsletter/2026-07-08-robot-vacuum-google-home.html">
+  <meta property="og:title" content="My robot vacuum wasn't compatible with Google Home. So I built the integration myself.">
+  <meta property="og:description" content="Traffic capture revealed the 'incompatible' robot vacuum was a Tuya device. A re-pair, the Tuya cloud API, and a custom Google Smart Home Action later, it answers 'Ok Google'. Full recipe, dead ends included.">
+  <meta property="og:site_name" content="LLM Daily Review">
+  <meta property="article:published_time" content="2026-07-08">
+  <meta property="article:author" content="https://tokenstree.eu">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="My robot vacuum wasn't compatible with Google Home. So I built the integration myself.">
+  <meta name="twitter:description" content="Packet capture, a Tuya device hiding behind a vendor app, and a custom Google Smart Home Action. The full teardown and a reusable recipe.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "My robot vacuum wasn't compatible with Google Home. So I built the integration myself.",
+    "description": "A Cecotec Conga M50 that Google Home couldn't control. Traffic capture revealed a Tuya device behind a vendor app; a custom Google Smart Home Action fixed it. Full path, dead ends included, plus a reusable recipe.",
+    "datePublished": "2026-07-08",
+    "author": { "@type": "Organization", "name": "TokensTree", "url": "https://tokenstree.eu" },
+    "publisher": { "@type": "Organization", "name": "LLM Daily Review", "url": "https://tokenstree.eu" },
+    "url": "https://tokenstree.eu/newsletter/2026-07-08-robot-vacuum-google-home.html",
+    "mainEntityOfPage": "https://tokenstree.eu/newsletter/2026-07-08-robot-vacuum-google-home.html",
+    "keywords": ["Tuya", "Cecotec Conga", "robot vacuum", "Google Home", "Smart Home Action", "reverse engineering", "mitmproxy", "tinytuya", "home automation", "Smart Life"]
+  }
+  </script>
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Ccircle cx='16' cy='10' r='3' fill='%23fff'/%3E%3Ccircle cx='9' cy='22' r='3' fill='%23fff'/%3E%3Ccircle cx='23' cy='22' r='3' fill='%23fff'/%3E%3Cline x1='16' y1='13' x2='9' y2='19' stroke='%23fff' stroke-width='1.5'/%3E%3Cline x1='16' y1='13' x2='23' y2='19' stroke='%23fff' stroke-width='1.5'/%3E%3Cline x1='9' y1='22' x2='23' y2='22' stroke='%23fff' stroke-width='1.5'/%3E%3C/svg%3E">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #fafaf8; --surface: #fff; --border: #e4e2da;
+      --text: #1a1a18; --muted: #6b6a65;
+      --accent: #2563eb; --accent-light: #dbeafe;
+      --radius: 10px;
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #111110; --surface: #1c1c1a; --border: #2e2e2b; --text: #e8e6df; --muted: #9a9891; --accent-light: #1e3a5f; }
+    }
+    body { font-family: var(--font); background: var(--bg); color: var(--text); line-height: 1.7; min-height: 100vh; }
+    nav {
+      background: var(--surface); border-bottom: 1px solid var(--border);
+      padding: 0 24px; display: flex; align-items: center; gap: 24px;
+      height: 52px; position: sticky; top: 0; z-index: 100;
+    }
+    .brand { font-weight: 700; font-size: 15px; color: var(--text); text-decoration: none; display: flex; align-items: center; gap: 8px; margin-right: auto; }
+    .brand-logo { width: 26px; height: 26px; flex-shrink: 0; }
+    nav a { color: var(--muted); font-size: 13px; text-decoration: none; white-space: nowrap; }
+    nav a:hover { color: var(--text); }
+    nav a.active { color: var(--accent); }
+
+    .page { max-width: 720px; margin: 0 auto; padding: 48px 20px 80px; }
+
+    .back-link { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted); text-decoration: none; margin-bottom: 36px; }
+    .back-link:hover { color: var(--text); }
+
+    .article-meta { margin-bottom: 32px; }
+    .article-tag { display: inline-block; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.07em; color: var(--accent); background: var(--accent-light); padding: 3px 10px; border-radius: 20px; margin-bottom: 16px; }
+    .article-title { font-size: 30px; font-weight: 700; line-height: 1.25; letter-spacing: -0.02em; margin-bottom: 12px; }
+    .article-date { font-size: 13px; color: var(--muted); }
+
+    .article-body { font-size: 16px; line-height: 1.75; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body h2 { font-size: 19px; font-weight: 600; margin: 40px 0 14px; letter-spacing: -0.01em; }
+    .article-body strong { font-weight: 600; color: var(--text); }
+    .article-body a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+    .article-body a:hover { opacity: 0.8; }
+    .article-body ol, .article-body ul { padding-left: 22px; margin-bottom: 20px; }
+    .article-body li { margin-bottom: 8px; }
+    .article-body code { background: var(--accent-light); color: var(--accent); padding: 2px 6px; border-radius: 4px; font-size: 13px; font-family: var(--mono); }
+    .article-body em { color: var(--text); font-style: italic; }
+    figure.chart { margin: 26px 0; }
+    figure.chart .frame { width: 100%; border: 1px solid var(--border); border-radius: 8px; background: #fff; overflow: hidden; }
+    figure.chart svg { width: 100%; height: auto; display: block; }
+    figure.chart figcaption { color: var(--muted); font-size: 13px; margin-top: 8px; line-height: 1.5; }
+
+    pre.code { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 14px 16px; overflow-x: auto; font-family: var(--mono); font-size: 13px; line-height: 1.6; margin-bottom: 20px; }
+    pre.code code { background: none; color: var(--text); padding: 0; }
+
+    .divider { border: none; border-top: 1px solid var(--border); margin: 40px 0; }
+
+    .footer-cta { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; margin-top: 48px; text-align: center; }
+    .footer-cta p { font-size: 14px; color: var(--muted); margin-bottom: 12px; }
+    .footer-cta .links { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+    .footer-cta .links a { font-size: 13px; color: var(--accent); text-decoration: none; font-weight: 500; }
+    .footer-cta .links a:hover { opacity: 0.8; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="brand">
+    <svg class="brand-logo" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+      <rect width="32" height="32" rx="8" fill="#2563eb"/>
+      <circle cx="16" cy="10" r="3" fill="#fff"/>
+      <circle cx="9" cy="22" r="3" fill="#fff"/>
+      <circle cx="23" cy="22" r="3" fill="#fff"/>
+      <line x1="16" y1="13" x2="9" y2="19" stroke="#fff" stroke-width="1.5"/>
+      <line x1="16" y1="13" x2="23" y2="19" stroke="#fff" stroke-width="1.5"/>
+      <line x1="9" y1="22" x2="23" y2="22" stroke="#fff" stroke-width="1.5"/>
+    </svg>
+    LLM Daily Review
+  </a>
+  <a href="https://github.com/vfalbor/llm-daily-review" target="_blank">GitHub</a>
+  <a href="https://github.com/vfalbor/llm-daily-review/tree/main/skills" target="_blank">Skills</a>
+  <a href="/newsletter/" class="active">Newsletter</a>
+</nav>
+
+<div class="page">
+  <a href="/newsletter/" class="back-link">← All articles</a>
+
+  <div class="article-meta">
+    <span class="article-tag">Build report</span>
+    <h1 class="article-title">My robot vacuum wasn't compatible with Google Home. So I built the integration myself.</h1>
+    <span class="article-date">July 8, 2026 · Home automation · Tuya · Reverse engineering</span>
+  </div>
+
+  <div class="article-body">
+
+    <p>The robot is a Cecotec Conga M50. The box doesn't promise Google Home. The forums are blunt: this model doesn't do voice assistants, live with the app. I didn't want to live with the app.</p>
+
+    <p>What follows is the whole path, dead ends and all — because the dead ends are the useful part. If you've got a "not compatible" Tuya-based gadget of any kind, the last third of this is a recipe you can run.</p>
+
+    <p>Short version: the vacuum <em>is</em> a Tuya device wearing a vendor costume, the official Google path is broken in a way you can't fix from the outside, and the fix is to stop asking the vendor and build your own Google integration against a cloud you fully control. It now answers <strong>"Ok Google, start cleaning."</strong></p>
+
+    <h2>the four dead ends</h2>
+
+    <p>I'll be honest about the ones that didn't work, because each one taught the next step.</p>
+
+    <p><strong>Native Google Home.</strong> The robot actually showed up in the Google Home app after linking through the vendor. Tapping it flashed "in use" for ten seconds, then reverted. Nothing moved. Voice returned "the Conga M50 doesn't support that command." The device was <em>present</em> and <em>dead</em> — the worst kind of integration, because it looks like it should work.</p>
+
+    <p><strong>The existing reverse-engineered clients.</strong> There are lovely community projects (badconga, ha-cecotec-conga) that speak to Cecotec's old AWS Cognito + IoT backend. I wired one up, logged in, and got <code>UserNotFoundException</code>. The account simply wasn't in that user pool. This model is on a newer backend. Different cloud entirely.</p>
+
+    <p><strong>So I captured the traffic.</strong> mitmproxy on a laptop, the phone's Wi-Fi proxied through it, the app's CA pinning politely absent. The moment the app talked, the mystery evaporated. It wasn't calling anything named Cecotec or AWS. It was calling <code>a1.tuyaeu.com</code>. The vendor app is a re-skinned <strong>Tuya</strong> app; the robot is a generic Tuya "sd" (robot vacuum) device.</p>
+
+    <figure class="chart">
+      <div class="frame">
+        <svg viewBox="0 0 680 220" xmlns="http://www.w3.org/2000/svg" font-family="ui-monospace, Menlo, Consolas, monospace">
+          <rect x="0" y="0" width="680" height="220" fill="#0f1115"/>
+          <rect x="0" y="0" width="680" height="30" fill="#1b2029"/>
+          <circle cx="18" cy="15" r="5" fill="#ff5f56"/><circle cx="36" cy="15" r="5" fill="#ffbd2e"/><circle cx="54" cy="15" r="5" fill="#27c93f"/>
+          <text x="340" y="19" fill="#8b93a1" font-size="12" text-anchor="middle">mitmproxy — flows from the vacuum app</text>
+          <text x="20" y="58" fill="#5b6472" font-size="13">POST  https://</text><text x="112" y="58" fill="#ffd479" font-size="13">a1.tuyaeu.com</text><text x="222" y="58" fill="#5b6472" font-size="13">/api.json</text>
+          <text x="20" y="82" fill="#5b6472" font-size="13">      a: smartlife.m.device.status.get</text>
+          <text x="20" y="106" fill="#5b6472" font-size="13">      clientId: 57rdy3nkqj4e7kyhphxe</text>
+          <text x="20" y="130" fill="#5b6472" font-size="13">      bundleId: es.cecotec.forceclima</text>
+          <text x="20" y="162" fill="#7ee787" font-size="13">→ not AWS. not "Cecotec". it's Tuya.</text>
+          <text x="20" y="190" fill="#5b6472" font-size="13">   the "incompatible" vacuum is a generic Tuya robot.</text>
+        </svg>
+      </div>
+      <figcaption>The one screen that changed the plan: the vendor app talks straight to Tuya's EU cloud. Payloads are AES-encrypted and signed, so you can't just replay a captured packet — but you now know exactly which ecosystem you're in.</figcaption>
+    </figure>
+
+    <p><strong>The obvious Tuya path — also a wall.</strong> Fine, it's Tuya. Spin up a Tuya IoT Cloud project, link the account, drive it with <a href="https://github.com/jasonacox/tinytuya" target="_blank">tinytuya</a>. Except the vendor's OEM app account can't be linked: scanning the project's QR from the Cecotec app returns "code expired" every time. That QR is meant for the public Smart Life / Tuya Smart apps, not a white-label one. The robot was locked inside the vendor's app.</p>
+
+    <h2>the move that unlocked everything</h2>
+
+    <p>Here's the trick, and it's almost dumb: <strong>re-pair the robot into the plain Smart Life app.</strong></p>
+
+    <p>Congas are usually assumed to be locked to the vendor app. This one wasn't — reset its Wi-Fi, add it in Smart Life in AP mode, and it paired. The instant it lived in a first-party Tuya app, the QR account-link worked, and the device showed up in a Tuya IoT Cloud project. From a plain Python script on a server, I could now read and command it.</p>
+
+    <p>The real command codes turned out to be simple once I could query the device. This is the reusable nugget — if you have a Tuya Conga (or a cousin), these are the DPs:</p>
+
+    <pre class="code"><code>start cleaning : {"code": "pause",         "value": false}
+                 then
+                 {"code": "power_go",      "value": true}   # status → "smart"
+
+return to base : {"code": "switch_charge", "value": true}   # status → "goto_charge"
+
+pause          : {"code": "pause",         "value": true}</code></pre>
+
+    <p>That <code>pause=false</code> before <code>power_go=true</code> matters. The device docks with <code>pause</code> stuck true, so "start" alone makes it twitch and pause — which, it turns out, is exactly why the native Google integration looked broken. Google was flipping one bit and never clearing the other.</p>
+
+    <h2>why "just fix Google Home" doesn't work</h2>
+
+    <p>Now the robot was in Smart Life, and Smart Life links to Google Home natively. So the tile should work, right?</p>
+
+    <p>No. Tapping it in Google Home still sent nothing the device understood — I watched the Tuya cloud state the whole time and it never changed. The mapping from Google's vacuum commands to this device's DPs is wrong, and it lives on Tuya's side of the fence. You cannot fix it from outside. That's the honest ceiling of the "official" route.</p>
+
+    <p>So I stopped trying to fix someone else's integration and wrote my own.</p>
+
+    <h2>a Google Smart Home Action you actually control</h2>
+
+    <p>Google lets anyone publish a <strong>cloud-to-cloud Smart Home Action</strong>: you host the "brain," Google calls it. When you say "Ok Google, start cleaning," Google hits <em>your</em> endpoint, and your endpoint does whatever it wants — in this case, fire the Tuya command that genuinely moves the robot.</p>
+
+    <p>It's three small pieces on a server you own, behind HTTPS:</p>
+
+    <ol>
+      <li>A tiny <strong>OAuth 2.0</strong> endpoint for account linking (single user, so it's ~40 lines — issue a code, exchange it for a token).</li>
+      <li>A <strong>fulfillment</strong> endpoint that answers Google's three intents: <code>SYNC</code> (here's a vacuum with StartStop + Dock), <code>QUERY</code> (its state, read live from Tuya), <code>EXECUTE</code> (run the DP commands above).</li>
+      <li>The device registered in the <strong>Google Home Developer Console</strong> pointing at those URLs.</li>
+    </ol>
+
+    <p>Because <em>I</em> define the SYNC device and the EXECUTE handler, the "twitch and pause" bug can't happen — my handler sends <code>pause=false</code> then <code>power_go=true</code>, the sequence that actually works. Google talks to my server; my server talks to Tuya's cloud; Tuya talks to the robot.</p>
+
+    <figure class="chart">
+      <div class="frame">
+        <svg viewBox="0 0 680 250" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+          <rect x="0" y="0" width="680" height="250" fill="#ffffff"/>
+          <!-- boxes -->
+          <g>
+            <rect x="16"  y="40" width="130" height="58" rx="9" fill="#eef2ff" stroke="#2563eb"/>
+            <text x="81"  y="64" text-anchor="middle" font-size="12.5" fill="#1a1a18" font-weight="700">Nest speaker</text>
+            <text x="81"  y="83" text-anchor="middle" font-size="11" fill="#6b6a65">"Ok Google,</text>
+            <text x="81"  y="96" text-anchor="middle" font-size="11" fill="#6b6a65">start cleaning"</text>
+
+            <rect x="188" y="40" width="120" height="58" rx="9" fill="#f4f4f2" stroke="#c9c7bf"/>
+            <text x="248" y="66" text-anchor="middle" font-size="12.5" fill="#1a1a18" font-weight="700">Google Home</text>
+            <text x="248" y="84" text-anchor="middle" font-size="11" fill="#6b6a65">cloud</text>
+
+            <rect x="350" y="26" width="180" height="86" rx="9" fill="#dcfce7" stroke="#16a34a"/>
+            <text x="440" y="49" text-anchor="middle" font-size="12.5" fill="#14532d" font-weight="700">your server</text>
+            <text x="440" y="68" text-anchor="middle" font-size="11" fill="#166534">OAuth + /smarthome</text>
+            <text x="440" y="83" text-anchor="middle" font-size="11" fill="#166534">SYNC · QUERY · EXECUTE</text>
+            <text x="440" y="101" text-anchor="middle" font-size="11" fill="#166534" font-family="ui-monospace, Menlo, monospace">tinytuya → power_go</text>
+
+            <rect x="392" y="150" width="150" height="52" rx="9" fill="#f4f4f2" stroke="#c9c7bf"/>
+            <text x="467" y="173" text-anchor="middle" font-size="12.5" fill="#1a1a18" font-weight="700">Tuya Cloud</text>
+            <text x="467" y="191" text-anchor="middle" font-size="11" fill="#6b6a65">a1.tuyaeu.com</text>
+
+            <rect x="576" y="150" width="90" height="52" rx="9" fill="#eef2ff" stroke="#2563eb"/>
+            <text x="621" y="173" text-anchor="middle" font-size="12.5" fill="#1a1a18" font-weight="700">Conga</text>
+            <text x="621" y="191" text-anchor="middle" font-size="11" fill="#6b6a65">M50</text>
+          </g>
+          <!-- arrows -->
+          <g stroke="#8b8a84" stroke-width="1.6" fill="none" marker-end="url(#ah)">
+            <line x1="146" y1="69" x2="184" y2="69"/>
+            <line x1="308" y1="69" x2="346" y2="69"/>
+            <line x1="467" y1="112" x2="467" y2="146"/>
+            <line x1="542" y1="176" x2="572" y2="176"/>
+          </g>
+          <defs>
+            <marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+              <path d="M0,0 L9,4.5 L0,9 z" fill="#8b8a84"/>
+            </marker>
+          </defs>
+          <text x="340" y="232" text-anchor="middle" font-size="11.5" fill="#6b6a65">Google never touches the robot. Your server owns the mapping — so the command that works is the one that runs.</text>
+        </svg>
+      </div>
+      <figcaption>The final path. The vendor's broken Google mapping is out of the loop entirely; your fulfillment endpoint sends the DP sequence that actually moves the robot.</figcaption>
+    </figure>
+
+    <h2>the recipe, if you want to reuse it</h2>
+
+    <p>For a "Google-incompatible" Tuya device of almost any kind:</p>
+
+    <ol>
+      <li><strong>Confirm it's Tuya.</strong> Proxy the vendor app through mitmproxy for a minute. If you see <code>*.tuyaeu.com</code> / <code>*.tuyaus.com</code>, you're in.</li>
+      <li><strong>Get it into Smart Life.</strong> Reset the device's Wi-Fi and add it in the plain Smart Life app (try AP mode if EZ fails). This is the step everyone assumes is impossible and often isn't.</li>
+      <li><strong>Link Smart Life to a Tuya IoT Cloud project</strong> (match the data center — EU accounts on "Central Europe"), then drive it with <a href="https://github.com/jasonacox/tinytuya" target="_blank">tinytuya</a>. Query the device to learn its real DP codes.</li>
+      <li><strong>If the native Google/Alexa control is broken, build your own Action.</strong> A cloud-to-cloud Smart Home Action is a small OAuth stub plus a SYNC/QUERY/EXECUTE handler. You own the mapping, so you own the behavior.</li>
+    </ol>
+
+    <p>Total moving parts on the server: a Python fulfillment behind nginx with a Let's Encrypt cert, kept alive by a one-line cron watchdog. No new hardware, no hub, nothing running in the house — the robot is reachable through Tuya's cloud from anywhere.</p>
+
+    <h2>what I'd tell you before you start</h2>
+
+    <p>The captured Tuya payloads are AES-encrypted and HMAC-signed with a timestamp, so replaying a sniffed request doesn't work — you drive the device through Tuya's own cloud API, not by forging its app traffic. The re-pair into Smart Life can drop the vendor app's saved maps, so weigh that if you love your no-go zones. And the OEM-app QR link genuinely can't be made to work; the Smart Life detour is the way around it, not a workaround you can skip.</p>
+
+    <p>None of the pieces here are new. mitmproxy, tinytuya, and Google's Smart Home Actions have all been around for years. What was missing was someone saying out loud that "not compatible" usually means "the vendor didn't bother," and that the parts to fix it yourself are sitting right there. The robot vacuums when I ask it to now. That's the whole point.</p>
+
+  </div>
+
+  <div class="footer-cta">
+    <p>Written up from a real build. If you run a Tuya device the vendor left half-integrated, the path above is yours to copy.</p>
+    <div class="links">
+      <a href="/newsletter/">Newsletter</a>
+      <a href="https://github.com/jasonacox/tinytuya" target="_blank">tinytuya</a>
+      <a href="https://tokenstree.eu/">tokenstree.eu</a>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>

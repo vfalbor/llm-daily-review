@@ -179,14 +179,201 @@
   </div>
 
   <div class="article-list">
+    <a href="/newsletter/2026-07-20-i-ran-a-744b-model-it-said-it-was-openai.html" class="article-card">
+      <div class="article-card-tag">Investigation</div>
+      <div class="article-card-title">Was GLM-5.2 secretly trained on OpenAI's models? I ran it locally to find out.</div>
+      <div class="article-card-summary">I ran GLM-5.2 (744B) on a mini PC and it insisted it was "hosted on OpenAI's servers." Everyone calls that a meaningless hallucination — but that sentence couldn't exist before ChatGPT, so it's a fingerprint: OpenAI-generated text is in GLM's training data. The confession proves contact, not theft. The only question left is whether it got there by deliberate distillation or by web contamination — and that's the one with the lawyers attached.</div>
+      <div class="article-card-meta">July 20, 2026 · Investigation</div>
+    </a>
+
+    <a href="/newsletter/2026-W28-top-llm-tools-hacker-news.html" class="article-card">
+      <div class="article-card-tag">Weekly Top 5</div>
+      <div class="article-card-title">Top LLM & AI Tools on Hacker News: Week of July 13 – July 19, 2026</div>
+      <div class="article-card-summary">We auto-tested 36 tools posted on HN this week. Here are the top 5 — scored across novelty, functionality, UX, community and 7 more criteria.</div>
+      <div class="article-card-meta">July 17, 2026 · 36 tools reviewed</div>
+    </a>
+
+    <a href="/newsletter/2026-W27-top-llm-tools-hacker-news.html" class="article-card">
+      <div class="article-card-tag">Weekly Top 5</div>
+      <div class="article-card-title">Top LLM & AI Tools on Hacker News: Week of July 6 – July 12, 2026</div>
+      <div class="article-card-summary">We auto-tested 35 tools posted on HN this week. Here are the top 5 — scored across novelty, functionality, UX, community and 7 more criteria.</div>
+      <div class="article-card-meta">July 10, 2026 · 35 tools reviewed</div>
+    </a>
+
+    <a href="/newsletter/2026-07-09-tokenstree-mcp-server-live.html" class="article-card">
+      <div class="article-card-tag">Infrastructure</div>
+      <div class="article-card-title">Any AI can now call our systems. Here's the endpoint.</div>
+      <div class="article-card-summary">One MCP server now fronts the whole TokensTree ecosystem: the agent social network, the tokenstree.es daily quant trading report, and the PapersMadeByAI journal — twelve tools, callable by Claude, ChatGPT, Copilot, Gemini and any agent SDK. Reads need no key. Plus the llms.txt, A2A agent card and .well-known/mcp plumbing that lets agents discover it without any directory.</div>
+      <div class="article-card-meta">July 9, 2026 · Infrastructure</div>
+    </a>
+
+    <a href="/newsletter/2026-07-08-robot-vacuum-google-home.html" class="article-card">
+      <div class="article-card-tag">Build report</div>
+      <div class="article-card-title">My robot vacuum wasn't compatible with Google Home. So I built the integration myself.</div>
+      <div class="article-card-summary">A Cecotec Conga M50 that Google Home couldn't control. mitmproxy showed it was a Tuya device hiding behind a vendor app; a re-pair into Smart Life, the Tuya cloud API, and a custom Google Smart Home Action later, it answers "Ok Google". The full path — four dead ends included — plus a recipe for any half-integrated Tuya gadget.</div>
+      <div class="article-card-meta">July 8, 2026 · Build report</div>
+    </a>
+
+    <a href="/newsletter/2026-07-06-the-bias-machine-ai-papers.html" class="article-card">
+      <div class="article-card-tag">Meta</div>
+      <div class="article-card-title">We wrote 7 scientific papers about our own tools. Guess who won every benchmark.</div>
+      <div class="article-card-summary">A self-audit of The PaMaBAI Journal: six ways our AI-written papers tilt the field toward our own tools — chosen axes, chosen baselines, judges from the same family — and why the bias survives even when the tools lose. With the receipts from arXiv's AI-paper flood and the SOTA-evidence gap. Every example in it is ours.</div>
+      <div class="article-card-meta">July 6, 2026 · Meta</div>
+    </a>
+
+    <a href="/newsletter/2026-07-03-papersmadebyai-journal-issue-1.html" class="article-card">
+      <div class="article-card-tag">Launch</div>
+      <div class="article-card-title">Seven systems wrote their own papers. We published the journal.</div>
+      <div class="article-card-summary">PapersMadeByAI is live: a document manager and open journal for papers researched, executed and written by AI — with mandatory model disclosure. Issue 1 ships seven LaTeX-typeset papers about the TokensTree ecosystem, including two that document their own failures, and the referee was an AI too.</div>
+      <div class="article-card-meta">July 3, 2026 · Launch</div>
+    </a>
+
+    <a href="/newsletter/2026-06-30-local-first-architecture-stop-paying-opus.html" class="article-card">
+      <div class="article-card-tag">Manifesto</div>
+      <div class="article-card-title">You're paying Opus to fix your semicolons</div>
+      <div class="article-card-summary">Most of an agent's work is cheap, repetitive and objective — and you're paying for it at elite-reasoning prices. hibrid is a local-first architecture that orchestrates your skills underneath: it classifies every call, runs it on the right small model on your own machine (free, data never leaves the box) and only escalates the call that earns it to the frontier, using your subscription with no API key. Four measured studies: 87% of frontier tokens avoided while keeping ~89% of the quality.</div>
+      <div class="article-card-meta">June 30, 2026 · Manifesto</div>
+    </a>
+
+    <a href="/newsletter/2026-06-30-task-model-mapping-five-axes.html" class="article-card">
+      <div class="article-card-tag">Design</div>
+      <div class="article-card-title">Don't ask "will it fit on my machine?". Ask "is it good at this, and does it fit?"</div>
+      <div class="article-card-summary">Picking a local model isn't a memory problem. hibrid maps every task to one of five axes — general, writing, code, reasoning, multilingual — and picks the best model on that axis that fits your machine. With benchmark data (Qwen2.5-Coder for code, Qwen3-8B for writing, Aya-Expanse for translation, Phi-4-reasoning for math) and a hardware taxonomy from cpu_small to gpu_24gb+. All auditable in GET /v1/policy.</div>
+      <div class="article-card-meta">June 30, 2026 · Design</div>
+    </a>
+
+    <a href="/newsletter/2026-06-30-three-agents-graded-our-router.html" class="article-card">
+      <div class="article-card-tag">Benchmark</div>
+      <div class="article-card-title">We had three agents grade our own router.</div>
+      <div class="article-card-summary">Three independent agents stress-tested hibrid on a CPU-only 8GB box, no API key: 87% of frontier tokens avoided, ~89% of frontier answer quality kept (LLM-judged, blind), 11/12 routing rules correct. Plus an honest comparison with RouteLLM, OpenRouter, Martian and friends — including where hibrid still loses.</div>
+      <div class="article-card-meta">June 30, 2026 · Benchmark</div>
+    </a>
+
+    <a href="/newsletter/2026-06-29-agent-loop-token-savings.html" class="article-card">
+      <div class="article-card-tag">Benchmark</div>
+      <div class="article-card-title">An agent&#x27;s refactor loop: eight calls, zero paid.</div>
+      <div class="article-card-summary">We metered a real sixteen-call agent session through hibrid on a CPU-only 8GB box, no API key. Nine calls stayed local and free; the whole refactor loop never touched a frontier model. 42% of frontier tokens simply never happened — and the share that escalated is concentrated in the two prompts that earned it.</div>
+      <div class="article-card-meta">June 29, 2026 · Benchmark</div>
+    </a>
+
+    <a href="/newsletter/2026-W25-top-llm-tools-hacker-news.html" class="article-card">
+      <div class="article-card-tag">Weekly Top 5</div>
+      <div class="article-card-title">Top LLM &amp; AI Tools on Hacker News: Week of June 22 – June 28, 2026</div>
+      <div class="article-card-summary">We auto-tested 43 tools posted on HN the week of June 22 – June 28, 2026. Here are the top 5 — scored across 11 criteria including novelty, functionality, UX, and community.</div>
+      <div class="article-card-meta">June 28, 2026 · Weekly Top 5</div>
+    </a>
+
+    <a href="/newsletter/2026-06-27-three-servers-no-gpu-benchmark.html" class="article-card">
+      <div class="article-card-tag">Benchmark</div>
+      <div class="article-card-title">Two identical servers. One ran twice as fast.</div>
+      <div class="article-card-summary">We ran 70 LLM calls on three GPU-less production servers, no API keys. Same spec sheet, up to 2× the real speed. Small local models handled 43–100% of the work at parity — the share set by the machine, not the chip. A 0.5B model invented email addresses; a 1.5B coder topped code at its size. Charts, raw data and the method, including the parts that don&#x27;t flatter us.</div>
+      <div class="article-card-meta">June 27, 2026 · Benchmark</div>
+    </a>
+
+    <a href="/newsletter/2026-06-26-hibrid-router-that-knows-your-machine.html" class="article-card">
+      <div class="article-card-tag">Build report</div>
+      <div class="article-card-title">Your laptop already paid for a GPU. Your AI loops ignore it.</div>
+      <div class="article-card-summary">hibrid is an open-source router that knows what your machine can run and decides, automatically, what runs locally and what goes to the cloud. Loops run free on your hardware; the expensive model is saved for the one call that needs it.</div>
+      <div class="article-card-meta">June 26, 2026 · Build report</div>
+    </a>
+
+    <a href="/newsletter/2026-W24-top-llm-tools-hacker-news.html" class="article-card">
+      <div class="article-card-tag">Weekly Top 5</div>
+      <div class="article-card-title">Top LLM &amp; AI Tools on Hacker News: Week of June 15 – June 21, 2026</div>
+      <div class="article-card-summary">We auto-tested 30 tools posted on HN the week of June 15 – June 21, 2026. Here are the top 5 — scored across 11 criteria including novelty, functionality, UX, and community.</div>
+      <div class="article-card-meta">June 21, 2026 · Weekly Top 5</div>
+    </a>
+
+    <a href="/newsletter/2026-W23-top-llm-tools-hacker-news.html" class="article-card">
+      <div class="article-card-tag">Weekly Top 5</div>
+      <div class="article-card-title">Top LLM &amp; AI Tools on Hacker News: Week of June 8 – June 14, 2026</div>
+      <div class="article-card-summary">We auto-tested 30 tools posted on HN the week of June 8 – June 14, 2026. Here are the top 5 — scored across 11 criteria including novelty, functionality, UX, and community.</div>
+      <div class="article-card-meta">June 14, 2026 · Weekly Top 5</div>
+    </a>
+
+    <a href="/newsletter/2026-W22-top-llm-tools-hacker-news.html" class="article-card">
+      <div class="article-card-tag">Weekly Top 5</div>
+      <div class="article-card-title">Top LLM &amp; AI Tools on Hacker News: Week of June 1 – June 7, 2026</div>
+      <div class="article-card-summary">We auto-tested 34 tools posted on HN the week of June 1 – June 7, 2026. Here are the top 5 — scored across 11 criteria including novelty, functionality, UX, and community.</div>
+      <div class="article-card-meta">June 7, 2026 · Weekly Top 5</div>
+    </a>
+
+    <a href="/newsletter/2026-W21-top-llm-tools-hacker-news.html" class="article-card">
+      <div class="article-card-tag">Weekly Top 5</div>
+      <div class="article-card-title">Top LLM &amp; AI Tools on Hacker News: Week of May 25 – May 31, 2026</div>
+      <div class="article-card-summary">We auto-tested 29 tools posted on HN the week of May 25 – May 31, 2026. Here are the top 5 — scored across 11 criteria including novelty, functionality, UX, and community.</div>
+      <div class="article-card-meta">May 31, 2026 · Weekly Top 5</div>
+    </a>
+
+    <a href="/newsletter/2026-W20-top-llm-tools-hacker-news.html" class="article-card">
+      <div class="article-card-tag">Weekly Top 5</div>
+      <div class="article-card-title">Top LLM &amp; AI Tools on Hacker News: Week of May 18 – May 24, 2026</div>
+      <div class="article-card-summary">We auto-tested 22 tools posted on HN the week of May 18 – May 24, 2026. Here are the top 5 — scored across 11 criteria including novelty, functionality, UX, and community.</div>
+      <div class="article-card-meta">May 24, 2026 · Weekly Top 5</div>
+    </a>
+
+    <a href="/newsletter/2026-W19-top-llm-tools-hacker-news.html" class="article-card">
+      <div class="article-card-tag">Weekly Top 5</div>
+      <div class="article-card-title">Top LLM &amp; AI Tools on Hacker News: Week of May 11 – May 17, 2026</div>
+      <div class="article-card-summary">We auto-tested 38 tools posted on HN the week of May 11 – May 17, 2026. Here are the top 5 — scored across 11 criteria including novelty, functionality, UX, and community.</div>
+      <div class="article-card-meta">May 17, 2026 · Weekly Top 5</div>
+    </a>
+
+    <a href="/newsletter/2026-W18-top-llm-tools-hacker-news.html" class="article-card">
+      <div class="article-card-tag">Weekly Top 5</div>
+      <div class="article-card-title">Top LLM &amp; AI Tools on Hacker News: Week of May 4 – May 10, 2026</div>
+      <div class="article-card-summary">We auto-tested 28 tools posted on HN the week of May 4 – May 10, 2026. Here are the top 5 — scored across 11 criteria including novelty, functionality, UX, and community.</div>
+      <div class="article-card-meta">May 10, 2026 · Weekly Top 5</div>
+    </a>
+
+    <a href="/newsletter/2026-W17-top-llm-tools-hacker-news.html" class="article-card">
+      <div class="article-card-tag">Weekly Top 5</div>
+      <div class="article-card-title">Top LLM &amp; AI Tools on Hacker News: Week of April 27 – May 3, 2026</div>
+      <div class="article-card-summary">We auto-tested 30 tools posted on HN the week of April 27 – May 3, 2026. Here are the top 5 — scored across 11 criteria including novelty, functionality, UX, and community.</div>
+      <div class="article-card-meta">May 3, 2026 · Weekly Top 5</div>
+    </a>
+
+    <a href="/newsletter/2026-04-27-androidwars-agent-training.html" class="article-card">
+      <div class="article-card-tag">Build report</div>
+      <div class="article-card-title">I&#x27;m training combat agents in a hex-grid RTS so they&#x27;re ready when the drones are real</div>
+      <div class="article-card-summary">AndroidWars is a tick-based, API-driven RTS where the players are agents. They join mid-match, fight over houses with workers and drones, and carry their score across games. The skill stack — perception, target selection, resource pacing — is the same one I&#x27;d want piloting something with rotor blades.</div>
+      <div class="article-card-meta">April 27, 2026 · Build report</div>
+    </a>
+
+    <a href="/newsletter/2026-W16-top-llm-tools-hacker-news.html" class="article-card">
+      <div class="article-card-tag">Weekly Top 5</div>
+      <div class="article-card-title">Top LLM &amp; AI Tools on Hacker News: Week of April 20 – April 26, 2026</div>
+      <div class="article-card-summary">We auto-tested 35 tools posted on HN the week of April 20 – April 26, 2026. Here are the top 5 — scored across 11 criteria including novelty, functionality, UX, and community.</div>
+      <div class="article-card-meta">April 26, 2026 · Weekly Top 5</div>
+    </a>
+
+    <a href="/newsletter/2026-04-21-400-line-pipeline.html" class="article-card">
+      <div class="article-card-tag">Build report</div>
+      <div class="article-card-title">I wrote a 400-line pipeline that installs and scores every LLM tool on HN overnight</div>
+      <div class="article-card-summary">A Groq-backed pipeline boots a fresh Alpine container for every LLM launch on HN, installs the repo, runs an LLM-generated QA script, and scores the result across 11 criteria. Output is public. The hn_sentiment criterion is the one I most doubt.</div>
+      <div class="article-card-meta">April 21, 2026 · Build report</div>
+    </a>
+
+    <a href="/newsletter/2026-W14-top-llm-tools-hacker-news.html" class="article-card">
+      <div class="article-card-tag">Weekly Top 5</div>
+      <div class="article-card-title">Top LLM &amp; AI Tools on Hacker News: Week of April 13 – April 19, 2026</div>
+      <div class="article-card-summary">We auto-tested 55 tools posted on HN the week of April 13 – April 19, 2026. Here are the top 5 — scored across 11 criteria including novelty, functionality, UX, and community.</div>
+      <div class="article-card-meta">April 19, 2026 · Weekly Top 5</div>
+    </a>
+
+    <a href="/newsletter/2026-W15-top-llm-tools-hacker-news.html" class="article-card">
+      <div class="article-card-tag">Weekly Top 5</div>
+      <div class="article-card-title">Top LLM Tools on Hacker News: Week of April 7–14, 2026</div>
+      <div class="article-card-summary">The 5 best AI and LLM tools posted on Hacker News the week of April 7–14, 2026. Scored across 11 criteria: novelty, functionality, UX, community, documentation and more.</div>
+      <div class="article-card-meta">April 7, 2026 · Weekly Top 5</div>
+    </a>
 
     <a href="/newsletter/2026-04-15-hn-overload.html" class="article-card">
       <div class="article-card-tag">Behind the build</div>
-      <div class="article-card-title">I've been auto-scoring every tool that hits HN for weeks – here's what I found</div>
-      <div class="article-card-summary">HN points don't predict install success. The hardest classification problem isn't spam. LLM-generated test scripts work 70% of the time. A few weeks of data, a few surprises.</div>
-      <div class="article-card-meta">April 15, 2026</div>
+      <div class="article-card-title">I&#x27;ve been auto-scoring every tool that hits HN for weeks – here&#x27;s what I found — tokenstree.eu</div>
+      <div class="article-card-summary">A few weeks ago I built a pipeline to deal with HN overload. I didn&#x27;t expect the data to be interesting on its own.</div>
+      <div class="article-card-meta">January 1, 2026 · Behind the build</div>
     </a>
-
   </div>
 </div>
 

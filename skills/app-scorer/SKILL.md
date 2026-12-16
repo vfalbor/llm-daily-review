@@ -48,10 +48,33 @@ Called after Docker runner completes tests and data enrichment for an app.
     "maturity":            { "score": 6, "justification": "..." },
     "performance":         { "score": 5, "justification": "..." }
   },
-  "summary": "Two-sentence plain-English summary of the app and its value.",
+  "summary": "Plain-English summary of the app, 3-5 sentences. See 'Writing the summary' below.",
   "recommendation": "worth-watching | strong-candidate | niche | skip"
 }
 ```
+
+## Writing the summary
+
+The summary is the only prose most readers ever see: in the daily email the
+per-criterion breakdown is stripped out to keep the message under Gmail's size
+limit, so this paragraph has to carry the review on its own. Two clipped lines
+are not enough. Write **3 to 5 sentences**, plain English, no marketing copy,
+and cover in this order:
+
+1. **What it actually is and does** — concrete, not a category label. "A CLI
+   that OCRs PDFs into plain text" beats "a document processing solution".
+2. **How it works or what it is built on** — the approach, the stack, the model
+   it wraps, whether it runs locally or calls an API.
+3. **Who it is for and when they would reach for it** — the situation where this
+   is the right tool, not a generic audience.
+4. **Its standout strength and its main caveat** — both grounded in data you
+   already gathered: test results, HN points and sentiment, docs, maturity.
+   Cite the concrete signal ("0 of 3 tests passed", "35 points and 8 comments")
+   rather than asserting quality in the abstract.
+
+Do not repeat the numeric scores back — they are shown next to the summary
+already. Do not hedge with "may", "could", "appears to" when the data is in
+front of you. If something is genuinely unknown, say it is unknown and why.
 
 ## Scoring rules — null vs 5 vs actual score
 

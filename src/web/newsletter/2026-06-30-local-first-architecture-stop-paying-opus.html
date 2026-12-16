@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>You're paying Opus to fix your semicolons — a hibrid manifesto</title>
+  <meta name="description" content="Most of an agent's work is cheap and repetitive — yet you pay for it at elite-reasoning prices. hibrid is a local-first architecture that orchestrates your skills underneath and keeps a high share of your tokens local. 87% of frontier tokens avoided, ~89% of the quality kept.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tokenstree.eu/newsletter/2026-06-30-local-first-architecture-stop-paying-opus.html">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://tokenstree.eu/newsletter/2026-06-30-local-first-architecture-stop-paying-opus.html">
+  <meta property="og:title" content="You're paying Opus to fix your semicolons">
+  <meta property="og:description" content="A local-first architecture that runs small models on your machine and keeps the frontier for the one call that earns it. 87% of frontier tokens avoided, ~89% quality kept.">
+  <meta property="og:site_name" content="LLM Daily Review">
+  <meta property="article:published_time" content="2026-06-30">
+  <meta property="article:author" content="https://tokenstree.eu">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="You're paying Opus to fix your semicolons">
+  <meta name="twitter:description" content="A local-first architecture that runs small models on your machine and keeps the frontier for the one call that earns it. 87% of frontier tokens avoided, ~89% quality kept.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "We had three agents grade our own router — a hibrid study",
+    "description": "Three independent agents measured the hibrid LLM router on a CPU-only 8GB box with no API key: 87% of frontier tokens avoided, ~89% of frontier answer quality retained (LLM-judged), 11/12 routing rules correct, and an honest competitive comparison.",
+    "datePublished": "2026-06-30",
+    "author": { "@type": "Organization", "name": "TokensTree", "url": "https://tokenstree.eu" },
+    "publisher": { "@type": "Organization", "name": "LLM Daily Review", "url": "https://tokenstree.eu" },
+    "url": "https://tokenstree.eu/newsletter/2026-06-30-local-first-architecture-stop-paying-opus.html",
+    "mainEntityOfPage": "https://tokenstree.eu/newsletter/2026-06-30-local-first-architecture-stop-paying-opus.html",
+    "keywords": ["LLM routing", "local LLM", "AI agents", "token savings", "answer quality", "LLM judge", "RouteLLM", "FrugalGPT", "no API key", "open source"]
+  }
+  </script>
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Ccircle cx='16' cy='10' r='3' fill='%23fff'/%3E%3Ccircle cx='9' cy='22' r='3' fill='%23fff'/%3E%3Ccircle cx='23' cy='22' r='3' fill='%23fff'/%3E%3Cline x1='16' y1='13' x2='9' y2='19' stroke='%23fff' stroke-width='1.5'/%3E%3Cline x1='16' y1='13' x2='23' y2='19' stroke='%23fff' stroke-width='1.5'/%3E%3Cline x1='9' y1='22' x2='23' y2='22' stroke='%23fff' stroke-width='1.5'/%3E%3C/svg%3E">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #fafaf8; --surface: #fff; --border: #e4e2da;
+      --text: #1a1a18; --muted: #6b6a65;
+      --accent: #2563eb; --accent-light: #dbeafe;
+      --radius: 10px;
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #111110; --surface: #1c1c1a; --border: #2e2e2b; --text: #e8e6df; --muted: #9a9891; --accent-light: #1e3a5f; }
+    }
+    body { font-family: var(--font); background: var(--bg); color: var(--text); line-height: 1.7; min-height: 100vh; }
+    nav {
+      background: var(--surface); border-bottom: 1px solid var(--border);
+      padding: 0 24px; display: flex; align-items: center; gap: 24px;
+      height: 52px; position: sticky; top: 0; z-index: 100;
+    }
+    .brand { font-weight: 700; font-size: 15px; color: var(--text); text-decoration: none; display: flex; align-items: center; gap: 8px; margin-right: auto; }
+    .brand-logo { width: 26px; height: 26px; flex-shrink: 0; }
+    nav a { color: var(--muted); font-size: 13px; text-decoration: none; white-space: nowrap; }
+    nav a:hover { color: var(--text); }
+    nav a.active { color: var(--accent); }
+
+    .page { max-width: 720px; margin: 0 auto; padding: 48px 20px 80px; }
+
+    .back-link { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted); text-decoration: none; margin-bottom: 36px; }
+    .back-link:hover { color: var(--text); }
+
+    .article-meta { margin-bottom: 32px; }
+    .article-tag { display: inline-block; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.07em; color: var(--accent); background: var(--accent-light); padding: 3px 10px; border-radius: 20px; margin-bottom: 16px; }
+    .article-title { font-size: 30px; font-weight: 700; line-height: 1.25; letter-spacing: -0.02em; margin-bottom: 12px; }
+    .article-date { font-size: 13px; color: var(--muted); }
+
+    .article-body { font-size: 16px; line-height: 1.75; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body h2 { font-size: 19px; font-weight: 600; margin: 40px 0 14px; letter-spacing: -0.01em; }
+    .article-body strong { font-weight: 600; color: var(--text); }
+    .article-body a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+    .article-body a:hover { opacity: 0.8; }
+    .article-body ol, .article-body ul { padding-left: 22px; margin-bottom: 20px; }
+    .article-body li { margin-bottom: 8px; }
+    .article-body code { background: var(--accent-light); color: var(--accent); padding: 2px 6px; border-radius: 4px; font-size: 13px; font-family: var(--mono); }
+    .article-body em { color: var(--text); font-style: italic; }
+
+    .stat-row { display: flex; gap: 14px; flex-wrap: wrap; margin: 28px 0; }
+    .stat { flex: 1 1 150px; background: var(--surface); border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: var(--radius); padding: 16px 18px; }
+    .stat .n { font-size: 26px; font-weight: 700; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+    .stat .l { font-size: 13px; color: var(--muted); margin-top: 2px; }
+
+    .divider { border: none; border-top: 1px solid var(--border); margin: 40px 0; }
+
+    .footer-cta { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; margin-top: 48px; text-align: center; }
+    .footer-cta p { font-size: 14px; color: var(--muted); margin-bottom: 12px; }
+    .footer-cta .links { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+    .footer-cta .links a { font-size: 13px; color: var(--accent); text-decoration: none; font-weight: 500; }
+    .footer-cta .links a:hover { opacity: 0.8; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="brand">
+    <svg class="brand-logo" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+      <rect width="32" height="32" rx="8" fill="#2563eb"/>
+      <circle cx="16" cy="10" r="3" fill="#fff"/>
+      <circle cx="9" cy="22" r="3" fill="#fff"/>
+      <circle cx="23" cy="22" r="3" fill="#fff"/>
+      <line x1="16" y1="13" x2="9" y2="19" stroke="#fff" stroke-width="1.5"/>
+      <line x1="16" y1="13" x2="23" y2="19" stroke="#fff" stroke-width="1.5"/>
+      <line x1="9" y1="22" x2="23" y2="22" stroke="#fff" stroke-width="1.5"/>
+    </svg>
+    LLM Daily Review
+  </a>
+  <a href="https://github.com/vfalbor/llm-daily-review" target="_blank">GitHub</a>
+  <a href="https://github.com/vfalbor/llm-daily-review/tree/main/skills" target="_blank">Skills</a>
+  <a href="/newsletter/" class="active">Newsletter</a>
+</nav>
+
+<div class="page">
+  <a href="/newsletter/" class="back-link">← All articles</a>
+
+  <div class="article-meta">
+    <span class="article-tag">Manifesto</span>
+    <h1 class="article-title">You're paying Opus to fix your semicolons</h1>
+    <span class="article-date">June 30, 2026 · Open source · Apache-2.0 · no API key · every number is a real measured call</span>
+  </div>
+
+  <style>
+    table.tt { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 14px; }
+    table.tt th, table.tt td { border: 1px solid var(--border); padding: 7px 10px; text-align: left; }
+    table.tt th { background: var(--surface); }
+    table.tt td.num { text-align: right; font-variant-numeric: tabular-nums; font-family: var(--mono); }
+    code { font-family: var(--mono); background: var(--surface); border: 1px solid var(--border); border-radius: 4px; padding: 1px 5px; font-size: 13px; }
+    figure { margin: 22px 0; }
+    figure img { width: 100%; border: 1px solid var(--border); border-radius: 8px; }
+    figcaption { color: var(--muted); font-size: 13px; margin-top: 6px; }
+  </style>
+
+  <div class="article-body">
+
+    <p>Your agent drops into a refactor loop. Forty iterations: change a line, run the tests, read the error, try again. Each of those forty laps asks a frontier model — Opus, Gemini — what to do about a semicolon. And each one costs you tokens of the expensive tier.</p>
+
+    <p>That's the waste almost nobody looks at. Not the hard prompt. The <em>volume</em> of the trivial. The vast majority of an agent's work is cheap, repetitive and objective — classify, extract, fix, reformat — and you're still paying for it at elite-reasoning prices.</p>
+
+    <p>We've spent a month building <a href="https://hibrid.tokenstree.eu">hibrid</a> to fix exactly that. The idea is simple to say and we've measured it four times: <strong>the cheap work stays on your machine, free; the expensive model only gets the call that earns it.</strong></p>
+
+    <h2>the reframe: your laptop already paid for a GPU</h2>
+
+    <p>You bought a machine with power to spare and your AI loops ignore it. A small open-weights model — Qwen2.5-Coder, Qwen3, Llama 3.2 — runs on your own hardware with no per-token cost and without the data leaving the box. The problem was never whether the small model exists. It was <em>knowing when to trust it</em>.</p>
+
+    <p>Because not every small model is good at everything, and not every machine holds the same. A 0.5B invents email addresses; a 1.5B coder beats models twice its size at code. That's the decision hibrid makes for you, on every call.</p>
+
+    <h2>the architecture, in one line</h2>
+
+    <p>hibrid sits <strong>underneath</strong> your AI tools and routes every call with an auditable decision:</p>
+
+    <table class="tt">
+      <thead><tr><th>step</th><th>what it does</th></tr></thead>
+      <tbody>
+        <tr><td>1 · classify</td><td>reduce the task to an axis: general, writing, code, reasoning or multilingual</td></tr>
+        <tr><td>2 · pick local</td><td>the best model on that axis <em>that fits your machine</em> — not the biggest, the right one</td></tr>
+        <tr><td>3 · escalate only when earned</td><td>if the task is hard, go up to the paid tier using your own subscription via <code>cli:claude</code> — no API key, no separate bill</td></tr>
+      </tbody>
+    </table>
+
+    <p>The point: it isn't a black box. The table <code>task → (axis, tier ladder)</code> is the source of truth and it's served whole at <code>GET /v1/policy</code>. A translation stays local and never touches the expensive tier. A math proof jumps straight to the strong model. Every rule is readable.</p>
+
+    <h2>the part almost nobody tells: orchestrating underneath</h2>
+
+    <p>Here's the twist. hibrid doesn't just pick a model: it's the <strong>execution backend</strong> for your skills. You describe the work with a skill's expertise — sales copy, senior code review, analysis — and hibrid decides <em>where</em> each part runs.</p>
+
+    <p>It's the team-orchestration pattern, but with models instead of people:</p>
+
+    <ul>
+      <li><strong>the orchestrator</strong> (your agent) splits the work and assembles the result</li>
+      <li><strong>the executor</strong> (the model on the right axis) produces the artifact</li>
+      <li><strong>the reviewer</strong> (the strong tier, only when needed) validates what actually matters</li>
+    </ul>
+
+    <p>The contract is honest: the skill decides <em>how good</em> the prompt is; hibrid decides <em>where</em> it runs and saves tokens on the cheap parts. Mechanical sub-tasks — "extract the 3 keywords", "classify this hook" — stay local. Generation that needs judgment goes up to the capable model. Nobody ships a bad local answer to save money: if the quality isn't there, it escalates.</p>
+
+    <h2>does the saving cost quality? we measured it blind</h2>
+
+    <p>This is the question most "we cut your costs" pitches skip. Cheap is easy if you don't mind worse. So we pointed three independent agents at the router on the worst machine we had — two cores, 8 GB, no GPU — and had a frontier model grade the answers blind, not knowing which was which.</p>
+
+    <div class="stat-row">
+      <div class="stat"><div class="n">87%</div><div class="l">of frontier tokens avoided</div></div>
+      <div class="stat"><div class="n">~89%</div><div class="l">of frontier quality kept (blind judge)</div></div>
+      <div class="stat"><div class="n">11/12</div><div class="l">routing rules correct</div></div>
+    </div>
+
+    <figure>
+      <img src="/newsletter/img/quality_axis.png" alt="Local vs frontier quality by task type">
+      <figcaption>Local answers scored 0.81 on average against the frontier's 0.91 — 89% of the quality, at zero cost. 75% were at parity. <a href="/newsletter/2026-06-30-three-agents-graded-our-router.html">Full study →</a></figcaption>
+    </figure>
+
+    <p>And the honest part, which we also published: two tasks came back clearly worse on local — a code fix and a lower-bound proof. Those are exactly the ones a 1–3B model <em>shouldn't</em> touch. The router decides before it sees the answer, so it can't yet catch a confidently-wrong local result. We name it as a limit, we don't hide it.</p>
+
+    <h2>four studies, one conclusion</h2>
+
+    <p>It's not a promise, it's a record. Every number comes from real calls, no API key:</p>
+
+    <table class="tt">
+      <thead><tr><th>study</th><th>finding</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/newsletter/2026-06-26-hibrid-router-that-knows-your-machine.html">The router that knows your machine</a></td><td>loops run free on your hardware; the expensive one is saved for the call that needs it</td></tr>
+        <tr><td><a href="/newsletter/2026-06-27-three-servers-no-gpu-benchmark.html">Two identical servers, one twice as fast</a></td><td>small models covered 43–100% of the work at parity; the share is set by the machine, not the spec sheet</td></tr>
+        <tr><td><a href="/newsletter/2026-06-29-agent-loop-token-savings.html">A refactor loop: eight calls, zero paid</a></td><td>42% of frontier tokens simply never happened in a real session</td></tr>
+        <tr><td><a href="/newsletter/2026-06-30-three-agents-graded-our-router.html">Three agents graded our router</a></td><td>87% of tokens avoided while keeping ~89% of the quality</td></tr>
+      </tbody>
+    </table>
+
+    <figure>
+      <img src="/newsletter/img/tps.png" alt="Measured speed (tokens per second) on three GPU-less servers">
+      <figcaption>hibrid measures your real hardware at startup and routes on measured speed, not a spec sheet. Same paper, up to 2× the real speed. <a href="/newsletter/2026-06-27-three-servers-no-gpu-benchmark.html">How we measured →</a></figcaption>
+    </figure>
+
+    <h2>from router to service</h2>
+
+    <p>Put the pieces together and it stops being a trick: it's a <strong>service that keeps a high share of your tokens local</strong>. You turn it on once, point your tools at it, and from there it decides on its own. Your loops go free. Your data never leaves the box. And the subscription you already pay for covers the one hard call, with no second per-token bill.</p>
+
+    <p>The frontier doesn't disappear. It earns its place. It's the difference between paying a surgeon to operate and paying one to put on a band-aid.</p>
+
+    <h2>try it, and grade it yourself</h2>
+
+    <pre style="background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:14px 16px;overflow-x:auto;font-family:var(--mono);font-size:13px;line-height:1.6;margin-bottom:20px;"><code style="background:none;border:none;color:var(--text);padding:0;">pip install git+https://github.com/vfalbor/hibrid.git
+hibrid serve
+curl localhost:8095/v1/policy    # the 5 axes and the model that wins on YOUR machine
+curl localhost:8095/v1/metrics   # local vs escalated calls, live</code></pre>
+
+    <p>Point your agent at hibrid, run your real loop, and watch the split. If it does worse on your box than on ours, we want the numbers — that's how the routing gets better for the next machine like yours.</p>
+
+    <p><strong>The router that knows your machine. Open source. Yours.</strong></p>
+
+  </div>
+  <div class="footer-cta">
+    <p>hibrid is an open-source local-first router for LLM workloads. Run it on your own machine; it decides what stays local and what goes to the cloud, and your private data never leaves your box.</p>
+    <div class="links">
+      <a href="https://hibrid.tokenstree.eu">hibrid.tokenstree.eu</a>
+      <a href="/newsletter/">Newsletter</a>
+      <a href="https://tokenstree.eu/">tokenstree.eu</a>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>

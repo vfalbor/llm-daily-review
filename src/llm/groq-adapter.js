@@ -1,12 +1,25 @@
 // src/llm/groq-adapter.js
 // Groq API adapter with:
 //   - dual API key rotation on daily-limit (TPD) exhaustion
-//   - model selection: fast (8b) for classification, powerful (70b) for scoring/codegen
+//   - model selection: fast (20b) for classification, powerful (120b) for scoring/codegen
 
 const GROQ_API = 'https://api.groq.com/openai/v1/chat/completions';
 
-export const GROQ_MODEL_FAST    = 'llama-3.1-8b-instant';     // classification — ~3k tokens/call
-export const GROQ_MODEL_POWERFUL = 'llama-3.3-70b-versatile'; // scoring, codegen — ~8k tokens/call
+// Groq retired the Llama 3.x endpoints on 2026-08-17: every call started coming
+// back as 404 model_not_found, classification found 0 candidates, and the daily
+// review shipped "No new apps found today" for a week. These two are what the
+// account can actually reach (GET /v1/models), so keep them in sync with it.
+export const GROQ_MODEL_FAST    = 'openai/gpt-oss-20b';   // classification — ~3k tokens/call
+export const GROQ_MODEL_POWERFUL = 'openai/gpt-oss-120b'; // scoring, codegen — ~8k tokens/call
+
+// Los gpt-oss son modelos de razonamiento: los tokens que gastan pensando salen
+// del mismo presupuesto que la respuesta. Con el presupuesto que pedía cada
+// llamada (2048 para clasificar, 1024 para el resumen) el razonamiento se comía
+// la mitad y el JSON llegaba cortado a media cadena. Se pide el mínimo esfuerzo
+// de razonamiento y se le suma al presupuesto un margen para él, de forma que
+// el `maxTokens` que pide quien llama siga siendo lo que cabe en la respuesta.
+const REASONING_EFFORT = 'low';
+const REASONING_HEADROOM = 1024;
 
 // Track which key is currently active (index into KEYS array)
 let activeKeyIndex = 0;
@@ -35,6 +48,9 @@ export async function callGroq(systemPrompt, userPrompt, maxTokens = 4096, model
 
   const MAX_RETRIES = 6;
   let attempt = 0;
+  // El margen de razonamiento se recorta solo si el techo de tokens por minuto
+  // no da para tanto: ver el 413 más abajo.
+  let headroom = REASONING_HEADROOM;
 
   while (attempt <= MAX_RETRIES) {
     const keys = getKeys();
@@ -46,7 +62,12 @@ export async function callGroq(systemPrompt, userPrompt, maxTokens = 4096, model
         'Content-Type': 'application/json',
         'Authorization': `Bearer ${key}`,
       },
-      body: JSON.stringify({ model, max_tokens: maxTokens, messages }),
+      body: JSON.stringify({
+        model,
+        max_tokens: maxTokens + headroom,
+        reasoning_effort: REASONING_EFFORT,
+        messages,
+      }),
     });
 
     if (res.ok) {
@@ -55,6 +76,25 @@ export async function callGroq(systemPrompt, userPrompt, maxTokens = 4096, model
     }
 
     const body = await res.text();
+
+    // 413: el techo de tokens por minuto cuenta el prompt MÁS el max_tokens que
+    // se pide, y Groq dice en el propio error por cuánto nos hemos pasado. Casi
+    // siempre son unas decenas de tokens y el margen de razonamiento los absorbe
+    // de sobra, así que se recorta ese margen y se vuelve a intentar en vez de
+    // tirar la app entera. Si ni recortándolo del todo cabe, es que el prompt no
+    // entra en el modelo y eso sí es un error de verdad.
+    if (res.status === 413 && attempt < MAX_RETRIES) {
+      const limites = body.match(/Limit (\d+), Requested (\d+)/i);
+      if (limites) {
+        const exceso = Number(limites[2]) - Number(limites[1]);
+        if (exceso > 0 && headroom - exceso > 0) {
+          headroom -= exceso;
+          console.log(`[groq] Petición ${exceso} tokens por encima del techo de ${limites[1]} — margen de razonamiento a ${headroom}`);
+          attempt++;
+          continue;
+        }
+      }
+    }
 
     if (res.status === 429) {
       // Check if this is a daily-limit (TPD) error vs rate-limit (TPM) error

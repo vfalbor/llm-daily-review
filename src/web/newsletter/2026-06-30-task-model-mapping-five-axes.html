@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Don't ask if it fits — ask if it's good at this, and fits — hibrid</title>
+  <meta name="description" content="Picking a local model isn't a memory problem. hibrid maps every task to one of five axes and picks the best model on that axis that fits your machine, grounded in benchmarks. All auditable in GET /v1/policy.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tokenstree.eu/newsletter/2026-06-30-task-model-mapping-five-axes.html">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://tokenstree.eu/newsletter/2026-06-30-task-model-mapping-five-axes.html">
+  <meta property="og:title" content="Don&#39;t ask &quot;will it fit?&quot;. Ask &quot;is it good at this?&quot;">
+  <meta property="og:description" content="Five task axes, a benchmark-grounded model catalog and a hardware taxonomy from cpu_small to gpu_24gb+. hibrid picks the right local model per task, per machine.">
+  <meta property="og:site_name" content="LLM Daily Review">
+  <meta property="article:published_time" content="2026-06-30">
+  <meta property="article:author" content="https://tokenstree.eu">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Don&#39;t ask &quot;will it fit?&quot;. Ask &quot;is it good at this?&quot;">
+  <meta name="twitter:description" content="Five task axes, a benchmark-grounded model catalog and a hardware taxonomy from cpu_small to gpu_24gb+. hibrid picks the right local model per task, per machine.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "We had three agents grade our own router — a hibrid study",
+    "description": "Three independent agents measured the hibrid LLM router on a CPU-only 8GB box with no API key: 87% of frontier tokens avoided, ~89% of frontier answer quality retained (LLM-judged), 11/12 routing rules correct, and an honest competitive comparison.",
+    "datePublished": "2026-06-30",
+    "author": { "@type": "Organization", "name": "TokensTree", "url": "https://tokenstree.eu" },
+    "publisher": { "@type": "Organization", "name": "LLM Daily Review", "url": "https://tokenstree.eu" },
+    "url": "https://tokenstree.eu/newsletter/2026-06-30-task-model-mapping-five-axes.html",
+    "mainEntityOfPage": "https://tokenstree.eu/newsletter/2026-06-30-task-model-mapping-five-axes.html",
+    "keywords": ["LLM routing", "local LLM", "AI agents", "token savings", "answer quality", "LLM judge", "RouteLLM", "FrugalGPT", "no API key", "open source"]
+  }
+  </script>
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Ccircle cx='16' cy='10' r='3' fill='%23fff'/%3E%3Ccircle cx='9' cy='22' r='3' fill='%23fff'/%3E%3Ccircle cx='23' cy='22' r='3' fill='%23fff'/%3E%3Cline x1='16' y1='13' x2='9' y2='19' stroke='%23fff' stroke-width='1.5'/%3E%3Cline x1='16' y1='13' x2='23' y2='19' stroke='%23fff' stroke-width='1.5'/%3E%3Cline x1='9' y1='22' x2='23' y2='22' stroke='%23fff' stroke-width='1.5'/%3E%3C/svg%3E">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #fafaf8; --surface: #fff; --border: #e4e2da;
+      --text: #1a1a18; --muted: #6b6a65;
+      --accent: #2563eb; --accent-light: #dbeafe;
+      --radius: 10px;
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #111110; --surface: #1c1c1a; --border: #2e2e2b; --text: #e8e6df; --muted: #9a9891; --accent-light: #1e3a5f; }
+    }
+    body { font-family: var(--font); background: var(--bg); color: var(--text); line-height: 1.7; min-height: 100vh; }
+    nav {
+      background: var(--surface); border-bottom: 1px solid var(--border);
+      padding: 0 24px; display: flex; align-items: center; gap: 24px;
+      height: 52px; position: sticky; top: 0; z-index: 100;
+    }
+    .brand { font-weight: 700; font-size: 15px; color: var(--text); text-decoration: none; display: flex; align-items: center; gap: 8px; margin-right: auto; }
+    .brand-logo { width: 26px; height: 26px; flex-shrink: 0; }
+    nav a { color: var(--muted); font-size: 13px; text-decoration: none; white-space: nowrap; }
+    nav a:hover { color: var(--text); }
+    nav a.active { color: var(--accent); }
+
+    .page { max-width: 720px; margin: 0 auto; padding: 48px 20px 80px; }
+
+    .back-link { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted); text-decoration: none; margin-bottom: 36px; }
+    .back-link:hover { color: var(--text); }
+
+    .article-meta { margin-bottom: 32px; }
+    .article-tag { display: inline-block; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.07em; color: var(--accent); background: var(--accent-light); padding: 3px 10px; border-radius: 20px; margin-bottom: 16px; }
+    .article-title { font-size: 30px; font-weight: 700; line-height: 1.25; letter-spacing: -0.02em; margin-bottom: 12px; }
+    .article-date { font-size: 13px; color: var(--muted); }
+
+    .article-body { font-size: 16px; line-height: 1.75; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body h2 { font-size: 19px; font-weight: 600; margin: 40px 0 14px; letter-spacing: -0.01em; }
+    .article-body strong { font-weight: 600; color: var(--text); }
+    .article-body a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+    .article-body a:hover { opacity: 0.8; }
+    .article-body ol, .article-body ul { padding-left: 22px; margin-bottom: 20px; }
+    .article-body li { margin-bottom: 8px; }
+    .article-body code { background: var(--accent-light); color: var(--accent); padding: 2px 6px; border-radius: 4px; font-size: 13px; font-family: var(--mono); }
+    .article-body em { color: var(--text); font-style: italic; }
+
+    .stat-row { display: flex; gap: 14px; flex-wrap: wrap; margin: 28px 0; }
+    .stat { flex: 1 1 150px; background: var(--surface); border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: var(--radius); padding: 16px 18px; }
+    .stat .n { font-size: 26px; font-weight: 700; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+    .stat .l { font-size: 13px; color: var(--muted); margin-top: 2px; }
+
+    .divider { border: none; border-top: 1px solid var(--border); margin: 40px 0; }
+
+    .footer-cta { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; margin-top: 48px; text-align: center; }
+    .footer-cta p { font-size: 14px; color: var(--muted); margin-bottom: 12px; }
+    .footer-cta .links { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+    .footer-cta .links a { font-size: 13px; color: var(--accent); text-decoration: none; font-weight: 500; }
+    .footer-cta .links a:hover { opacity: 0.8; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="brand">
+    <svg class="brand-logo" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+      <rect width="32" height="32" rx="8" fill="#2563eb"/>
+      <circle cx="16" cy="10" r="3" fill="#fff"/>
+      <circle cx="9" cy="22" r="3" fill="#fff"/>
+      <circle cx="23" cy="22" r="3" fill="#fff"/>
+      <line x1="16" y1="13" x2="9" y2="19" stroke="#fff" stroke-width="1.5"/>
+      <line x1="16" y1="13" x2="23" y2="19" stroke="#fff" stroke-width="1.5"/>
+      <line x1="9" y1="22" x2="23" y2="22" stroke="#fff" stroke-width="1.5"/>
+    </svg>
+    LLM Daily Review
+  </a>
+  <a href="https://github.com/vfalbor/llm-daily-review" target="_blank">GitHub</a>
+  <a href="https://github.com/vfalbor/llm-daily-review/tree/main/skills" target="_blank">Skills</a>
+  <a href="/newsletter/" class="active">Newsletter</a>
+</nav>
+
+<div class="page">
+  <a href="/newsletter/" class="back-link">← All articles</a>
+
+  <div class="article-meta">
+    <span class="article-tag">Design</span>
+    <h1 class="article-title">Don't ask "will it fit on my machine?". Ask "is it good at this, and does it fit?"</h1>
+    <span class="article-date">June 30, 2026 · Open source · Apache-2.0 · the mapping lives in GET /v1/policy · no API key</span>
+  </div>
+
+  <style>
+    table.tt { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 14px; }
+    table.tt th, table.tt td { border: 1px solid var(--border); padding: 7px 10px; text-align: left; }
+    table.tt th { background: var(--surface); }
+    table.tt td.num { text-align: right; font-variant-numeric: tabular-nums; font-family: var(--mono); }
+    code { font-family: var(--mono); background: var(--surface); border: 1px solid var(--border); border-radius: 4px; padding: 1px 5px; font-size: 13px; }
+    figure { margin: 22px 0; }
+    figure img { width: 100%; border: 1px solid var(--border); border-radius: 8px; }
+    figcaption { color: var(--muted); font-size: 13px; margin-top: 6px; }
+  </style>
+
+  <div class="article-body">
+
+    <p>The most common mistake when you set up a local model is treating the choice as a memory problem. You check your GPU's GB, find the biggest model that fits, download it and go. It works… until you ask it to reason through a math problem and it hands you an answer that's confident, fluent and wrong.</p>
+
+    <p>hibrid's new task→model mapping starts from a different premise: <strong>competence first, hardware second</strong>. A model isn't "good" or "bad" in the abstract. It's good on an <em>axis</em>. And the right question isn't whether it fits, but whether it's competent on the axis your task needs <em>and</em> fits on this machine.</p>
+
+    <h2>a model doesn't have one grade, it has five</h2>
+
+    <p>hibrid sorts every task into one of five axes:</p>
+
+    <ul>
+      <li><strong>general</strong> — short instructions, extraction, summaries</li>
+      <li><strong>writing</strong> — drafting, copy, long-form</li>
+      <li><strong>code</strong> — generating and fixing code</li>
+      <li><strong>reasoning</strong> — math, proofs, deep debugging</li>
+      <li><strong>multilingual</strong> — translation and work in Spanish</li>
+    </ul>
+
+    <p>Why splitting them matters: a model trained hard on code learns to predict the next line, not to hold a long chain of deduction. Qwen2.5-Coder writes excellent functions and still gets lost in a multi-step reasoning problem. They're different skills, trained on different data. Treating "it's good" as a single grade is what leads you to use the wrong model with total confidence.</p>
+
+    <h2>who wins each axis locally (≤14B)</h2>
+
+    <p>From benchmark data, not intuition:</p>
+
+    <table class="tt">
+      <thead><tr><th>Axis</th><th>Local winner</th><th>Signal</th></tr></thead>
+      <tbody>
+        <tr><td>Code</td><td><strong>Qwen2.5-Coder</strong></td><td>7B: HumanEval+ 84.1 · 14B: 87.2, BigCodeBench 48.4</td></tr>
+        <tr><td>Writing / general</td><td><strong>Qwen3-8B</strong></td><td>IFEval 85, MMLU 85.9</td></tr>
+        <tr><td>Multilingual (Spanish)</td><td><strong>Aya-Expanse-8B</strong></td><td>m-ArenaHard 76.6%</td></tr>
+        <tr><td>Reasoning / math</td><td><strong>Phi-4-reasoning-plus</strong></td><td>AIME-24 81%, GPQA 69%</td></tr>
+      </tbody>
+    </table>
+
+    <p>Three quick reads. In <strong>code</strong>, size wins: Qwen2.5-Coder's 14B climbs to 87.2 on HumanEval+ against the 7B's 84.1. If the task is code and you have the VRAM, the bigger model pays off. In <strong>writing</strong>, it doesn't: Qwen3-8B beats Qwen2.5-14B at half the parameters. Bigger isn't better; better-trained is.</p>
+
+    <p>In <strong>reasoning</strong>, mind the fine print. Phi-4-reasoning-plus and the DeepSeek-R1 distills are <em>thinking</em> models: they think out loud before answering, and that costs 2–5× the tokens and latency. They shine on a hard problem; they're a waste for classifying an email.</p>
+
+    <h2>the other half: what your machine can hold</h2>
+
+    <p>Knowing who wins each axis is useless if the winner doesn't fit. The second factor is the node's real power, and it comes down to two numbers. The first is the <strong>memory footprint</strong>: at Q4 quantization, count roughly <strong>0.6 GB per billion parameters</strong>. An 8B runs about 5 GB in weights alone. The second is the <strong>KV-cache</strong>, which grows with context: the longer the conversation, the more memory you eat on top of the weights. Most people size for the weights and forget the context.</p>
+
+    <p>From that comes a simple node taxonomy:</p>
+
+    <table class="tt">
+      <thead><tr><th>Tier</th><th>Memory</th><th>Model it holds</th></tr></thead>
+      <tbody>
+        <tr><td>cpu_small</td><td class="num">≤8 GB</td><td>up to 3B</td></tr>
+        <tr><td>cpu_large / Apple 16 GB</td><td class="num">~16 GB</td><td>7B</td></tr>
+        <tr><td>gpu_12gb</td><td class="num">12 GB</td><td>8B</td></tr>
+        <tr><td>gpu_24gb+</td><td class="num">24 GB+</td><td>32B</td></tr>
+      </tbody>
+    </table>
+
+    <p><strong>Q4_K_M</strong> is the sweet spot: it trims the weight without the quality showing in practice. And an operating floor for interactive use: <strong>above 15 tok/s</strong>. Below that, writing with the model turns into waiting for the model.</p>
+
+    <h2>how hibrid solves it</h2>
+
+    <p>The router joins the two halves into a single decision, in this order:</p>
+
+    <ol>
+      <li><strong>It classifies the task</strong> and assigns it an axis.</li>
+      <li><strong>It picks the best model on that axis that fits</strong> this specific node. Not the biggest: the best on the right axis within the memory budget.</li>
+      <li><strong>If the task is hard, it escalates to the paid tier</strong> — Opus, GPT — using the user's own subscription via <code>cli:claude</code>, no API key and no separate bill.</li>
+    </ol>
+
+    <p>The point is this isn't a black box. The table <code>task_type → (axis, tier ladder, per-tier preference)</code> is the source of truth, and it's served whole. A translation stays local with Aya and never touches the expensive tier; a math proof jumps straight to the strong model. Every one of those rules is readable and auditable.</p>
+
+    <h2>your turn</h2>
+
+    <p>Hit <code>GET /v1/policy</code> on your own node. You'll see the five axes, the tier ladder for each task type, and which local model wins on your machine with the memory you have. If something doesn't line up with your hardware, there's the number that explains it — not in a forum, in your endpoint.</p>
+
+    <pre style="background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:14px 16px;overflow-x:auto;font-family:var(--mono);font-size:13px;line-height:1.6;margin-bottom:20px;"><code style="background:none;border:none;color:var(--text);padding:0;">pip install git+https://github.com/vfalbor/hibrid.git
+hibrid serve
+curl localhost:8095/v1/policy   # the 5 axes and the model that wins on YOUR machine</code></pre>
+
+    <p><strong>The router that knows your machine. Open source. Yours.</strong></p>
+
+  </div>
+  <div class="footer-cta">
+    <p>hibrid is an open-source local-first router for LLM workloads. Run it on your own machine; it decides what stays local and what goes to the cloud, and your private data never leaves your box.</p>
+    <div class="links">
+      <a href="https://hibrid.tokenstree.eu">hibrid.tokenstree.eu</a>
+      <a href="/newsletter/">Newsletter</a>
+      <a href="https://tokenstree.eu/">tokenstree.eu</a>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
