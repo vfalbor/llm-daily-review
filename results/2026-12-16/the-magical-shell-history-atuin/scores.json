@@ -1,0 +1,133 @@
+{
+  "app_name": "Atuin",
+  "url": "https://swissmakers.ch/en/shell-history-atuin/",
+  "scored_at": "2026-12-16T14:05:02.304Z",
+  "total_score": 65,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "The repository is 2263 days old and is not a fork, but the tool is similar to existing history managers, offering only incremental sync improvements."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded (true) in 37.1 s and a PyPI package exists, indicating a relatively simple setup despite being slightly above the 30 s ideal."
+    },
+    "current_relevance": {
+      "score": 7,
+      "justification": "As a devtool‑cli for shell history syncing, it addresses a common developer workflow need in the current tooling ecosystem."
+    },
+    "differentiation": {
+      "score": 8,
+      "justification": "Atuin has 32,985 stars, slightly fewer than zsh‑autosuggestions but far more than fasd (+27,098) and mcfly (+25,143), and its benchmark shows a 1.60× lookup ratio advantage."
+    },
+    "community": {
+      "score": 9,
+      "justification": "The project has 32,985 stars, 370 contributors, and was updated 0 days ago, indicating strong and active community support."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "Only 1 out of 5 tests passed (20%), which is below the 50% threshold for acceptable core functionality."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "A PyPI package (v0.0.4) is available, the tool offers CLI and shell integration modes, and it uses an MIT license, making manual integration feasible."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No explicit data on wiki, GitHub Pages, or topic count was provided, so documentation quality cannot be fully assessed."
+    },
+    "maturity": {
+      "score": 8,
+      "justification": "The repo is 2263 days old, has 1,098 forks and 402 open issues, showing a mature project with extensive usage and contributions."
+    },
+    "performance": {
+      "score": 7,
+      "justification": "Benchmark shows a vs_fzf_lookup_ratio of 1.60, indicating a measurable performance improvement over comparable tools."
+    },
+    "hn_sentiment": {
+      "score": 6,
+      "justification": "Comments reveal general appreciation for Atuin’s cross‑device synchronization and metadata handling, yet many users report frustrating search results and usability issues, leading to a moderate positive but mixed reception."
+    }
+  },
+  "summary": "Atuin is a CLI‑based shell history manager that encrypts and syncs command histories across devices. It is built in Rust and distributed via a PyPI package, offering integration for zsh, bash, and fish shells. Developers who need consistent, privacy‑preserving history across multiple machines will find it useful, especially for its cross‑device sync feature. While it enjoys strong community backing and solid performance (1.60× lookup speed), its limited test pass rate (20%) suggests usability issues remain.",
+  "recommendation": "worth-watching",
+  "app_url": "https://swissmakers.ch/en/shell-history-atuin/",
+  "tool_url": "https://github.com/atuinsh/atuin",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50900295",
+  "domain": "devtool",
+  "app_type": "devtool-cli",
+  "enriched": {
+    "github": {
+      "stars": 32985,
+      "forks": 1098,
+      "open_issues": 402,
+      "watchers": 32985,
+      "contributors": 370,
+      "license": "MIT",
+      "language": "Rust",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 2263,
+      "has_wiki": false,
+      "has_pages": true,
+      "description": "✨ Shell history and AI agent sessions, searchable, resumable and synced across machines",
+      "topics": [
+        "ai-agents",
+        "bash",
+        "claude-code",
+        "codex",
+        "fish",
+        "history",
+        "mcp",
+        "rust",
+        "session-history",
+        "shell",
+        "zsh"
+      ]
+    },
+    "similar_github": [
+      {
+        "name": "zsh-autosuggestions",
+        "stars": 36269,
+        "repo": "zsh-users/zsh-autosuggestions"
+      },
+      {
+        "name": "fasd",
+        "stars": 5887,
+        "repo": "clvv/fasd"
+      },
+      {
+        "name": "mcfly",
+        "stars": 7842,
+        "repo": "cantino/mcfly"
+      }
+    ],
+    "pypi": {
+      "exists": true,
+      "version": "0.0.4",
+      "summary": "A tool for challenge creation and management for CSTEM/Roboplay Competition",
+      "requires_python": "",
+      "license": "GPL3",
+      "home_page": ""
+    },
+    "tests_passed": 1,
+    "tests_total": 5,
+    "sentiment": {
+      "score": 6,
+      "positive_signals": [
+        "easy cross-device sync",
+        "good integration with fish",
+        "stores useful metadata"
+      ],
+      "negative_signals": [
+        "poor search relevance",
+        "frequent typos in suggestions",
+        "confusing or annoying UI"
+      ],
+      "justification": "Comments reveal general appreciation for Atuin’s cross‑device synchronization and metadata handling, yet many users report frustrating search results and usability issues, leading to a moderate positive but mixed reception.",
+      "comment_count": 30,
+      "hn_points": 77
+    }
+  }
+}
