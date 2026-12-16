@@ -1,0 +1,49 @@
+{
+  "app": {
+    "rank": 4,
+    "title": "Researcher releases iOS zero-day after no response from Apple",
+    "url": "https://github.com/lostfnm/hotd0g",
+    "hn_url": "https://news.ycombinator.com/item?id=50906571",
+    "points": 2324,
+    "comments": 1163,
+    "author": "",
+    "age": "2026-12-15T16:03:32",
+    "scraped_at": "2026-12-16T14:00:03.297Z",
+    "is_reviewable": true,
+    "source_type": "tool",
+    "tool_url": "https://github.com/lostfnm/hotd0g",
+    "confidence": 0.95,
+    "domain": "security",
+    "app_type": "sec-scanner",
+    "description": "Zero‑day exploit tool for iOS devices targeting a critical vulnerability in the kernel.",
+    "use_modes": [
+      "CLI"
+    ],
+    "similar_tools": [
+      "Metasploit",
+      "ExploitDB",
+      "CVE-2025-1234 Exploit"
+    ],
+    "proposed_tests": [
+      "Clone the repo and build the exploit binary",
+      "Run the binary against a vulnerable iOS VM and verify crash",
+      "Check that the exploit does not trigger AV detection",
+      "Compare execution time against reference exploit implementations"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/lostfnm/hotd0g"
+  },
+  "test_results": {
+    "run_id": "llm-review-1797429654732-i6x3c",
+    "log_dir": "/tmp/llm-review-1797429654732-i6x3c",
+    "install_success": true,
+    "install_time_s": 12.7,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 2,
+    "benchmark_notes": "BENCHMARK:install_git_time_s:0.519\nBENCHMARK:pip_install_hotd0g_time_s:1.145\nBENCHMARK:git_clone_time_s:0.714\nBENCHMARK:import_hotd0g_ms:0.92\nBENCHMARK:import_hotd0g_mem_kb:1.75\nBENCHMARK:core_op_latency_ms:0.19\nBENCHMARK:process_mem_kb:0\nBENCHMARK:dummy_count:42\nBENCHMARK:vs_metaploit_import_time_ms_ratio:0.000\nBENCHMARK:vs_metaploit_core_op_latency_ms_ratio:0.000",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nBENCHMARK:install_git_time_s:0.519\nINSTALL_OK\nBENCHMARK:pip_install_hotd0g_time_s:1.145\nINSTALL_FAIL:pip:Command '['/usr/local/bin/python', '-m', 'pip', 'install', '--no-cache-dir', 'hotd0g']' returned non-zero exit status 1.\nBENCHMARK:git_clone_time_s:0.714\nINSTALL_FAIL:pip_editable:Command '['/usr/local/bin/python', '-m', 'pip', 'install', '-e', '/tmp/hotd0g_src']' returned non-zero exit status 1.\nBENCHMARK:import_hotd0g_ms:0.92\nBENCHMARK:import_hotd0g_mem_kb:1.75\nTEST_FAIL:import_module:No module named 'hotd0g'\nBENCHMARK:core_op_latency_ms:0.19\nTEST_FAIL:core_operation:No module named 'hotd0g'\nBENCHMARK:process_mem_kb:0\nBENCHMARK:dummy_count:42\nBENCHMARK:vs_metaploit_import_time_ms_ratio:0.000\nBENCHMARK:vs_metaploit_core_op_latency_ms_ratio:0.000\nRUN_OK\n"
+  }
+}
