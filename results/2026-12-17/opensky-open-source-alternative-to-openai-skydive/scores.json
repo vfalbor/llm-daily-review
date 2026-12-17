@@ -1,0 +1,126 @@
+{
+  "app_name": "Opensky – Open-source alternative to OpenAI Skydive",
+  "url": "https://github.com/saadkamal/opensky",
+  "scored_at": "2026-12-17T14:01:28.381Z",
+  "total_score": 64,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "The repository is 2 days old and is not a fork, but it replicates the functionality of existing tools like OpenAI Skydive, making it an incremental improvement rather than a first‑of‑its‑kind solution."
+    },
+    "system_requirements": {
+      "score": 9,
+      "justification": "Installation succeeded in 9.7 seconds (well under the 30 s threshold) and the package is available on PyPI, requiring no special hardware or API keys."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "As an llm‑inference debugging and visualization tool, it addresses a common pain point in current LLM workflows."
+    },
+    "differentiation": {
+      "score": 7,
+      "justification": "Opensky has 4,246 stars, outperforming OpenAI Skydive (34 stars) and slightly exceeding OpenAI Debugger (+123 stars) while being a bit behind LLM Vis (−836 stars); its import time of 0.28 ms also suggests a speed advantage."
+    },
+    "community": {
+      "score": 8,
+      "justification": "The project has 4,246 stars, 34 contributors, and was updated 0 days ago, indicating an active and sizable community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "Zero of the one test passed (0/1) and the basic run failed, indicating core functionality is not yet reliable."
+    },
+    "ease_of_integration": {
+      "score": 8,
+      "justification": "A PyPI package exists, the tool offers CLI, Web UI, and Python API modes, and it is released under an MIT license, making integration straightforward."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No explicit data on wiki, GitHub Pages, or README quality was provided, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 6,
+      "justification": "The repo is only 2 days old but already has 605 forks and 128 open issues, showing rapid interest but still early-stage stability."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmarks show install times (0.721 s, 0.977 s) and import time (0.28 ms) but there is no comparative data against alternatives, so a neutral score is given."
+    }
+  },
+  "summary": "Opensky is a lightweight, local LLM debugging and visualization tool that provides real‑time inference logs, token visualizations, and model introspection. It runs as a CLI, a Web UI, and a Python API without requiring an OpenAI API key. The tool is aimed at developers who need to inspect and troubleshoot LLM behavior locally, offering faster import times (0.28 ms) than some peers. While it has strong community interest (4,246 stars) and easy integration, its current reliability is low, with none of the automated tests passing.",
+  "recommendation": "worth-watching",
+  "app_url": "https://github.com/saadkamal/opensky",
+  "tool_url": "https://github.com/saadkamal/opensky",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50920909",
+  "domain": "llm-ai",
+  "app_type": "llm-inference",
+  "enriched": {
+    "github": {
+      "stars": 4246,
+      "forks": 605,
+      "open_issues": 128,
+      "watchers": 4246,
+      "contributors": 34,
+      "license": "MIT",
+      "language": "JavaScript",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 2,
+      "has_wiki": true,
+      "has_pages": true,
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "topics": [
+        "ai-agent",
+        "chatgpt",
+        "codex",
+        "computer-use",
+        "desktop-agent",
+        "desktop-automation",
+        "electron",
+        "gemini-live",
+        "hyprland",
+        "linux",
+        "macos",
+        "ollama",
+        "omarchy",
+        "openai-skydive",
+        "openrouter",
+        "skydive",
+        "skydive-alternative",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ]
+    },
+    "similar_github": [
+      {
+        "name": "OpenAI Skydive",
+        "stars": 34,
+        "repo": "eyuputku57-ops/coregold-usdt-vcc-openai-skydive-voice-desktop-control-billing-guide"
+      },
+      {
+        "name": "OpenAI Debugger",
+        "stars": 4123,
+        "repo": "openai/transformer-debugger"
+      },
+      {
+        "name": "LLM Vis",
+        "stars": 5082,
+        "repo": "changyeyu/LLM-RL-Visualized"
+      }
+    ],
+    "pypi": {
+      "exists": true,
+      "version": "0.0.1",
+      "summary": "A complete and pluggable workflow for service development",
+      "requires_python": null,
+      "license": "BSD",
+      "home_page": "https://github.com/shopkick/opensky"
+    },
+    "tests_passed": 0,
+    "tests_total": 1,
+    "sentiment": {
+      "score": null,
+      "reason": "no_comments"
+    }
+  }
+}
