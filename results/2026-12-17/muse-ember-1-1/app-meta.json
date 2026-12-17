@@ -1,0 +1,51 @@
+{
+  "app": {
+    "rank": 27,
+    "title": "Muse Ember 1.1",
+    "url": "https://dev.meta.ai/models/muse-ember",
+    "hn_url": "https://news.ycombinator.com/item?id=50925648",
+    "points": 207,
+    "comments": 84,
+    "author": "",
+    "age": "2026-12-16T20:31:53",
+    "scraped_at": "2026-12-17T14:00:02.758Z",
+    "tool_url": "https://github.com/facebookresearch/Muse",
+    "source_type": "model",
+    "is_reviewable": true,
+    "confidence": 0.88,
+    "domain": "llm-ai",
+    "app_type": "research-model",
+    "description": "A multimodal LLM capable of generating images from text and performing visual grounding, released as Muse Ember 1.1 by Meta.",
+    "use_modes": [
+      "Python API",
+      "CLI inference script"
+    ],
+    "similar_tools": [
+      "Stable Diffusion",
+      "DALLE‑2",
+      "Google Imagen"
+    ],
+    "proposed_tests": [
+      "clone the repository and run pip install -e .",
+      "download the pre‑trained weights and verify the SHA.",
+      "run the provided inference script on a sample prompt and capture the image output.",
+      "measure latency of a single image generation and compare to baseline.",
+      "evaluate image quality against a small test set using CLIP score."
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/facebookresearch/Muse"
+  },
+  "test_results": {
+    "run_id": "llm-review-1797516090498-an326",
+    "log_dir": "/tmp/llm-review-1797516090498-an326",
+    "install_success": true,
+    "install_time_s": 10.4,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 3,
+    "benchmark_notes": "BENCHMARK:install_time_s:0.5990",
+    "error_log": "Traceback (most recent call last):\n  File \"/app/test.py\", line 65, in <module>\n    _, dl_time = measure_time(download_file, weights_url, weights_path)\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/test.py\", line 12, in measure_time\n    result = func(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/test.py\", line 59, in download_file\n    with urllib.request.urlopen(url) as resp, open(dest, 'wb') as out:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 215, in urlopen\n    return opener.open(url, data, timeout)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 521, in open\n    response = meth(req, response)\n               ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 630, in http_response\n    response = self.parent.error(\n               ^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 559, in error\n    return self._call_chain(*args)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/urllib/request.py\", line 639, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 403: Forbidden\nTraceback (most recent call last):\n  File \"/app/test.py\", line 116, in <module>\n    import torch\nModuleNotFoundError: No module named 'torch'\n",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nINSTALL_OK\nTEST_FAIL:weights_download_and_verify:HTTP Error 403: Forbidden\nTEST_SKIP:image_generation:Inference script or weights missing\nTEST_FAIL:clip_score:No module named 'torch'\nBENCHMARK:install_time_s:0.5990\nRUN_OK\n"
+  }
+}
