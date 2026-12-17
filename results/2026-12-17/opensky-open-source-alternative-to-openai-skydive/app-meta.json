@@ -1,0 +1,53 @@
+{
+  "app": {
+    "rank": 21,
+    "title": "Opensky – Open-source alternative to OpenAI Skydive",
+    "url": "https://github.com/saadkamal/opensky",
+    "hn_url": "https://news.ycombinator.com/item?id=50920909",
+    "points": 557,
+    "comments": 147,
+    "author": "",
+    "age": "2026-12-16T15:19:06",
+    "scraped_at": "2026-12-17T14:00:02.756Z",
+    "tool_url": "https://github.com/saadkamal/opensky",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.93,
+    "domain": "llm-ai",
+    "app_type": "llm-inference",
+    "description": "A lightweight, local LLM debugging and visualization tool inspired by OpenAI Skydive, providing real‑time inference logs, token visualizations, and model introspection.",
+    "use_modes": [
+      "CLI",
+      "Web UI",
+      "Python API"
+    ],
+    "similar_tools": [
+      "OpenAI Skydive",
+      "OpenAI Debugger",
+      "LLM Vis",
+      "LangSmith"
+    ],
+    "proposed_tests": [
+      "pip install opensky",
+      "start the local server with a sample LLM (e.g., llama.cpp)",
+      "send a prompt via the CLI and verify the response is returned",
+      "capture a token distribution plot and check the UI renders",
+      "measure latency of a single inference call and compare to baseline"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/saadkamal/opensky"
+  },
+  "test_results": {
+    "run_id": "llm-review-1797516053080-n67lx",
+    "log_dir": "/tmp/llm-review-1797516053080-n67lx",
+    "install_success": true,
+    "install_time_s": 9.7,
+    "basic_run_success": false,
+    "tests_passed": 0,
+    "tests_total": 1,
+    "benchmark_notes": "BENCHMARK:apk_install_git_s:0.721\nBENCHMARK:pip_install_opensky_s:0.977\nBENCHMARK:import_opensky_ms:0.28",
+    "error_log": "Traceback (most recent call last):\n  File \"/app/test.py\", line 166, in <module>\n    main()\n  File \"/app/test.py\", line 132, in main\n    server_proc = start_server(['opensky', 'serve', '--host', '0.0.0.0', '--port', '8000'],\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/test.py\", line 62, in start_server\n    proc = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, preexec_fn=os.setsid)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"/usr/local/lib/python3.12/subprocess.py\", line 1955, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nFileNotFoundError: [Errno 2] No such file or directory: 'opensky'\n",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nBENCHMARK:apk_install_git_s:0.721\nINSTALL_FAIL:ERROR: Could not find a version that satisfies the requirement opensky (from versions: none)\n\n[notice] A new release of pip is available: 25.0.1 -> 26.3.1\n[notice] To update, run: pip install --upgrade pip\nERROR: No matching distribution found for opensky\nBENCHMARK:pip_install_opensky_s:0.977\nTEST_FAIL:import_opensky:No module named 'opensky'\nBENCHMARK:import_opensky_ms:0.28\n"
+  }
+}
