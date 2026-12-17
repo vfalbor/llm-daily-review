@@ -1,0 +1,118 @@
+{
+  "app_name": "Muse Ember 1.1",
+  "url": "https://dev.meta.ai/models/muse-ember",
+  "scored_at": "2026-12-17T14:02:25.768Z",
+  "total_score": 64,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "The repo is 3341 days old and is not a fork, and while similar multimodal tools exist (e.g., Stable Diffusion with 165,430 stars), Muse Ember adds visual grounding, indicating an incremental rather than groundbreaking advance."
+    },
+    "system_requirements": {
+      "score": 9,
+      "justification": "Installation succeeded in 10.4 seconds (<30 s) and the package is available on PyPI, requiring only Python ≥3.13."
+    },
+    "current_relevance": {
+      "score": 9,
+      "justification": "As a multimodal LLM that generates images and performs visual grounding, it aligns tightly with current AI trends toward integrated text‑image models."
+    },
+    "differentiation": {
+      "score": 7,
+      "justification": "Muse Ember has 3,326 GitHub stars versus Stable Diffusion's 165,430 stars, but offers unique visual grounding and a reported import time of 142 ms, giving it a clear niche advantage."
+    },
+    "community": {
+      "score": 6,
+      "justification": "The project has 3,326 stars and 10 contributors, but the last commit was 1,569 days ago, indicating a less active community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 3 tests passed (<50 %); despite successful installation, core functionality failed in the Docker runner."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "A PyPI package exists and the tool provides both a Python API and a CLI, though the license is listed as NOASSERTION, limiting clear integration guarantees."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No explicit data on wiki, GitHub Pages, or topic tags was provided, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "The repository is 3,341 days old with 580 forks and 77 open issues, but the most recent commit was 1,569 days ago, suggesting limited recent development."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark reports an import time of 142 ms, but no comparative data to similar models is available, so a neutral score is given."
+    },
+    "hn_sentiment": {
+      "score": 8,
+      "justification": "Comments highlight strong capability, low cost, and generous limits, but some users point out higher subscription costs, lack of batch discounts, and questionable token usage claims, leading to a generally positive but slightly cautious reception."
+    }
+  },
+  "summary": "Muse Ember 1.1 is an open‑source multimodal LLM from Meta that can generate images from text and perform visual grounding. It is distributed via a Python API and a CLI script, with a PyPI package that installs quickly. Researchers and developers needing integrated text‑image capabilities would find it useful, especially for prototyping visual tasks. Its main strength is the unique grounding feature, while the project shows limited recent activity and modest test coverage.",
+  "recommendation": "worth-watching",
+  "app_url": "https://dev.meta.ai/models/muse-ember",
+  "tool_url": "https://github.com/facebookresearch/Muse",
+  "source_type": "model",
+  "hn_url": "https://news.ycombinator.com/item?id=50925648",
+  "domain": "llm-ai",
+  "app_type": "research-model",
+  "enriched": {
+    "github": {
+      "stars": 3326,
+      "forks": 580,
+      "open_issues": 77,
+      "watchers": 3326,
+      "contributors": 10,
+      "license": "NOASSERTION",
+      "language": "Python",
+      "is_fork": false,
+      "days_since_update": 1569,
+      "days_since_created": 3341,
+      "has_wiki": false,
+      "has_pages": false,
+      "description": "A library for Multilingual Unsupervised or Supervised word Embeddings",
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "Stable Diffusion",
+        "stars": 165430,
+        "repo": "AUTOMATIC1111/stable-diffusion-webui"
+      },
+      {
+        "name": "Google Imagen",
+        "stars": 201,
+        "repo": "google-research/reassessed-imagenet"
+      }
+    ],
+    "pypi": {
+      "exists": true,
+      "version": "0.3.0",
+      "summary": "A library to reduce and analyze data from the MUSE Mission.",
+      "requires_python": ">=3.13",
+      "license": null,
+      "home_page": null
+    },
+    "tests_passed": 0,
+    "tests_total": 3,
+    "sentiment": {
+      "score": 8,
+      "positive_signals": [
+        "impressive performance for low param count",
+        "generous usage limits",
+        "competitive pricing",
+        "strong benchmark results"
+      ],
+      "negative_signals": [
+        "pricing concerns vs subscription models",
+        "lack of batch discounts",
+        "unclear token usage claims",
+        "limited open‑weight availability"
+      ],
+      "justification": "Comments highlight strong capability, low cost, and generous limits, but some users point out higher subscription costs, lack of batch discounts, and questionable token usage claims, leading to a generally positive but slightly cautious reception.",
+      "comment_count": 30,
+      "hn_points": 207
+    }
+  }
+}
