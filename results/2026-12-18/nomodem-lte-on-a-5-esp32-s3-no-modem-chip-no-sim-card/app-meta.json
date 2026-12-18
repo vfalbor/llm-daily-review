@@ -1,0 +1,51 @@
+{
+  "app": {
+    "rank": 5,
+    "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+    "url": "https://github.com/jonathanmuller/NoModem",
+    "hn_url": "https://news.ycombinator.com/item?id=50947421",
+    "points": 388,
+    "comments": 108,
+    "author": "",
+    "age": "2026-12-18T05:40:48",
+    "scraped_at": "2026-12-18T14:00:03.404Z",
+    "is_reviewable": true,
+    "tool_url": "https://github.com/jonathanmuller/NoModem",
+    "source_type": "tool",
+    "confidence": 0.99,
+    "domain": "hardware",
+    "app_type": "hardware-iot",
+    "description": "ESP32‑S3 based LTE modem stack without external modem chip or SIM card, enabling low‑cost LTE connectivity for embedded devices.",
+    "use_modes": [
+      "CLI",
+      "C API",
+      "Arduino IDE"
+    ],
+    "similar_tools": [
+      "Arduino Cellular Library",
+      "Particle Cellular",
+      "Seeed XIAO LTE"
+    ],
+    "proposed_tests": [
+      "Clone repo and build firmware using PlatformIO",
+      "Flash firmware onto ESP32‑S3 and power on without SIM",
+      "Send AT commands over UART and verify 4G LTE registration",
+      "Measure RSSI and signal strength using AT+CSQ"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/jonathanmuller/NoModem"
+  },
+  "test_results": {
+    "run_id": "llm-review-1797602449935-nlnd9",
+    "log_dir": "/tmp/llm-review-1797602449935-nlnd9",
+    "install_success": true,
+    "install_time_s": 19.8,
+    "basic_run_success": true,
+    "tests_passed": 3,
+    "tests_total": 6,
+    "benchmark_notes": "BENCHMARK:clone_time_s:0.951\nBENCHMARK:source_files_count:161\nBENCHMARK:source_langs_json:{\".h\": 83, \".c\": 72, \".py\": 6}\nBENCHMARK:count_files_time_s:0.005\nBENCHMARK:python_example_ul_precode_tw.py_time_s:0.021\nBENCHMARK:python_example_load_sim.py_time_s:0.045\nBENCHMARK:python_example_gen_resamp.py_time_s:0.021\nBENCHMARK:platformio_build_time_s:5.768\nBENCHMARK:memory_peak_kb:1108.62\nBENCHMARK:vs_Arduino Cellular Library_clone_ratio:1.55\nBENCHMARK:vs_Arduino Cellular Library_build_ratio:1.12\nBENCHMARK:vs_Arduino Cellular Library_files_ratio:1.12",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nINSTALL_OK\nINSTALL_OK\nINSTALL_OK\nTEST_PASS:clone_repo\nBENCHMARK:clone_time_s:0.951\nTEST_PASS:count_source_files\nBENCHMARK:source_files_count:161\nBENCHMARK:source_langs_json:{\".h\": 83, \".c\": 72, \".py\": 6}\nBENCHMARK:count_files_time_s:0.005\nTEST_PASS:run_python_example:ul_precode_tw.py\nBENCHMARK:python_example_ul_precode_tw.py_time_s:0.021\nTEST_FAIL:run_python_example:load_sim.py:usage: load_sim.py [-h] --port PORT [--no-follow] profile\nload_sim.py: error: the following arguments are required: --port, profile\nBENCHMARK:python_example_load_sim.py_time_s:0.045\nTEST_FAIL:run_python_example:gen_resamp.py:Traceback (most recent call last):\n  File \"/tmp/NoModem/scripts/gen_resamp.py\", line 6, in <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\nBENCHMARK:python_example_gen_resamp.py_time_s:0.021\nTEST_FAIL:platformio_build:NotPlatformIOProjectError: Not a PlatformIO project. `platformio.ini` file has not been found in current working directory (/tmp/NoModem). To initialize new project please use `platformio project init` command\nBENCHMARK:platformio_build_time_s:5.768\nBENCHMARK:memory_peak_kb:1108.62\nBENCHMARK:vs_Arduino Cellular Library_clone_ratio:1.55\nBENCHMARK:vs_Arduino Cellular Library_build_ratio:1.12\nBENCHMARK:vs_Arduino Cellular Library_files_ratio:1.12\nRUN_OK\n"
+  }
+}
