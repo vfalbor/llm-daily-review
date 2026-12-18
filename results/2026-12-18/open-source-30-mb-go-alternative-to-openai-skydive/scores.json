@@ -1,0 +1,135 @@
+{
+  "app_name": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+  "url": "https://github.com/web-casa/divemakeup",
+  "scored_at": "2026-12-18T14:02:44.138Z",
+  "total_score": 49,
+  "scores": {
+    "novelty": {
+      "score": 4,
+      "justification": "Created 1 day ago, not a fork, and offers a Go implementation of a problem already solved by heavily starred tools like Ollama (190,602 stars) and vLLM (99,090 stars), indicating an incremental approach."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded in 13.5 seconds and requires no external API key, though there is no PyPI package."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "As an llm-inference tool, it addresses the current demand for lightweight, locally runnable LLM servers."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "The project has 513 stars versus thousands for similar tools, and benchmark import time (0.74 ms) is comparable to Ollama's latency (0.708 ms), offering no clear advantage."
+    },
+    "community": {
+      "score": 6,
+      "justification": "GitHub shows 513 stars, 2 contributors, and the repo was updated today (0 days since last commit)."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 1 tests passed (0% pass rate) despite a successful install, indicating core functionality is not verified."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "Provides a CLI and an HTTP API, but lacks a PyPI package and has an unclear license (NOASSERTION), requiring some manual glue code."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No data on wiki, GitHub Pages, or README quality was provided, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 4,
+      "justification": "The repository is only 1 day old, has 34 forks and 1 open issue, indicating early‑stage development."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark shows import_time_ms 0.74 and vs_ollama_inference_latency_ms 0.708, which are roughly equivalent, giving no clear performance edge."
+    },
+    "hn_sentiment": {
+      "score": 3,
+      "justification": "The discussion is dominated by snarky, defensive replies criticizing the author’s questions about Intel Mac compatibility and project confusion, with only a few mentions of potential speed or hardware support. The overall tone is largely negative or skeptical."
+    }
+  },
+  "summary": "Divemakeup is a Go‑based inference server that runs LLMs locally via a CLI or HTTP API, positioning itself as a lightweight alternative to OpenAI Skydive. It builds on the same concept as Ollama and vLLM but with a much smaller codebase (~30 MB). It is suited for developers wanting a minimal dependency server on consumer hardware, but its performance is comparable to existing solutions and the project is brand new with limited community support. The main strength is its tiny footprint, while the primary caveat is the lack of proven stability and sparse documentation.",
+  "recommendation": "niche",
+  "app_url": "https://github.com/web-casa/divemakeup",
+  "tool_url": "https://github.com/web-casa/divemakeup",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50947359",
+  "domain": "llm-ai",
+  "app_type": "llm-inference",
+  "enriched": {
+    "github": {
+      "stars": 513,
+      "forks": 34,
+      "open_issues": 1,
+      "watchers": 513,
+      "contributors": 2,
+      "license": "NOASSERTION",
+      "language": "Go",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 1,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+      "topics": [
+        "ai-agent",
+        "byok",
+        "computer-use",
+        "computer-use-agent",
+        "desktop-agent",
+        "desktop-automation",
+        "gemini-live",
+        "linux",
+        "macos",
+        "mcp",
+        "mcp-server",
+        "mygo",
+        "ollama",
+        "openai-skydive",
+        "realtime-ai",
+        "skydive",
+        "skydive-alternative",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ]
+    },
+    "similar_github": [
+      {
+        "name": "Ollama",
+        "stars": 190602,
+        "repo": "ollama/ollama"
+      },
+      {
+        "name": "vLLM",
+        "stars": 99090,
+        "repo": "vllm-project/vllm"
+      },
+      {
+        "name": "Koala",
+        "stars": 3941,
+        "repo": "oklai/koala"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 1,
+    "sentiment": {
+      "score": 3,
+      "positive_signals": [
+        "Potentially fast local inference",
+        "Interest in alternative to Skydive",
+        "Mention of consumer hardware support"
+      ],
+      "negative_signals": [
+        "Snarky and defensive comments",
+        "Criticism of Intel Mac support",
+        "Confusion over project name and scope"
+      ],
+      "justification": "The discussion is dominated by snarky, defensive replies criticizing the author’s questions about Intel Mac compatibility and project confusion, with only a few mentions of potential speed or hardware support. The overall tone is largely negative or skeptical.",
+      "comment_count": 30,
+      "hn_points": 176
+    }
+  }
+}
