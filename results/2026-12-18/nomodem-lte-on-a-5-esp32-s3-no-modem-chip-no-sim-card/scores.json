@@ -1,0 +1,109 @@
+{
+  "app_name": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+  "url": "https://github.com/jonathanmuller/NoModem",
+  "scored_at": "2026-12-18T14:01:30.607Z",
+  "total_score": 61,
+  "scores": {
+    "novelty": {
+      "score": 7,
+      "justification": "Created 1 day ago and is not a fork, yet it proposes a unique LTE stack without a modem, an improvement over existing tools."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Install succeeded in 19.8 s and runs locally, but there is no PyPI package, requiring manual build."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "As a hardware‑IoT tool, it addresses the current demand for ultra‑low‑cost cellular connectivity."
+    },
+    "differentiation": {
+      "score": 9,
+      "justification": "The project has 900 GitHub stars versus 23 for the Arduino Cellular Library, a >3800% advantage, and benchmark ratios show comparable build performance."
+    },
+    "community": {
+      "score": 6,
+      "justification": "900 stars and 61 forks indicate interest, though only 1 contributor and 1 day since last commit limit breadth of community activity."
+    },
+    "ease_of_use": {
+      "score": 5,
+      "justification": "3 of 6 tests passed (50%) and installation succeeded, meeting the minimum threshold for moderate usability."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "Provides a CLI, C API, and Arduino IDE support, but lacks a PyPI package, making integration modestly straightforward."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No data on wiki, GitHub Pages, or README quality was provided, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "The repository is 1 day old with 61 forks and 0 open issues, indicating early-stage development."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark shows a 5.768 s build time with a 1.12× build ratio compared to the Arduino library, offering no clear performance advantage."
+    },
+    "hn_sentiment": {
+      "score": 4,
+      "justification": "The majority of comments express skepticism about legality, safety warnings, and AI-generated content, while a minority highlight the low cost, technical ingenuity, and appeal to hobbyists. The overall tone leans toward negative with significant concerns."
+    }
+  },
+  "summary": "NoModem is an open‑source LTE stack that runs on an ESP32‑S3 without any external modem or SIM card, enabling ultra‑low‑cost cellular connectivity for embedded devices. It is implemented in C and can be accessed via a CLI, a C API, or the Arduino IDE, and it builds in about 5.8 seconds. The project targets hobbyist and low‑budget IoT developers who need LTE without additional hardware. It stands out with a strong star count (900) and a novel approach, but its documentation is sparse and the codebase is brand new, so stability and ease of use remain limited.",
+  "recommendation": "worth-watching",
+  "app_url": "https://github.com/jonathanmuller/NoModem",
+  "tool_url": "https://github.com/jonathanmuller/NoModem",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50947421",
+  "domain": "hardware",
+  "app_type": "hardware-iot",
+  "enriched": {
+    "github": {
+      "stars": 900,
+      "forks": 61,
+      "open_issues": 0,
+      "watchers": 900,
+      "contributors": 1,
+      "license": "AGPL-3.0",
+      "language": "C",
+      "is_fork": false,
+      "days_since_update": 1,
+      "days_since_created": 1,
+      "has_wiki": false,
+      "has_pages": false,
+      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "Arduino Cellular Library",
+        "stars": 23,
+        "repo": "microchip-pic-avr-solutions/avr-iot-cellular-arduino-library"
+      },
+      {
+        "name": "Particle Cellular",
+        "stars": 2,
+        "repo": "VIEKASH2001/Contrastive-Unsupervised-Representation-Learning-for-Cellular-CryoET-Particle-Detection"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 3,
+    "tests_total": 6,
+    "sentiment": {
+      "score": 4,
+      "positive_signals": [
+        "cost-effective",
+        "technical novelty",
+        "potential for hobbyists"
+      ],
+      "negative_signals": [
+        "legal concerns",
+        "AI-generated documentation quality",
+        "warning tone"
+      ],
+      "justification": "The majority of comments express skepticism about legality, safety warnings, and AI-generated content, while a minority highlight the low cost, technical ingenuity, and appeal to hobbyists. The overall tone leans toward negative with significant concerns.",
+      "comment_count": 30,
+      "hn_points": 386
+    }
+  }
+}
