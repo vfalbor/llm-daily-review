@@ -1,0 +1,52 @@
+{
+  "app": {
+    "rank": 11,
+    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+    "url": "https://github.com/web-casa/divemakeup",
+    "hn_url": "https://news.ycombinator.com/item?id=50947359",
+    "points": 176,
+    "comments": 89,
+    "author": "",
+    "age": "2026-12-18T05:30:04",
+    "scraped_at": "2026-12-18T14:00:03.409Z",
+    "tool_url": "https://github.com/web-casa/divemakeup",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.92,
+    "domain": "llm-ai",
+    "app_type": "llm-inference",
+    "description": "A lightweight, Go‑based inference server designed as an alternative to OpenAI Skydive, providing a compact runtime for running LLMs with minimal dependencies.",
+    "use_modes": [
+      "CLI",
+      "HTTP API"
+    ],
+    "similar_tools": [
+      "Ollama",
+      "vLLM",
+      "Koala",
+      "Nimble"
+    ],
+    "proposed_tests": [
+      "Clone the repo and run `go build` to compile the server.",
+      "Start the server with default configuration and send a test inference request via curl.",
+      "Measure the latency of a 128‑token generation and compare to the original Skydive.",
+      "Test model loading by swapping the default model with a smaller checkpoint and verify correct output.",
+      "Run the built-in health check endpoint and ensure it reports status 200."
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/web-casa/divemakeup"
+  },
+  "test_results": {
+    "run_id": "llm-review-1797602492250-xbbrx",
+    "log_dir": "/tmp/llm-review-1797602492250-xbbrx",
+    "install_success": true,
+    "install_time_s": 13.5,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 1,
+    "benchmark_notes": "BENCHMARK:import_time_ms:0.74\nBENCHMARK:import_memory_kb:14.48\nBENCHMARK:vs_ollama_inference_latency_ms:0.708",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nINSTALL_OK\nINSTALL_OK\nINSTALL_FAIL:build:no Go files in /tmp/divemakeup\n\nBENCHMARK:import_time_ms:0.74\nBENCHMARK:import_memory_kb:14.48\nTEST_FAIL:server_start:executable_missing\nBENCHMARK:vs_ollama_inference_latency_ms:0.708\nRUN_OK\n"
+  }
+}
