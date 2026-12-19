@@ -1,0 +1,98 @@
+{
+  "app_name": "chonk.cpp",
+  "url": "https://github.com/V3sr/chonk.cpp",
+  "scored_at": "2026-12-19T14:02:42.161Z",
+  "total_score": 56,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "The repo was created only 1 day ago and is not a fork, but it replicates functionality of existing tools like llama.cpp and vllm, making it an incremental improvement."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Installation succeeded in 18.7 seconds, which is well under the 30‑second threshold, and it runs on consumer hardware without needing an API key."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "As an llm-inference wrapper for GGML models, it directly addresses the current demand for fast, lightweight GPU inference in LLM workflows."
+    },
+    "differentiation": {
+      "score": 6,
+      "justification": "With 181 stars it is far less popular than llama.cpp (139,842 stars) and vllm (99,138 stars), but the benchmark shows a 1.079× TPS ratio over llama.cpp, indicating a modest speed edge."
+    },
+    "community": {
+      "score": 6,
+      "justification": "The repository has 181 stars, 2 contributors, and was updated today (0 days since last commit), placing it in the 100–1k star tier with recent activity."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "None of the 4 functional tests passed (0/4) despite a successful install, indicating core functionality is not reliably verified."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "The project provides a CLI, C++ API, and Python bindings under an MIT license, but lacks a PyPI package, requiring manual build for integration."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No information on wiki, GitHub Pages, or topic tags was provided, so documentation quality cannot be assessed beyond the basic repository README."
+    },
+    "maturity": {
+      "score": 3,
+      "justification": "The repository is only 1 day old, has 13 forks and 1 open issue, suggesting it is still in an early, pre‑release stage."
+    },
+    "performance": {
+      "score": 6,
+      "justification": "Benchmark data reports a vs_llama_cpp_tps_ratio of 1.079, meaning it is about 8% faster than llama.cpp, a measurable but not dramatic improvement."
+    }
+  },
+  "summary": "chonk.cpp is a lightweight C++ wrapper that enables GPU inference of GGML‑format LLMs via a CLI, C++ API, and Python bindings. It builds on the same GGML foundation as llama.cpp and vllm, offering a modest 8% speed boost in TPS. The tool is aimed at developers who need a minimal‑dependency inference engine for large models on a single RTX 3090. Its main strength is the fast‑track installation (under 20 s) and open‑source MIT license, while the lack of passed functional tests and limited documentation are notable drawbacks.",
+  "recommendation": "niche",
+  "app_url": "https://github.com/V3sr/chonk.cpp",
+  "tool_url": "https://github.com/V3sr/chonk.cpp",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50956530",
+  "domain": "llm-ai",
+  "app_type": "llm-inference",
+  "enriched": {
+    "github": {
+      "stars": 181,
+      "forks": 13,
+      "open_issues": 1,
+      "watchers": 181,
+      "contributors": 2,
+      "license": "MIT",
+      "language": "Python",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 1,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": "CUDA extensions for llama.cpp that cache MoE experts in VRAM and overlap PCIe transfers with inference.",
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "llama.cpp",
+        "stars": 139842,
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "name": "vllm",
+        "stars": 99138,
+        "repo": "vllm-project/vllm"
+      },
+      {
+        "name": "ggml",
+        "stars": 139842,
+        "repo": "ggml-org/llama.cpp"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 4,
+    "sentiment": {
+      "score": null,
+      "reason": "no_comments"
+    }
+  }
+}
