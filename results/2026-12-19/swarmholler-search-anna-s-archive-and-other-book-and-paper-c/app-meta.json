@@ -1,0 +1,52 @@
+{
+  "app": {
+    "rank": 20,
+    "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+    "url": "https://github.com/emberian/swarmholler",
+    "hn_url": "https://news.ycombinator.com/item?id=50954980",
+    "points": 324,
+    "comments": 26,
+    "author": "",
+    "age": "2026-12-18T18:04:36",
+    "scraped_at": "2026-12-19T14:00:02.348Z",
+    "is_reviewable": true,
+    "tool_url": "https://github.com/emberian/swarmholler",
+    "source_type": "tool",
+    "confidence": 0.9,
+    "domain": "devtool",
+    "app_type": "devtool-cli",
+    "description": "Swarmholler is a command‑line search tool that builds an offline index of book and paper catalogs (e.g., Anna's Archive), enabling fast full‑text search without external services.",
+    "use_modes": [
+      "CLI",
+      "Library"
+    ],
+    "similar_tools": [
+      "ripgrep",
+      "fd",
+      "zoxide",
+      "searchd"
+    ],
+    "proposed_tests": [
+      "Clone the repository and build the binary with Cargo.",
+      "Download a sample Anna's Archive CSV and run `swarmholler index` to create the index file.",
+      "Execute a search query against the index and verify that relevant records are returned.",
+      "Measure search latency for 10,000 queries and compare to ripgrep on the same dataset.",
+      "Run `swarmholler --help` to ensure CLI usage information is displayed."
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/emberian/swarmholler"
+  },
+  "test_results": {
+    "run_id": "llm-review-1797689035304-x68sc",
+    "log_dir": "/tmp/llm-review-1797689035304-x68sc",
+    "install_success": true,
+    "install_time_s": 14.6,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 5,
+    "benchmark_notes": "BENCHMARK:clone_time_s:0.757\nBENCHMARK:clone_time_s_peak_kb:50.5",
+    "error_log": "  * If you need ICU with non-English locales and legacy charset support, install\n  * package icu-data-full.\nCloning into '/tmp/swarmholler_test/swarmholler'...\nerror: could not find `Cargo.toml` in `/tmp/swarmholler_test/swarmholler` or any parent directory\nConnecting to raw.githubusercontent.com (185.199.110.133:443)\nwget: server returned error: HTTP/1.1 404 Not Found\n",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\n( 1/28) Installing libgcc (15.2.0-r9)\n( 2/28) Installing jansson (2.15.1-r0)\n( 3/28) Installing libstdc++ (15.2.0-r9)\n( 4/28) Installing binutils (2.45.1-r1)\n( 5/28) Installing libgcc-static (15.2.0-r9)\n( 6/28) Installing libgomp (15.2.0-r9)\n( 7/28) Installing libatomic (15.2.0-r9)\n( 8/28) Installing gmp (6.3.0-r4)\n( 9/28) Installing isl26 (0.26-r2)\n(10/28) Installing mpfr4 (4.2.2-r0)\n(11/28) Installing mpc1 (1.3.1-r1)\n(12/28) Installing gcc (15.2.0-r9)\n(13/28) Installing musl-dev (1.2.6-r7)\n(14/28) Installing libxml2 (2.13.9-r5)\n(15/28) Installing llvm23-libs (23.1.6-r0)\n(16/28) Installing scudo-malloc (23.1.6-r0)\n(17/28) Installing rust (1.100.1-r0)\n(18/28) Installing libssh2 (1.11.1-r4)\n(19/28) Installing cargo (1.100.1-r0)\n(20/28) Installing ada-libs (4.1.1-r0)\n(21/28) Installing hdrhistogram-c (0.12.1-r0)\n(22/28) Installing icu-data-en (78.3-r0)\n  Executing icu-data-en-78.3-r0.post-install\n(23/28) Installing icu-libs (78.3-r0)\n(24/28) Installing llhttp (9.4.4-r0)\n(25/28) Installing simdjson (5.2.0-r0)\n(26/28) Installing simdutf (9.4.0-r0)\n(27/28) Installing nodejs (26.15.1-r0)\n(28/28) Installing npm (12.2.3-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 711.7 MiB in 79 packages\nINSTALL_OK\nBENCHMARK:clone_time_s:0.757\nBENCHMARK:clone_time_s_peak_kb:50.5\nTEST_FAIL:test_clone_build:Command cargo build --release failed: Command '['cargo', 'build', '--release']' returned non-zero exit status 101.\nTEST_FAIL:test_index:Command wget -O /tmp/swarmholler_test/sample.csv https://raw.githubusercontent.com/emberian/swarmholler/main/tests/sample_annas_archive.csv failed: Command '['wget', '-O', '/tmp/swarmholler_test/sample.csv', 'https://raw.githubusercontent.com/emberian/swarmholler/main/tests/sample_annas_archive.csv']' returned non-zero exit status 1.\nTEST_FAIL:test_search:name 'binary_path' is not defined\nTEST_FAIL:test_search_latency:[Errno 2] No such file or directory: '/tmp/swarmholler_test/sample.csv'\nTEST_FAIL:test_help:name 'binary_path' is not defined\nRUN_OK\n"
+  }
+}
