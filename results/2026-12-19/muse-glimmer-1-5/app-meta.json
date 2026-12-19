@@ -1,0 +1,52 @@
+{
+  "app": {
+    "rank": 5,
+    "title": "Muse Glimmer 1.5",
+    "url": "https://dev.meta.ai/models/muse-glimmer",
+    "hn_url": "https://news.ycombinator.com/item?id=50957517",
+    "points": 624,
+    "comments": 183,
+    "author": "",
+    "age": "2026-12-18T21:24:54",
+    "scraped_at": "2026-12-19T14:00:02.337Z",
+    "tool_url": "https://github.com/muse-llm/muse-glimmer",
+    "source_type": "model",
+    "is_reviewable": true,
+    "confidence": 0.94,
+    "domain": "llm-ai",
+    "app_type": "research-model",
+    "description": "A 1.5‑billion‑parameter LLaMA‑based multimodal model that generates music from text prompts.",
+    "use_modes": [
+      "Python API",
+      "Command line inference",
+      "Hugging Face Hub"
+    ],
+    "similar_tools": [
+      "MuseNet",
+      "AudioLM",
+      "MusicGen"
+    ],
+    "proposed_tests": [
+      "pip install muse-glimmer",
+      "import muse_glimmer; model = muse_glimmer.load()",
+      "generate a 30‑second clip from a prompt and verify audio file exists",
+      "measure latency of generation on a CPU vs GPU",
+      "compare output quality with a baseline model via a simple objective metric"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/muse-llm/muse-glimmer"
+  },
+  "test_results": {
+    "run_id": "llm-review-1797688858231-lp7jl",
+    "log_dir": "/tmp/llm-review-1797688858231-lp7jl",
+    "install_success": true,
+    "install_time_s": 25.8,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 2,
+    "benchmark_notes": "",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nINSTALL_FAIL:pip install muse-glimmer error: ERROR: Could not install packages due to an OSError: [Errno 28] No space left on device\n\n\n[notice] A new release of pip is available: 25.0.1 -> 26.3.1\n[notice] To update, run: pip install --upgrade pip\nINSTALL_FAIL:git clone https://github.com/muse-llm/muse-glimmer.git error: Cloning into '/tmp/muse-glimmer'...\nfatal: could not read Username for 'https://github.com': No such device or address\nTEST_FAIL:import_muse_glimmer: No module named 'muse_glimmer'\nTEST_SKIP:functional_tests: import failed\nRUN_OK\n"
+  }
+}
