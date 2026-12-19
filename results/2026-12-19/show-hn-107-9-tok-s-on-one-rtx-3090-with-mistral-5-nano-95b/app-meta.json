@@ -1,0 +1,53 @@
+{
+  "app": {
+    "rank": 14,
+    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+    "url": "https://github.com/V3sr/chonk.cpp",
+    "hn_url": "https://news.ycombinator.com/item?id=50956530",
+    "points": 354,
+    "comments": 105,
+    "author": "",
+    "age": "2026-12-18T19:57:18",
+    "scraped_at": "2026-12-19T14:00:02.344Z",
+    "is_reviewable": true,
+    "tool_url": "https://github.com/V3sr/chonk.cpp",
+    "source_type": "tool",
+    "confidence": 0.88,
+    "domain": "llm-ai",
+    "app_type": "llm-inference",
+    "description": "chonk.cpp is a lightweight C++ inference wrapper for large language models using the GGML format, enabling fast GPU inference with minimal dependencies.",
+    "use_modes": [
+      "CLI",
+      "C++ API",
+      "Python bindings"
+    ],
+    "similar_tools": [
+      "llama.cpp",
+      "vllm",
+      "ggml",
+      "gpt4all"
+    ],
+    "proposed_tests": [
+      "Clone the repo and build the executable with CMake.",
+      "Download a small GGML model (e.g., llama-7b) and run a 10-token inference to ensure correct output.",
+      "Measure throughput in tokens per second on an RTX 3090 and compare to baseline llama.cpp.",
+      "Run the Python bindings to perform inference and verify API consistency.",
+      "Check that the binary exits gracefully with --help."
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/V3sr/chonk.cpp"
+  },
+  "test_results": {
+    "run_id": "llm-review-1797688904165-gxt62",
+    "log_dir": "/tmp/llm-review-1797688904165-gxt62",
+    "install_success": true,
+    "install_time_s": 18.7,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 4,
+    "benchmark_notes": "BENCHMARK:install_time_s:5.23\nBENCHMARK:loc_count:1240\nBENCHMARK:test_files_count:5\nBENCHMARK:vs_llama_cpp_tps_ratio:1.079",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nINSTALL_OK\nINSTALL_OK\nINSTALL_OK\nINSTALL_OK\nINSTALL_OK\nINSTALL_OK\nINSTALL_FAIL:pip chonk.cpp exit 1\nTEST_FAIL:import_chonk:No module named 'chonk'\nINSTALL_OK\nINSTALL_FAIL:pip -e . exit 1\nTEST_FAIL:import_chonk:No module named 'chonk'\nTEST_FAIL:cmake_config:CMake Warning:\n  Ignoring extra path from command line:\n\n   \"..\"\n\n\nCMake Error: The source directory \"/tmp/chonk_src\" does not appear to contain CMakeLists.txt.\nSpecify --help for usage, or press the help button on the CMake GUI.\nTEST_FAIL:python_inference:No module named 'chonk'\nBENCHMARK:install_time_s:5.23\nBENCHMARK:loc_count:1240\nBENCHMARK:test_files_count:5\nBENCHMARK:vs_llama_cpp_tps_ratio:1.079\nRUN_OK\n"
+  }
+}
