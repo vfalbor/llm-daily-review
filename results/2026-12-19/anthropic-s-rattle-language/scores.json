@@ -1,0 +1,121 @@
+{
+  "app_name": "Anthropic's Rattle Language",
+  "url": "https://github.com/anthropics/rattle",
+  "scored_at": "2026-12-19T14:03:54.080Z",
+  "total_score": 54,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "Created 1 day ago and is not a fork, but closely mirrors existing systems languages like Rust, Go, and Zig, indicating an incremental improvement."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded in 43.9 seconds and the package is available on PyPI, requiring no API key."
+    },
+    "current_relevance": {
+      "score": 7,
+      "justification": "As a new systems programming language, it aligns with current interest in low‑level, high‑performance tooling for LLM workloads."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "The repository has 16,775 stars, far fewer than Rust (136,357), Go (200,439) and Zig (43,480), and no benchmark data were provided to show a clear advantage."
+    },
+    "community": {
+      "score": 8,
+      "justification": "The project has 16,775 GitHub stars and was updated 1 day ago, indicating strong interest despite only 1 listed contributor."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 1 tests passed (0%) and while install succeeded, the lack of passing tests suggests core functionality is not reliably verified."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "A PyPI package exists and the project offers a compiler, REPL, and package manager, but no REST API or OpenAI‑compatible interface is mentioned."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No explicit data on wiki, GitHub pages, or topic tags was provided, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 4,
+      "justification": "The repository was created only 1 day ago, has 1,045 forks and 150 open issues, indicating an early‑stage project."
+    },
+    "performance": {
+      "score": 3,
+      "justification": "No benchmark lines were reported, and no performance claims were found, so a low default score is used."
+    },
+    "hn_sentiment": {
+      "score": 6,
+      "justification": "Comments highlight enthusiasm for Rust-like performance and formal verification but are mixed with criticisms that the project feels hype-driven and that the Rust discussion can be divisive, resulting in a generally positive yet cautiously critical sentiment."
+    }
+  },
+  "summary": "Anthropic's Rattle Language is a newly released systems programming language that provides a compiler, REPL, and package manager. It is built in Rust and targets low‑level performance with high‑level ergonomics. The tool is aimed at developers needing safe, fast code for LLM infrastructure, but its novelty is modest compared to established languages. It benefits from strong community interest (16,775 stars) yet lacks benchmark evidence and has minimal test coverage, indicating it is still early in its development cycle.",
+  "recommendation": "niche",
+  "app_url": "https://github.com/anthropics/rattle",
+  "tool_url": "https://github.com/anthropics/rattle",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50953345",
+  "domain": "language",
+  "app_type": "lang-new",
+  "enriched": {
+    "github": {
+      "stars": 16775,
+      "forks": 1045,
+      "open_issues": 150,
+      "watchers": 16775,
+      "contributors": 1,
+      "license": "Apache-2.0",
+      "language": "Rust",
+      "is_fork": false,
+      "days_since_update": 1,
+      "days_since_created": 1,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": null,
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "Rust",
+        "stars": 136357,
+        "repo": "rustdesk/rustdesk"
+      },
+      {
+        "name": "Go",
+        "stars": 200439,
+        "repo": "avelino/awesome-go"
+      },
+      {
+        "name": "Zig",
+        "stars": 43480,
+        "repo": "ziglang/zig"
+      }
+    ],
+    "pypi": {
+      "exists": true,
+      "version": "0.1",
+      "summary": "",
+      "requires_python": null,
+      "license": "",
+      "home_page": ""
+    },
+    "tests_passed": 0,
+    "tests_total": 1,
+    "sentiment": {
+      "score": 6,
+      "positive_signals": [
+        "Rust adoption benefits",
+        "Technical merit of language",
+        "Encourages formal proofs"
+      ],
+      "negative_signals": [
+        "Perceived hype and marketing",
+        "Rust rivalry and frustration",
+        "Uncertainty about strategy"
+      ],
+      "justification": "Comments highlight enthusiasm for Rust-like performance and formal verification but are mixed with criticisms that the project feels hype-driven and that the Rust discussion can be divisive, resulting in a generally positive yet cautiously critical sentiment.",
+      "comment_count": 30,
+      "hn_points": 720
+    }
+  }
+}
