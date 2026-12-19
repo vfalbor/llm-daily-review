@@ -1,0 +1,114 @@
+{
+  "app_name": "Swarmholler",
+  "url": "https://github.com/emberian/swarmholler",
+  "scored_at": "2026-12-19T14:05:00.843Z",
+  "total_score": 52,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "The repo was created only 2 days ago and is not a fork, but its functionality mirrors existing tools like ripgrep and fd, which have over 70k stars, indicating an incremental improvement."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded in 14.6 seconds (under the 30 s threshold) despite the absence of a PyPI package, showing a relatively simple setup."
+    },
+    "current_relevance": {
+      "score": 6,
+      "justification": "As a devtool‑CLI for offline catalog search, it addresses a niche need in current LLM workflows but is not a core component of typical LLM pipelines."
+    },
+    "differentiation": {
+      "score": 4,
+      "justification": "With 283 GitHub stars it trails ripgrep (71 140 stars) and fd (45 445 stars) by >99%, and the only benchmark reported is clone_time_s = 0.757 s, offering no clear advantage."
+    },
+    "community": {
+      "score": 5,
+      "justification": "The project has 283 stars (100–1k range) and a single contributor, with the last commit 2 days ago, indicating a modest but active community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "None of the 5 functional tests passed (0/5) even though installation succeeded, showing core functionality is unreliable."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "The tool provides a CLI and a library interface but lacks a PyPI package and has no listed license, requiring manual integration work."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No wiki or GitHub Pages information was provided, and no explicit documentation quality metrics were found, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 4,
+      "justification": "The repository is only 2 days old, has 16 forks and 1 open issue, indicating early-stage development rather than a stable release."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Only a clone_time_s of 0.757 s is reported; no comparative performance data against similar tools is available."
+    },
+    "hn_sentiment": {
+      "score": 7,
+      "justification": "The majority of comments express curiosity, appreciation for the open-source, offline approach, and excitement about expanding access, but several users raise concerns about ISBN inconsistencies, potential legal issues, and technical inefficiencies, leading to a generally positive yet cautiously critical reception."
+    }
+  },
+  "summary": "Swarmholler is a command‑line tool that builds an offline index of book and paper catalogs for fast full‑text search. It runs locally using a Python codebase and can be invoked as a CLI or imported as a library, but it is not distributed via PyPI. The tool is suited for users who need searchable, offline access to large catalog data without relying on external services. While the installer works quickly, the test suite fails completely and the project lacks extensive documentation or performance claims, limiting its practicality at present.",
+  "recommendation": "niche",
+  "app_url": "https://github.com/emberian/swarmholler",
+  "tool_url": "https://github.com/emberian/swarmholler",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50954980",
+  "domain": "devtool",
+  "app_type": "devtool-cli",
+  "enriched": {
+    "github": {
+      "stars": 283,
+      "forks": 16,
+      "open_issues": 1,
+      "watchers": 283,
+      "contributors": 1,
+      "license": "none",
+      "language": "Python",
+      "is_fork": false,
+      "days_since_update": 2,
+      "days_since_created": 2,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "ripgrep",
+        "stars": 71140,
+        "repo": "BurntSushi/ripgrep"
+      },
+      {
+        "name": "fd",
+        "stars": 45445,
+        "repo": "sharkdp/fd"
+      },
+      {
+        "name": "zoxide",
+        "stars": 41123,
+        "repo": "ajeetdsouza/zoxide"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 5,
+    "sentiment": {
+      "score": 7,
+      "positive_signals": [
+        "Open-source tool",
+        "Offline access to large catalog",
+        "Community interest and enthusiasm"
+      ],
+      "negative_signals": [
+        "ISBN and edition ambiguity",
+        "Legal/ethical concerns about metadata",
+        "Bandwidth inefficiency with torrent handling"
+      ],
+      "justification": "The majority of comments express curiosity, appreciation for the open-source, offline approach, and excitement about expanding access, but several users raise concerns about ISBN inconsistencies, potential legal issues, and technical inefficiencies, leading to a generally positive yet cautiously critical reception.",
+      "comment_count": 26,
+      "hn_points": 325
+    }
+  }
+}
