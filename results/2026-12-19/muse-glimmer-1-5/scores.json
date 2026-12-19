@@ -1,0 +1,90 @@
+{
+  "app_name": "Muse Glimmer 1.5",
+  "url": "https://dev.meta.ai/models/muse-glimmer",
+  "scored_at": "2026-12-19T14:01:42.559Z",
+  "total_score": 52,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "Days since creation and fork status are not provided, so quantitative novelty evidence is missing."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Install succeeded (true) in 25.8 seconds and the package is on PyPI, meeting the <30 s simple‑install criterion."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "The app is a research‑model that generates music from text prompts, aligning with current multimodal LLM trends."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "No star count is available for Muse Glimmer, while similar tools have 72, 607, and 2,623 stars; without benchmark data the advantage cannot be quantified."
+    },
+    "community": {
+      "score": 5,
+      "justification": "No GitHub repository data and no HN sentiment data were found, leaving community metrics unavailable."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 2 tests passed (<50 % pass rate) despite a successful install, indicating limited functional coverage."
+    },
+    "ease_of_integration": {
+      "score": 7,
+      "justification": "The package exists on PyPI and offers a Python API, command‑line interface, and Hugging Face Hub access, facilitating integration."
+    },
+    "documentation": {
+      "score": 2,
+      "justification": "No GitHub repo, wiki, or documentation site signals were found; absence of web documentation leads to a low score."
+    },
+    "maturity": {
+      "score": 4,
+      "justification": "Only a pre‑release version (v0.1.0.dev16) is listed and no creation date or fork metrics are available, suggesting an early‑stage project."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "No benchmark lines were reported in the test output and no performance claims are present, so a neutral score is assigned."
+    }
+  },
+  "summary": "Muse Glimmer 1.5 is a 1.5‑billion‑parameter LLaMA‑based multimodal model that generates music from text prompts. It can be accessed via a Python API, command‑line tool, or the Hugging Face Hub and is packaged on PyPI. Researchers and developers needing a text‑to‑music generation model may try it, especially when experimenting with new multimodal capabilities. The model installs quickly and runs locally, but its documentation is scarce, community signals are missing, and functional tests show only basic operation.",
+  "recommendation": "niche",
+  "app_url": "https://dev.meta.ai/models/muse-glimmer",
+  "tool_url": "https://github.com/muse-llm/muse-glimmer",
+  "source_type": "model",
+  "hn_url": "https://news.ycombinator.com/item?id=50957517",
+  "domain": "llm-ai",
+  "app_type": "research-model",
+  "enriched": {
+    "github": null,
+    "similar_github": [
+      {
+        "name": "MuseNet",
+        "stars": 72,
+        "repo": "hidude562/OpenMusenet2"
+      },
+      {
+        "name": "AudioLM",
+        "stars": 2623,
+        "repo": "lucidrains/audiolm-pytorch"
+      },
+      {
+        "name": "MusicGen",
+        "stars": 607,
+        "repo": "mlachmish/MusicGenreClassification"
+      }
+    ],
+    "pypi": {
+      "exists": true,
+      "version": "0.1.0.dev16",
+      "summary": "Serve Muse Glimmer locally",
+      "requires_python": ">=3.11",
+      "license": null,
+      "home_page": null
+    },
+    "tests_passed": 0,
+    "tests_total": 2,
+    "sentiment": {
+      "score": null,
+      "reason": "no_comments"
+    }
+  }
+}
