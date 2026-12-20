@@ -1,0 +1,50 @@
+{
+  "app": {
+    "rank": 21,
+    "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+    "url": "https://github.com/gianklug/esp-dect",
+    "hn_url": "https://news.ycombinator.com/item?id=50972864",
+    "points": 120,
+    "comments": 40,
+    "author": "",
+    "age": "2026-12-20T02:43:03",
+    "scraped_at": "2026-12-20T14:00:03.045Z",
+    "tool_url": "https://github.com/gianklug/esp-dect",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.95,
+    "domain": "hardware-iot",
+    "app_type": "hardware-iot",
+    "description": "Firmware to turn an ESP32‑S3 into a DECT base station without a dedicated DECT chip, enabling low‑cost VoIP and remote control.",
+    "use_modes": [
+      "Embedded firmware",
+      "CLI (esp-idf)"
+    ],
+    "similar_tools": [
+      "esp32-dect",
+      "arduino-dect",
+      "microDECT"
+    ],
+    "proposed_tests": [
+      "Clone repo and flash to ESP32‑S3 using esp‑idf",
+      "Verify UART output for registration and call establishment",
+      "Measure latency of call setup under load",
+      "Benchmark power consumption vs commercial DECT base stations"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/gianklug/esp-dect"
+  },
+  "test_results": {
+    "run_id": "llm-review-1797775363132-g434c",
+    "log_dir": "/tmp/llm-review-1797775363132-g434c",
+    "install_success": true,
+    "install_time_s": 10.3,
+    "basic_run_success": true,
+    "tests_passed": 6,
+    "tests_total": 21,
+    "benchmark_notes": "BENCHMARK:install_time_s:0.74\nBENCHMARK:clone_time_s:0.84\nBENCHMARK:source_files_count:58\nBENCHMARK:src_.py_count:18\nBENCHMARK:src_.h_count:20\nBENCHMARK:src_.c_count:20\nBENCHMARK:example_esp_dump.py_sec:0.02\nBENCHMARK:example_esp_cmd.py_sec:0.02\nBENCHMARK:example_test_bridge.py_sec:0.24\nBENCHMARK:example_dect_bridge.py_sec:0.11\nBENCHMARK:example_sip.py_sec:0.09\nBENCHMARK:example_services.py_sec:0.11\nBENCHMARK:example_screen.py_sec:0.02\nBENCHMARK:example_link.py_sec:0.03\nBENCHMARK:example_ies.py_sec:0.02\nBENCHMARK:example_http_api.py_sec:0.11\nBENCHMARK:example_hass.py_sec:0.10\nBENCHMARK:example_gigaset.py_sec:0.02\nBENCHMARK:example_dialplan.py_sec:0.04\nBENCHMARK:example_config.py_sec:0.04\nBENCHMARK:example_cli.py_sec:0.04\nBENCHMARK:example_bridge.py_sec:0.04\nBENCHMARK:example_audio.py_sec:0.05\nBENCHMARK:example___init__.py_sec:0.02\nBENCHMARK:import_time_ms:2.28\nBENCHMARK:import_mem_peak_kb:27.19\nBENCHMARK:vs_150.0_import_time_ms:0.02",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nBENCHMARK:install_time_s:0.74\nTEST_PASS:clone_repo\nBENCHMARK:clone_time_s:0.84\nBENCHMARK:source_files_count:58\nBENCHMARK:src_.py_count:18\nBENCHMARK:src_.h_count:20\nBENCHMARK:src_.c_count:20\nTEST_PASS:count_source_files\nBENCHMARK:example_esp_dump.py_sec:0.02\nTEST_FAIL:run_example_esp_dump.py:exit 1\nBENCHMARK:example_esp_cmd.py_sec:0.02\nTEST_FAIL:run_example_esp_cmd.py:exit 1\nBENCHMARK:example_test_bridge.py_sec:0.24\nTEST_FAIL:run_example_test_bridge.py:exit 1\nBENCHMARK:example_dect_bridge.py_sec:0.11\nTEST_FAIL:run_example_dect_bridge.py:exit 1\nBENCHMARK:example_sip.py_sec:0.09\nTEST_FAIL:run_example_sip.py:exit 1\nBENCHMARK:example_services.py_sec:0.11\nTEST_FAIL:run_example_services.py:exit 1\nBENCHMARK:example_screen.py_sec:0.02\nTEST_FAIL:run_example_screen.py:exit 1\nBENCHMARK:example_link.py_sec:0.03\nTEST_FAIL:run_example_link.py:exit 1\nBENCHMARK:example_ies.py_sec:0.02\nTEST_PASS:run_example_ies.py\nBENCHMARK:example_http_api.py_sec:0.11\nTEST_FAIL:run_example_http_api.py:exit 1\nBENCHMARK:example_hass.py_sec:0.10\nTEST_FAIL:run_example_hass.py:exit 1\nBENCHMARK:example_gigaset.py_sec:0.02\nTEST_FAIL:run_example_gigaset.py:exit 1\nBENCHMARK:example_dialplan.py_sec:0.04\nTEST_FAIL:run_example_dialplan.py:exit 1\nBENCHMARK:example_config.py_sec:0.04\nTEST_PASS:run_example_config.py\nBENCHMARK:example_cli.py_sec:0.04\nTEST_FAIL:run_example_cli.py:exit 1\nBENCHMARK:example_bridge.py_sec:0.04\nTEST_FAIL:run_example_bridge.py:exit 1\nBENCHMARK:example_audio.py_sec:0.05\nTEST_FAIL:run_example_audio.py:exit 1\nBENCHMARK:example___init__.py_sec:0.02\nTEST_PASS:run_example___init__.py\nBENCHMARK:import_time_ms:2.28\nBENCHMARK:import_mem_peak_kb:27.19\nTEST_PASS:import_module\nBENCHMARK:vs_150.0_import_time_ms:0.02\nRUN_OK\n"
+  }
+}
