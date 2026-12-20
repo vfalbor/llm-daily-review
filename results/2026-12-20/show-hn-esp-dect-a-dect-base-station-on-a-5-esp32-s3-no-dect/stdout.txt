@@ -1,0 +1,65 @@
+( 1/13) Installing brotli-libs (1.2.1-r0)
+( 2/13) Installing c-ares (1.34.9-r0)
+( 3/13) Installing libunistring (1.4.2-r0)
+( 4/13) Installing libidn2 (2.3.8-r0)
+( 5/13) Installing nghttp2-libs (1.71.0-r0)
+( 6/13) Installing libpsl (0.21.5-r3)
+( 7/13) Installing zstd-libs (1.6.0-r1)
+( 8/13) Installing libcurl (8.24.0-r0)
+( 9/13) Installing curl (8.24.0-r0)
+(10/13) Installing libexpat (2.11.0-r0)
+(11/13) Installing pcre2 (10.49-r0)
+(12/13) Installing git (2.56.1-r0)
+(13/13) Installing git-init-template (2.56.1-r0)
+Executing busybox-1.38.0-r9.trigger
+OK: 26.6 MiB in 51 packages
+INSTALL_OK
+BENCHMARK:install_time_s:0.74
+TEST_PASS:clone_repo
+BENCHMARK:clone_time_s:0.84
+BENCHMARK:source_files_count:58
+BENCHMARK:src_.py_count:18
+BENCHMARK:src_.h_count:20
+BENCHMARK:src_.c_count:20
+TEST_PASS:count_source_files
+BENCHMARK:example_esp_dump.py_sec:0.02
+TEST_FAIL:run_example_esp_dump.py:exit 1
+BENCHMARK:example_esp_cmd.py_sec:0.02
+TEST_FAIL:run_example_esp_cmd.py:exit 1
+BENCHMARK:example_test_bridge.py_sec:0.24
+TEST_FAIL:run_example_test_bridge.py:exit 1
+BENCHMARK:example_dect_bridge.py_sec:0.11
+TEST_FAIL:run_example_dect_bridge.py:exit 1
+BENCHMARK:example_sip.py_sec:0.09
+TEST_FAIL:run_example_sip.py:exit 1
+BENCHMARK:example_services.py_sec:0.11
+TEST_FAIL:run_example_services.py:exit 1
+BENCHMARK:example_screen.py_sec:0.02
+TEST_FAIL:run_example_screen.py:exit 1
+BENCHMARK:example_link.py_sec:0.03
+TEST_FAIL:run_example_link.py:exit 1
+BENCHMARK:example_ies.py_sec:0.02
+TEST_PASS:run_example_ies.py
+BENCHMARK:example_http_api.py_sec:0.11
+TEST_FAIL:run_example_http_api.py:exit 1
+BENCHMARK:example_hass.py_sec:0.10
+TEST_FAIL:run_example_hass.py:exit 1
+BENCHMARK:example_gigaset.py_sec:0.02
+TEST_FAIL:run_example_gigaset.py:exit 1
+BENCHMARK:example_dialplan.py_sec:0.04
+TEST_FAIL:run_example_dialplan.py:exit 1
+BENCHMARK:example_config.py_sec:0.04
+TEST_PASS:run_example_config.py
+BENCHMARK:example_cli.py_sec:0.04
+TEST_FAIL:run_example_cli.py:exit 1
+BENCHMARK:example_bridge.py_sec:0.04
+TEST_FAIL:run_example_bridge.py:exit 1
+BENCHMARK:example_audio.py_sec:0.05
+TEST_FAIL:run_example_audio.py:exit 1
+BENCHMARK:example___init__.py_sec:0.02
+TEST_PASS:run_example___init__.py
+BENCHMARK:import_time_ms:2.28
+BENCHMARK:import_mem_peak_kb:27.19
+TEST_PASS:import_module
+BENCHMARK:vs_150.0_import_time_ms:0.02
+RUN_OK
