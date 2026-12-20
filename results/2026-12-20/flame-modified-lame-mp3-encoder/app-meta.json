@@ -1,0 +1,50 @@
+{
+  "app": {
+    "rank": 24,
+    "title": "FLAME: Modified LAME MP3 encoder",
+    "url": "https://github.com/marcoarment/flame",
+    "hn_url": "https://news.ycombinator.com/item?id=50945868",
+    "points": 211,
+    "comments": 99,
+    "author": "",
+    "age": "2026-12-18T01:47:45",
+    "scraped_at": "2026-12-20T14:00:03.046Z",
+    "tool_url": "https://github.com/marcoarment/flame",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.93,
+    "domain": "data-format",
+    "app_type": "data-format",
+    "description": "Fork of the LAME MP3 encoder with experimental compression optimizations and support for new audio codecs.",
+    "use_modes": [
+      "CLI encoder",
+      "libmp3 library"
+    ],
+    "similar_tools": [
+      "LAME",
+      "MPEG‑Layer3 encoder",
+      "ffmpeg encoder"
+    ],
+    "proposed_tests": [
+      "Compile FLAME and encode a 1‑minute audio file",
+      "Compare bitrate and perceptual audio quality vs original LAME",
+      "Measure encoding time and CPU usage",
+      "Validate MP3 headers against standard MP3 specification"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/marcoarment/flame"
+  },
+  "test_results": {
+    "run_id": "llm-review-1797775388269-t12f6",
+    "log_dir": "/tmp/llm-review-1797775388269-t12f6",
+    "install_success": true,
+    "install_time_s": 30,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 3,
+    "benchmark_notes": "",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nINSTALL_FAIL:pip install flame -> Command '['/usr/local/bin/python', '-m', 'pip', 'install', '--no-cache-dir', 'flame']' returned non-zero exit status 1.\nINSTALL_FAIL:pip install -e /tmp/tmpu91pubwf -> Command '['/usr/local/bin/python', '-m', 'pip', 'install', '-e', '/tmp/tmpu91pubwf']' returned non-zero exit status 1.\nTEST_FAIL:import:No module named 'flame'\nTEST_SKIP:encode:flame import failed\nTEST_SKIP:vs_lame:flame not available\nRUN_OK\n"
+  }
+}
