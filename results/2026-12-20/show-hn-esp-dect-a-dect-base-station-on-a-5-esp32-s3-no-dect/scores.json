@@ -1,0 +1,114 @@
+{
+  "app_name": "ESP-DECT",
+  "url": "https://github.com/gianklug/esp-dect",
+  "scored_at": "2026-12-20T14:03:06.843Z",
+  "total_score": 61,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "The repository was created today (0 days since creation) and is not a fork, but similar projects exist with lower star counts, indicating an incremental improvement rather than a breakthrough."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Installation succeeded in 10.3 seconds and the firmware builds without a PyPI package, showing a relatively simple setup."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "As a hardware‑IoT tool turning an ESP32‑S3 into a DECT base station, it aligns with current trends of low‑cost edge devices for voice and remote control."
+    },
+    "differentiation": {
+      "score": 7,
+      "justification": "With 88 GitHub stars it has 48 more stars than the next closest tool (esp32-dect with 40 stars) and uniquely requires no dedicated DECT chip."
+    },
+    "community": {
+      "score": 6,
+      "justification": "The project has 88 stars, 1 contributor, and was updated today, placing it in the 100‑1k star range with recent activity."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "Only 6 out of 21 tests passed (28.6%) despite a successful install, indicating limited core functionality."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "No PyPI package is available; the firmware is used via embedded build and CLI, requiring manual integration."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No wiki, GitHub Pages, or detailed topic tags were reported, leaving documentation quality unclear."
+    },
+    "maturity": {
+      "score": 4,
+      "justification": "The repository was created today (0 days old) with 3 forks and 2 open issues, indicating an early‑stage project without a stable release."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark data shows import time of 2.28 ms and various example runtimes, but no comparative performance claims are provided."
+    },
+    "hn_sentiment": {
+      "score": 8,
+      "justification": "The majority of comments praise the project’s creativity, low cost and community interest, while a few note incomplete docs, limited features and some technical cautions about band usage."
+    }
+  },
+  "summary": "ESP-DECT is firmware that lets an ESP32‑S3 act as a DECT base station without a dedicated DECT chip, enabling low‑cost VoIP and remote control. It builds with the ESP‑IDF toolchain and runs as embedded firmware accessed via a CLI. The project is suited for hobbyists and IoT developers needing a cheap DECT solution, leveraging the ESP32‑S3's native capabilities. Its main strength is the novel hardware‑only approach and a modest community interest (120 HN points, sentiment 8/10), while documentation gaps and limited test coverage are notable drawbacks.",
+  "recommendation": "worth-watching",
+  "app_url": "https://github.com/gianklug/esp-dect",
+  "tool_url": "https://github.com/gianklug/esp-dect",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50972864",
+  "domain": "hardware-iot",
+  "app_type": "hardware-iot",
+  "enriched": {
+    "github": {
+      "stars": 88,
+      "forks": 3,
+      "open_issues": 2,
+      "watchers": 88,
+      "contributors": 1,
+      "license": "AGPL-3.0",
+      "language": "C",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 0,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": null,
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "esp32-dect",
+        "stars": 40,
+        "repo": "ronaldstoner/ESP32-WifiJammerDectector"
+      },
+      {
+        "name": "arduino-dect",
+        "stars": 1,
+        "repo": "rafay-os/RADAR-DECTECTION-USING-ARDUINO"
+      },
+      {
+        "name": "microDECT",
+        "stars": 12,
+        "repo": "microDECT/DECTDec"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 6,
+    "tests_total": 21,
+    "sentiment": {
+      "score": 8,
+      "positive_signals": [
+        "innovative use of ESP32-S3",
+        "good community enthusiasm",
+        "low cost solution"
+      ],
+      "negative_signals": [
+        "documentation quality",
+        "partial functionality",
+        "concerns about US bands"
+      ],
+      "justification": "The majority of comments praise the project’s creativity, low cost and community interest, while a few note incomplete docs, limited features and some technical cautions about band usage.",
+      "comment_count": 30,
+      "hn_points": 120
+    }
+  }
+}
