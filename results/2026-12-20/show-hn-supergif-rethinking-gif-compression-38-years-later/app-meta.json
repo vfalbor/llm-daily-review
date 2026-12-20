@@ -1,0 +1,50 @@
+{
+  "app": {
+    "rank": 11,
+    "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
+    "url": "https://github.com/jordanful/supergif",
+    "hn_url": "https://news.ycombinator.com/item?id=50950997",
+    "points": 87,
+    "comments": 24,
+    "author": "",
+    "age": "2026-12-18T13:13:40",
+    "scraped_at": "2026-12-20T14:00:03.039Z",
+    "tool_url": "https://github.com/jordanful/supergif",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.98,
+    "domain": "devtool",
+    "app_type": "devtool-compiler",
+    "description": "A Rust library and CLI that re‑implements GIF compression with modern algorithms, achieving smaller files and faster encoding.",
+    "use_modes": [
+      "CLI",
+      "Rust library"
+    ],
+    "similar_tools": [
+      "gifsicle",
+      "giflossy",
+      "libimagequant"
+    ],
+    "proposed_tests": [
+      "Clone the repo and run `cargo build --release` to compile the CLI",
+      "Execute `supergif --help` and verify the help output",
+      "Encode a 100‑frame sample GIF and compare output size to original and gifsicle",
+      "Run `cargo test` to execute the included unit tests and ensure all pass"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/jordanful/supergif"
+  },
+  "test_results": {
+    "run_id": "llm-review-1797775328452-cm47p",
+    "log_dir": "/tmp/llm-review-1797775328452-cm47p",
+    "install_success": true,
+    "install_time_s": 22.1,
+    "basic_run_success": false,
+    "tests_passed": 0,
+    "tests_total": 0,
+    "benchmark_notes": "BENCHMARK:build_time_s:6.475",
+    "error_log": "Traceback (most recent call last):\n  File \"/app/test.py\", line 81, in <module>\n    test_help_res, help_time, _ = benchmark(\"help_latency_ms\", test_help)\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/test.py\", line 35, in benchmark\n    result = func(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/test.py\", line 78, in test_help\n    res = run_cmd([exe, '--help'])\n          ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/test.py\", line 8, in run_cmd\n    return subprocess.run(cmd, cwd=cwd, env=env, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"/usr/local/lib/python3.12/subprocess.py\", line 1955, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nPermissionError: [Errno 13] Permission denied: '/tmp/supergif/target/release/supergif'\n",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nINSTALL_OK\nINSTALL_OK\nINSTALL_OK\nBENCHMARK:build_time_s:6.475\n"
+  }
+}
