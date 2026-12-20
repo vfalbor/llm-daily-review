@@ -1,0 +1,114 @@
+{
+  "app_name": "Supergif",
+  "url": "https://github.com/jordanful/supergif",
+  "scored_at": "2026-12-20T14:02:41.845Z",
+  "total_score": 52,
+  "scores": {
+    "novelty": {
+      "score": 7,
+      "justification": "Created 2 days ago, not a fork, and re‑implements GIF compression with modern algorithms, offering a meaningful improvement over existing tools."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Install succeeded (true) in 22.1 seconds, which is under the 30‑second threshold, though there is no PyPI package."
+    },
+    "current_relevance": {
+      "score": 5,
+      "justification": "As a devtool‑compiler for GIF compression, it has modest relevance to today's LLM‑centric ecosystem."
+    },
+    "differentiation": {
+      "score": 4,
+      "justification": "Supergif has 66 stars versus 4,386 for gifsicle and ~1,000 for alternatives, and no comparative benchmark data were provided."
+    },
+    "community": {
+      "score": 3,
+      "justification": "The repo has 66 stars, 1 contributor, and was updated today (0 days since last commit)."
+    },
+    "ease_of_use": {
+      "score": 5,
+      "justification": "No tests were defined (0/0 passed) and the basic run failed, so quantitative QA data are missing."
+    },
+    "ease_of_integration": {
+      "score": 4,
+      "justification": "The project is a Rust library and CLI with no PyPI package and no declared license, limiting straightforward integration."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "Documentation signals such as wiki or GitHub Pages are not provided in the data, so evidence is insufficient."
+    },
+    "maturity": {
+      "score": 3,
+      "justification": "The repository is only 2 days old, has 1 fork and 1 open issue, indicating early‑stage development."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "A single benchmark shows a build time of 6.475 seconds, but no comparative performance claims are available."
+    },
+    "hn_sentiment": {
+      "score": 7,
+      "justification": "Most comments praise the novelty and practical usability of Supergif, while a few raise concerns about visual quality artifacts and limited color support, leading to a generally positive yet slightly cautious assessment."
+    }
+  },
+  "summary": "Supergif is a Rust library and CLI that re‑implements GIF compression using modern algorithms to achieve smaller files and faster encoding. It runs locally without requiring an API key and is installed via cargo, taking about 22 seconds. It is aimed at developers needing a fast, command‑line tool for GIF optimization, especially those comfortable with Rust. While it offers a novel compression approach, its very low star count, minimal community activity, and lack of comparative benchmarks limit its immediate appeal.",
+  "recommendation": "niche",
+  "app_url": "https://github.com/jordanful/supergif",
+  "tool_url": "https://github.com/jordanful/supergif",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50950997",
+  "domain": "devtool",
+  "app_type": "devtool-compiler",
+  "enriched": {
+    "github": {
+      "stars": 66,
+      "forks": 1,
+      "open_issues": 1,
+      "watchers": 66,
+      "contributors": 1,
+      "license": "none",
+      "language": "HTML",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 2,
+      "has_wiki": false,
+      "has_pages": true,
+      "description": "A GIF encoder written in Rust. 26–32% smaller files at comparable image quality, using the same GIF89a format since 1989.",
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "gifsicle",
+        "stars": 4386,
+        "repo": "kohler/gifsicle"
+      },
+      {
+        "name": "giflossy",
+        "stars": 982,
+        "repo": "kornelski/giflossy"
+      },
+      {
+        "name": "libimagequant",
+        "stars": 944,
+        "repo": "ImageOptim/libimagequant"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 0,
+    "sentiment": {
+      "score": 7,
+      "positive_signals": [
+        "innovative compression technique",
+        "ease of use and prebuilt binaries",
+        "community excitement"
+      ],
+      "negative_signals": [
+        "minor visual artifacts noted",
+        "palette limitation issues",
+        "lack of comparative benchmarks"
+      ],
+      "justification": "Most comments praise the novelty and practical usability of Supergif, while a few raise concerns about visual quality artifacts and limited color support, leading to a generally positive yet slightly cautious assessment.",
+      "comment_count": 24,
+      "hn_points": 85
+    }
+  }
+}
