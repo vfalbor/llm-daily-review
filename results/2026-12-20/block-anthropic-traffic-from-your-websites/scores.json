@@ -1,0 +1,105 @@
+{
+  "app_name": "Block Anthropic traffic from your websites",
+  "url": "https://github.com/LEXUGE/robotic",
+  "scored_at": "2026-12-20T14:01:13.012Z",
+  "total_score": 50,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "The repository was created today (0 days since creation) and is not a fork, but similar tools like hosts-blocker already exist, indicating only an incremental improvement."
+    },
+    "system_requirements": {
+      "score": 9,
+      "justification": "Installation succeeded in 13.7 seconds (under the 30‑second threshold) and the package is available on PyPI, requiring only Python >=3.8."
+    },
+    "current_relevance": {
+      "score": 6,
+      "justification": "As a devtool‑CLI firewall, it addresses a niche need (blocking Anthropic domains) but does not target a broad LLM workflow trend."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "The project has 56 stars, far fewer than ufw (6,894) and iptables (1,588), and while it targets a specific use‑case, no benchmark advantage is demonstrated."
+    },
+    "community": {
+      "score": 5,
+      "justification": "The repo has 56 stars, a single contributor, and was updated today, placing it in the 100‑star lower bracket of the community rubric."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 out of 5 tests passed (0%), which is below the 50% threshold for acceptable core functionality."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "The tool is published on PyPI and offers CLI and config‑file modes, but lacks a REST API, SDK, or explicit licensing, limiting easy embedding."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No data on wiki, GitHub Pages, or topic tags was provided, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 3,
+      "justification": "The repository was created today (0 days old) with only 1 fork and no open issues, indicating an early‑stage project."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark timings (e.g., apk install 5.173 s) are reported, but no comparative data or claims of speed advantage are available."
+    }
+  },
+  "summary": "Block Anthropic traffic from your websites is a lightweight CLI firewall that edits /etc/hosts or applies iptables rules to block specified domains. It is distributed as a Python package on PyPI and runs locally without requiring any API keys. The tool is suited for developers who need a quick, scriptable way to deny traffic from Anthropic services on their own machines. It installs quickly (13.7 s) but fails all functional tests, and its small community (56 stars, one contributor) and lack of performance claims limit its reliability.",
+  "recommendation": "niche",
+  "app_url": "https://github.com/LEXUGE/robotic",
+  "tool_url": "https://github.com/LEXUGE/robotic",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50976255",
+  "domain": "devtool",
+  "app_type": "devtool-cli",
+  "enriched": {
+    "github": {
+      "stars": 56,
+      "forks": 1,
+      "open_issues": 0,
+      "watchers": 56,
+      "contributors": 1,
+      "license": "none",
+      "language": "Python",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 0,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": "Block known Anthropic source networks",
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "hosts-blocker",
+        "stars": 18,
+        "repo": "arcetera/Minimal-Hosts-Blocker"
+      },
+      {
+        "name": "ufw",
+        "stars": 6894,
+        "repo": "chaifeng/ufw-docker"
+      },
+      {
+        "name": "iptables",
+        "stars": 1588,
+        "repo": "trimstray/iptables-essentials"
+      }
+    ],
+    "pypi": {
+      "exists": true,
+      "version": "0.4.3",
+      "summary": "Robotic Control Interface & Manipulation Planning Library",
+      "requires_python": ">=3.8",
+      "license": null,
+      "home_page": null
+    },
+    "tests_passed": 0,
+    "tests_total": 5,
+    "sentiment": {
+      "score": null,
+      "reason": "no_comments"
+    }
+  }
+}
