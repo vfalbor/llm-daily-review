@@ -1,0 +1,116 @@
+{
+  "app_name": "FLAME: Modified LAME MP3 encoder",
+  "url": "https://github.com/marcoarment/flame",
+  "scored_at": "2026-12-20T14:03:49.420Z",
+  "total_score": 57,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "Created 12 days ago and is not a fork, but it only adds experimental compression optimizations to the existing LAME encoder, making it an incremental improvement."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Install succeeded in 30 seconds and the package is available on PyPI, requiring no API key."
+    },
+    "current_relevance": {
+      "score": 5,
+      "justification": "As a data‑format audio encoder it addresses a niche need rather than a broad current LLM workflow trend."
+    },
+    "differentiation": {
+      "score": 6,
+      "justification": "FLAME has 737 GitHub stars, which is 155% more than the ffmpeg encoder (289 stars) but far fewer than LAME (2,386 stars), showing moderate distinction."
+    },
+    "community": {
+      "score": 6,
+      "justification": "The repository has 737 stars, 2 contributors, and was updated 1 day ago, indicating a small but active community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 out of 3 tests passed (0%) despite a successful install, indicating core functionality is not yet reliably usable."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "A PyPI package exists and the tool offers both CLI and library modes, but the license is listed as NOASSERTION, providing limited integration confidence."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No explicit data on wiki, GitHub pages, or topic tags was provided, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "The repo is only 12 days old with 24 forks and 8 open issues, placing it in an early‑alpha stage."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "No benchmark data was supplied, so a neutral score is used."
+    },
+    "hn_sentiment": {
+      "score": 8,
+      "justification": "The majority of comments highlight the technical sophistication and quality improvements of FLAME, with several users praising its performance and noting its usefulness for podcasts, while a minority criticize licensing ambiguity and the fact that much of the documentation was written by AI."
+    }
+  },
+  "summary": "FLAME is a fork of the LAME MP3 encoder that adds experimental compression optimizations and supports new audio codecs. It is distributed as a PyPI package and can be used via a CLI or as a library, running on standard consumer hardware. The tool is suited for developers needing a slightly faster or more flexible MP3 encoder, especially those who value its modest star advantage over comparable ffmpeg plugins. Its main strength is a quick install (30 s) and higher star count than some alternatives, while its major drawback is that none of the three functional tests passed and documentation details are sparse.",
+  "recommendation": "worth-watching",
+  "app_url": "https://github.com/marcoarment/flame",
+  "tool_url": "https://github.com/marcoarment/flame",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50945868",
+  "domain": "data-format",
+  "app_type": "data-format",
+  "enriched": {
+    "github": {
+      "stars": 737,
+      "forks": 24,
+      "open_issues": 8,
+      "watchers": 737,
+      "contributors": 2,
+      "license": "NOASSERTION",
+      "language": "C",
+      "is_fork": false,
+      "days_since_update": 1,
+      "days_since_created": 12,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": "Forecast's modifications to the LAME MP3 encoder",
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "LAME",
+        "stars": 2386,
+        "repo": "braindefender/KLP-Lame-Keycaps"
+      },
+      {
+        "name": "ffmpeg encoder",
+        "stars": 289,
+        "repo": "EdvinNilsson/ffmpeg_encoder_plugin"
+      }
+    ],
+    "pypi": {
+      "exists": true,
+      "version": "0.1",
+      "summary": "",
+      "requires_python": "",
+      "license": "GNU GPLv3 or posterior",
+      "home_page": "https://github.com/phi-grib/flame"
+    },
+    "tests_passed": 0,
+    "tests_total": 3,
+    "sentiment": {
+      "score": 8,
+      "positive_signals": [
+        "Technical depth and quality gains",
+        "Clear documentation and community interest",
+        "Potential patent‑safe design"
+      ],
+      "negative_signals": [
+        "Licensing ambiguity and AI‑generated documentation concerns",
+        "Potential patent landmines",
+        "Mixed reception about non‑free aspects"
+      ],
+      "justification": "The majority of comments highlight the technical sophistication and quality improvements of FLAME, with several users praising its performance and noting its usefulness for podcasts, while a minority criticize licensing ambiguity and the fact that much of the documentation was written by AI.",
+      "comment_count": 30,
+      "hn_points": 211
+    }
+  }
+}
