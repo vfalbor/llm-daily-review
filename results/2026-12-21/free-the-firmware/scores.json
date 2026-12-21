@@ -1,0 +1,97 @@
+{
+  "app_name": "Free the Firmware",
+  "url": "https://freethefirmware.org/",
+  "scored_at": "2026-12-21T14:03:13.649Z",
+  "total_score": 46,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "Creation date and fork status are not provided, so novelty cannot be assessed beyond being an open-source firmware initiative."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Installation succeeded in 18.8 seconds, which is under the 30‑second threshold for easy setup, though no PyPI package exists."
+    },
+    "current_relevance": {
+      "score": 7,
+      "justification": "As a hardware‑robotics tool that provides open firmware for IoT devices, it addresses the current security‑audit trend in the LLM‑driven tooling ecosystem."
+    },
+    "differentiation": {
+      "score": 4,
+      "justification": "The project has no visible star count while comparable tools like espressif/esptool have 6,608 stars and OpenWrt 29,779 stars, indicating limited distinct advantage."
+    },
+    "community": {
+      "score": 3,
+      "justification": "No GitHub repository is available; HN points are only 30 with 9 comments, reflecting a small and lightly engaged community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "Zero of one test passed (0/1) despite a successful install, showing core functionality is not reliably verified."
+    },
+    "ease_of_integration": {
+      "score": 3,
+      "justification": "The tool is a CLI‑only build utility with no PyPI package, no documented API modes beyond CLI, and license information is unclear."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No wiki, GitHub pages, or other documentation signals were found, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 3,
+      "justification": "Without repository metadata, maturity relies on HN points (30) and the absence of release information, indicating an early‑stage project."
+    },
+    "performance": {
+      "score": 3,
+      "justification": "Only a clone time of 0.307 seconds is reported, which does not provide a meaningful performance comparison to alternatives."
+    },
+    "hn_sentiment": {
+      "score": 6,
+      "justification": "Comments highlight appreciation for the project’s free firmware mission and offer community resources, but also criticize the lack of source code and ambiguous licensing, leading to a generally positive but cautiously constructive sentiment."
+    }
+  },
+  "summary": "Free the Firmware is an open‑source CLI tool that builds firmware images for consumer IoT devices. It runs locally without needing an API key and targets security audits and customizations. The project is suited for hardware hobbyists or security researchers who need a free alternative to proprietary firmware tools. While it installs quickly, it lacks tests, integration APIs, and strong community backing, and its performance claims are minimal.",
+  "recommendation": "niche",
+  "app_url": "https://freethefirmware.org/",
+  "tool_url": "https://github.com/freethefirmware/freethefirmware",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50987260",
+  "domain": "hardware-iot",
+  "app_type": "hardware-robotics",
+  "enriched": {
+    "github": null,
+    "similar_github": [
+      {
+        "name": "espressif/esptool",
+        "stars": 6608,
+        "repo": "espressif/esptool"
+      },
+      {
+        "name": "microcontrollers/firmware",
+        "stars": 1,
+        "repo": "Prashantharun/Bluetooth-Firmware-for-STM32-Microcontrollers"
+      },
+      {
+        "name": "OpenWrt",
+        "stars": 29779,
+        "repo": "openwrt/openwrt"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 1,
+    "sentiment": {
+      "score": 6,
+      "positive_signals": [
+        "Mission valued",
+        "Community repo contribution"
+      ],
+      "negative_signals": [
+        "Missing source/License issues",
+        "Legal scope unclear"
+      ],
+      "justification": "Comments highlight appreciation for the project’s free firmware mission and offer community resources, but also criticize the lack of source code and ambiguous licensing, leading to a generally positive but cautiously constructive sentiment.",
+      "comment_count": 9,
+      "hn_points": 30
+    }
+  }
+}
