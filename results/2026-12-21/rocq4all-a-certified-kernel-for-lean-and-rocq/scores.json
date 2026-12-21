@@ -1,0 +1,99 @@
+{
+  "app_name": "Rocq4All: A certified kernel for Lean and Rocq",
+  "url": "https://galilei.com/research/who-specs-the-provers/",
+  "scored_at": "2026-12-21T14:04:11.808Z",
+  "total_score": 49,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "No data on creation date or fork status and only generic similarity to existing kernels, so novelty cannot be quantified."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Install succeeded (true) in 16.3 seconds, but there is no PyPI package, indicating a moderately simple setup."
+    },
+    "current_relevance": {
+      "score": 4,
+      "justification": "The tool targets proof‑assistant interoperability, which is niche compared to the dominant LLM workflow trends."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "No star count for Rocq4All is available; only the stars of similar tools (Lean 76, Coq 0, PVS 1,144) are known, so differentiation cannot be measured."
+    },
+    "community": {
+      "score": 4,
+      "justification": "No GitHub repo; HN points are 58 with 25 comments, placing it in the 50–200 range for community scoring."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 1 tests passed (<50%) and install succeeded, indicating core functionality is not verified."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "No PyPI package and only CLI/plug‑in modes are listed; lack of an API or package manager support limits easy integration."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No information on wiki, GitHub pages, or README quality was provided, so documentation evidence is missing."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "Without repository data, maturity relies on HN points (58) which fall in the 50–200 bracket, yielding a neutral score."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "No benchmark lines were reported, so performance cannot be assessed; a neutral score is assigned."
+    },
+    "hn_sentiment": {
+      "score": 6,
+      "justification": "The majority of comments praise the project’s clear, interactive approach to explaining the certified kernel, while a few highlight its steep learning curve and readability challenges, resulting in a generally positive yet cautiously constructive sentiment."
+    }
+  },
+  "summary": "Rocq4All is a certified kernel that enables Lean and Coq proof assistants to interoperate, acting as a unified backend for formal verification. It is delivered as a CLI tool and plug‑in, without a PyPI package, and requires a manual installation process that completed in 16.3 seconds. The project is aimed at researchers and advanced users needing cross‑assistant proof development, offering the advantage of a unified kernel but suffering from limited documentation and modest community engagement, as reflected by low HN points and no public repository data.",
+  "recommendation": "niche",
+  "app_url": "https://galilei.com/research/who-specs-the-provers/",
+  "tool_url": "https://github.com/galilei/rocq4all",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50950316",
+  "domain": "language",
+  "app_type": "lang-new",
+  "enriched": {
+    "github": null,
+    "similar_github": [
+      {
+        "name": "Lean kernel",
+        "stars": 76,
+        "repo": "leanprover/lean-kernel-arena"
+      },
+      {
+        "name": "Coq kernel",
+        "stars": 0,
+        "repo": "CodeLinaro-mirror/le_coqos-os_kernel-module-vchar"
+      },
+      {
+        "name": "PVS",
+        "stars": 1144,
+        "repo": "alekmaul/pvsneslib"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 1,
+    "sentiment": {
+      "score": 6,
+      "positive_signals": [
+        "Clear, concrete walk‑through of kernel proofs",
+        "Encourages interactive stepping to understand tactics",
+        "Provides valuable tutorials for new users"
+      ],
+      "negative_signals": [
+        "Steep learning curve for beginners",
+        "Proof scripts can be hard to read without interactivity",
+        "Some criticism of Rocq’s ergonomics and speed"
+      ],
+      "justification": "The majority of comments praise the project’s clear, interactive approach to explaining the certified kernel, while a few highlight its steep learning curve and readability challenges, resulting in a generally positive yet cautiously constructive sentiment.",
+      "comment_count": 25,
+      "hn_points": 58
+    }
+  }
+}
