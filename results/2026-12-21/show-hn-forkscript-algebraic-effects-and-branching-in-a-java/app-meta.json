@@ -1,0 +1,52 @@
+{
+  "app": {
+    "rank": 14,
+    "title": "Show HN: ForkScript – Algebraic effects and branching in a JavaScript VM",
+    "url": "https://forkscript.com/",
+    "hn_url": "https://news.ycombinator.com/item?id=50956987",
+    "points": 17,
+    "comments": 2,
+    "author": "",
+    "age": "2026-12-18T20:36:57",
+    "scraped_at": "2026-12-21T14:00:03.240Z",
+    "tool_url": "https://github.com/forkscript/forkscript",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.95,
+    "domain": "devtool",
+    "app_type": "devtool-build",
+    "description": "A JavaScript virtual machine that implements algebraic effects for fine‑grained control flow and side‑effect handling.",
+    "use_modes": [
+      "CLI",
+      "Node.js module"
+    ],
+    "similar_tools": [
+      "Duktape",
+      "V8",
+      "Babel",
+      "esbuild"
+    ],
+    "proposed_tests": [
+      "git clone https://github.com/forkscript/forkscript",
+      "cargo build --release",
+      "run `./target/release/forks --version`",
+      "execute a small script that uses an effect and measure exit code",
+      "benchmark a simple loop against Node.js to compare performance"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/forkscript/forkscript"
+  },
+  "test_results": {
+    "run_id": "llm-review-1797861672238-r5y2i",
+    "log_dir": "/tmp/llm-review-1797861672238-r5y2i",
+    "install_success": true,
+    "install_time_s": 15,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 5,
+    "benchmark_notes": "BENCHMARK:node_loop_ms:359.0",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK:nodejs\nINSTALL_OK:npm\nINSTALL_OK:git\nINSTALL_OK:cargo\nINSTALL_OK:rust\nTEST_FAIL:git_clone:git clone failed\nTEST_FAIL:cargo_build:[Errno 2] No such file or directory: '/tmp/forkscript'\nTEST_FAIL:version_check:[Errno 2] No such file or directory: '/tmp/forkscript/target/release/forks'\nTEST_FAIL:run_script:[Errno 2] No such file or directory: '/tmp/forkscript/test.fs'\nBENCHMARK:node_loop_ms:359.0\nTEST_FAIL:loop_benchmark:[Errno 2] No such file or directory: '/tmp/forkscript/bench.fs'\nRUN_OK\n"
+  }
+}
