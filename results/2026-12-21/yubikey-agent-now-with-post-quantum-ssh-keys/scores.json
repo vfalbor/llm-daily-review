@@ -1,0 +1,71 @@
+{
+  "app_name": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+  "url": "https://words.filippo.io/yubikey-agent-pqc/",
+  "scored_at": "2026-12-21T14:01:10.386Z",
+  "total_score": 52,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "No data on creation date or fork status; cannot assess uniqueness, so neutral score."
+    },
+    "system_requirements": {
+      "score": 6,
+      "justification": "Install succeeded (true) in 14 seconds, but no PyPI package, indicating moderate setup complexity."
+    },
+    "current_relevance": {
+      "score": 7,
+      "justification": "As a sec-auth tool adding post‑quantum SSH keys, it addresses a growing security need in current LLM‑adjacent workflows."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "No GitHub star counts or benchmark comparisons to similar agents are available, so only a neutral rating can be given."
+    },
+    "community": {
+      "score": 5,
+      "justification": "No GitHub repository data and no HN sentiment data; community signals are missing."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 3 tests passed (0/3) and install succeeded, indicating core functionality is not verified."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "Supports CLI and SSH agent socket use modes; however, no PyPI package and license info are unavailable."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No GitHub wiki/pages data and no explicit documentation metrics were fetched."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "Absent repository metadata (days since created, forks, issues) prevents maturity assessment."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark reports import time of 20.275 ms and other metrics, but no comparative data to other agents."
+    },
+    "hn_sentiment": {
+      "score": null,
+      "justification": "HN comment sentiment data unavailable."
+    }
+  },
+  "summary": "Yubikey-Agent is a CLI‑based SSH agent that adds support for YubiKey hardware and post‑quantum key types, allowing secure authentication without exposing private keys. It runs locally and communicates via the standard SSH agent socket interface. Security engineers needing PQ‑ready SSH authentication would choose this tool over classic ssh‑agent or gpg‑agent. The standout strength is its novel post‑quantum capability, while the main caveat is the lack of automated test coverage and limited community signals.",
+  "recommendation": "niche",
+  "app_url": "https://words.filippo.io/yubikey-agent-pqc/",
+  "tool_url": "https://github.com/Yubico/yubikey-agent",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50984249",
+  "domain": "security",
+  "app_type": "sec-auth",
+  "enriched": {
+    "github": null,
+    "similar_github": [],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 3,
+    "sentiment": {
+      "score": null,
+      "reason": "no_comments"
+    }
+  }
+}
