@@ -1,0 +1,83 @@
+{
+  "app_name": "ForkScript",
+  "url": "https://forkscript.com/",
+  "scored_at": "2026-12-21T14:02:02.628Z",
+  "total_score": 51,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "No creation date, fork flag, or comparative data were available, so the novelty cannot be assessed."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded (true) in 15 seconds, but the tool is not available on PyPI, indicating a modest setup complexity."
+    },
+    "current_relevance": {
+      "score": 6,
+      "justification": "As a devtool‑build (JavaScript VM with algebraic effects), it addresses a niche within current developer tooling rather than a broad LLM workflow."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "No GitHub star count or benchmark comparison to Duktape, V8, or Babel is provided, leaving differentiation unquantified."
+    },
+    "community": {
+      "score": 5,
+      "justification": "No GitHub repository was detected and there are no HN sentiment metrics, so community health cannot be measured."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 5 tests passed (<50%), indicating core functionality is not reliably demonstrated."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "The tool is available as a CLI and Node.js module, but without a PyPI package or documented API specifications, integration ease is unclear."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No GitHub wiki/pages or documented topics were found; the website provides no measurable documentation metrics."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "Without repository data (creation date, forks, issues) the maturity level cannot be determined."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark reported a node_loop_ms of 359.0, but no comparative performance data is available to judge relative speed."
+    }
+  },
+  "summary": "ForkScript is a JavaScript virtual machine that adds algebraic effects and branching for fine‑grained control flow. It can be used via a CLI or imported as a Node.js module, relying on a custom VM implementation rather than existing engines. Developers building experimental JS runtimes or needing advanced effect handling may find it useful. The tool installs quickly (15 s) but fails all functional tests and lacks public documentation, making reliability its main weakness.",
+  "recommendation": "niche",
+  "app_url": "https://forkscript.com/",
+  "tool_url": "https://github.com/forkscript/forkscript",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50956987",
+  "domain": "devtool",
+  "app_type": "devtool-build",
+  "enriched": {
+    "github": null,
+    "similar_github": [
+      {
+        "name": "Duktape",
+        "stars": 6221,
+        "repo": "svaarala/duktape"
+      },
+      {
+        "name": "V8",
+        "stars": 25381,
+        "repo": "v8/v8"
+      },
+      {
+        "name": "Babel",
+        "stars": 44091,
+        "repo": "babel/babel"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 5,
+    "sentiment": {
+      "score": null,
+      "reason": "no_comments"
+    }
+  }
+}
