@@ -1,0 +1,119 @@
+{
+  "app_name": "Iskierka – programming language for synthetic data generation",
+  "url": "https://github.com/wojfil/iskierka",
+  "scored_at": "2026-12-21T14:05:21.732Z",
+  "total_score": 51,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "The repository is 964 days old, is not a fork, and its star count (74) is dwarfed by similar tools (e.g., Python 341,476 stars), indicating an incremental rather than breakthrough contribution."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Installation succeeded in 16.8 seconds and the package is available on PyPI, requiring only Python >=3.9, showing a straightforward setup."
+    },
+    "current_relevance": {
+      "score": 7,
+      "justification": "As a language for synthetic data generation, it aligns with current LLM workflows that need synthetic datasets, making it clearly useful today."
+    },
+    "differentiation": {
+      "score": 4,
+      "justification": "With only 74 stars versus hundreds of thousands for R, Python, and Julia, and no benchmark claims of speed or capability advantage, its differentiating features are limited."
+    },
+    "community": {
+      "score": 4,
+      "justification": "The project has 74 stars, a single contributor, and was updated 8 days ago, reflecting a small but active community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "All 5 functional tests failed (0/5 passed) despite a successful install, indicating core functionality is not yet reliable."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "A PyPI package is available and the tool offers a CLI compiler and REPL, but there is no REST API or SDK, requiring modest glue code for integration."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No information on wiki, GitHub Pages, or topics was provided, so documentation quality cannot be assessed beyond the basic repository readme."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "The repo is 964 days old with 1 fork and 0 open issues; without release tags or version history, maturity appears moderate."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark output shows install_time 7.88 s, clone 0.85 s, build 0.04 s, but no comparative data against other tools, so performance is neutral."
+    },
+    "hn_sentiment": {
+      "score": 5,
+      "justification": "The comments largely discuss the name of the project, with a few technical praise for its approach to random streams (positive) and a critical note about sparse examples and confusing syntax (negative), resulting in a balanced, neutral sentiment."
+    }
+  },
+  "summary": "Iskierka is a lightweight, C++‑based language that lets users declaratively define schemas and statistical distributions to generate synthetic datasets. It runs locally via a CLI compiler or REPL and is distributed as a PyPI package requiring Python ≥3.9. The tool targets data engineers and researchers who need custom synthetic data pipelines and offers the novelty of a dedicated language for this purpose. While installation is quick and the codebase is recent, the lack of passing tests, modest community size, and limited documentation make it best suited for experimental use rather than production deployments.",
+  "recommendation": "niche",
+  "app_url": "https://github.com/wojfil/iskierka",
+  "tool_url": "https://github.com/wojfil/iskierka",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50981562",
+  "domain": "language",
+  "app_type": "lang-new",
+  "enriched": {
+    "github": {
+      "stars": 74,
+      "forks": 1,
+      "open_issues": 0,
+      "watchers": 74,
+      "contributors": 1,
+      "license": "MIT",
+      "language": "C++",
+      "is_fork": false,
+      "days_since_update": 8,
+      "days_since_created": 964,
+      "has_wiki": false,
+      "has_pages": false,
+      "description": "The Iskierka Programming Language",
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "R",
+        "stars": 506350,
+        "repo": "morluto/rea"
+      },
+      {
+        "name": "Python",
+        "stars": 341476,
+        "repo": "vinta/awesome-python"
+      },
+      {
+        "name": "Julia",
+        "stars": 49342,
+        "repo": "JuliaLang/julia"
+      }
+    ],
+    "pypi": {
+      "exists": true,
+      "version": "2.2.1",
+      "summary": "Contains IskierkaGen, a synthetic data generator",
+      "requires_python": ">=3.9",
+      "license": null,
+      "home_page": null
+    },
+    "tests_passed": 0,
+    "tests_total": 5,
+    "sentiment": {
+      "score": 5,
+      "positive_signals": [
+        "Useful property for synthetic data generation",
+        "Ease of reviewing diffs with separate random streams"
+      ],
+      "negative_signals": [
+        "Limited example and tutorial",
+        "Obscure syntax and lack of useful content"
+      ],
+      "justification": "The comments largely discuss the name of the project, with a few technical praise for its approach to random streams (positive) and a critical note about sparse examples and confusing syntax (negative), resulting in a balanced, neutral sentiment.",
+      "comment_count": 8,
+      "hn_points": 99
+    }
+  }
+}
