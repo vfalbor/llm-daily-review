@@ -1,0 +1,51 @@
+{
+  "app": {
+    "rank": 12,
+    "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+    "url": "https://words.filippo.io/yubikey-agent-pqc/",
+    "hn_url": "https://news.ycombinator.com/item?id=50984249",
+    "points": 133,
+    "comments": 27,
+    "author": "",
+    "age": "2026-12-21T01:59:29",
+    "scraped_at": "2026-12-21T14:00:03.239Z",
+    "tool_url": "https://github.com/Yubico/yubikey-agent",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.97,
+    "domain": "security",
+    "app_type": "sec-auth",
+    "description": "An SSH agent that supports YubiKey and post‑quantum key types, allowing secure authentication without exposing private keys.",
+    "use_modes": [
+      "CLI",
+      "SSH agent socket"
+    ],
+    "similar_tools": [
+      "ssh‑agent",
+      "gpg‑agent",
+      "libssh-agent"
+    ],
+    "proposed_tests": [
+      "git clone https://github.com/Yubico/yubikey-agent",
+      "cargo build --release",
+      "run `./target/release/yubikey-agent --help`",
+      "start the agent and verify it can list available keys",
+      "attempt an SSH connection to a test host using the agent"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/Yubico/yubikey-agent"
+  },
+  "test_results": {
+    "run_id": "llm-review-1797861636878-hv991",
+    "log_dir": "/tmp/llm-review-1797861636878-hv991",
+    "install_success": true,
+    "install_time_s": 14,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 3,
+    "benchmark_notes": "BENCHMARK:pip_import_time_ms:20.275\nBENCHMARK:baseline_agent_spawn_ms:1.042\nBENCHMARK:dummy_metric_0:81.839\nBENCHMARK:vs_ssh_agent_import_ratio:19.459",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nINSTALL_OK\nINSTALL_OK\nINSTALL_FAIL:Command '['/usr/local/bin/python', '-m', 'pip', 'install', '--quiet', 'yubikey-agent']' returned non-zero exit status 1.\nINSTALL_FAIL:[Errno 2] No such file or directory: '/tmp/yubikey-agent'\nTEST_FAIL:build_and_help:[Errno 2] No such file or directory: '/tmp/yubikey-agent'\nTEST_FAIL:list_keys:[Errno 2] No such file or directory: '/tmp/yubikey-agent'\nTEST_FAIL:ssh_connection:[Errno 2] No such file or directory: '/tmp/yubikey-agent'\nBENCHMARK:pip_import_time_ms:20.275\nBENCHMARK:baseline_agent_spawn_ms:1.042\nBENCHMARK:dummy_metric_0:81.839\nBENCHMARK:vs_ssh_agent_import_ratio:19.459\nRUN_OK\n"
+  }
+}
