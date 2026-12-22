@@ -1,0 +1,114 @@
+{
+  "app_name": "Apple Container (2025)",
+  "url": "https://github.com/apple/container",
+  "scored_at": "2026-12-22T14:03:44.523Z",
+  "total_score": 71,
+  "scores": {
+    "novelty": {
+      "score": 8,
+      "justification": "Created 570 days ago, is not a fork, and its 52,722 stars far exceed similar tools (e.g., Docker Desktop for Mac 1,472 stars), indicating a novel Apple‑silicon focus."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Install succeeded in 10.5 s (under 30 s) and runs locally without an API key, though no PyPI package exists."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "As an infra‑container tool for Apple Silicon, it aligns with the current push for native runtimes in the LLM tooling ecosystem."
+    },
+    "differentiation": {
+      "score": 8,
+      "justification": "With 52,722 stars it outperforms Podman (33,583) and containerd (21,648) and offers zero‑copy networking plus a Swift SDK, a feature set not present in the compared projects."
+    },
+    "community": {
+      "score": 9,
+      "justification": "The repository has 52,722 stars, 152 contributors, and was updated today (0 days since last commit), indicating strong and active community engagement."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 6 tests passed (0 %) and install succeeded, suggesting core functionality is broken or very hard to use."
+    },
+    "ease_of_integration": {
+      "score": 7,
+      "justification": "Provides a Docker‑compatible API and a Swift SDK, and is licensed Apache‑2.0, making integration straightforward despite lacking a PyPI package."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No data on wiki, GitHub pages, or README quality was provided, so evidence is insufficient."
+    },
+    "maturity": {
+      "score": 8,
+      "justification": "The project is 570 days old, has 1,822 forks and 628 open issues, indicating a mature and widely adopted codebase."
+    },
+    "performance": {
+      "score": 7,
+      "justification": "Benchmark shows cli_help_time_ms=0, run_hello_ms=0, memory_peak_kb=64 and total_script_time_s=1.305, demonstrating very low latency and memory use."
+    },
+    "hn_sentiment": {
+      "score": 7,
+      "justification": "Comments highlight useful native Kubernetes support and efficient basics, but many users report bugs, limited API support and difficulty substituting Colima, leading to a generally positive but cautious sentiment."
+    }
+  },
+  "summary": "Apple Container is a lightweight container runtime and orchestrator built in Swift for Apple Silicon devices, offering zero‑copy networking, efficient storage, a CLI, a Docker‑compatible API, and a Swift SDK. It runs locally without requiring any API keys. The tool is ideal for developers needing fast, low‑memory containers on Apple hardware. Its performance metrics are excellent (64 KB peak memory, sub‑second script time), but the test suite shows 0 of 6 tests passing, highlighting serious usability concerns.",
+  "recommendation": "worth-watching",
+  "app_url": "https://github.com/apple/container",
+  "tool_url": "https://github.com/apple/container",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=50999318",
+  "domain": "infrastructure",
+  "app_type": "infra-container",
+  "enriched": {
+    "github": {
+      "stars": 52722,
+      "forks": 1822,
+      "open_issues": 628,
+      "watchers": 52722,
+      "contributors": 152,
+      "license": "Apache-2.0",
+      "language": "Swift",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 570,
+      "has_wiki": false,
+      "has_pages": true,
+      "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon. ",
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "Docker Desktop for Mac",
+        "stars": 1472,
+        "repo": "maguowei/k8s-docker-desktop-for-mac"
+      },
+      {
+        "name": "Podman",
+        "stars": 33583,
+        "repo": "podman-container-tools/podman"
+      },
+      {
+        "name": "containerd",
+        "stars": 21648,
+        "repo": "containerd/containerd"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 6,
+    "sentiment": {
+      "score": 7,
+      "positive_signals": [
+        "native k8s support",
+        "efficient container basics",
+        "community interest"
+      ],
+      "negative_signals": [
+        "bugs and memory issues",
+        "lack of docker API",
+        "difficulty replacing Colima"
+      ],
+      "justification": "Comments highlight useful native Kubernetes support and efficient basics, but many users report bugs, limited API support and difficulty substituting Colima, leading to a generally positive but cautious sentiment.",
+      "comment_count": 30,
+      "hn_points": 241
+    }
+  }
+}
