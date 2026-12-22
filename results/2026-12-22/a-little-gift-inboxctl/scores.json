@@ -1,0 +1,83 @@
+{
+  "app_name": "A Little Gift: Inboxctl",
+  "url": "https://xlii.space/eng/little-gift-inboxctl/",
+  "scored_at": "2026-12-22T14:01:06.543Z",
+  "total_score": 44,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "No data on days_since_created or fork status is available, so the novelty cannot be assessed and defaults to a neutral score."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded (install_success: true) in 13.6 seconds, which is well under the 30‑second threshold, but there is no PyPI package."
+    },
+    "current_relevance": {
+      "score": 5,
+      "justification": "The tool is a devtool‑CLI for email management; while useful, the data does not indicate a strong fit with current LLM workflow trends."
+    },
+    "differentiation": {
+      "score": 4,
+      "justification": "Similar tools (ripgrep, fzf, bat) have 71k–86k stars, whereas this tool has no reported star count, giving it only a modest differentiating edge."
+    },
+    "community": {
+      "score": 2,
+      "justification": "No GitHub repository was detected, so there are zero stars, contributors, and recent activity, indicating a very small community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 5 tests passed (tests_passed: 0, tests_total: 5) and install succeeded, placing it below the 50% pass threshold."
+    },
+    "ease_of_integration": {
+      "score": 3,
+      "justification": "The tool is CLI‑only (use_modes: CLI), has no PyPI package, and provides no API, making integration manual and limited."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No GitHub repository, wiki, or GitHub Pages information was available, so documentation evidence is missing and a neutral score is used."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "Without repository data (days_since_created, forks, open issues) the maturity cannot be evaluated, so a neutral score is applied."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark data (apk_install_time_s: 5.364, cargo_install_time_s: 0.886) is present but lacks any comparative claims, so a neutral performance score is given."
+    }
+  },
+  "summary": "Inboxctl is a lightweight command‑line tool for filtering, labeling, and automating actions on email inboxes. It runs locally as a CLI and requires an API key for some operations. It is suited for users who prefer terminal‑based email management and want a simple, scriptable interface. Installation succeeds quickly, but the tool lacks community traction, extensive documentation, and clear performance advantages over existing CLI utilities.",
+  "recommendation": "niche",
+  "app_url": "https://xlii.space/eng/little-gift-inboxctl/",
+  "tool_url": "https://github.com/xlii/inboxctl",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51004507",
+  "domain": "devtool",
+  "app_type": "devtool-cli",
+  "enriched": {
+    "github": null,
+    "similar_github": [
+      {
+        "name": "ripgrep",
+        "stars": 71264,
+        "repo": "BurntSushi/ripgrep"
+      },
+      {
+        "name": "fzf",
+        "stars": 85047,
+        "repo": "junegunn/fzf"
+      },
+      {
+        "name": "bat",
+        "stars": 61941,
+        "repo": "sharkdp/bat"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 5,
+    "sentiment": {
+      "score": null,
+      "reason": "no_comments"
+    }
+  }
+}
