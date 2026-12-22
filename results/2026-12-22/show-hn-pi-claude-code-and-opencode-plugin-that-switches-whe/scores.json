@@ -1,0 +1,105 @@
+{
+  "app_name": "unrefuse",
+  "url": "https://github.com/day50-dev/unrefuse",
+  "scored_at": "2026-12-22T14:04:12.182Z",
+  "total_score": 47,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "Created 0 days ago and is not a fork, but it replicates existing refusal‑handling plugins (PromptLayer, Claude Toolkit) without a new approach."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded in 10.2 s and the repo is installable despite no PyPI package, indicating a fairly simple setup."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "As an llm‑evaluation tool that switches models on refusals, it addresses a common pain point in current LLM workflows."
+    },
+    "differentiation": {
+      "score": 3,
+      "justification": "Only 43 GitHub stars versus 2,928 for Claude Toolkit and no benchmark advantage, showing minimal distinction from existing tools."
+    },
+    "community": {
+      "score": 5,
+      "justification": "The repo has 43 stars, a single contributor, and was updated today, placing it in the 100‑1k star, small‑community bracket."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 5 tests passed (0 %); core functionality failed to demonstrate reliability."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "Provides CLI, HTTP API, and a Python SDK despite lacking a PyPI package, offering moderate integration paths."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No wiki, GitHub Pages, or topic metadata were found, so documentation quality cannot be assessed."
+    },
+    "maturity": {
+      "score": 3,
+      "justification": "Repository created today (0 days old) with only 1 fork and 0 open issues, indicating an early‑stage project."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Only a total test time of 1.37 ms is reported; no comparative benchmarks are available."
+    },
+    "hn_sentiment": {
+      "score": 3,
+      "justification": "The majority of the 8 comments express frustration and criticism about model refusals, perceived sabotage by providers, and the idea of switching models, reflecting a largely negative sentiment toward the project."
+    }
+  },
+  "summary": "unrefuse is a plugin that watches OpenCode responses and switches between Pi and Claude Code models when a refusal is detected. It runs locally via a TypeScript codebase and exposes a CLI, HTTP API, and Python SDK. The tool is aimed at developers building LLM applications that need automatic refusal handling. While it solves a timely problem, it offers little advantage over existing plugins and shows poor test reliability, with zero of five tests passing.",
+  "recommendation": "skip",
+  "app_url": "https://github.com/day50-dev/unrefuse",
+  "tool_url": "https://github.com/day50-dev/unrefuse",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51001491",
+  "domain": "llm-ai",
+  "app_type": "llm-evaluation",
+  "enriched": {
+    "github": {
+      "stars": 43,
+      "forks": 1,
+      "open_issues": 0,
+      "watchers": 43,
+      "contributors": 1,
+      "license": "NOASSERTION",
+      "language": "TypeScript",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 0,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": "Pi, Claude Code and OpenCode plugin that automates switching when you hit refusals, with an optional confirmation. ",
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "PromptLayer",
+        "stars": 5,
+        "repo": "MagnivOrg/my-chatgpt-promptlayer"
+      },
+      {
+        "name": "Claude Toolkit",
+        "stars": 2928,
+        "repo": "rohitg00/awesome-claude-code-toolkit"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 5,
+    "sentiment": {
+      "score": 3,
+      "positive_signals": [],
+      "negative_signals": [
+        "Concerns over model refusals and sabotage",
+        "Criticism of paid subscription models",
+        "Negative reception to switching strategy"
+      ],
+      "justification": "The majority of the 8 comments express frustration and criticism about model refusals, perceived sabotage by providers, and the idea of switching models, reflecting a largely negative sentiment toward the project.",
+      "comment_count": 10,
+      "hn_points": 109
+    }
+  }
+}
