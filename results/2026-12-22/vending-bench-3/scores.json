@@ -1,0 +1,99 @@
+{
+  "app_name": "Vending-Bench 3",
+  "url": "https://andonlabs.com/evals/vending-bench-3/",
+  "scored_at": "2026-12-22T14:04:37.312Z",
+  "total_score": 45,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "No creation date or fork information is available, so quantitative novelty evidence is missing."
+    },
+    "system_requirements": {
+      "score": 2,
+      "justification": "Install failed (install_success=false) and there is no PyPI package, indicating high setup difficulty."
+    },
+    "current_relevance": {
+      "score": 6,
+      "justification": "As a research-dataset for vending machine dialogue evaluation, it aligns moderately with current LLM evaluation trends."
+    },
+    "differentiation": {
+      "score": 3,
+      "justification": "The tool has no GitHub stars while the closest alternative OpenAI Eval has 19,984 stars, showing little differentiation."
+    },
+    "community": {
+      "score": 6,
+      "justification": "No GitHub repo, but HN points are 163, placing it in the 5–6 community score band."
+    },
+    "ease_of_use": {
+      "score": 1,
+      "justification": "All tests failed (0/0 passed) and the installation did not succeed."
+    },
+    "ease_of_integration": {
+      "score": 4,
+      "justification": "The package is not on PyPI, but it offers JSON, SQL, and a Python API for integration."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No GitHub wiki or pages data is available and no explicit documentation metrics were found."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "Without repository metadata, only HN points (163) provide a proxy, resulting in a neutral maturity score."
+    },
+    "performance": {
+      "score": null,
+      "justification": "No benchmark lines are present and performance is not a meaningful dimension for a dataset."
+    },
+    "hn_sentiment": {
+      "score": 6,
+      "justification": "Comments praise the real-world focus and reproducibility of the benchmark, but highlight serious concerns about exploitative strategies, unclear real-world applicability, and limited evidence of practical success."
+    }
+  },
+  "summary": "Vending-Bench 3 is a benchmark dataset of 40k simulated vending‑machine dialogues. It is distributed via a GitHub repo and provides JSON, SQL, and a Python API for consumption. Researchers building dialogue agents for vending scenarios would use it to evaluate conversational performance. The dataset is moderately relevant to current LLM evaluation work, but installation fails, documentation is sparse, and it lacks clear differentiation from well‑starred alternatives.",
+  "recommendation": "skip",
+  "app_url": "https://andonlabs.com/evals/vending-bench-3/",
+  "tool_url": "https://github.com/andonlabs/vending-bench-3",
+  "source_type": "dataset",
+  "hn_url": "https://news.ycombinator.com/item?id=50960488",
+  "domain": "research-dataset",
+  "app_type": "research-dataset",
+  "enriched": {
+    "github": null,
+    "similar_github": [
+      {
+        "name": "OpenAI Eval",
+        "stars": 19984,
+        "repo": "openai/evals"
+      },
+      {
+        "name": "MultiModalBench",
+        "stars": 0,
+        "repo": "anolinlapalme/MultimodalBenchmark"
+      },
+      {
+        "name": "DialogEval",
+        "stars": 2,
+        "repo": "RanchiZhao/DialogEvaluation"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 0,
+    "sentiment": {
+      "score": 6,
+      "positive_signals": [
+        "Interesting real-world experiment",
+        "Reproducible simulation benefits",
+        "Honest discussion of flaws"
+      ],
+      "negative_signals": [
+        "Exploitation of benchmark flaws",
+        "Real-world feasibility concerns",
+        "Limited data on actual performance"
+      ],
+      "justification": "Comments praise the real-world focus and reproducibility of the benchmark, but highlight serious concerns about exploitative strategies, unclear real-world applicability, and limited evidence of practical success.",
+      "comment_count": 30,
+      "hn_points": 163
+    }
+  }
+}
