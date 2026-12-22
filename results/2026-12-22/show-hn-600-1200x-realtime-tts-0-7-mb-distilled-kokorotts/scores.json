@@ -1,0 +1,99 @@
+{
+  "app_name": "Distilled KokoroTTS",
+  "url": "https://mesmer.tools/free-tools/tts-generator",
+  "scored_at": "2026-12-22T14:03:08.764Z",
+  "total_score": 48,
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "justification": "No creation date or fork information is available and the tool is listed alongside well‑established TTS projects with 46k+ stars, indicating it is likely a derivative rather than a novel approach."
+    },
+    "system_requirements": {
+      "score": 2,
+      "justification": "Install failed (false) after 7.4 s and there is no PyPI package, showing the setup is broken and not easily runnable on consumer hardware."
+    },
+    "current_relevance": {
+      "score": 7,
+      "justification": "As an llm‑inference style TTS model, it addresses the current demand for fast, lightweight audio generation in LLM pipelines."
+    },
+    "differentiation": {
+      "score": 3,
+      "justification": "Compared to similar tools with tens of thousands of stars, this project has no star count and only an import‑time benchmark (142 ms), offering little measurable advantage."
+    },
+    "community": {
+      "score": 6,
+      "justification": "No GitHub repo is available, but the HN post has 207 points and 30 comments, indicating moderate community interest."
+    },
+    "ease_of_use": {
+      "score": 1,
+      "justification": "All tests failed (0/0) and the installation did not succeed, meaning core functionality is not usable out of the box."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "The tool provides CLI, HTTP API, and a Python library despite lacking a PyPI package, suggesting integration is possible with some manual steps."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No GitHub repository data is present; without explicit repo documentation the score defaults to neutral."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "With no repository information, the HN points (207) place the project in the 200–300 range, yielding a neutral maturity rating."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "The only benchmark reported is an import time of 142 ms; no inference speed or comparative performance data is provided."
+    },
+    "hn_sentiment": {
+      "score": 8,
+      "justification": "The comments largely praise the model’s impressive audio quality and minimal size, with many noting its speed and open‑source license. Minor criticism focuses on occasional pronunciation glitches, handling of dialogue and lack of expressive controls, but these are outweighed by overall enthusiasm."
+    }
+  },
+  "summary": "Distilled KokoroTTS is a lightweight, 0.7 MB text‑to‑speech model that claims 600‑1200× realtime inference. It can be accessed via a CLI, HTTP API, or Python library, but there is no pip package and installation fails in the test environment. The project targets developers needing fast, low‑resource TTS for LLM applications, and its main strength is the tiny model size, while the lack of reliable installation and sparse performance evidence are major drawbacks.",
+  "recommendation": "skip",
+  "app_url": "https://mesmer.tools/free-tools/tts-generator",
+  "tool_url": "https://github.com/dhruvraju/kokorotts",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51000025",
+  "domain": "llm-ai",
+  "app_type": "llm-inference",
+  "enriched": {
+    "github": null,
+    "similar_github": [
+      {
+        "name": "TTS",
+        "stars": 46354,
+        "repo": "coqui-ai/TTS"
+      },
+      {
+        "name": "Coqui TTS",
+        "stars": 46354,
+        "repo": "coqui-ai/TTS"
+      },
+      {
+        "name": "Edge TTS",
+        "stars": 12905,
+        "repo": "rany2/edge-tts"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 0,
+    "sentiment": {
+      "score": 8,
+      "positive_signals": [
+        "high quality, tiny model size",
+        "fast realtime performance",
+        "open source licensing"
+      ],
+      "negative_signals": [
+        "pronunciation errors on some words",
+        "issues with dialogues/quotes",
+        "lack of pitch/pause controls"
+      ],
+      "justification": "The comments largely praise the model’s impressive audio quality and minimal size, with many noting its speed and open‑source license. Minor criticism focuses on occasional pronunciation glitches, handling of dialogue and lack of expressive controls, but these are outweighed by overall enthusiasm.",
+      "comment_count": 30,
+      "hn_points": 207
+    }
+  }
+}
