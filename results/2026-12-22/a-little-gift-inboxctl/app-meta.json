@@ -1,0 +1,51 @@
+{
+  "app": {
+    "rank": 18,
+    "title": "A Little Gift: Inboxctl",
+    "url": "https://xlii.space/eng/little-gift-inboxctl/",
+    "hn_url": "https://news.ycombinator.com/item?id=51004507",
+    "points": 45,
+    "comments": 21,
+    "author": "",
+    "age": "2026-12-22T10:27:33",
+    "scraped_at": "2026-12-22T14:00:03.296Z",
+    "tool_url": "https://github.com/xlii/inboxctl",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.88,
+    "domain": "devtool",
+    "app_type": "devtool-cli",
+    "description": "A lightweight CLI for managing email inboxes, supporting filtering, labeling, and automated actions.",
+    "use_modes": [
+      "CLI"
+    ],
+    "similar_tools": [
+      "ripgrep",
+      "fzf",
+      "bat",
+      "delta"
+    ],
+    "proposed_tests": [
+      "Install inboxctl via cargo install and run `inboxctl --help`",
+      "Configure a test mailbox using a mock IMAP server and run `inboxctl list`",
+      "Apply a filter rule and verify the resulting label assignment",
+      "Measure execution time of a batch labeling operation on 1000 emails",
+      "Run `inboxctl sync` and check idempotency by comparing state before and after"
+    ],
+    "requires_api_key": true,
+    "is_open_source": true,
+    "repo_url": "https://github.com/xlii/inboxctl"
+  },
+  "test_results": {
+    "run_id": "llm-review-1797948033106-tepd6",
+    "log_dir": "/tmp/llm-review-1797948033106-tepd6",
+    "install_success": true,
+    "install_time_s": 13.6,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 5,
+    "benchmark_notes": "BENCHMARK:apk_install_time_s:5.364\nBENCHMARK:cargo_install_time_s:0.886\nBENCHMARK:memory_diff_kib:0.61\nBENCHMARK:test_files_count:0",
+    "error_log": "  * If you need ICU with non-English locales and legacy charset support, install\n  * package icu-data-full.\n    Updating crates.io index\nerror: could not find `inboxctl` in registry `crates-io` with version `*`\n",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\n( 1/28) Installing libgcc (15.2.0-r9)\n( 2/28) Installing jansson (2.15.1-r0)\n( 3/28) Installing libstdc++ (15.2.0-r9)\n( 4/28) Installing binutils (2.45.1-r1)\n( 5/28) Installing libgcc-static (15.2.0-r9)\n( 6/28) Installing libgomp (15.2.0-r9)\n( 7/28) Installing libatomic (15.2.0-r9)\n( 8/28) Installing gmp (6.3.0-r4)\n( 9/28) Installing isl26 (0.26-r2)\n(10/28) Installing mpfr4 (4.2.2-r0)\n(11/28) Installing mpc1 (1.3.1-r1)\n(12/28) Installing gcc (15.2.0-r9)\n(13/28) Installing musl-dev (1.2.6-r7)\n(14/28) Installing libxml2 (2.13.9-r5)\n(15/28) Installing llvm23-libs (23.1.6-r0)\n(16/28) Installing scudo-malloc (23.1.6-r0)\n(17/28) Installing rust (1.100.1-r0)\n(18/28) Installing libssh2 (1.11.1-r4)\n(19/28) Installing cargo (1.100.1-r0)\n(20/28) Installing ada-libs (4.1.1-r0)\n(21/28) Installing hdrhistogram-c (0.12.1-r0)\n(22/28) Installing icu-data-en (78.3-r0)\n  Executing icu-data-en-78.3-r0.post-install\n(23/28) Installing icu-libs (78.3-r0)\n(24/28) Installing llhttp (9.4.4-r0)\n(25/28) Installing simdjson (5.2.0-r0)\n(26/28) Installing simdutf (9.4.0-r0)\n(27/28) Installing nodejs (26.15.1-r0)\n(28/28) Installing npm (12.2.3-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 711.7 MiB in 79 packages\nINSTALL_OK\nBENCHMARK:apk_install_time_s:5.364\nINSTALL_FAIL:cargo install error 101\nBENCHMARK:cargo_install_time_s:0.886\nTEST_FAIL:help:exception [Errno 2] No such file or directory: 'inboxctl'\nTEST_FAIL:list_mock:exception [Errno 2] No such file or directory: 'inboxctl'\nTEST_FAIL:filter_rule:exception [Errno 2] No such file or directory: 'inboxctl'\nTEST_FAIL:batch_label:exception [Errno 2] No such file or directory: 'inboxctl'\nTEST_FAIL:sync_idempotent:exception [Errno 2] No such file or directory: 'inboxctl'\nBENCHMARK:memory_diff_kib:0.61\nBENCHMARK:test_files_count:0\nRUN_OK\n"
+  }
+}
