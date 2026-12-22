@@ -1,0 +1,52 @@
+{
+  "app": {
+    "rank": 29,
+    "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+    "url": "https://github.com/day50-dev/unrefuse",
+    "hn_url": "https://news.ycombinator.com/item?id=51001491",
+    "points": 109,
+    "comments": 13,
+    "author": "",
+    "age": "2026-12-22T03:39:25",
+    "scraped_at": "2026-12-22T14:00:03.301Z",
+    "tool_url": "https://github.com/day50-dev/unrefuse",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.93,
+    "domain": "llm-ai",
+    "app_type": "llm-evaluation",
+    "description": "A plugin for OpenCode that automatically switches between Pi and Claude Code models when a refusal response is detected.",
+    "use_modes": [
+      "CLI",
+      "HTTP API",
+      "Python SDK"
+    ],
+    "similar_tools": [
+      "PromptLayer",
+      "OpenAI Refusal Handling",
+      "Claude Toolkit"
+    ],
+    "proposed_tests": [
+      "Clone the repo and install via `pip install .`",
+      "Run the example script against a mock Claude Code endpoint and verify fallback to Pi",
+      "Measure the number of API calls made for a single prompt with a forced refusal",
+      "Test the plugin's configuration file parsing and error handling",
+      "Benchmark response time before and after applying the refusal switch"
+    ],
+    "requires_api_key": true,
+    "is_open_source": true,
+    "repo_url": "https://github.com/day50-dev/unrefuse"
+  },
+  "test_results": {
+    "run_id": "llm-review-1797948226146-ysfva",
+    "log_dir": "/tmp/llm-review-1797948226146-ysfva",
+    "install_success": true,
+    "install_time_s": 10.2,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 5,
+    "benchmark_notes": "BENCHMARK:total_test_time_ms:1.37",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nINSTALL_FAIL:pip install error: Command '['/usr/local/bin/python', '-m', 'pip', 'install', '--quiet', '/tmp/tmpu71qrs79']' returned non-zero exit status 1.; fallback error: Command '['/usr/local/bin/python', '-m', 'pip', 'install', '--quiet', '-e', '/tmp/tmpu71qrs79']' returned non-zero exit status 1.\nTEST_FAIL:import_module:No module named 'unrefuse'\nTEST_FAIL:fallback_logic:No module named 'unrefuse'\nTEST_FAIL:api_calls_count:No module named 'unrefuse'\nTEST_FAIL:config_parsing:No module named 'unrefuse'\nBENCHMARK:total_test_time_ms:1.37\nTEST_SKIP:vs_promptlayer_latency:baseline not available\nRUN_OK\n"
+  }
+}
