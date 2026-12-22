@@ -1,0 +1,53 @@
+{
+  "app": {
+    "rank": 27,
+    "title": "Apple Container (2025)",
+    "url": "https://github.com/apple/container",
+    "hn_url": "https://news.ycombinator.com/item?id=50999318",
+    "points": 241,
+    "comments": 56,
+    "author": "",
+    "age": "2026-12-21T23:42:42",
+    "scraped_at": "2026-12-22T14:00:03.301Z",
+    "tool_url": "https://github.com/apple/container",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.88,
+    "domain": "infrastructure",
+    "app_type": "infra-container",
+    "description": "A lightweight container runtime and orchestrator designed for Apple Silicon devices, providing zero‑copy networking and efficient storage.",
+    "use_modes": [
+      "CLI",
+      "Docker‑compatible API",
+      "SDK for Swift"
+    ],
+    "similar_tools": [
+      "Docker Desktop for Mac",
+      "Podman",
+      "containerd",
+      "CRI-O"
+    ],
+    "proposed_tests": [
+      "Clone the repo and build the binary for macOS ARM64",
+      "Run `container run --rm alpine:latest echo hello` and verify output",
+      "Measure the time to pull a 100 MB image compared to Docker",
+      "Check network isolation by starting two containers with overlapping ports",
+      "Run the provided integration test suite and capture any failures"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/apple/container"
+  },
+  "test_results": {
+    "run_id": "llm-review-1797948190434-myl9e",
+    "log_dir": "/tmp/llm-review-1797948190434-myl9e",
+    "install_success": true,
+    "install_time_s": 10.5,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 6,
+    "benchmark_notes": "BENCHMARK:cli_help_time_ms:0\nBENCHMARK:run_hello_ms:0\nBENCHMARK:memory_peak_kb:64\nBENCHMARK:total_script_time_s:1.305",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK | git\nINSTALL_OK | curl\nTEST_FAIL:clone_build:build failed: [Errno 2] No such file or directory: 'make'\nBENCHMARK:cli_help_time_ms:0\nTEST_FAIL:cli_help:CLI help failed: expected str, bytes or os.PathLike object, not NoneType\nBENCHMARK:run_hello_ms:0\nTEST_FAIL:run_hello:Run hello output mismatch: \nTEST_FAIL:pull_performance:Pull performance test error: Pull failed: expected str, bytes or os.PathLike object, not NoneType\nTEST_FAIL:network_isolation:First container start failed: expected str, bytes or os.PathLike object, not NoneType\nTEST_FAIL:integration_tests:Integration test directory not found\nBENCHMARK:memory_peak_kb:64\nBENCHMARK:total_script_time_s:1.305\nRUN_OK\n"
+  }
+}
