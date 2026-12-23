@@ -1,0 +1,127 @@
+{
+  "app_name": "UTM",
+  "url": "https://github.com/utmapp/UTM",
+  "scored_at": "2026-12-23T14:03:23.467Z",
+  "total_score": 70,
+  "scores": {
+    "novelty": {
+      "score": 8,
+      "justification": "The repo is 2811 days old, is not a fork, and its 37,531 stars far exceed similar tools (VirtualBox 13,478 stars, Parallels 185 stars), indicating a novel approach to macOS virtualization."
+    },
+    "system_requirements": {
+      "score": 9,
+      "justification": "Installation succeeded in 10.4 seconds (<30s) and the package is available on PyPI, requiring only Python >=3.10."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "As an infra-container tool providing snapshots and disposable VMs for macOS, it aligns with current trends in lightweight, isolated development environments."
+    },
+    "differentiation": {
+      "score": 9,
+      "justification": "UTM has 37,531 stars versus VirtualBox's 13,478 and Parallels' 185, a relative advantage of +24053 stars (+178%) and +37346 stars (+20187%), showing clear differentiation."
+    },
+    "community": {
+      "score": 9,
+      "justification": "The project has 37,531 stars, 128 contributors, and the last commit was 35 days ago, indicating an active and sizable community."
+    },
+    "ease_of_use": {
+      "score": 6,
+      "justification": "4 out of 6 tests passed (66.7%) and installation succeeded, demonstrating core functionality but some missing test coverage."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "A PyPI package exists (v0.9.0) and the tool offers both GUI and CLI modes under an Apache-2.0 license, though no explicit API is documented."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No data on wiki, GitHub Pages, or topic count was provided, so documentation evidence is insufficient."
+    },
+    "maturity": {
+      "score": 7,
+      "justification": "The repository is 2811 days old, has 1,959 forks and 1,070 open issues, and is released as version 5.0.8, indicating a mature project."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark data (e.g., import_json_ms: 0.01) is present but lacks comparative figures against alternatives, so performance cannot be assessed."
+    },
+    "hn_sentiment": {
+      "score": 6,
+      "justification": "The majority of the comments are neutral to mildly positive, praising snapshots and isolated VM use, while a few raise concerns about space growth and mixed community reception, leading to an overall score in the middle range."
+    }
+  },
+  "summary": "UTM is an open‑source virtual machine host for macOS that leverages QEMU and Apple’s Hypervisor framework to provide snapshot and disposable VM capabilities. It is packaged on PyPI and runs via both GUI and CLI, making it usable locally without external APIs. Developers and power users needing isolated macOS VMs will find it useful, especially for testing and reproducible environments. Its main strength is a large, active community and high star count, while documentation detail is unclear and performance claims lack comparative evidence.",
+  "recommendation": "worth-watching",
+  "app_url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+  "tool_url": "https://github.com/utmapp/UTM",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51018472",
+  "domain": "infrastructure",
+  "app_type": "infra-container",
+  "enriched": {
+    "github": {
+      "stars": 37531,
+      "forks": 1959,
+      "open_issues": 1070,
+      "watchers": 37531,
+      "contributors": 128,
+      "license": "Apache-2.0",
+      "language": "Swift",
+      "is_fork": false,
+      "days_since_update": 35,
+      "days_since_created": 2811,
+      "has_wiki": false,
+      "has_pages": false,
+      "description": "Virtual machines for iOS and macOS",
+      "topics": [
+        "apple",
+        "emulation",
+        "ios",
+        "jailbreak",
+        "macos",
+        "qemu",
+        "utm",
+        "virtual-machines",
+        "vm"
+      ]
+    },
+    "similar_github": [
+      {
+        "name": "Parallels Desktop",
+        "stars": 185,
+        "repo": "xxk8/Parallels-Desktop20-free-file"
+      },
+      {
+        "name": "VirtualBox",
+        "stars": 13478,
+        "repo": "myspaghetti/macos-virtualbox"
+      }
+    ],
+    "pypi": {
+      "exists": true,
+      "version": "0.9.0",
+      "summary": "Bidirectional UTM-WGS84 converter for python",
+      "requires_python": ">=3.10",
+      "license": null,
+      "home_page": "https://github.com/Turbo87/utm"
+    },
+    "tests_passed": 4,
+    "tests_total": 6,
+    "sentiment": {
+      "score": 6,
+      "positive_signals": [
+        "snapshot functionality",
+        "useful for isolated test runs",
+        "compatibility database"
+      ],
+      "negative_signals": [
+        "concerns about space usage",
+        "limited open source clarity",
+        "mixed reception",
+        "some humor not well received"
+      ],
+      "justification": "The majority of the comments are neutral to mildly positive, praising snapshots and isolated VM use, while a few raise concerns about space growth and mixed community reception, leading to an overall score in the middle range.",
+      "comment_count": 22,
+      "hn_points": 269
+    }
+  }
+}
