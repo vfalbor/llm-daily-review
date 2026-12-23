@@ -1,0 +1,99 @@
+{
+  "app_name": "Cubicles",
+  "url": "https://karimmaassen.com/cubicles/",
+  "scored_at": "2026-12-23T14:03:53.297Z",
+  "total_score": 50,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "The tool targets UI snippet generation like hygen (5,918 stars) but the compared alternatives have very few stars (1 and 4), indicating it is not a direct clone but offers only incremental improvement."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded (true) in 15.7 seconds, though no PyPI package exists, showing a moderate setup effort."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "As a devtool‑cli for generating UI components, it aligns with current developer tooling trends in LLM‑assisted code generation."
+    },
+    "differentiation": {
+      "score": 4,
+      "justification": "Compared to similar tools, Cubicles has no visible star count while hygen has 5,918 stars, suggesting only modest distinctiveness."
+    },
+    "community": {
+      "score": 2,
+      "justification": "No GitHub repository was detected; HN points are only 20 with 13 comments, indicating very limited community activity."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 5 tests passed (<50%), although the basic run succeeded, the test suite shows core functionality is not reliably verified."
+    },
+    "ease_of_integration": {
+      "score": 3,
+      "justification": "The tool is CLI‑only, has no PyPI package, and provides no API modes, making automation difficult."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No GitHub repo or explicit documentation metrics were available, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 2,
+      "justification": "Without repository data, only HN signals (20 points) are present, reflecting an early‑stage project with minimal maturity."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmarks report import_time_ms:0 and other timings, but no comparative data to other tools is provided, so a neutral score is used."
+    },
+    "hn_sentiment": {
+      "score": 7,
+      "justification": "The comments are largely positive, praising the game’s fun factor and accessibility, but several users point out control glitches on mobile, an annoying game‑over screen, and a desire for a more forgiving error‑handling system."
+    }
+  },
+  "summary": "Cubicles is a command‑line utility that generates reusable UI component snippets. It works purely as a CLI tool built on a lightweight script without requiring an API key. Developers who need quick scaffolding of UI pieces in local projects would reach for it, especially when preferring a minimal setup. Its main strength is fast installation (15.7 s) and simplicity, while its lack of tests, community activity, and integration options are notable drawbacks.",
+  "recommendation": "niche",
+  "app_url": "https://karimmaassen.com/cubicles/",
+  "tool_url": "https://github.com/karimmaassen/cubicles",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51021826",
+  "domain": "devtool",
+  "app_type": "devtool-cli",
+  "enriched": {
+    "github": null,
+    "similar_github": [
+      {
+        "name": "npx create-react-app",
+        "stars": 1,
+        "repo": "sbrb/npx-create-react-app"
+      },
+      {
+        "name": "plop.js",
+        "stars": 4,
+        "repo": "mritzco/plop-pack-json-modify"
+      },
+      {
+        "name": "hygen",
+        "stars": 5918,
+        "repo": "jondot/hygen"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 5,
+    "sentiment": {
+      "score": 7,
+      "positive_signals": [
+        "Easy to play",
+        "Fun and satisfying",
+        "Positive response from community"
+      ],
+      "negative_signals": [
+        "Control issues on mobile",
+        "Game over screen too harsh",
+        "Lack of undo/mistake handling"
+      ],
+      "justification": "The comments are largely positive, praising the game’s fun factor and accessibility, but several users point out control glitches on mobile, an annoying game‑over screen, and a desire for a more forgiving error‑handling system.",
+      "comment_count": 13,
+      "hn_points": 20
+    }
+  }
+}
