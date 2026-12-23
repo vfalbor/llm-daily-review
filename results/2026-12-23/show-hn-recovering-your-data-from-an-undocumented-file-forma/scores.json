@@ -1,0 +1,122 @@
+{
+  "app_name": "vizbin",
+  "url": "https://github.com/scottvr/vizbin",
+  "scored_at": "2026-12-23T14:04:30.574Z",
+  "total_score": 50,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "Created 125 days ago, not a fork, and operates in a space with much larger tools (e.g., binwalk has 14,840 stars), indicating an incremental improvement."
+    },
+    "system_requirements": {
+      "score": 9,
+      "justification": "Installation succeeded in 21.8 seconds (<30s) and the package is available on PyPI."
+    },
+    "current_relevance": {
+      "score": 6,
+      "justification": "As a devtool-cli for binary analysis, it addresses a useful niche but is not a core component of today's LLM workflow trends."
+    },
+    "differentiation": {
+      "score": 3,
+      "justification": "Only 8 GitHub stars versus similar tools with tens of thousands of stars, and no benchmark advantage is reported."
+    },
+    "community": {
+      "score": 4,
+      "justification": "The repository has 8 stars, 2 contributors, and was updated today, showing limited but recent activity."
+    },
+    "ease_of_use": {
+      "score": 2,
+      "justification": "0 of 2 tests passed (0%) and the basic run failed, indicating core functionality is not working out‑of‑the‑box."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "The tool is published on PyPI and offers both CLI and API modes, though it lacks a license which may hinder reuse."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No data on wiki, GitHub pages, or topic tags was provided, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "Repository is 125 days old with 0 forks and 0 open issues, and the PyPI version is 0.7.0 (pre‑1.0), suggesting early‑stage maturity."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark data (e.g., process_time_ms 96.21) is present but lacks comparative claims, so a neutral score is used."
+    },
+    "hn_sentiment": {
+      "score": 5,
+      "justification": "Only 2 comment(s) found — insufficient for meaningful sentiment analysis, defaulting to neutral."
+    }
+  },
+  "summary": "vizbin is a lightweight command‑line tool that visualises and extracts data from undocumented binary file formats using heuristics. It runs locally via a Python package on PyPI and also exposes a simple API. The tool is suited for security analysts or reverse‑engineers who need quick insight into unknown binaries, but its limited community, minimal test success, and lack of performance advantages are notable drawbacks.",
+  "recommendation": "skip",
+  "app_url": "https://github.com/scottvr/vizbin",
+  "tool_url": "https://github.com/scottvr/vizbin",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51004233",
+  "domain": "devtool",
+  "app_type": "devtool-cli",
+  "enriched": {
+    "github": {
+      "stars": 8,
+      "forks": 0,
+      "open_issues": 0,
+      "watchers": 8,
+      "contributors": 2,
+      "license": "none",
+      "language": "Python",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 125,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": "Take a blob. Pretend it is an image. Vary the lie until the truth starts to show. Widths are hypotheses, vizbin is your visual stride spectrometer.",
+      "topics": [
+        "bin-to-img",
+        "blob",
+        "file-format-detection",
+        "reverse-engineering",
+        "reversing",
+        "reversing-app",
+        "spectroscope",
+        "stride"
+      ]
+    },
+    "similar_github": [
+      {
+        "name": "binwalk",
+        "stars": 14840,
+        "repo": "ReFirmLabs/binwalk"
+      },
+      {
+        "name": "strings",
+        "stars": 47711,
+        "repo": "minimaxir/big-list-of-naughty-strings"
+      },
+      {
+        "name": "radare2",
+        "stars": 25704,
+        "repo": "radareorg/radare2"
+      }
+    ],
+    "pypi": {
+      "exists": true,
+      "version": "0.7.0",
+      "summary": "Format-agnostic binary visualization: turn arbitrary byte streams into images to expose hidden structure.",
+      "requires_python": ">=3.11",
+      "license": "MIT",
+      "home_page": null
+    },
+    "tests_passed": 0,
+    "tests_total": 2,
+    "sentiment": {
+      "score": 5,
+      "positive_signals": [],
+      "negative_signals": [],
+      "justification": "Only 2 comment(s) found — insufficient for meaningful sentiment analysis, defaulting to neutral.",
+      "comment_count": 2,
+      "hn_points": 20
+    }
+  }
+}
