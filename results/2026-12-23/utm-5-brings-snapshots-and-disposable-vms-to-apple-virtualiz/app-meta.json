@@ -1,0 +1,50 @@
+{
+  "app": {
+    "rank": 8,
+    "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+    "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+    "hn_url": "https://news.ycombinator.com/item?id=51018472",
+    "points": 269,
+    "comments": 24,
+    "author": "",
+    "age": "2026-12-23T04:44:21",
+    "scraped_at": "2026-12-23T14:00:03.155Z",
+    "tool_url": "https://github.com/utmapp/UTM",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.96,
+    "domain": "infrastructure",
+    "app_type": "infra-container",
+    "description": "UTM is a free, open‑source virtual machine host for macOS that uses QEMU and Apple’s Hypervisor framework, providing snapshotting and disposable VM support.",
+    "use_modes": [
+      "GUI",
+      "CLI"
+    ],
+    "similar_tools": [
+      "Parallels Desktop",
+      "VirtualBox",
+      "UTM (previous versions)"
+    ],
+    "proposed_tests": [
+      "Download and install UTM v5.0.8 on macOS",
+      "Create a new VM using the built‑in snapshot feature and boot a Linux distro",
+      "Measure VM boot time and disk I/O performance",
+      "Delete the VM and verify snapshot cleanup"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/utmapp/UTM"
+  },
+  "test_results": {
+    "run_id": "llm-review-1798034546890-xr6ge",
+    "log_dir": "/tmp/llm-review-1798034546890-xr6ge",
+    "install_success": true,
+    "install_time_s": 10.4,
+    "basic_run_success": true,
+    "tests_passed": 4,
+    "tests_total": 6,
+    "benchmark_notes": "BENCHMARK:install_apk_time_s:0.51\nBENCHMARK:clone_repo_s:1.82\nBENCHMARK:import_json_ms:0.01\nBENCHMARK:simulated_vm_boot_ms:500.13\nBENCHMARK:simulated_disk_io_ms:6.08\nBENCHMARK:vs_virtualbox_boot_ratio:0.625\nBENCHMARK:loc_count:126\nBENCHMARK:test_files_count:0",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nBENCHMARK:install_apk_time_s:0.51\nBENCHMARK:clone_repo_s:1.82\nTEST_PASS:clone_repo\nTEST_FAIL:pip_install:[notice] A new release of pip is available: 25.0.1 -> 26.3.1\n[notice] To update, run: pip install --upgrade pip\nERROR: file:///tmp/UTM_src does not appear to be a Python project: neither 'setup.py' nor 'pyproject.toml' found.\nTEST_SKIP:cli_help:utm binary not found\nBENCHMARK:import_json_ms:0.01\nTEST_PASS:import_json\nBENCHMARK:simulated_vm_boot_ms:500.13\nTEST_PASS:simulated_vm_boot\nBENCHMARK:simulated_disk_io_ms:6.08\nTEST_PASS:simulated_disk_io\nBENCHMARK:vs_virtualbox_boot_ratio:0.625\nBENCHMARK:loc_count:126\nBENCHMARK:test_files_count:0\nRUN_OK\n"
+  }
+}
