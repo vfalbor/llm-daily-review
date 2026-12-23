@@ -1,0 +1,50 @@
+{
+  "app": {
+    "rank": 3,
+    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "url": "https://github.com/erfanzar/inferrex",
+    "hn_url": "https://news.ycombinator.com/item?id=51022963",
+    "points": 8,
+    "comments": 0,
+    "author": "",
+    "age": "2026-12-23T13:43:24",
+    "scraped_at": "2026-12-23T14:00:03.150Z",
+    "tool_url": "https://github.com/erfanzar/inferrex",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.97,
+    "domain": "llm-ai",
+    "app_type": "llm-inference",
+    "description": "A Rust-based inference engine leveraging Metal 4.1 to run massive mixture-of-experts models (up to 95B parameters) on consumer GPUs with minimal memory.",
+    "use_modes": [
+      "CLI",
+      "Rust API"
+    ],
+    "similar_tools": [
+      "llama.cpp",
+      "vllm",
+      "FlashAttention"
+    ],
+    "proposed_tests": [
+      "Clone repo and build with `cargo build --release`",
+      "Download a 95B MoE checkpoint and run `inferrex --model checkpoint.pth --prompt 'Hello world'`",
+      "Measure GPU memory usage and inference latency",
+      "Validate output token against expected reference"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/erfanzar/inferrex"
+  },
+  "test_results": {
+    "run_id": "llm-review-1798034475143-gpar5",
+    "log_dir": "/tmp/llm-review-1798034475143-gpar5",
+    "install_success": true,
+    "install_time_s": 22.5,
+    "basic_run_success": true,
+    "tests_passed": 1,
+    "tests_total": 3,
+    "benchmark_notes": "BENCHMARK:memory_peak_kb:7812.51\nBENCHMARK:cpu_count:4\nBENCHMARK:repo_size_kb:10507.99",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nINSTALL_OK\nINSTALL_OK\nTEST_PASS:git_clone\nTEST_FAIL:cargo_build:Updating crates.io index\n Downloading crates ...\n  Downloaded memmap2 v0.9.12\n  Downloaded monostate-impl v0.1.18\n  Downloaded monostate v0.1.18\n  Downloaded macro_rules_attribute-proc_macro v0.2.3\n  Downloaded castaway v0.2.4\n  Downloaded strsim v0.11.1\n  Downloaded cfg-if v1.0.5\n  Downloaded itoa v1.0.19\n  Downloaded bit-set v0.8.0\n  Downloaded ident_case v1.0.1\n  Downloaded rayon-cond v0.4.0\n  Downloaded macro_rules_attribute v0.2.3\n  Downloaded memchr v2.8.4\n  Downloaded equivalent v1.0.3\n  Downloaded derive_builder_macro v0.20.2\n  Downloaded darling_macro v0.20.11\n  Downloaded fnv v1.0.7\n  Downloaded dary_heap v0.3.9\n  Downloaded rand_chacha v0.9.0\n  Downloaded rand_core v0.9.5\n  Downloaded version_check v0.9.5\n  Downloaded paste v1.0.15\n  Downloaded rustversion v1.0.23\n  Downloaded either v1.19.0\n  Downloaded safetensors v0.7.0\n  Downloaded thiserror-impl v2.0.21\n  Downloaded zmij v1.0.23\n  Downloaded static_assertions v1.1.0\n  Downloaded derive_builder_core v0.20.2\n  Downloaded foldhash v0.2.0\n  Downloaded quote v1.0.47\n  Downloaded once_cell v1.21.4\n  Downloaded bit-vec v0.8.0\n  Downloaded thiserror v2.0.21\n  Downloaded unicode-ident v1.0.27\n  Downloaded ppv-lite86 v0.2.21\n  Downloaded smallvec v1.16.6\n  Downloaded derive_builder v0.20.2\n  Downloaded crossbeam-epoch v0.9.21\n  Downloaded crossbeam-utils v0.8.23\n  Downloaded pastey v0.2.3\n  Downloaded proc-macro2 v1.0.107\n  Downloaded darling v0.20.11\n  Downloaded ryu v1.0.23\n  Downloaded serde_derive v1.0.230\n  Downloaded allocator-api2 v0.2.22\n  Downloaded crossbeam-deque v0.8.8\n  Downloaded ahash v0.8.17\n  Downloaded log v0.4.35\n  Downloaded serde_core v1.0.230\n  Downloaded base64 v0.13.1\n  Downloaded getrandom v0.3.4\n  Downloaded half v2.7.1\n  Downloaded minimal-lexical v0.2.1\n  Downloaded darling_core v0.20.11\n  Downloaded rayon-core v1.13.0\n  Downloaded daachorse v3.0.3\n  Downloaded getrandom v0.4.4\n  Downloaded nom v7.1.3\n  Downloaded unicode_categories v0.1.1\n  Downloaded serde v1.0.230\n  Downloaded unicode-normalization-alignments v0.1.12\n  Downloaded compact_str v0.9.1\n  Downloaded rand v0.9.5\n  Downloaded fancy-regex v0.17.0\n  Downloaded hashbrown v0.16.1\n  Downloaded unicode-segmentation v1.14.0\n  Downloaded zerocopy-derive v0.8.66\n  Downloaded regex v1.13.2\n  Downloaded aho-corasick v1.1.5\n  Downloaded itertools v0.14.0\n  Downloaded rayon v1.12.0\n  Downloaded serde_json v1.0.157\n  Downloaded esaxx-rs v0.1.10\n  Downloaded tokenizers v0.23.2\n  Downloaded syn v2.0.119\n  Downloaded syn v3.0.10\n  Downloaded zerocopy v0.8.66\n  Downloaded regex-syntax v0.8.12\n  Downloaded spm_precompiled v0.1.4\n  Downloaded regex-automata v0.4.19\n  Downloaded libc v0.2.191\n   Compiling proc-macro2 v1.0.107\nerror: failed to run custom build command for `proc-macro2 v1.0.107`\n\nCaused by:\n  could not execute process `/tmp/inferrex/target/release/build/proc-macro2/98e5c6f8402c62bf/out/build_script_build` (never executed)\n\nCaused by:\n  Permission denied (os error 13)\nINSTALL_FAIL:ERROR: Could not find a version that satisfies the requirement inferrex (from versions: none)\n\n[notice] A new release of pip is available: 25.0.1 -> 26.3.1\n[notice] To update, run: pip install --upgrade pip\nERROR: No matching distribution found for inferrex\nTEST_FAIL:import_inferrex:No module named 'inferrex'\nBENCHMARK:memory_peak_kb:7812.51\nBENCHMARK:cpu_count:4\nBEN"
+  }
+}
