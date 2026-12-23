@@ -1,0 +1,98 @@
+{
+  "app_name": "Inferrax",
+  "url": "https://github.com/erfanzar/inferrex",
+  "scored_at": "2026-12-23T14:02:25.203Z",
+  "total_score": 55,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "Created 0 days ago and is not a fork, but similar tools like llama.cpp and vllm exist with vastly higher star counts, indicating an incremental improvement."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded in 22.5 seconds (under 30s) and does not require an API key, though there is no PyPI package."
+    },
+    "current_relevance": {
+      "score": 9,
+      "justification": "As an llm-inference engine that runs 95B MoE models on consumer GPUs, it directly addresses the current demand for local large‑model inference."
+    },
+    "differentiation": {
+      "score": 7,
+      "justification": "Only 6 GitHub stars versus hundreds of thousands for llama.cpp and vllm, but it uniquely supports Metal 4.1 and runs 95B‑parameter models in 23 GiB, a capability not claimed by the alternatives."
+    },
+    "community": {
+      "score": 3,
+      "justification": "The repository has 6 stars, a single contributor, and was updated today, indicating a very small community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "Only 1 out of 3 tests passed (33%) despite successful installation, showing limited core functionality."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "No PyPI package is available; integration is via a Rust API and CLI, requiring manual glue code, and the project is MIT‑licensed."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No data on wiki, GitHub Pages, or README quality was provided, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 4,
+      "justification": "The repository was created today (0 days ago) with only 1 fork and no open issues, suggesting an early‑stage alpha release."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "No benchmark comparisons were reported; only memory and CPU usage metrics are available, so a neutral score is used."
+    }
+  },
+  "summary": "Inferrax is a Rust‑based inference engine that uses Metal 4.1 to run massive mixture‑of‑experts models up to 95 B parameters within 23 GiB of GPU memory. It provides a CLI and a Rust API but lacks a Python package, requiring manual integration. The tool targets developers who need to run very large LLMs locally on consumer hardware, offering the unique advantage of Metal‑accelerated memory efficiency. While its novel capability is notable, the project is brand new with only six stars, limited documentation, and modest test coverage, making it a promising but still experimental option.",
+  "recommendation": "niche",
+  "app_url": "https://github.com/erfanzar/inferrex",
+  "tool_url": "https://github.com/erfanzar/inferrex",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51022963",
+  "domain": "llm-ai",
+  "app_type": "llm-inference",
+  "enriched": {
+    "github": {
+      "stars": 6,
+      "forks": 1,
+      "open_issues": 0,
+      "watchers": 6,
+      "contributors": 1,
+      "license": "MIT",
+      "language": "Rust",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 0,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "llama.cpp",
+        "stars": 140355,
+        "repo": "ggml-org/llama.cpp"
+      },
+      {
+        "name": "vllm",
+        "stars": 99392,
+        "repo": "vllm-project/vllm"
+      },
+      {
+        "name": "FlashAttention",
+        "stars": 228,
+        "repo": "shreyansh26/FlashAttention-PyTorch"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 1,
+    "tests_total": 3,
+    "sentiment": {
+      "score": null,
+      "reason": "no_comments"
+    }
+  }
+}
