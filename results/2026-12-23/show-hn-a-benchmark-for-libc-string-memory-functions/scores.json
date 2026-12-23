@@ -1,0 +1,109 @@
+{
+  "app_name": "Show HN: A benchmark for Libc string/memory functions",
+  "url": "https://github.com/ClickHouse/libcBench",
+  "scored_at": "2026-12-23T14:05:04.340Z",
+  "total_score": 35,
+  "scores": {
+    "novelty": {
+      "score": 4,
+      "justification": "Created 15 days ago and is not a fork, but offers a micro‑benchmark similar to existing tools, indicating only a modest new contribution."
+    },
+    "system_requirements": {
+      "score": null,
+      "justification": "N/A for research-paper app type"
+    },
+    "current_relevance": {
+      "score": 2,
+      "justification": "As a libc benchmark it does not address current LLM workflow pain points."
+    },
+    "differentiation": {
+      "score": 2,
+      "justification": "Only 13 GitHub stars versus 716, 3, and 10,583 stars of similar tools, a -98% difference to the closest alternative."
+    },
+    "community": {
+      "score": 3,
+      "justification": "13 stars, 2 contributors, and 0 days since last commit show a very small active community."
+    },
+    "ease_of_use": {
+      "score": null,
+      "justification": "N/A for research-paper app type"
+    },
+    "ease_of_integration": {
+      "score": null,
+      "justification": "N/A for research-paper app type"
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No wiki, pages, or topic data were found, so evidence is missing and a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 4,
+      "justification": "Repository is only 15 days old with 0 forks and 0 open issues, indicating early-stage maturity."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark data reports compute_time_ms of 77.738 but provides no comparative figures, so a neutral score is given."
+    }
+  },
+  "summary": "libcBench is a collection of micro‑benchmarks for measuring string and memory function performance across libc implementations. It is a CLI/CMake tool written in JavaScript that runs locally without any API keys. Researchers or low‑level developers needing precise libc performance numbers would use it, especially when comparing implementations. The project is very new with only 13 stars and limited community activity, and its benchmarks lack comparative claims.",
+  "recommendation": "skip",
+  "app_url": "https://github.com/ClickHouse/libcBench",
+  "tool_url": "https://github.com/ClickHouse/libcBench",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51007158",
+  "domain": "research",
+  "app_type": "research-paper",
+  "enriched": {
+    "github": {
+      "stars": 13,
+      "forks": 0,
+      "open_issues": 0,
+      "watchers": 13,
+      "contributors": 2,
+      "license": "NOASSERTION",
+      "language": "JavaScript",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 15,
+      "has_wiki": false,
+      "has_pages": true,
+      "description": "A benchmark for libc string/memory functions.",
+      "topics": [
+        "aarch64",
+        "amd64",
+        "bionic",
+        "cosmopolitan-libc",
+        "freebsd",
+        "glibc",
+        "llvm",
+        "memchr",
+        "memcpy",
+        "musl"
+      ]
+    },
+    "similar_github": [
+      {
+        "name": "micro-bench",
+        "stars": 716,
+        "repo": "networknt/microservices-framework-benchmark"
+      },
+      {
+        "name": "libbenchmark",
+        "stars": 3,
+        "repo": "briandowns/libbenchmark"
+      },
+      {
+        "name": "Google Benchmark",
+        "stars": 10583,
+        "repo": "google/benchmark"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 4,
+    "sentiment": {
+      "score": null,
+      "reason": "no_comments"
+    }
+  }
+}
