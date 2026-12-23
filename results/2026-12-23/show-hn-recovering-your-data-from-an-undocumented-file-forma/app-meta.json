@@ -1,0 +1,52 @@
+{
+  "app": {
+    "rank": 23,
+    "title": "Show HN: Recovering your data from an undocumented file format using only vizbin",
+    "url": "https://github.com/scottvr/vizbin",
+    "hn_url": "https://news.ycombinator.com/item?id=51004233",
+    "points": 20,
+    "comments": 2,
+    "author": "",
+    "age": "2026-12-22T09:53:39",
+    "scraped_at": "2026-12-23T14:00:03.163Z",
+    "tool_url": "https://github.com/scottvr/vizbin",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.95,
+    "domain": "devtool",
+    "app_type": "devtool-cli",
+    "description": "vizbin is a lightweight command‑line binary analysis tool that visualises and extracts data from undocumented file formats using heuristics and pattern matching.",
+    "use_modes": [
+      "CLI",
+      "API"
+    ],
+    "similar_tools": [
+      "binwalk",
+      "strings",
+      "radare2",
+      "hexyl"
+    ],
+    "proposed_tests": [
+      "git clone https://github.com/scottvr/vizbin",
+      "make install && vizbin --help",
+      "run vizbin against a sample binary (e.g., a custom test file) and verify that it outputs a structured JSON representation of the file contents",
+      "measure the time taken to process a 10 MB binary and compare against baseline tools",
+      "ensure the tool correctly handles edge cases such as sparse files and encrypted sections"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/scottvr/vizbin"
+  },
+  "test_results": {
+    "run_id": "llm-review-1798034635771-xoozw",
+    "log_dir": "/tmp/llm-review-1798034635771-xoozw",
+    "install_success": true,
+    "install_time_s": 21.8,
+    "basic_run_success": false,
+    "tests_passed": 0,
+    "tests_total": 2,
+    "benchmark_notes": "BENCHMARK:install_time_s:6.19\nBENCHMARK:clone_time_s:3.25\nBENCHMARK:make_install_time_s:0.00\nBENCHMARK:pip_install_time_s:4.87\nBENCHMARK:help_time_ms:177.03\nBENCHMARK:process_time_ms:96.21\nBENCHMARK:process_memory_kb:60.22",
+    "error_log": "  * If you need ICU with non-English locales and legacy charset support, install\n  * package icu-data-full.\nCloning into '/tmp/vizbin'...\nWARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.\n\n[notice] A new release of pip is available: 25.0.1 -> 26.3.1\n[notice] To update, run: pip install --upgrade pip\nTraceback (most recent call last):\n  File \"/app/test.py\", line 167, in <module>\n    main()\n  File \"/app/test.py\", line 158, in main\n    benchmark_vs_baseline(viz_time_ms=0, baseline_cmd=baseline_cmd, baseline_name='binwalk')\n  File \"/app/test.py\", line 113, in benchmark_vs_baseline\n    reason = (res.stderr or res.stdout or '').strip()\n              ^^^^^^^^^^\nAttributeError: 'NoneType' object has no attribute 'stderr'\n",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\n( 1/28) Installing libgcc (15.2.0-r9)\n( 2/28) Installing jansson (2.15.1-r0)\n( 3/28) Installing libstdc++ (15.2.0-r9)\n( 4/28) Installing binutils (2.45.1-r1)\n( 5/28) Installing libgcc-static (15.2.0-r9)\n( 6/28) Installing libgomp (15.2.0-r9)\n( 7/28) Installing libatomic (15.2.0-r9)\n( 8/28) Installing gmp (6.3.0-r4)\n( 9/28) Installing isl26 (0.26-r2)\n(10/28) Installing mpfr4 (4.2.2-r0)\n(11/28) Installing mpc1 (1.3.1-r1)\n(12/28) Installing gcc (15.2.0-r9)\n(13/28) Installing musl-dev (1.2.6-r7)\n(14/28) Installing libxml2 (2.13.9-r5)\n(15/28) Installing llvm23-libs (23.1.6-r0)\n(16/28) Installing scudo-malloc (23.1.6-r0)\n(17/28) Installing rust (1.100.1-r0)\n(18/28) Installing libssh2 (1.11.1-r4)\n(19/28) Installing cargo (1.100.1-r0)\n(20/28) Installing ada-libs (4.1.1-r0)\n(21/28) Installing hdrhistogram-c (0.12.1-r0)\n(22/28) Installing icu-data-en (78.3-r0)\n  Executing icu-data-en-78.3-r0.post-install\n(23/28) Installing icu-libs (78.3-r0)\n(24/28) Installing llhttp (9.4.4-r0)\n(25/28) Installing simdjson (5.2.0-r0)\n(26/28) Installing simdutf (9.4.0-r0)\n(27/28) Installing nodejs (26.15.1-r0)\n(28/28) Installing npm (12.2.3-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 711.7 MiB in 79 packages\nINSTALL_OK\nBENCHMARK:install_time_s:6.19\nINSTALL_OK\nBENCHMARK:clone_time_s:3.25\nINSTALL_FAIL:make install failed\nBENCHMARK:make_install_time_s:0.00\nObtaining file:///tmp/vizbin\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Checking if build backend supports build_editable: started\n  Checking if build backend supports build_editable: finished with status 'done'\n  Getting requirements to build editable: started\n  Getting requirements to build editable: finished with status 'done'\n  Preparing editable metadata (pyproject.toml): started\n  Preparing editable metadata (pyproject.toml): finished with status 'done'\nBuilding wheels for collected packages: vizbin\n  Building editable for vizbin (pyproject.toml): started\n  Building editable for vizbin (pyproject.toml): finished with status 'done'\n  Created wheel for vizbin: filename=vizbin-0.7.0-0.editable-py3-none-any.whl size=14128 sha256=4cc480cff3181262822a6e3dd91a4cd5f67e0b5d237bff45d0621c34b318defa\n  Stored in directory: /tmp/pip-ephem-wheel-cache-jzk2syd4/wheels/06/9d/bb/96130c9f97456e5565fd0f7ba3cbcc70310905a8e203c0c1de\nSuccessfully built vizbin\nInstalling collected packages: vizbin\nSuccessfully installed vizbin-0.7.0\nINSTALL_OK\nBENCHMARK:pip_install_time_s:4.87\nTEST_FAIL:help:usage: vizbin [-h] [--no-hints] [--version]\n              {render,sweep,contact,animate,suggest,inspect,find,dump,chunks,inflate,checksum,diff,profile,infer,bmp,unbmp}\n              ...\n\nRender arbitrary bytes as images so hidden structure becomes visible. Take a\nblob, pretend it is an image, vary the lie until the truth starts to show.\n\npositional arguments:\n  {render,sweep,contact,animate,suggest,inspect,find,dump,chunks,inflate,checksum,diff,profile,infer,bmp,unbmp}\n    render              render one image\n    sweep               render several widths, one file each\n    contact             build a labelled contact sheet\n    animate             animate a width sweep\n    suggest             suggest informative widths\n    inspect             map offsets <-> pixels; read typed values\n    find                list every offset where a pattern occurs\n    dump                hex dump a byte range, or save it t"
+  }
+}
