@@ -1,0 +1,109 @@
+{
+  "app_name": "Undocumented Hacker News Features",
+  "url": "https://github.com/minimaxir/hacker-news-undocumented",
+  "scored_at": "2026-12-23T14:01:13.437Z",
+  "total_score": 60,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "The repository is 3225 days old and is not a fork, but it solves a known problem similar to hnapi and hackernews-client, making it an incremental improvement rather than a novel approach."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded in 13.1 seconds despite the lack of a PyPI package, indicating a reasonably simple setup."
+    },
+    "current_relevance": {
+      "score": 5,
+      "justification": "As a devtool-codegen library for the Hacker News API, it has modest relevance to current LLM workflows, fitting more into general developer tooling."
+    },
+    "differentiation": {
+      "score": 8,
+      "justification": "With 3910 stars it outpaces similar projects (347 and 417 stars) by an order of magnitude, offering unique undocumented‑feature extraction not found elsewhere."
+    },
+    "community": {
+      "score": 8,
+      "justification": "The project has 3910 stars, 25 contributors, and was updated 94 days ago, showing an active and sizable community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 1 tests passed (0%) and only basic run succeeded, indicating core functionality is not reliably demonstrated."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "The library lacks a PyPI package but provides a CLI and Python package with an MIT license, requiring manual installation steps."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No information on wiki, GitHub Pages, or README quality was provided, so evidence is insufficient."
+    },
+    "maturity": {
+      "score": 7,
+      "justification": "The repo is 3225 days old, has 119 forks and 34 open issues, and was updated 94 days ago, suggesting a mature but still evolving project."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "No comparative benchmark data were available; only raw install times were recorded, which are insufficient for performance assessment."
+    },
+    "hn_sentiment": {
+      "score": 7,
+      "justification": "Most comments express a balanced view, appreciating the strategy of keeping some features undocumented to deter abuse while recognizing the confusion and limited usefulness, leading to a generally positive yet critically minded sentiment."
+    }
+  },
+  "summary": "Undocumented Hacker News Features is a library and CLI that uncovers hidden endpoints of the Hacker News API, offering an extended SDK for developers. It is built as a Python package installable from source and also provides a command‑line interface, without requiring an API key. Developers needing deeper access to HN data beyond the official API would reach for this tool. It stands out with a large star count compared to peers, but its documentation and test coverage are weak, leading to usability concerns.",
+  "recommendation": "worth-watching",
+  "app_url": "https://github.com/minimaxir/hacker-news-undocumented",
+  "tool_url": "https://github.com/minimaxir/hacker-news-undocumented",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51022690",
+  "domain": "devtool",
+  "app_type": "devtool-codegen",
+  "enriched": {
+    "github": {
+      "stars": 3910,
+      "forks": 119,
+      "open_issues": 34,
+      "watchers": 3910,
+      "contributors": 25,
+      "license": "MIT",
+      "language": null,
+      "is_fork": false,
+      "days_since_update": 94,
+      "days_since_created": 3225,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": "Some of the hidden norms about Hacker News not otherwise covered in the Guidelines and the FAQ.",
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "hnapi",
+        "stars": 347,
+        "repo": "cheeaun/node-hnapi"
+      },
+      {
+        "name": "hackernews-client",
+        "stars": 417,
+        "repo": "the-road-to-learn-react/hackernews-client"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 1,
+    "sentiment": {
+      "score": 7,
+      "positive_signals": [
+        "Supports limited documentation to prevent abuse",
+        "Acknowledges usefulness of hidden features",
+        "Encourages transparency for certain features"
+      ],
+      "negative_signals": [
+        "Confusion over undocumented aspects",
+        "Concern over lack of clear guidelines",
+        "Limited usefulness noted"
+      ],
+      "justification": "Most comments express a balanced view, appreciating the strategy of keeping some features undocumented to deter abuse while recognizing the confusion and limited usefulness, leading to a generally positive yet critically minded sentiment.",
+      "comment_count": 16,
+      "hn_points": 34
+    }
+  }
+}
