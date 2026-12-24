@@ -1,0 +1,105 @@
+{
+  "app_name": "BUSE",
+  "url": "https://github.com/guilt/buse",
+  "scored_at": "2026-12-24T14:01:14.467Z",
+  "total_score": 46,
+  "scores": {
+    "novelty": {
+      "score": 4,
+      "justification": "Created 2 days ago and is not a fork, but similar tools like FUSE have 20,558 stars, indicating BUSE is only a minor variation."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Install succeeded in 22.6 seconds (<30s) and the package is available on PyPI."
+    },
+    "current_relevance": {
+      "score": 5,
+      "justification": "As a devtool-build for userspace block devices, it has moderate relevance to current developer tooling but does not address a major LLM workflow need."
+    },
+    "differentiation": {
+      "score": 3,
+      "justification": "BUSE has only 3 GitHub stars versus 20,558 for FUSE and offers no clear benchmark advantage; the only benchmark recorded is a clone time of 6.117 s."
+    },
+    "community": {
+      "score": 3,
+      "justification": "The repository has 3 stars, 1 contributor, and was updated today (0 days since last commit), indicating a very small community."
+    },
+    "ease_of_use": {
+      "score": 5,
+      "justification": "1 of 2 tests passed (50%) and install succeeded, meeting the ≥50% threshold for a moderate ease‑of‑use rating."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "A PyPI package exists and the project provides CLI, C API, and a Python wrapper, though the license is listed as NOASSERTION."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No data on wiki, GitHub Pages, or topic tags was provided, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 4,
+      "justification": "The repo is only 2 days old, has 0 forks and 0 open issues, indicating an early‑stage, alpha‑like maturity."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark reports a clone_time of 6.117 s but no comparative performance data, resulting in a neutral score."
+    }
+  },
+  "summary": "BUSE is a userspace block device driver framework for Linux that lets developers create block devices without kernel modules. It is built in Rust and exposed via a CLI, C API, and a Python wrapper packaged on PyPI. The tool is aimed at low‑level systems developers who need quick prototyping of block devices in userspace. It offers a modest novelty over existing FUSE‑based solutions but suffers from very limited community adoption and minimal performance evidence.",
+  "recommendation": "skip",
+  "app_url": "https://github.com/guilt/buse",
+  "tool_url": "https://github.com/guilt/buse",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51037202",
+  "domain": "devtool",
+  "app_type": "devtool-build",
+  "enriched": {
+    "github": {
+      "stars": 3,
+      "forks": 0,
+      "open_issues": 0,
+      "watchers": 3,
+      "contributors": 1,
+      "license": "NOASSERTION",
+      "language": "Rust",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 2,
+      "has_wiki": false,
+      "has_pages": false,
+      "description": "Cross-platform userspace block device framework (Linux ublk / macOS DiskImages / Windows Virtual Disk API / BSD vnode disks + NBD + iSCSI)",
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "FUSE",
+        "stars": 20558,
+        "repo": "krisk/Fuse"
+      },
+      {
+        "name": "bdev",
+        "stars": 9,
+        "repo": "DarekDan/Bdev.Net.Dns"
+      },
+      {
+        "name": "virtio-blk",
+        "stars": 2,
+        "repo": "PasqualeLivecchi/bdt-virtio-blk"
+      }
+    ],
+    "pypi": {
+      "exists": true,
+      "version": "0.4.1",
+      "summary": "buse: Stateless CLI for browser-use",
+      "requires_python": ">=3.12",
+      "license": "MIT License\n        \n        Copyright (c) 2026 rinvii\n        \n        Permission is hereby granted, free of charge, to any person obtaining a copy\n        of this software and associated documentation files (the \"Software\"), to deal\n        in the Software without restriction, including without limitation the rights\n        to use, copy, modify, merge, publish, distribute, sublicense, and/or sell\n        copies of the Software, and to permit persons to whom the Software is\n        furnished to do so, subject to the following conditions:\n        \n        The above copyright notice and this permission notice shall be included in all\n        copies or substantial portions of the Software.\n        \n        THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\n        IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\n        FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\n        AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\n        LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\n        OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\n        SOFTWARE.",
+      "home_page": null
+    },
+    "tests_passed": 1,
+    "tests_total": 2,
+    "sentiment": {
+      "score": null,
+      "reason": "no_comments"
+    }
+  }
+}
