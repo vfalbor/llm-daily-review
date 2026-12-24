@@ -1,0 +1,52 @@
+{
+  "app": {
+    "rank": 13,
+    "title": "Show HN: BUSE – Block Devices in Userspace",
+    "url": "https://github.com/guilt/buse",
+    "hn_url": "https://news.ycombinator.com/item?id=51037202",
+    "points": 4,
+    "comments": 0,
+    "author": "",
+    "age": "2026-12-24T13:12:45",
+    "scraped_at": "2026-12-24T14:00:02.730Z",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.95,
+    "domain": "devtool",
+    "app_type": "devtool-build",
+    "tool_url": "https://github.com/guilt/buse",
+    "description": "A userspace block device driver framework for Linux, allowing creation of block devices without kernel modules.",
+    "use_modes": [
+      "CLI",
+      "C API",
+      "Python wrapper"
+    ],
+    "similar_tools": [
+      "FUSE",
+      "bdev",
+      "virtio-blk"
+    ],
+    "proposed_tests": [
+      "git clone https://github.com/guilt/buse",
+      "make install",
+      "create a simple block device with buse-demo",
+      "mount it as a filesystem",
+      "write 1MiB data and verify integrity"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/guilt/buse"
+  },
+  "test_results": {
+    "run_id": "llm-review-1798120832667-h78c2",
+    "log_dir": "/tmp/llm-review-1798120832667-h78c2",
+    "install_success": true,
+    "install_time_s": 22.6,
+    "basic_run_success": true,
+    "tests_passed": 1,
+    "tests_total": 2,
+    "benchmark_notes": "BENCHMARK:clone_time_s:6.117",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nINSTALL_OK\nINSTALL_OK\nINSTALL_OK\nINSTALL_OK\nBENCHMARK:clone_time_s:6.117\nTEST_PASS:clone_repo\nTEST_FAIL:make_install:exception\nRUN_OK\n"
+  }
+}
