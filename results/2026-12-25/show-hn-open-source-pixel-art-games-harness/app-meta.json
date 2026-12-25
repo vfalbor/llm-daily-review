@@ -1,0 +1,51 @@
+{
+  "app": {
+    "rank": 6,
+    "title": "Show HN: Open-source Pixel Art games harness",
+    "url": "https://pixelart.studio/",
+    "hn_url": "https://news.ycombinator.com/item?id=51048456",
+    "points": 38,
+    "comments": 24,
+    "author": "",
+    "age": "2026-12-25T11:34:31",
+    "scraped_at": "2026-12-25T14:00:03.403Z",
+    "is_reviewable": true,
+    "tool_url": "https://pixelart.studio/",
+    "source_type": "tool",
+    "confidence": 0.88,
+    "domain": "web",
+    "app_type": "web-saas",
+    "description": "A web-based platform that allows users to create, edit, and publish pixel art games without needing to code, providing templates, asset libraries, and a community marketplace.",
+    "use_modes": [
+      "Browser UI"
+    ],
+    "similar_tools": [
+      "Construct 3",
+      "GameMaker Studio",
+      "GDevelop",
+      "Piskel"
+    ],
+    "proposed_tests": [
+      "Navigate to /login and verify account creation flow",
+      "Create a new project using a starter template and save it",
+      "Export the project as a web bundle and load it in a headless browser to measure load time",
+      "Publish the game to the platform and check that it appears in the public gallery",
+      "Use the API (if available) to programmatically retrieve published games and validate response format"
+    ],
+    "requires_api_key": false,
+    "is_open_source": false,
+    "repo_url": null
+  },
+  "test_results": {
+    "run_id": "llm-review-1798207279677-zyqao",
+    "log_dir": "/tmp/llm-review-1798207279677-zyqao",
+    "install_success": true,
+    "install_time_s": 11.2,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 5,
+    "benchmark_notes": "BENCHMARK:install_time_s:1.91\nBENCHMARK:npm_install_time_s:0.84\nBENCHMARK:vs_construct3_login_ratio:0.72",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nBENCHMARK:install_time_s:1.91\nINSTALL_OK\nBENCHMARK:npm_install_time_s:0.84\nINSTALL_OK\nTEST_FAIL:login_flow:HTTP Error 404: Not Found\nTEST_FAIL:create_project:Unknown format code 'f' for object of type 'str'\nTEST_FAIL:export_load:None\nTEST_FAIL:publish_gallery:HTTP Error 404: Not Found\nTEST_FAIL:api_retrieve:HTTP Error 404: Not Found\nBENCHMARK:vs_construct3_login_ratio:0.72\nRUN_OK\n"
+  }
+}
