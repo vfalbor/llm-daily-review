@@ -1,0 +1,53 @@
+{
+  "app": {
+    "rank": 1,
+    "title": "Ruby 4.1.0 Released",
+    "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+    "hn_url": "https://news.ycombinator.com/item?id=51049178",
+    "points": 61,
+    "comments": 12,
+    "author": "",
+    "age": "2026-12-25T13:10:21",
+    "scraped_at": "2026-12-25T14:00:03.399Z",
+    "is_reviewable": true,
+    "tool_url": "https://cache.ruby-lang.org/pub/ruby/4.1/ruby-4.1.0.tar.gz",
+    "source_type": "tool",
+    "confidence": 0.95,
+    "domain": "language",
+    "app_type": "lang-runtime",
+    "description": "New major release of the Ruby programming language runtime, featuring performance improvements, new syntax, and updated standard library.",
+    "use_modes": [
+      "CLI",
+      "REPL",
+      "Web Server"
+    ],
+    "similar_tools": [
+      "Ruby 3.1",
+      "Ruby 4.0",
+      "Node.js",
+      "Python"
+    ],
+    "proposed_tests": [
+      "Download and extract ruby-4.1.0.tar.gz",
+      "Run ruby -v to confirm version",
+      "Compile and execute a simple Ruby script (e.g., puts \"Hello\" )",
+      "Measure start-up time and memory usage compared to Ruby 3.1",
+      "Run a small benchmark suite (e.g., RubySpec) to compare performance"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/ruby/ruby"
+  },
+  "test_results": {
+    "run_id": "llm-review-1798207245854-j1pdb",
+    "log_dir": "/tmp/llm-review-1798207245854-j1pdb",
+    "install_success": true,
+    "install_time_s": 14.1,
+    "basic_run_success": true,
+    "tests_passed": 1,
+    "tests_total": 7,
+    "benchmark_notes": "BENCHMARK:download_time_s:5.402",
+    "error_log": "/app/test.py:49: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n  tar.extractall(path=download_dir)\n",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nBENCHMARK:download_time_s:5.402\nTEST_PASS:download_and_extract\nTEST_FAIL:build_ruby:[Errno 13] Permission denied: './configure'\nTEST_FAIL:version_check:[Errno 2] No such file or directory: '/opt/ruby4/bin/ruby'\nTEST_FAIL:hello_world:[Errno 2] No such file or directory: '/opt/ruby4/bin/ruby'\nTEST_FAIL:startup_time:[Errno 2] No such file or directory: '/opt/ruby4/bin/ruby'\nTEST_SKIP:compare_ruby3.1:Ruby 3.1 not found\nTEST_FAIL:simple_benchmark:[Errno 2] No such file or directory: '/opt/ruby4/bin/ruby'\nRUN_OK\n"
+  }
+}
