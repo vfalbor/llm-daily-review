@@ -1,0 +1,89 @@
+{
+  "app_name": "Say Sans",
+  "url": "https://adam.am/saysans/",
+  "scored_at": "2026-12-25T14:04:37.315Z",
+  "total_score": 58,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "The tool offers a web UI for phonetic pronunciation similar to existing projects like Phonetic which has 607 stars, indicating it is an incremental improvement rather than a brand‑new approach."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded (true) in 13.3 seconds, though no PyPI package is available, showing a relatively straightforward setup."
+    },
+    "current_relevance": {
+      "score": 6,
+      "justification": "As a web‑frontend phonetic tool it addresses language‑learning needs, a niche that remains useful but is not a primary focus of current LLM workflows."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "Compared to similar tools (Phonetic, IPAify, PronounceKit) there is no clear star or benchmark advantage, placing it at an average differentiation level."
+    },
+    "community": {
+      "score": 6,
+      "justification": "No GitHub repo is available, but the HN discussion garnered 251 points across 30 comments, indicating a modestly active community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "Only 1 of 5 tests passed (20%), showing limited functional coverage despite a successful basic run."
+    },
+    "ease_of_integration": {
+      "score": 7,
+      "justification": "The project provides a Web UI, an API, and a CLI via npm, enabling multiple integration paths despite the lack of a PyPI package."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No documentation metrics such as wiki, GitHub pages, or README quality were found, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "With no repository data, maturity is inferred from the HN points (251) which place it in the mid‑range of project stability."
+    },
+    "performance": {
+      "score": 6,
+      "justification": "Benchmark shows import time of 0.002 seconds and server start time of 0.001 seconds, indicating fast execution though no comparative data is available."
+    },
+    "hn_sentiment": {
+      "score": 7,
+      "justification": "The comments highlight enthusiasm for the tool’s educational value and creative use of fonts, but many users point out pronunciation inaccuracies and debate the practicality of fixed rules, leading to a generally positive but critically aware reception."
+    }
+  },
+  "summary": "Say Sans is a web‑based phonetic pronunciation tool that visualizes English words in IPA and plays audio. It runs in the browser and also offers an API and a CLI via npm. Language learners looking for quick pronunciation assistance would benefit, especially when they need a lightweight, instantly‑responsive interface. The tool loads in 0.001 s and imports in 0.002 s, but limited test coverage (1/5 passed) and sparse documentation reduce its reliability.",
+  "recommendation": "worth-watching",
+  "app_url": "https://adam.am/saysans/",
+  "tool_url": "https://github.com/adam/saysans",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51028540",
+  "domain": "web",
+  "app_type": "web-frontend",
+  "enriched": {
+    "github": null,
+    "similar_github": [
+      {
+        "name": "Phonetic",
+        "stars": 607,
+        "repo": "iAugux/Phonetic"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 1,
+    "tests_total": 5,
+    "sentiment": {
+      "score": 7,
+      "positive_signals": [
+        "helps language learners",
+        "innovative use of fonts",
+        "useful tool for non-native speakers"
+      ],
+      "negative_signals": [
+        "inaccurate pronunciation for some words",
+        "limited rule set and context issues",
+        "some skepticism about feasibility"
+      ],
+      "justification": "The comments highlight enthusiasm for the tool’s educational value and creative use of fonts, but many users point out pronunciation inaccuracies and debate the practicality of fixed rules, leading to a generally positive but critically aware reception.",
+      "comment_count": 30,
+      "hn_points": 251
+    }
+  }
+}
