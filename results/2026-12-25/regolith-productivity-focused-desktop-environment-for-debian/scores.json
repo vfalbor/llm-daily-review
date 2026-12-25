@@ -1,0 +1,99 @@
+{
+  "app_name": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+  "url": "https://regolith-desktop.com/",
+  "scored_at": "2026-12-25T14:03:35.398Z",
+  "total_score": 54,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "Days since creation and fork status are not provided, and no star count is available to compare against similar tools, so the novelty cannot be quantified."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Install succeeded in 8.1 seconds, well under the 30‑second threshold, and no external API key is required."
+    },
+    "current_relevance": {
+      "score": 7,
+      "justification": "As a devtool‑frontend desktop environment for Debian/Ubuntu, it addresses a common productivity niche in the current Linux tooling landscape."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "No star count or benchmark comparison is available; only the list of similar tools (i3, Sway, Xmonad) is known, leaving differentiation unquantified."
+    },
+    "community": {
+      "score": 4,
+      "justification": "HN points are 61 with 30 comments, placing it in the 50‑200 range which maps to a community score of 3‑4 per the rubric."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 2 tests passed (0%), which is below the 50% threshold for a higher rating."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "No PyPI package is available, but the tool offers CLI and configuration file modes; without an API the integration path is manual."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "GitHub repository data (wiki, pages, topics) is unavailable and no explicit documentation metrics were fetched, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "With only 61 HN points and no repository versioning information, the maturity falls into the 50‑200 HN‑point bracket, yielding a neutral score."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark reports an install_time_s of 0.92, but no comparative data to other desktop environments is provided, so a neutral score is used."
+    },
+    "hn_sentiment": {
+      "score": 7,
+      "justification": "The comments reflect a generally supportive tone with praise for the project’s vision and community interest, while some users question its distinct advantage over existing setups, leading to a moderately positive overall sentiment."
+    }
+  },
+  "summary": "Regolith is a lightweight tiling desktop environment built for Debian and Ubuntu that aims to boost productivity. It is delivered as a GUI desktop with optional command‑line configuration, and runs locally without needing external services. It is best suited for Linux power users who want a minimal, keyboard‑driven workspace. The project shows modest community interest (61 HN points) but lacks clear performance or documentation evidence, and its test suite reports no passing tests.",
+  "recommendation": "niche",
+  "app_url": "https://regolith-desktop.com/",
+  "tool_url": "https://github.com/regolith-desktop/regolith-desktop",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51046821",
+  "domain": "devtool",
+  "app_type": "devtool-frontend",
+  "enriched": {
+    "github": null,
+    "similar_github": [
+      {
+        "name": "i3",
+        "stars": 10655,
+        "repo": "i3/i3"
+      },
+      {
+        "name": "Sway",
+        "stars": 61283,
+        "repo": "FuelLabs/sway"
+      },
+      {
+        "name": "Xmonad",
+        "stars": 3622,
+        "repo": "xmonad/xmonad"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 2,
+    "sentiment": {
+      "score": 7,
+      "positive_signals": [
+        "Clear vision of a lightweight tiling desktop",
+        "Positive references to Noctalia and similar tools",
+        "Community interest in Debian/Ubuntu adaptation"
+      ],
+      "negative_signals": [
+        "Mixed views on usefulness vs GNOME",
+        "Concerns over complexity and lack of unique value",
+        "Some skepticism about tiling benefits"
+      ],
+      "justification": "The comments reflect a generally supportive tone with praise for the project’s vision and community interest, while some users question its distinct advantage over existing setups, leading to a moderately positive overall sentiment.",
+      "comment_count": 30,
+      "hn_points": 61
+    }
+  }
+}
