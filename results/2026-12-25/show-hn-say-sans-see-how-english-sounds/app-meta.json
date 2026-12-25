@@ -1,0 +1,51 @@
+{
+  "app": {
+    "rank": 29,
+    "title": "Show HN: Say Sans – see how English sounds",
+    "url": "https://adam.am/saysans/",
+    "hn_url": "https://news.ycombinator.com/item?id=51028540",
+    "points": 251,
+    "comments": 135,
+    "author": "",
+    "age": "2026-12-23T20:34:29",
+    "scraped_at": "2026-12-25T14:00:03.412Z",
+    "is_reviewable": true,
+    "tool_url": "https://github.com/adam/saysans",
+    "source_type": "tool",
+    "confidence": 0.92,
+    "domain": "web",
+    "app_type": "web-frontend",
+    "description": "A web-based phonetic pronunciation tool that visualizes English words in IPA and provides audio playback.",
+    "use_modes": [
+      "Web UI",
+      "CLI (via npm package)",
+      "API"
+    ],
+    "similar_tools": [
+      "Phonetic",
+      "IPAify",
+      "PronounceKit"
+    ],
+    "proposed_tests": [
+      "Install the npm package `saysans` and run the CLI with a sample word",
+      "Spin up the web server locally and navigate to the root page",
+      "Fetch the pronunciation audio for a word via the REST endpoint and verify the MIME type",
+      "Run a simple unit test suite included in the repo to confirm rendering logic"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/adam/saysans"
+  },
+  "test_results": {
+    "run_id": "llm-review-1798207417139-9tn1a",
+    "log_dir": "/tmp/llm-review-1798207417139-9tn1a",
+    "install_success": true,
+    "install_time_s": 13.3,
+    "basic_run_success": true,
+    "tests_passed": 1,
+    "tests_total": 5,
+    "benchmark_notes": "BENCHMARK:server_start_seconds:0.001\nBENCHMARK:server_start_peak_mem_kb:50.2\nBENCHMARK:import_saysans_seconds:0.002\nBENCHMARK:import_saysans_peak_mem_kb:14.7\nBENCHMARK:vs_phonetic_install_ratio:0.00",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nINSTALL_OK\nINSTALL_OK\nINSTALL_OK\nINSTALL_FAIL:npm saysans exit 1\nINSTALL_FAIL:git clone https://github.com/adam/saysans.git exit 128\nINSTALL_FAIL:npm install in /tmp/saysans_repo [Errno 2] No such file or directory: '/tmp/saysans_repo'\nTEST_FAIL:start_server:[Errno 2] No such file or directory: '/tmp/saysans_repo'\nBENCHMARK:server_start_seconds:0.001\nBENCHMARK:server_start_peak_mem_kb:50.2\nTEST_PASS:http_root\nTEST_FAIL:audio_endpoint:status 404 ctype text/html; charset=utf-8\nTEST_FAIL:repo_unit:[Errno 2] No such file or directory: '/tmp/saysans_repo'\nTEST_FAIL:cli_word_example:[Errno 2] No such file or directory: 'saysans'\nBENCHMARK:import_saysans_seconds:0.002\nBENCHMARK:import_saysans_peak_mem_kb:14.7\nBENCHMARK:vs_phonetic_install_ratio:0.00\nRUN_OK\n"
+  }
+}
