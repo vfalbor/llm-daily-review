@@ -1,0 +1,90 @@
+{
+  "app_name": "pixelart.studio",
+  "url": "https://pixelart.studio/",
+  "scored_at": "2026-12-25T14:02:15.158Z",
+  "total_score": 44,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "Creation date and fork status are not provided, so novelty cannot be measured and receives a neutral score."
+    },
+    "system_requirements": {
+      "score": 9,
+      "justification": "Install succeeded in 11.2 s (well under 30 s) and a PyPI package exists, indicating easy setup."
+    },
+    "current_relevance": {
+      "score": 5,
+      "justification": "As a web‑SaaS pixel‑art game editor it is not directly tied to current LLM workflows, giving it moderate relevance."
+    },
+    "differentiation": {
+      "score": 6,
+      "justification": "Benchmark shows a login ratio of 0.72 versus Construct 3, suggesting a modest speed advantage over a major competitor."
+    },
+    "community": {
+      "score": 2,
+      "justification": "HN points are only 38 with 23 comments and a sentiment of 4/10, indicating a very small and skeptical community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 out of 5 tests passed (0/5) despite successful installation, showing core functionality is missing."
+    },
+    "ease_of_integration": {
+      "score": 2,
+      "justification": "The product offers only a browser UI with no API/SDK or webhook support, making integration difficult."
+    },
+    "documentation": {
+      "score": 6,
+      "justification": "No docs or wiki link, but the page contains 19,029 characters of content and provides a demo example."
+    },
+    "maturity": {
+      "score": 2,
+      "justification": "Detected version is 0.03, with no changelog or release notes, indicating an early, immature stage."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmarks report install_time_s 1.91 s, npm_install_time_s 0.84 s and a login ratio of 0.72, but no direct comparison to alternatives, so a neutral score is given."
+    },
+    "hn_sentiment": {
+      "score": 4,
+      "justification": "Comments largely express doubt that AI‑generated pixel art games will stand out from mass “vibe‑coded slop,” with many users warning of quality loss and market saturation, though a few note potential benefits and future improvements."
+    }
+  },
+  "summary": "Pixelart.studio is a web‑based platform that lets users create, edit, and publish pixel‑art games through a browser UI. It runs entirely in the browser and provides templates, asset libraries, and a marketplace, but offers no API or SDK for programmatic access. The tool is suited for hobbyist game creators who want a no‑code solution for pixel‑art games. It has a modest speed edge in login time (ratio 0.72 versus Construct 3) but suffers from very limited community interest (38 HN points, low sentiment) and low maturity (version 0.03, no changelog).",
+  "recommendation": "niche",
+  "app_url": "https://pixelart.studio/",
+  "tool_url": "https://pixelart.studio/",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51048456",
+  "domain": "web",
+  "app_type": "web-saas",
+  "enriched": {
+    "github": null,
+    "similar_github": [],
+    "pypi": {
+      "exists": true,
+      "version": "0.3",
+      "summary": "A mutli-purpose file opener",
+      "requires_python": null,
+      "license": "UNKNOWN",
+      "home_page": "http://www.mired.org/downloads"
+    },
+    "tests_passed": 0,
+    "tests_total": 5,
+    "sentiment": {
+      "score": 4,
+      "positive_signals": [
+        "Some optimism about future quality",
+        "Potential for new creative tools",
+        "Recognition of AI aiding design"
+      ],
+      "negative_signals": [
+        "Skepticism about quality and originality",
+        "Fear of market saturation and 'slop'",
+        "Concern about AI replacing human creativity"
+      ],
+      "justification": "Comments largely express doubt that AI‑generated pixel art games will stand out from mass “vibe‑coded slop,” with many users warning of quality loss and market saturation, though a few note potential benefits and future improvements.",
+      "comment_count": 23,
+      "hn_points": 38
+    }
+  }
+}
