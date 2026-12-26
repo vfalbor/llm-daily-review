@@ -1,0 +1,119 @@
+{
+  "app_name": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+  "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+  "scored_at": "2026-12-26T14:01:15.876Z",
+  "total_score": 66,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "Created 105 days ago and is not a fork, but similar ESPHome/LVGL integrations already exist, indicating an incremental improvement."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded in 17.7 seconds (under 30 s) despite lacking a PyPI package, showing a relatively simple setup."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "As a devtool for Home Assistant touch‑screen integration, it addresses a common smart‑home need in today's LLM‑enhanced automation workflows."
+    },
+    "differentiation": {
+      "score": 9,
+      "justification": "The repository has 1,791 stars versus 0 stars for the listed similar integration, giving it a clear advantage; benchmark ratios (0.80, 0.78) also suggest comparable resource usage."
+    },
+    "community": {
+      "score": 9,
+      "justification": "The project has 1,791 stars, 14 contributors, and was updated today (0 days since last commit), indicating an active community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 1 tests passed (0%) and although install succeeded, the failing test indicates core functionality is not reliably verified."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "The tool provides both CLI and Web UI modes and is licensed AGPL‑3.0, but no PyPI package exists, requiring manual integration."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No explicit data on wiki, GitHub Pages, or topic tags was provided, so documentation quality cannot be assessed."
+    },
+    "maturity": {
+      "score": 6,
+      "justification": "The repo is 105 days old with 300 forks and 159 open issues, showing moderate maturity but still early in its lifecycle."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark output shows memory usage (≈3,900 KB) and ratio metrics (0.80, 0.78) but no comparative data to alternatives, so a neutral score is assigned."
+    },
+    "hn_sentiment": {
+      "score": 7,
+      "justification": "Comments largely praise the project’s stability, ease of use and low-cost hardware options, while a minority voice questions the need for screens and highlights cost and availability issues."
+    }
+  },
+  "summary": "This is a Home Assistant component that adds touch‑screen support via ESPHome and LVGL, allowing embedded displays for smart‑home control. It is built as a Python‑based devtool offering both CLI and Web UI interfaces, released under AGPL‑3.0. It targets Home Assistant users who want low‑cost, customizable touch‑screen dashboards. The project’s strong community signal (1,791 stars) and clear differentiation from zero‑star alternatives are its strengths, while limited test coverage and lack of a PyPI package are notable drawbacks.",
+  "recommendation": "worth-watching",
+  "app_url": "https://github.com/MaxGramser/homeassistant_espscreen",
+  "tool_url": "https://github.com/MaxGramser/homeassistant_espscreen",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51059526",
+  "domain": "devtool",
+  "app_type": "devtool-codegen",
+  "enriched": {
+    "github": {
+      "stars": 1791,
+      "forks": 300,
+      "open_issues": 159,
+      "watchers": 1791,
+      "contributors": 14,
+      "license": "AGPL-3.0",
+      "language": "Python",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 105,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": "Tessera: beautiful, easy touch screens for Home Assistant on affordable ESP32 panels, 2.8 to 10.1 inch (CYD, Guition, Waveshare). Drag-and-drop editor, no YAML, no MQTT.",
+      "topics": [
+        "cyd",
+        "esp32",
+        "esp32-2432s028r",
+        "esp32-p4",
+        "esp32-s3",
+        "esphome",
+        "guition",
+        "hass-addon",
+        "home-assistant",
+        "home-automation",
+        "iot",
+        "lvgl",
+        "smart-home",
+        "touchscreen",
+        "waveshare"
+      ]
+    },
+    "similar_github": [
+      {
+        "name": "Home Assistant ESPHome integration",
+        "stars": 0,
+        "repo": "Conan1231/APL_ESPHome_HomeAssistant_Integration_ESP32-S3"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 1,
+    "sentiment": {
+      "score": 7,
+      "positive_signals": [
+        "promising & stable solution",
+        "easy to hack and customize",
+        "low cost hardware options"
+      ],
+      "negative_signals": [
+        "cost and hardware availability concerns",
+        "some skepticism about necessity of screens"
+      ],
+      "justification": "Comments largely praise the project’s stability, ease of use and low-cost hardware options, while a minority voice questions the need for screens and highlights cost and availability issues.",
+      "comment_count": 22,
+      "hn_points": 118
+    }
+  }
+}
