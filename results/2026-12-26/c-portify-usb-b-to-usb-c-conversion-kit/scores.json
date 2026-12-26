@@ -1,0 +1,104 @@
+{
+  "app_name": "C-Portify: USB-B to USB-C conversion kit",
+  "url": "https://github.com/1c3d1v3r/C-Portify",
+  "scored_at": "2026-12-26T14:02:13.435Z",
+  "total_score": 48,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "The repo is 377 days old, is not a fork, and implements a hardware adapter that already exists in similar products, indicating an incremental rather than breakthrough contribution."
+    },
+    "system_requirements": {
+      "score": 5,
+      "justification": "Installation succeeded in 15.8 s but there is no PyPI package, implying moderate setup complexity for a hardware/firmware build."
+    },
+    "current_relevance": {
+      "score": 5,
+      "justification": "As a hardware‑IoT USB conversion kit it addresses a niche need but does not align directly with the dominant LLM workflow trends."
+    },
+    "differentiation": {
+      "score": 3,
+      "justification": "With 349 GitHub stars it trails the closest alternative C‑Port (2,885 stars) and its benchmark clone time (0.918 s) is slower than the baseline (0.271 s), offering little advantage."
+    },
+    "community": {
+      "score": 5,
+      "justification": "The project has 349 stars, a single contributor, and has not been updated for 354 days, showing a modest but not active community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "Only 2 of 6 tests passed (33 %), indicating that core functionality is unreliable and the user experience is likely confusing."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "There is no PyPI package and no declared license; integration relies on manual hardware assembly and firmware flashing, requiring custom glue code."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No wiki, GitHub Pages, or topic tags were found, and the README provides only minimal instructions, so evidence is insufficient for a higher score."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "The repository is 377 days old with 14 forks and zero open issues, but the lack of recent commits (354 days) suggests an early‑stage, not fully stable release."
+    },
+    "performance": {
+      "score": 3,
+      "justification": "Benchmark shows the clone time of 0.918 s is slower than the baseline 0.271 s, offering no performance advantage over comparable tools."
+    },
+    "hn_sentiment": {
+      "score": 7,
+      "justification": "The comments show general enthusiasm for the ease of converting USB‑B to USB‑C and the potential for legacy device use, but several users highlight robustness issues with USB‑C ports and the extra design effort required for proper pull‑down resistors, indicating constructive criticism rather than outright hostility."
+    }
+  },
+  "summary": "C‑Portify is an open‑source kit that lets you build a USB‑B to USB‑C adapter using provided PCB designs and firmware. It runs locally on hardware and requires manual assembly rather than a simple package install. The kit is suited for hobbyists needing legacy USB‑B connectivity for newer USB‑C devices. While community members appreciate its broad compatibility, the project suffers from slow performance, outdated code, and limited documentation.",
+  "recommendation": "skip",
+  "app_url": "https://github.com/1c3d1v3r/C-Portify",
+  "tool_url": "https://github.com/1c3d1v3r/C-Portify",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51047663",
+  "domain": "hardware",
+  "app_type": "hardware-iot",
+  "enriched": {
+    "github": {
+      "stars": 349,
+      "forks": 14,
+      "open_issues": 0,
+      "watchers": 349,
+      "contributors": 1,
+      "license": "none",
+      "language": null,
+      "is_fork": false,
+      "days_since_update": 354,
+      "days_since_created": 377,
+      "has_wiki": false,
+      "has_pages": false,
+      "description": "USB-B to USB-C conversion kit",
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "C-Port",
+        "stars": 2885,
+        "repo": "iRaul/creative-portfolios"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 2,
+    "tests_total": 6,
+    "sentiment": {
+      "score": 7,
+      "positive_signals": [
+        "simple conversion",
+        "wide compatibility",
+        "useful for legacy devices"
+      ],
+      "negative_signals": [
+        "connector robustness concerns",
+        "design complexity with pull‑downs",
+        "mixed comments on quality"
+      ],
+      "justification": "The comments show general enthusiasm for the ease of converting USB‑B to USB‑C and the potential for legacy device use, but several users highlight robustness issues with USB‑C ports and the extra design effort required for proper pull‑down resistors, indicating constructive criticism rather than outright hostility.",
+      "comment_count": 30,
+      "hn_points": 242
+    }
+  }
+}
