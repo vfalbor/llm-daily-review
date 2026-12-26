@@ -1,0 +1,50 @@
+{
+  "app": {
+    "rank": 19,
+    "title": "C-Portify: USB-B to USB-C conversion kit",
+    "url": "https://github.com/1c3d1v3r/C-Portify",
+    "hn_url": "https://news.ycombinator.com/item?id=51047663",
+    "points": 242,
+    "comments": 78,
+    "author": "",
+    "age": "2026-12-25T09:12:35",
+    "scraped_at": "2026-12-26T14:00:02.614Z",
+    "is_reviewable": true,
+    "tool_url": "https://github.com/1c3d1v3r/C-Portify",
+    "source_type": "tool",
+    "confidence": 0.94,
+    "domain": "hardware",
+    "app_type": "hardware-iot",
+    "description": "A USB‑B to USB‑C adapter kit that can be built from a PCB and firmware provided in the repository.",
+    "use_modes": [
+      "Hardware",
+      "Firmware"
+    ],
+    "similar_tools": [
+      "USB-C to USB-A adapters",
+      "USB-C to Lightning adapters",
+      "C-Port"
+    ],
+    "proposed_tests": [
+      "Verify that the firmware builds with the provided Makefile",
+      "Flash the firmware onto a microcontroller and confirm USB enumeration",
+      "Connect a USB‑B device through the kit and ensure data transfer works",
+      "Measure power draw and compare against specifications"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/1c3d1v3r/C-Portify"
+  },
+  "test_results": {
+    "run_id": "llm-review-1798293677442-z6akp",
+    "log_dir": "/tmp/llm-review-1798293677442-z6akp",
+    "install_success": true,
+    "install_time_s": 15.8,
+    "basic_run_success": true,
+    "tests_passed": 2,
+    "tests_total": 6,
+    "benchmark_notes": "BENCHMARK:clone_time_s:0.918\nBENCHMARK:source_files_count:26\nBENCHMARK:src_.md_count:1\nBENCHMARK:src_.jpg_count:2\nBENCHMARK:src_.png_count:3\nBENCHMARK:src_.txt_count:1\nBENCHMARK:src_.zip_count:2\nBENCHMARK:src_.xlsx_count:1\nBENCHMARK:src_.idx_count:1\nBENCHMARK:src_.rev_count:1\nBENCHMARK:src_.pack_count:1\nBENCHMARK:src_.sample_count:13\nBENCHMARK:baseline_clone_time_s:0.271",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK | git\nINSTALL_OK | make\nINSTALL_OK | gcc\nINSTALL_OK | musl-dev\nINSTALL_OK | python3\nINSTALL_OK | py3-pip\nBENCHMARK:clone_time_s:0.918\nTEST_PASS:clone_repo\nBENCHMARK:source_files_count:26\nBENCHMARK:src_.md_count:1\nBENCHMARK:src_.jpg_count:2\nBENCHMARK:src_.png_count:3\nBENCHMARK:src_.txt_count:1\nBENCHMARK:src_.zip_count:2\nBENCHMARK:src_.xlsx_count:1\nBENCHMARK:src_.idx_count:1\nBENCHMARK:src_.rev_count:1\nBENCHMARK:src_.pack_count:1\nBENCHMARK:src_.sample_count:13\nTEST_PASS:count_sources\nTEST_FAIL:build_firmware:Makefile not found\nTEST_FAIL:run_python_examples:No Python examples found\nBENCHMARK:baseline_clone_time_s:0.271\nTEST_FAIL:baseline_compare:Baseline Makefile missing\nTEST_FAIL:import_time_benchmark:No Python package found\nRUN_OK\n"
+  }
+}
