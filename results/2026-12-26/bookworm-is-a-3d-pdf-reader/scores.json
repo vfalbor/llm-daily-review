@@ -1,0 +1,119 @@
+{
+  "app_name": "Bookworm is a 3D PDF reader",
+  "url": "https://github.com/resarytrew/bookworm",
+  "scored_at": "2026-12-26T14:03:19.894Z",
+  "total_score": 37,
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "justification": "The repo was created today (0 days since created) and is not a fork, but similar 3D PDF viewers already exist (pdf.js, Glance 3D, PDFTron), making it a near‑duplicate."
+    },
+    "system_requirements": {
+      "score": 2,
+      "justification": "Installation failed (install_success = false) despite a short install time of 7 s and a PyPI package being available."
+    },
+    "current_relevance": {
+      "score": 2,
+      "justification": "As a desktop 3D PDF viewer it addresses a niche UI need rather than a core AI/LLM workflow, giving it low relevance to current LLM ecosystems."
+    },
+    "differentiation": {
+      "score": 4,
+      "justification": "The project has only 50 GitHub stars compared with far more popular alternatives, and no benchmark data; its only differentiator is the 3D page‑flipping UI."
+    },
+    "community": {
+      "score": 4,
+      "justification": "The repository has 50 stars, a single contributor, and was updated today (0 days since last commit), indicating a very small but currently active community."
+    },
+    "ease_of_use": {
+      "score": 2,
+      "justification": "No tests were executed (0/0) and the basic run also failed, showing that core functionality does not work out‑of‑the‑box."
+    },
+    "ease_of_integration": {
+      "score": 3,
+      "justification": "A PyPI package exists (v0.2.1) but the app is GUI‑only, provides no API, and lacks a license, making programmatic integration difficult."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No information on wiki, GitHub Pages, or topics was provided, so neutral evidence leads to a default score of 5."
+    },
+    "maturity": {
+      "score": 3,
+      "justification": "The repository was created today (0 days) with only 2 forks and 0 open issues, indicating an early‑stage project."
+    },
+    "performance": {
+      "score": 3,
+      "justification": "No benchmark lines were emitted by the test runner and no performance claims appear in the repo, so a conservative average score of 3 is assigned."
+    },
+    "hn_sentiment": {
+      "score": 7,
+      "justification": "The comments reflect generally positive reception with appreciation for the 3D page-flipping and reflowed text, while a few users point out noise issues and missing format support, leading to a moderately positive overall score."
+    }
+  },
+  "summary": "Bookworm is a lightweight desktop application that displays PDFs with a 3D page‑flipping interface. It is built as a TypeScript GUI program distributed via PyPI, but offers no API or headless mode. It is suited for users who want a novel visual reading experience for PDFs on their own machine. While reviewers praise the 3D effects, the installer fails, documentation is sparse, and the project is brand new with only 50 stars, limiting its practicality.",
+  "recommendation": "niche",
+  "app_url": "https://github.com/resarytrew/bookworm",
+  "tool_url": "https://github.com/resarytrew/bookworm",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51058093",
+  "domain": "other",
+  "app_type": "app",
+  "enriched": {
+    "github": {
+      "stars": 50,
+      "forks": 2,
+      "open_issues": 0,
+      "watchers": 50,
+      "contributors": 1,
+      "license": "none",
+      "language": "TypeScript",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 0,
+      "has_wiki": true,
+      "has_pages": true,
+      "description": "Bookworm is a 3D PDF reader with realistic page turns, handwritten annotations, adjustable lighting and a browser-local bookshelf.",
+      "topics": [
+        "annotations",
+        "bookworm",
+        "ebook-reader",
+        "github-pages",
+        "indexeddb",
+        "nextjs",
+        "page-flip",
+        "pdf-reader",
+        "pdfjs",
+        "react",
+        "threejs",
+        "typescript",
+        "webgl"
+      ]
+    },
+    "similar_github": [],
+    "pypi": {
+      "exists": true,
+      "version": "0.2.1",
+      "summary": "Text analysis api",
+      "requires_python": null,
+      "license": "Apache 2.0",
+      "home_page": "https://github.com/crawlica/bookworm-client"
+    },
+    "tests_passed": 0,
+    "tests_total": 0,
+    "sentiment": {
+      "score": 7,
+      "positive_signals": [
+        "Enjoyable page flipping and 3D reading experience",
+        "Reflowed text mode for better readability",
+        "Positive community feedback on design"
+      ],
+      "negative_signals": [
+        "Audio noise perceived too loud",
+        "Limited format support (no EPUB, GIFs)",
+        "Some users prefer traditional 2D readers"
+      ],
+      "justification": "The comments reflect generally positive reception with appreciation for the 3D page-flipping and reflowed text, while a few users point out noise issues and missing format support, leading to a moderately positive overall score.",
+      "comment_count": 16,
+      "hn_points": 54
+    }
+  }
+}
