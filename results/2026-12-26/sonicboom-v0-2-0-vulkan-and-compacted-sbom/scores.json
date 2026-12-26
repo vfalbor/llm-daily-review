@@ -1,0 +1,83 @@
+{
+  "app_name": "SonicBoom-v0.2.0",
+  "url": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
+  "scored_at": "2026-12-26T14:04:28.076Z",
+  "total_score": 49,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "No creation date, fork status, or comparison data were available, so a neutral score is assigned."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded (install_success true) in 15.2 seconds, indicating a reasonably simple setup despite the lack of a PyPI package."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "As a devtool-cli for generating SBOMs and security analysis, it aligns with the current focus on supply-chain security in LLM and software tooling ecosystems."
+    },
+    "differentiation": {
+      "score": 4,
+      "justification": "The tool has no reported stars or benchmarks, while similar tools (syft, grype, trivy) have 10k‑41k stars, suggesting limited distinctive advantage."
+    },
+    "community": {
+      "score": 2,
+      "justification": "No GitHub repository was detected, so there are zero stars, contributors, or recent activity to indicate a community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 3 tests passed and the basic run failed, placing it below the 50% pass threshold."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "The tool offers CLI and API use modes but lacks a PyPI package, giving it a moderate integration capability."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No GitHub repo, wiki, or GitHub Pages were found; documentation details are unavailable, so a neutral score is used."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "Without repository data (creation date, forks, issues) no maturity signals are present, resulting in a neutral score."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "No benchmark lines were provided, so a default neutral score is applied."
+    }
+  },
+  "summary": "SonicBoom-v0.2.0 is a lightweight Vulkan‑based CLI and API tool that creates Software Bill of Materials and runs security analysis on binaries. It is built as a native executable without a PyPI package and runs locally without needing an API key. The tool is suited for security engineers needing quick SBOM generation in DevSecOps pipelines. While it installs quickly, its lack of community activity, documentation, and benchmarked performance are notable drawbacks.",
+  "recommendation": "niche",
+  "app_url": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
+  "tool_url": "https://github.com/hardenedvault/sonicboom",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51058253",
+  "domain": "devtool",
+  "app_type": "devtool-cli",
+  "enriched": {
+    "github": null,
+    "similar_github": [
+      {
+        "name": "syft",
+        "stars": 10129,
+        "repo": "anchore/syft"
+      },
+      {
+        "name": "grype",
+        "stars": 13549,
+        "repo": "anchore/grype"
+      },
+      {
+        "name": "trivy",
+        "stars": 41406,
+        "repo": "aquasecurity/trivy"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 3,
+    "sentiment": {
+      "score": null,
+      "reason": "no_comments"
+    }
+  }
+}
