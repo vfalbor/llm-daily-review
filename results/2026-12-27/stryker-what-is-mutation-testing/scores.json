@@ -1,83 +1,121 @@
 {
-  "app_name": "Stryker Mutator",
+  "app_name": "Stryker – What is mutation testing?",
   "url": "https://stryker-mutator.io/docs/",
-  "scored_at": "2026-12-27T14:05:17.396Z",
-  "total_score": 50,
+  "scored_at": "2026-12-27T14:07:06.020Z",
+  "total_score": 61,
   "scores": {
     "novelty": {
-      "score": 5,
-      "justification": "No creation date or fork information is available, so novelty cannot be assessed beyond a neutral default."
+      "score": 6,
+      "justification": "The repository is 3126 days old and is not a fork, indicating it is an established project but not a novel approach compared to existing mutation testing tools."
     },
     "system_requirements": {
-      "score": 5,
-      "justification": "Installation succeeded but took 43.2 seconds and the tool is not available on PyPI, indicating moderate setup complexity."
+      "score": 8,
+      "justification": "Install succeeded in 12.4 seconds and required no API key, showing a simple setup despite lacking a PyPI package."
     },
     "current_relevance": {
-      "score": 6,
-      "justification": "As a devtool-testing utility it addresses a niche need for mutation testing of AI‑generated unit tests, fitting current LLM workflow pain points."
+      "score": 7,
+      "justification": "As a devtool-testing utility for .NET, it aligns with current developer needs for robust test coverage, fitting the devtool landscape."
     },
     "differentiation": {
-      "score": 4,
-      "justification": "No star counts or direct benchmark comparisons to similar tools (Pitest, Mutant, Jester, Randoop) are available, so differentiation appears limited."
+      "score": 6,
+      "justification": "With 2,170 stars it trails Pest (11,816 stars) but outpaces Jest-Mutation (1 star) and slightly exceeds Pitest (1,909 stars); benchmark vs_pest_ratio of 1.15 shows modest performance difference."
     },
     "community": {
-      "score": 3,
-      "justification": "There is no public GitHub repository; HN points are 67, which places community engagement in the low‑medium range."
+      "score": 8,
+      "justification": "The project has 2,170 stars, 166 contributors, and was updated just 1 day ago, indicating an active community."
     },
     "ease_of_use": {
-      "score": 3,
-      "justification": "0 of 2 tests passed (0/2) and installation succeeded, indicating core functionality is not reliably verified."
+      "score": 4,
+      "justification": "Only 1 out of 4 tests passed (25%), reflecting limited functional coverage in the automated QA suite."
     },
     "ease_of_integration": {
-      "score": 3,
-      "justification": "The tool offers only CLI/IDE modes, has no API/SDK, and no PyPI package, making integration into pipelines difficult."
+      "score": 6,
+      "justification": "The tool is available via CLI and IDE integration with an Apache-2.0 license, but lacks a package manager install like PyPI, requiring manual setup."
     },
     "documentation": {
-      "score": 7,
-      "justification": "The website provides a docs link (true), examples (true), and 2,825 characters of content, suggesting reasonably thorough documentation."
+      "score": 5,
+      "justification": "No explicit data on wiki, GitHub pages, or topic counts was provided, so a neutral score is assigned."
     },
     "maturity": {
       "score": 7,
-      "justification": "The detected version is 3.10.2, indicating a mature release despite the absence of a changelog."
+      "justification": "The repository is 3126 days old, has 281 forks and 217 open issues, suggesting a mature but actively evolving project."
     },
     "performance": {
       "score": 5,
-      "justification": "Benchmarks show install times of 0.67 s (apk) and 1.2 s (npm) with no comparative data, so performance is treated as average."
+      "justification": "Benchmarks show a run time of 0.13 ms and a vs_pest_ratio of 1.15, indicating comparable but not superior performance to alternatives."
     },
     "hn_sentiment": {
       "score": 6,
-      "justification": "Comments praise mutation testing for revealing weak AI tests and hidden bugs, but raise concerns about its long execution time, perceived overkill, and brittleness with refactors."
+      "justification": "Comments praise mutation testing for uncovering weak or missing tests and its utility with AI-generated tests, yet several users point to long runtimes, brittleness, and a perception of overkill for typical projects."
     }
   },
-  "summary": "Stryker Mutator is a mutation testing framework that injects bugs into .NET, JavaScript, and TypeScript code to evaluate unit‑test quality. It runs as a CLI tool with IDE integration and is not distributed via PyPI. The tool is suited for developers who need deep test‑quality analysis, especially when assessing AI‑generated tests. Documentation is solid with guides and examples, but integration is limited to command‑line use and performance claims are modest.",
-  "recommendation": "niche",
+  "summary": "Stryker is a mutation testing framework for .NET that injects code changes to evaluate test effectiveness. It runs as a CLI tool and integrates with IDEs, relying on the Apache-2.0 licensed codebase. Developers seeking deeper test coverage in C# projects will find it useful, especially given its active community and extensive contributor base. Its strength lies in detailed mutation analysis, while the limited test pass rate and modest performance advantage are notable drawbacks.",
+  "recommendation": "worth-watching",
   "app_url": "https://stryker-mutator.io/docs/",
-  "tool_url": "https://stryker-mutator.io/",
+  "tool_url": "https://github.com/stryker-mutator/stryker-net",
   "source_type": "tool",
   "hn_url": "https://news.ycombinator.com/item?id=51071138",
   "domain": "devtool",
   "app_type": "devtool-testing",
   "enriched": {
-    "github": null,
-    "similar_github": [],
+    "github": {
+      "stars": 2170,
+      "forks": 281,
+      "open_issues": 217,
+      "watchers": 2170,
+      "contributors": 166,
+      "license": "Apache-2.0",
+      "language": "C#",
+      "is_fork": false,
+      "days_since_update": 1,
+      "days_since_created": 3126,
+      "has_wiki": false,
+      "has_pages": false,
+      "description": "Mutation testing for .NET core and .NET framework!",
+      "topics": [
+        "dotnet-core",
+        "dotnet-framework",
+        "dotnet-stryker",
+        "hacktoberfest",
+        "mutation-testing",
+        "stryker"
+      ]
+    },
+    "similar_github": [
+      {
+        "name": "Pest",
+        "stars": 11816,
+        "repo": "pestphp/pest"
+      },
+      {
+        "name": "Jest-Mutation",
+        "stars": 1,
+        "repo": "Alexddsilva/mutationalTestingJest"
+      },
+      {
+        "name": "Pitest",
+        "stars": 1909,
+        "repo": "hcoles/pitest"
+      }
+    ],
     "pypi": null,
-    "tests_passed": 0,
-    "tests_total": 2,
+    "tests_passed": 1,
+    "tests_total": 4,
     "sentiment": {
       "score": 6,
       "positive_signals": [
-        "Highlights weaknesses in AI-generated tests",
-        "Provides deeper insight into test quality",
-        "Can uncover hidden bugs in critical code"
+        "Identifies weak tests",
+        "Useful for AI-generated tests",
+        "Can target critical bugs"
       ],
       "negative_signals": [
-        "Slow and resource-intensive runs",
-        "Perceived overkill for many projects",
-        "Potential brittleness with refactors"
+        "Time-consuming and expensive",
+        "Can lock tests to implementation",
+        "Mixed reception on overall value"
       ],
-      "justification": "Comments praise mutation testing for revealing weak AI tests and hidden bugs, but raise concerns about its long execution time, perceived overkill, and brittleness with refactors.",
+      "justification": "Comments praise mutation testing for uncovering weak or missing tests and its utility with AI-generated tests, yet several users point to long runtimes, brittleness, and a perception of overkill for typical projects.",
       "comment_count": 30,
-      "hn_points": 67
+      "hn_points": 69
     }
   }
 }
