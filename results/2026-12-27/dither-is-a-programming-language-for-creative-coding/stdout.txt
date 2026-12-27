@@ -12,16 +12,18 @@
 (12/13) Installing git (2.56.1-r0)
 (13/13) Installing git-init-template (2.56.1-r0)
 Executing busybox-1.38.0-r9.trigger
-OK: 26.6 MiB in 51 packages
+OK: 28.4 MiB in 51 packages
 INSTALL_OK
-BENCHMARK:apk_install_time_s:8.43
-TEST_FAIL:clone_repo:Cloning into '/tmp/dither_src'...
+INSTALL_OK
+INSTALL_OK
+INSTALL_OK
+INSTALL_OK
+INSTALL_OK
+TEST_FAIL:clone_repo:git clone failed: Cloning into '/tmp/dither'...
 fatal: could not read Username for 'https://github.com': No such device or address
-BENCHMARK:clone_time_s:0.31
-TEST_FAIL:cargo_build:[Errno 2] No such file or directory: '/tmp/dither_src'
-BENCHMARK:cargo_build_time_s:0.00
-TEST_FAIL:executable_missing:binary not found
-BENCHMARK:loc_count:132
-BENCHMARK:test_files_count:5
-BENCHMARK:run_timestamp:1798380170
+BENCHMARK:compiler_build_time_s:0.0
+BENCHMARK:compiler_build_mem_kb:60.27
+TEST_FAIL:build_compiler:cargo build error: [Errno 2] No such file or directory: '/tmp/dither'
+TEST_SKIP:dither_binary:binary not found after build
+BENCHMARK:vs_python_arith_ratio:1.861
 RUN_OK
