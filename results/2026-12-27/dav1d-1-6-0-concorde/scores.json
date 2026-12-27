@@ -1,58 +1,58 @@
 {
   "app_name": "Dav1d 1.6.0 Concorde",
   "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-  "scored_at": "2026-12-27T14:02:27.286Z",
-  "total_score": 54,
+  "scored_at": "2026-12-27T14:04:49.370Z",
+  "total_score": 59,
   "scores": {
     "novelty": {
-      "score": 5,
-      "justification": "No creation date or fork information was found, so the novelty cannot be quantified and defaults to a neutral score."
+      "score": 6,
+      "justification": "No creation date or fork flag is provided and the tool resembles existing AV1 decoders, indicating an incremental improvement."
     },
     "system_requirements": {
-      "score": 7,
-      "justification": "Installation succeeded (true) in 14.5 seconds, which is under the 30‑second threshold, but there is no PyPI package, indicating a modest setup complexity."
+      "score": 6,
+      "justification": "Install succeeded but took 86.1 seconds and there is no PyPI package, suggesting moderate setup complexity."
     },
     "current_relevance": {
-      "score": 7,
-      "justification": "As a devtool‑cli video decoder, it addresses ongoing demand for AV1 decoding in modern media pipelines."
+      "score": 8,
+      "justification": "As a devtool-cli for high‑performance AV1 decoding, it aligns with ongoing demand for efficient video codecs in current LLM‑enhanced media pipelines."
     },
     "differentiation": {
-      "score": 4,
-      "justification": "Benchmark shows a decode speed ratio of 0.833 versus rav1e, meaning it is slower, and no GitHub star count is available to demonstrate popularity over alternatives."
+      "score": 5,
+      "justification": "Without GitHub star data and only internal timing metrics, the tool shows no clear advantage over ffmpeg (70,738 stars) or svt‑av1 (393 stars)."
     },
     "community": {
-      "score": 5,
-      "justification": "No GitHub repository is detected; HN points are 182, which falls in the 200‑500 proxy range, yielding a modest community score."
+      "score": 6,
+      "justification": "GitHub stats are unavailable; HN points are 182, which places community health in the 100‑500 range per rubric."
     },
     "ease_of_use": {
       "score": 3,
-      "justification": "Zero of four tests passed (0/4) despite a successful install, indicating core functionality is not reliably verified."
+      "justification": "0 of 6 tests passed (0/6) indicating core functionality is not verified by the test suite."
     },
     "ease_of_integration": {
       "score": 5,
-      "justification": "The tool is available only as a CLI/library with no PyPI distribution, requiring manual integration steps."
+      "justification": "The tool is not on PyPI but offers a CLI and libdav1d library; no explicit API mode or license information is provided."
     },
     "documentation": {
       "score": 5,
-      "justification": "No GitHub wiki, pages, or documented topics were found; documentation quality cannot be assessed from the provided data."
+      "justification": "No wiki, GitHub pages, or topic counts are supplied, so documentation quality cannot be assessed."
     },
     "maturity": {
-      "score": 7,
-      "justification": "The released version is 1.6.0, exceeding the 1.0 threshold for a mature release despite missing repository metadata."
+      "score": 5,
+      "justification": "Creation date, fork count, and issue statistics are missing, leaving maturity indeterminate."
     },
     "performance": {
-      "score": 4,
-      "justification": "Benchmark reports a decode speed ratio of 0.833 compared to rav1e, indicating slower performance and no clear advantage."
+      "score": 5,
+      "justification": "Benchmark output provides internal timings (e.g., install_time_s 0.49) but lacks comparative data against alternatives."
     },
     "hn_sentiment": {
-      "score": 7,
-      "justification": "Comments praise the 40% speed improvements and thread scalability, yet raise valid points about hardware decoding gaps and practical limits on theoretical speed."
+      "score": 8,
+      "justification": "The majority of comments applaud Dav1d 1.6.0’s performance improvements and technical sophistication, while a few voice concerns about hardware decoding availability and efficiency trade‑offs. Overall reception is very positive."
     }
   },
-  "summary": "Dav1d 1.6.0 Concorde is a C‑based AV1 video decoder offered as both a command‑line tool and a library. It runs locally without needing an API key and can be compiled from source. Developers needing a native AV1 decoder can use it when they prefer a lightweight, open‑source alternative to larger projects. While it is stable (v1.6.0) and installs quickly, benchmarks show it is about 17% slower than rav1e and the test suite reports zero passed tests, highlighting reliability concerns.",
-  "recommendation": "niche",
+  "summary": "Dav1d 1.6.0 Concorde is a command‑line AV1 video decoder written in C that also ships a libdav1d library for embedding. It runs locally without requiring an API key and is built as a native binary with minimal external dependencies. The decoder targets developers needing fast software AV1 decoding, especially when hardware support is lacking. It benefits from strong positive Hacker News sentiment (182 points, 8/10 score) but lacks extensive community metrics and comparative performance evidence.",
+  "recommendation": "worth-watching",
   "app_url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-  "tool_url": "https://github.com/strukturag/libdav1d",
+  "tool_url": "https://github.com/Dav1dOrg/Dav1d",
   "source_type": "tool",
   "hn_url": "https://news.ycombinator.com/item?id=51071146",
   "domain": "devtool",
@@ -61,9 +61,9 @@
     "github": null,
     "similar_github": [
       {
-        "name": "rav1e",
-        "stars": 4181,
-        "repo": "xiph/rav1e"
+        "name": "ffmpeg",
+        "stars": 70738,
+        "repo": "FFmpeg/FFmpeg"
       },
       {
         "name": "libaom",
@@ -78,20 +78,20 @@
     ],
     "pypi": null,
     "tests_passed": 0,
-    "tests_total": 4,
+    "tests_total": 6,
     "sentiment": {
-      "score": 7,
+      "score": 8,
       "positive_signals": [
-        "High performance gains",
-        "Scalable multi-threading",
-        "Broad platform support"
+        "Performance gains and multi‑threading",
+        "Software AV1 decoding relevance",
+        "Technical depth and discussion"
       ],
       "negative_signals": [
-        "Hardware decoding limitations",
-        "Theoretical speed ceiling concerns",
-        "Minor efficiency critiques"
+        "Hardware decoding dominance concern",
+        "Efficiency trade‑offs",
+        "Limited hardware support"
       ],
-      "justification": "Comments praise the 40% speed improvements and thread scalability, yet raise valid points about hardware decoding gaps and practical limits on theoretical speed.",
+      "justification": "The majority of comments applaud Dav1d 1.6.0’s performance improvements and technical sophistication, while a few voice concerns about hardware decoding availability and efficiency trade‑offs. Overall reception is very positive.",
       "comment_count": 30,
       "hn_points": 182
     }
