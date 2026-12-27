@@ -12,18 +12,17 @@
 (12/13) Installing git (2.56.1-r0)
 (13/13) Installing git-init-template (2.56.1-r0)
 Executing busybox-1.38.0-r9.trigger
-OK: 26.6 MiB in 51 packages
-INSTALL_OK
-BENCHMARK:apk_git_time_s:0.647
-INSTALL_FAIL:pip doppio ERROR: Cannot install doppio==0.1, doppio==0.2, doppio==0.3, doppio==0.3.1, doppio==0.3.10, doppio==0.3.11, doppio==0.3.12, doppio==0.3.13, doppio==0.3.14, doppio==0.3.15, doppio==0.3.16, doppio==0.3.17, doppio==0.3.2, doppio==0.3.3, doppio==0.3.4, doppio==0.3.5, doppio==0.3.6, doppio==0.3.7, doppio==0.3.8, doppio==0.3.9, doppio==0.3.9.1, doppio==0.3.9.3, doppio==0.3.9.4, doppio==0.3.9.5, doppio==0.3.9.6, doppio==0.3.9.8, doppio==0.3.9.9, doppio==0.4.0, doppio==0.4.1, doppio==0.4.2, doppio==0.4.3, doppio==0.4.4, doppio==0.4.5, doppio==0.4.6, doppio==0.4.7, doppio==0.4.8, doppio==0.5.0, doppio==0.5.1, doppio==0.5.2, doppio==0.5.3, doppio==0.5.5, doppio==0.5.5.1, doppio==0.5.7, doppio==0.5.8, doppio==0.5.9, doppio==0.6.0, doppio==0.6.1, doppio==0.6.2, doppio==0.6.3, doppio==0.6.4, doppio==0.6.5, doppio==0.6.6, doppio==0.6.7, doppio==0.6.8, doppio==0.6.9, doppio==0.7.0, doppio==0.7.1, doppio==0.7.2, doppio==0.7.3, doppio==0.7.4, doppio==0.7.5, doppio==0.7.6, doppio==0.7.7, doppio==0.7.8, doppio==0.7.9, doppio==0.8.0, doppio==0.8.1, doppio==0.8.2, doppio==0.8.3, doppio==0.8.4, doppio==0.8.5, doppio==0.8.6 and doppio==0.8.7 because these package versions have conflicting dependencies.
-
-[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+OK: 28.4 MiB in 51 packages
+INSTALL_OK | INSTALL_FAIL:git:none
+TEST_FAIL:clone_repo:Cloning into '/tmp/doppio'...
+fatal: sha1 file '/tmp/doppio/.git/index.lock' write error. Out of diskspace
+warning: Clone succeeded, but checkout failed.
+You can inspect what was checked out with 'git status'
+and retry with 'git restore --source=HEAD :/'
+TEST_SKIP:clone_repo:could_not_clone
+TEST_FAIL:pip_install:[notice] A new release of pip is available: 25.0.1 -> 26.3.1
 [notice] To update, run: pip install --upgrade pip
-ERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts
-BENCHMARK:pip_install_time_s:16.586
+ERROR: file:///tmp/doppio does not appear to be a Python project: neither 'setup.py' nor 'pyproject.toml' found.
+TEST_SKIP:pip_install:install_failed
 TEST_FAIL:import_doppio:No module named 'doppio'
-TEST_FAIL:doppio_run:[Errno 2] No such file or directory: 'doppio'
-TEST_FAIL:lean_run:[Errno 2] No such file or directory: 'lean'
-TEST_FAIL:bytecode_generated:[Errno 2] No such file or directory: 'doppio'
-BENCHMARK:test_files_count:1
-RUN_OK
+TEST_SKIP:import:doppio
