@@ -1,0 +1,53 @@
+{
+  "app": {
+    "rank": 14,
+    "title": "Dither is a programming language for creative coding",
+    "url": "https://dither-lang.netlify.app/",
+    "hn_url": "https://news.ycombinator.com/item?id=51070142",
+    "points": 125,
+    "comments": 27,
+    "author": "",
+    "age": "2026-12-27T03:57:34",
+    "scraped_at": "2026-12-27T14:00:03.218Z",
+    "is_reviewable": true,
+    "tool_url": "https://github.com/dither-lang/dither",
+    "source_type": "tool",
+    "confidence": 0.88,
+    "domain": "language",
+    "app_type": "lang-new",
+    "description": "A small, experimental programming language designed for creative coding with a focus on visual output.",
+    "use_modes": [
+      "CLI",
+      "REPL",
+      "Script"
+    ],
+    "similar_tools": [
+      "Processing",
+      "p5.js",
+      "Shadertoy",
+      "Cinder"
+    ],
+    "proposed_tests": [
+      "Clone the repository and run 'cargo build' to compile the compiler.",
+      "Run 'dither --version' to confirm executable is available.",
+      "Execute a simple \"Hello World\" script and verify the output.",
+      "Compile and run a small graphical demo, checking for rendering output.",
+      "Measure compile time and memory usage for a medium‑size program."
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/dither-lang/dither"
+  },
+  "test_results": {
+    "run_id": "llm-review-1798380148677-svpdb",
+    "log_dir": "/tmp/llm-review-1798380148677-svpdb",
+    "install_success": true,
+    "install_time_s": 16.2,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 3,
+    "benchmark_notes": "BENCHMARK:apk_install_time_s:8.43\nBENCHMARK:clone_time_s:0.31\nBENCHMARK:cargo_build_time_s:0.00\nBENCHMARK:loc_count:132\nBENCHMARK:test_files_count:5\nBENCHMARK:run_timestamp:1798380170",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nBENCHMARK:apk_install_time_s:8.43\nTEST_FAIL:clone_repo:Cloning into '/tmp/dither_src'...\nfatal: could not read Username for 'https://github.com': No such device or address\nBENCHMARK:clone_time_s:0.31\nTEST_FAIL:cargo_build:[Errno 2] No such file or directory: '/tmp/dither_src'\nBENCHMARK:cargo_build_time_s:0.00\nTEST_FAIL:executable_missing:binary not found\nBENCHMARK:loc_count:132\nBENCHMARK:test_files_count:5\nBENCHMARK:run_timestamp:1798380170\nRUN_OK\n"
+  }
+}
