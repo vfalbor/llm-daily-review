@@ -1,0 +1,67 @@
+{
+  "app_name": "Verified optimization for Doppio, a Lean proof checker",
+  "url": "https://leanprover.github.io/doppio/",
+  "scored_at": "2026-12-27T14:05:52.685Z",
+  "total_score": 51,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "Creation date and fork status are not provided, so quantitative novelty evidence is missing."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded (install_success=true) in 24.4 seconds, indicating a relatively simple setup despite the lack of a PyPI package."
+    },
+    "current_relevance": {
+      "score": 5,
+      "justification": "The app is a devtool for formal verification (Lean proof checker), which addresses a niche rather than a mainstream LLM workflow."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "No GitHub star counts or benchmark comparisons to similar tools (Lean 4, Coq, Agda) are available."
+    },
+    "community": {
+      "score": 5,
+      "justification": "No GitHub repository was detected, so stars, contributors, and update recency cannot be measured."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 out of 4 tests passed (0%) and install_success is true, indicating core functionality fails most tests."
+    },
+    "ease_of_integration": {
+      "score": 3,
+      "justification": "The tool is CLI‑only, has no API/SDK mention, and no PyPI package, making automated integration difficult."
+    },
+    "documentation": {
+      "score": 7,
+      "justification": "The website includes a docs/wiki link (true), example demos (true), and a large content body (138,809 characters), indicating substantial documentation."
+    },
+    "maturity": {
+      "score": 7,
+      "justification": "A detected version of 1.6 satisfies the proxy rule for maturity (version ≥ 1.0) despite missing a changelog."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "No benchmark results relevant to runtime performance are provided; only generic install timings are available."
+    }
+  },
+  "summary": "Doppio is a verified optimization of the Lean proof checker that provides a faster, formally verified implementation of Lean 4's core kernel. It is distributed as a CLI tool with no package manager entry and no public API. It is aimed at researchers and developers working on formal verification who need a more performant Lean kernel. The project offers extensive on‑site documentation and a released version 1.6, but it lacks community activity, integration hooks, and its test suite shows none of the core functionality passing.",
+  "recommendation": "niche",
+  "app_url": "https://leanprover.github.io/doppio/",
+  "tool_url": "https://leanprover.github.io/doppio/",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51047217",
+  "domain": "devtool",
+  "app_type": "devtool-testing",
+  "enriched": {
+    "github": null,
+    "similar_github": [],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 4,
+    "sentiment": {
+      "score": null,
+      "reason": "no_comments"
+    }
+  }
+}
