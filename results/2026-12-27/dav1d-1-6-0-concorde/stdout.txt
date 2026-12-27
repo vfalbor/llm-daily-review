@@ -12,26 +12,28 @@
 (12/13) Installing git (2.56.1-r0)
 (13/13) Installing git-init-template (2.56.1-r0)
 Executing busybox-1.38.0-r9.trigger
-OK: 26.6 MiB in 51 packages
+OK: 28.4 MiB in 51 packages
 INSTALL_OK
-INSTALL_FAIL:git clone failed (Cloning into '/tmp/libdav1d'...
-fatal: could not read Username for 'https://github.com': No such device or address)
-INSTALL_FAIL:build failed
-TEST_FAIL:make_check:exception
-BENCHMARK:make_check_time_s:0.001
-BENCHMARK:make_check_mem_kb:60.2
-TEST_SKIP:av1_test_missing:binary not built
-BENCHMARK:av1_test_verbose_time_s:0.000
-BENCHMARK:av1_test_verbose_mem_kb:0.5
-TEST_SKIP:download_sample:failed to download
-BENCHMARK:decode_sample_time_s:0.358
-BENCHMARK:decode_sample_mem_kb:60.1
-TEST_SKIP:av1_test_missing:binary not built
-BENCHMARK:run_all_time_s:0.000
-BENCHMARK:run_all_mem_kb:0.5
-BENCHMARK:decode_speed_skip:sample missing
-BENCHMARK:vs_rav1e_decode_speed_ratio:0.833
-BENCHMARK:install_time_s:0.236
-BENCHMARK:repo_size_kb:0.0
-BENCHMARK:cpu_count:4
+BENCHMARK:apk_install_time_s:72.13
+INSTALL_FAIL:git_clone:Cloning into 'Dav1d'...
+fatal: could not read Username for 'https://github.com': No such device or address
+BENCHMARK:install_time_s:0.49
+TEST_FAIL:version_help:[Errno 2] No such file or directory: 'dav1d'
+BENCHMARK:version_help_time_ms:1.2
+TEST_FAIL:help:[Errno 2] No such file or directory: 'dav1d'
+BENCHMARK:help_time_ms:0.7
+INSTALL_FAIL:download_sample:<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'sample-videos.com'. (_ssl.c:1011)>
+BENCHMARK:download_time_s:1.05
+TEST_SKIP:decode:sample not available
+INSTALL_FAIL:download_sample:<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'sample-videos.com'. (_ssl.c:1011)>
+BENCHMARK:download_time_s:0.68
+TEST_SKIP:throughput:sample not available
+INSTALL_FAIL:download_sample:<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'sample-videos.com'. (_ssl.c:1011)>
+BENCHMARK:download_time_s:0.76
+TEST_SKIP:vs_ffmpeg:sample not available
+TEST_FAIL:c_api:test_dav1d.c:3:10: fatal error: dav1d/dav1d.h: No such file or directory
+    3 | #include <dav1d/dav1d.h>
+      |          ^~~~~~~~~~~~~~~
+compilation terminated.
+BENCHMARK:c_api_compile_time_s:0.04
 RUN_OK
