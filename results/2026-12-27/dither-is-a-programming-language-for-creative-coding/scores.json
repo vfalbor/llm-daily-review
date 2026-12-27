@@ -1,0 +1,99 @@
+{
+  "app_name": "Dither",
+  "url": "https://dither-lang.netlify.app/",
+  "scored_at": "2026-12-27T14:03:51.164Z",
+  "total_score": 53,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "No data on days since creation or fork status, so novelty cannot be measured and defaults to a neutral score."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Installation succeeded (true) in 16.2 seconds, which is well under the 30‑second threshold for easy setup."
+    },
+    "current_relevance": {
+      "score": 6,
+      "justification": "As a new creative‑coding language (type \"lang-new\"), it aligns with niche creative coding trends but is not a core LLM workflow component."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "No star count for Dither is available; compared to similar tools (Processing 26,481 stars, p5.js 24,626 stars) we cannot quantify a clear advantage."
+    },
+    "community": {
+      "score": 6,
+      "justification": "HN points are 125, placing it in the 100–300 range, which yields a moderate community score."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 3 tests passed (<50%), indicating core functionality is not verified despite a successful install."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "The tool offers CLI, REPL, and script modes but lacks a PyPI package and no explicit API, requiring manual glue code."
+    },
+    "documentation": {
+      "score": 6,
+      "justification": "A public website exists (https://dither-lang.netlify.app/), providing basic documentation; no wiki or GitHub pages data were found."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "HN points are 125 and no version or release information is available, leading to a neutral maturity rating."
+    },
+    "performance": {
+      "score": 3,
+      "justification": "No benchmark lines were reported in the test output, so performance evidence is insufficient."
+    },
+    "hn_sentiment": {
+      "score": 7,
+      "justification": "The comments largely praise Dither’s approachable syntax, browser‑based examples, and unified CPU/GPU targeting, while a few users point out type/assignment quirks and unrelated concerns about AI’s impact on coding. Overall the sentiment is generally positive with constructive critique."
+    }
+  },
+  "summary": "Dither is a small experimental programming language aimed at creative coding with visual output. It runs via a CLI, REPL, or script interpreter and is hosted as an open‑source project on GitHub, though no package manager distribution exists. It targets creative developers who want a language tailored for visual experiments, offering a browser‑based experience and unified CPU/GPU compilation. The main strength is its approachable syntax praised by the community, while the lack of package distribution and minimal test coverage are notable drawbacks.",
+  "recommendation": "niche",
+  "app_url": "https://dither-lang.netlify.app/",
+  "tool_url": "https://github.com/dither-lang/dither",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51070142",
+  "domain": "language",
+  "app_type": "lang-new",
+  "enriched": {
+    "github": null,
+    "similar_github": [
+      {
+        "name": "Processing",
+        "stars": 26481,
+        "repo": "WZMIAOMIAO/deep-learning-for-image-processing"
+      },
+      {
+        "name": "p5.js",
+        "stars": 24626,
+        "repo": "processing/p5.js"
+      },
+      {
+        "name": "Shadertoy",
+        "stars": 316,
+        "repo": "patuwwy/ShaderToy-Chrome-Plugin"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 3,
+    "sentiment": {
+      "score": 7,
+      "positive_signals": [
+        "User-friendly examples and browser editing",
+        "Clear CPU/GPU compilation approach",
+        "Positive reception from creative coding community"
+      ],
+      "negative_signals": [
+        "Concerns about type consistency and syntax",
+        "Mixed reactions to LLM/automation debate",
+        "Some criticism of design choices"
+      ],
+      "justification": "The comments largely praise Dither’s approachable syntax, browser‑based examples, and unified CPU/GPU targeting, while a few users point out type/assignment quirks and unrelated concerns about AI’s impact on coding. Overall the sentiment is generally positive with constructive critique.",
+      "comment_count": 25,
+      "hn_points": 125
+    }
+  }
+}
