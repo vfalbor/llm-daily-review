@@ -1,0 +1,83 @@
+{
+  "app_name": "Stryker Mutator",
+  "url": "https://stryker-mutator.io/docs/",
+  "scored_at": "2026-12-27T14:05:17.396Z",
+  "total_score": 50,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "No creation date or fork information is available, so novelty cannot be assessed beyond a neutral default."
+    },
+    "system_requirements": {
+      "score": 5,
+      "justification": "Installation succeeded but took 43.2 seconds and the tool is not available on PyPI, indicating moderate setup complexity."
+    },
+    "current_relevance": {
+      "score": 6,
+      "justification": "As a devtool-testing utility it addresses a niche need for mutation testing of AI‑generated unit tests, fitting current LLM workflow pain points."
+    },
+    "differentiation": {
+      "score": 4,
+      "justification": "No star counts or direct benchmark comparisons to similar tools (Pitest, Mutant, Jester, Randoop) are available, so differentiation appears limited."
+    },
+    "community": {
+      "score": 3,
+      "justification": "There is no public GitHub repository; HN points are 67, which places community engagement in the low‑medium range."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 2 tests passed (0/2) and installation succeeded, indicating core functionality is not reliably verified."
+    },
+    "ease_of_integration": {
+      "score": 3,
+      "justification": "The tool offers only CLI/IDE modes, has no API/SDK, and no PyPI package, making integration into pipelines difficult."
+    },
+    "documentation": {
+      "score": 7,
+      "justification": "The website provides a docs link (true), examples (true), and 2,825 characters of content, suggesting reasonably thorough documentation."
+    },
+    "maturity": {
+      "score": 7,
+      "justification": "The detected version is 3.10.2, indicating a mature release despite the absence of a changelog."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmarks show install times of 0.67 s (apk) and 1.2 s (npm) with no comparative data, so performance is treated as average."
+    },
+    "hn_sentiment": {
+      "score": 6,
+      "justification": "Comments praise mutation testing for revealing weak AI tests and hidden bugs, but raise concerns about its long execution time, perceived overkill, and brittleness with refactors."
+    }
+  },
+  "summary": "Stryker Mutator is a mutation testing framework that injects bugs into .NET, JavaScript, and TypeScript code to evaluate unit‑test quality. It runs as a CLI tool with IDE integration and is not distributed via PyPI. The tool is suited for developers who need deep test‑quality analysis, especially when assessing AI‑generated tests. Documentation is solid with guides and examples, but integration is limited to command‑line use and performance claims are modest.",
+  "recommendation": "niche",
+  "app_url": "https://stryker-mutator.io/docs/",
+  "tool_url": "https://stryker-mutator.io/",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51071138",
+  "domain": "devtool",
+  "app_type": "devtool-testing",
+  "enriched": {
+    "github": null,
+    "similar_github": [],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 2,
+    "sentiment": {
+      "score": 6,
+      "positive_signals": [
+        "Highlights weaknesses in AI-generated tests",
+        "Provides deeper insight into test quality",
+        "Can uncover hidden bugs in critical code"
+      ],
+      "negative_signals": [
+        "Slow and resource-intensive runs",
+        "Perceived overkill for many projects",
+        "Potential brittleness with refactors"
+      ],
+      "justification": "Comments praise mutation testing for revealing weak AI tests and hidden bugs, but raise concerns about its long execution time, perceived overkill, and brittleness with refactors.",
+      "comment_count": 30,
+      "hn_points": 67
+    }
+  }
+}
