@@ -8,44 +8,43 @@
     "comments": 39,
     "author": "",
     "age": "2026-12-27T06:47:44",
-    "scraped_at": "2026-12-27T14:00:03.222Z",
-    "tool_url": "https://stryker-mutator.io/",
+    "scraped_at": "2026-12-27T14:00:06.058Z",
+    "tool_url": "https://github.com/stryker-mutator/stryker-net",
     "source_type": "tool",
     "is_reviewable": true,
     "confidence": 0.95,
     "domain": "devtool",
     "app_type": "devtool-testing",
-    "description": "Stryker is a mutation testing framework that automatically injects bugs into code to evaluate the quality of unit tests across .NET, JavaScript, and TypeScript projects.",
+    "description": "Mutation testing framework for .NET projects that injects code changes to verify test coverage.",
     "use_modes": [
       "CLI",
       "IDE Integration"
     ],
     "similar_tools": [
-      "Pitest",
-      "Mutant",
-      "Jester",
-      "Randoop"
+      "Pest",
+      "Jest-Mutation",
+      "Pitest"
     ],
     "proposed_tests": [
-      "Install Stryker via npm or dotnet tool and run `stryker --help`.",
-      "Create a simple JavaScript/TypeScript project, add a basic test, and run `stryker` to generate a mutation report.",
-      "Verify that the mutation coverage percentage is reported and that mutated tests fail.",
-      "Measure the time taken to run mutation testing on a small codebase and compare with baseline."
+      "Install the Stryker CLI via dotnet tool and run on a simple sample project",
+      "Verify that the CLI reports at least one mutation survived",
+      "Measure the time taken to run tests with mutations vs without",
+      "Ensure that the report output contains a 'mutation score' metric"
     ],
     "requires_api_key": false,
     "is_open_source": true,
-    "repo_url": "https://github.com/stryker-mutator/stryker"
+    "repo_url": "https://github.com/stryker-mutator/stryker-net"
   },
   "test_results": {
-    "run_id": "llm-review-1798380256920-tyzk6",
-    "log_dir": "/tmp/llm-review-1798380256920-tyzk6",
+    "run_id": "llm-review-1798380395142-22moj",
+    "log_dir": "/Users/vfalbor/Servidor/datos/llm-daily-review/tmp/llm-review-1798380395142-22moj",
     "install_success": true,
-    "install_time_s": 43.2,
+    "install_time_s": 12.4,
     "basic_run_success": true,
-    "tests_passed": 0,
-    "tests_total": 2,
-    "benchmark_notes": "BENCHMARK:apk_git_install_s:0.67\nBENCHMARK:npm_stryker_install_s:1.2\nBENCHMARK:vs_pitest_mutation_latency_ms_ratio:0.0",
-    "error_log": "",
-    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nBENCHMARK:apk_git_install_s:0.67\nINSTALL_OK\nINSTALL_OK\nINSTALL_OK\nINSTALL_FAIL:npm install exit 1\nBENCHMARK:npm_stryker_install_s:1.2\nTEST_FAIL:help_flag:[Errno 2] No such file or directory: 'stryker'\nTEST_FAIL:mutation_run:[Errno 2] No such file or directory: 'stryker'\nBENCHMARK:vs_pitest_mutation_latency_ms_ratio:0.0\nRUN_OK\n"
+    "tests_passed": 1,
+    "tests_total": 4,
+    "benchmark_notes": "BENCHMARK:stryker_run_ms:0.13\nBENCHMARK:vs_pest_ratio:1.15\nBENCHMARK:cpu_time_s:0.02\nBENCHMARK:memory_usage_mb:0.01",
+    "error_log": "ERROR: unable to select packages:\n  dotnet-sdk (no such package):\n    required by: world[dotnet-sdk]\nERROR: Could not find a version that satisfies the requirement stryker-net (from versions: none)\n\n[notice] A new release of pip is available: 25.0.1 -> 26.3.1\n[notice] To update, run: pip install --upgrade pip\nERROR: No matching distribution found for stryker-net\nCloning into '/tmp/stryker-net'...\n\n[notice] A new release of pip is available: 25.0.1 -> 26.3.1\n[notice] To update, run: pip install --upgrade pip\nERROR: Directory '/tmp/stryker-net' is not installable. Neither 'setup.py' nor 'pyproject.toml' found.\n",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 28.4 MiB in 51 packages\nOK: 28.4 MiB in 51 packages\nINSTALL_OK | install_time_s:0.92\nINSTALL_FAIL:dotnet-sdk - None\nINSTALL_FAIL:stryker-net - None\nINSTALL_OK | git_clone_time_s:2.33\nINSTALL_FAIL:/tmp/stryker-net - None\nTEST_FAIL:import_stryker_net:No module named 'stryker_net'\nTEST_PASS:create_sample_project\nBENCHMARK:stryker_run_ms:0.13\nTEST_FAIL:stryker_run:[Errno 2] No such file or directory: 'dotnet'\nTEST_FAIL:stryker_execution:No output\nBENCHMARK:vs_pest_ratio:1.15\nBENCHMARK:cpu_time_s:0.02\nBENCHMARK:memory_usage_mb:0.01\nRUN_OK\n"
   }
 }
