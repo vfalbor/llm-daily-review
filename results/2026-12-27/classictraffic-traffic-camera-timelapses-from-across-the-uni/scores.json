@@ -1,0 +1,78 @@
+{
+  "app_name": "ClassicTraffic – traffic camera timelapses from across the United States",
+  "url": "https://classictraffic.fyi/",
+  "scored_at": "2026-12-27T14:08:21.290Z",
+  "total_score": 50,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "No creation date or fork information is available and the tool appears similar to TrafficCamNet (1 star) and OpenTraffic (150 stars), suggesting an incremental addition."
+    },
+    "system_requirements": {
+      "score": 6,
+      "justification": "Install succeeded (true) in 11 seconds, but there is no PyPI package, indicating moderate setup complexity."
+    },
+    "current_relevance": {
+      "score": 6,
+      "justification": "As a data-pipeline providing traffic camera timelapses, it serves research and visualization use cases that are still relevant to current LLM‑augmented analysis workflows."
+    },
+    "differentiation": {
+      "score": 4,
+      "justification": "Benchmark ratios are 1.000 for both import and thumbnail comparisons, showing no measurable advantage over similar tools."
+    },
+    "community": {
+      "score": 5,
+      "justification": "No GitHub repository or star count is available, leaving community signals absent."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "Only 0 out of 1 tests passed (0%), indicating core functionality is not verified by the test suite."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "The tool offers both CLI and API use modes, allowing programmatic access despite the lack of a PyPI package."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No repository or explicit documentation metrics (wiki, pages, topics) were found, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "Without repository data (creation date, forks, issues), maturity cannot be assessed beyond a neutral default."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmarks only report install times and ratio values of 1.0, providing no evidence of performance advantage."
+    }
+  },
+  "summary": "ClassicTraffic provides an open collection of U.S. traffic camera timelapse videos and accompanying metadata for research and visualization. It can be accessed via a CLI or a simple API, but lacks a PyPI distribution and formal documentation. Researchers needing raw traffic footage can use it directly, though the absence of performance benchmarks and limited community activity are notable drawbacks.",
+  "recommendation": "niche",
+  "app_url": "https://classictraffic.fyi/",
+  "tool_url": "https://github.com/classictraffic/classictraffic",
+  "source_type": "dataset",
+  "hn_url": "https://news.ycombinator.com/item?id=51044613",
+  "domain": "data",
+  "app_type": "data-pipeline",
+  "enriched": {
+    "github": null,
+    "similar_github": [
+      {
+        "name": "TrafficCamNet",
+        "stars": 1,
+        "repo": "armorais/triton-trafficcamnet"
+      },
+      {
+        "name": "OpenTraffic",
+        "stars": 150,
+        "repo": "opentraffic/otv2-platform"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 1,
+    "sentiment": {
+      "score": null,
+      "reason": "no_comments"
+    }
+  }
+}
