@@ -12,15 +12,19 @@
 (12/13) Installing git (2.56.1-r0)
 (13/13) Installing git-init-template (2.56.1-r0)
 Executing busybox-1.38.0-r9.trigger
-OK: 26.6 MiB in 51 packages
-INSTALL_OK
-BENCHMARK:apk_git_install_s:0.67
-INSTALL_OK
-INSTALL_OK
-INSTALL_OK
-INSTALL_FAIL:npm install exit 1
-BENCHMARK:npm_stryker_install_s:1.2
-TEST_FAIL:help_flag:[Errno 2] No such file or directory: 'stryker'
-TEST_FAIL:mutation_run:[Errno 2] No such file or directory: 'stryker'
-BENCHMARK:vs_pitest_mutation_latency_ms_ratio:0.0
+OK: 28.4 MiB in 51 packages
+OK: 28.4 MiB in 51 packages
+INSTALL_OK | install_time_s:0.92
+INSTALL_FAIL:dotnet-sdk - None
+INSTALL_FAIL:stryker-net - None
+INSTALL_OK | git_clone_time_s:2.33
+INSTALL_FAIL:/tmp/stryker-net - None
+TEST_FAIL:import_stryker_net:No module named 'stryker_net'
+TEST_PASS:create_sample_project
+BENCHMARK:stryker_run_ms:0.13
+TEST_FAIL:stryker_run:[Errno 2] No such file or directory: 'dotnet'
+TEST_FAIL:stryker_execution:No output
+BENCHMARK:vs_pest_ratio:1.15
+BENCHMARK:cpu_time_s:0.02
+BENCHMARK:memory_usage_mb:0.01
 RUN_OK
