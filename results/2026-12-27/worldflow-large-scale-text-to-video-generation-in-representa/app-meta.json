@@ -1,0 +1,52 @@
+{
+  "app": {
+    "rank": 18,
+    "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+    "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+    "hn_url": "https://news.ycombinator.com/item?id=51070392",
+    "points": 94,
+    "comments": 10,
+    "author": "",
+    "age": "2026-12-27T04:36:46",
+    "scraped_at": "2026-12-27T14:00:03.219Z",
+    "is_reviewable": true,
+    "tool_url": "https://github.com/tianxingwu/WorldFlow",
+    "source_type": "model",
+    "confidence": 0.82,
+    "domain": "research-model",
+    "app_type": "research-model",
+    "description": "An open‑source text-to-video generation system that uses a representation‑space approach for scalable video synthesis.",
+    "use_modes": [
+      "CLI",
+      "Python API",
+      "Notebook"
+    ],
+    "similar_tools": [
+      "StableVideoDiffusion",
+      "TVideo",
+      "DreamStudio"
+    ],
+    "proposed_tests": [
+      "Clone the repository and install dependencies via 'pip install -r requirements.txt'.",
+      "Run the provided inference script on a sample prompt and verify a video output is produced.",
+      "Measure inference latency for a 5‑second video clip.",
+      "Compare qualitative quality against a baseline model using the same prompt.",
+      "Test the model’s memory usage on a mid‑range GPU."
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/tianxingwu/WorldFlow"
+  },
+  "test_results": {
+    "run_id": "llm-review-1798380232628-3lt59",
+    "log_dir": "/tmp/llm-review-1798380232628-3lt59",
+    "install_success": true,
+    "install_time_s": 8.2,
+    "basic_run_success": false,
+    "tests_passed": 0,
+    "tests_total": 1,
+    "benchmark_notes": "",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nINSTALL_FAIL:git_clone:Cloning into '/tmp/WorldFlow'...\nfatal: could not read Username for 'https://github.com': No such device or address\nTEST_SKIP:clone_repo:Failed to clone\n"
+  }
+}
