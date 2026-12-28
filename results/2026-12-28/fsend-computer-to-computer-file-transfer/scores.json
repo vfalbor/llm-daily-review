@@ -1,0 +1,119 @@
+{
+  "app_name": "Fsend – Computer-to-computer file transfer",
+  "url": "https://github.com/polius/fsend",
+  "scored_at": "2026-12-28T14:01:49.537Z",
+  "total_score": 50,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "Created 203 days ago, not a fork, and implements a well‑known peer‑to‑peer transfer approach similar to scp/rsync, indicating an incremental improvement."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded in 15.1 seconds and requires no API key; although there is no PyPI package, the Go binary installs quickly, showing a relatively simple setup."
+    },
+    "current_relevance": {
+      "score": 5,
+      "justification": "As a devtool‑cli for file transfer, it is useful but does not address a distinctive pain point in today's LLM‑centric workflows."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "The project has 70 stars versus 5,304–12,996 stars for comparable tools and only a tiny help‑time benchmark (0.62 ms), offering no clear advantage over scp, rsync, or sftp."
+    },
+    "community": {
+      "score": 6,
+      "justification": "GitHub shows 70 stars, 4 contributors, and the repository was updated today (0 days since last commit), indicating a modest but active community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "Only 1 of 4 tests passed (25%), and the basic run failed, suggesting core functionality is unreliable."
+    },
+    "ease_of_integration": {
+      "score": 3,
+      "justification": "The tool is CLI‑only, has no PyPI package, and offers no API surface, making integration into pipelines difficult."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No wiki, GitHub pages, or topic metadata were provided, so quantitative documentation data is missing."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "The repository is 203 days old with 6 forks and 2 open issues, placing it in an early‑stage, alpha‑like state."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmarks report install, clone, build, and help times but lack comparative data against alternatives, so performance cannot be evaluated."
+    }
+  },
+  "summary": "Fsend is a lightweight CLI utility that creates a local TLS‑secured server for peer‑to‑peer file transfers. It is built in Go and runs as a single binary without external dependencies. The tool suits developers needing quick, ad‑hoc transfers between machines but offers no API for automation. While installation is fast, the test suite shows poor reliability and the project lacks extensive documentation or clear performance advantages over established tools like scp or rsync.",
+  "recommendation": "niche",
+  "app_url": "https://github.com/polius/fsend",
+  "tool_url": "https://github.com/polius/fsend",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51054311",
+  "domain": "devtool",
+  "app_type": "devtool-cli",
+  "enriched": {
+    "github": {
+      "stars": 70,
+      "forks": 6,
+      "open_issues": 2,
+      "watchers": 70,
+      "contributors": 4,
+      "license": "MIT",
+      "language": "Go",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 203,
+      "has_wiki": false,
+      "has_pages": false,
+      "description": "Private file transfer, straight between two computers. One command to send, one to receive.",
+      "topics": [
+        "cli",
+        "command-line",
+        "croc",
+        "data-transfer",
+        "encryption",
+        "end-to-end-encryption",
+        "file-sharing",
+        "file-transfer",
+        "go",
+        "golang",
+        "hole-punching",
+        "magic-wormhole",
+        "nat-traversal",
+        "p2p",
+        "pake",
+        "peer-to-peer",
+        "post-quantum",
+        "post-quantum-cryptography",
+        "privacy",
+        "quic"
+      ]
+    },
+    "similar_github": [
+      {
+        "name": "scp",
+        "stars": 5304,
+        "repo": "OWASP/Go-SCP"
+      },
+      {
+        "name": "rsync",
+        "stars": 5453,
+        "repo": "RsyncProject/rsync"
+      },
+      {
+        "name": "sftp",
+        "stars": 12996,
+        "repo": "drakkan/sftpgo"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 1,
+    "tests_total": 4,
+    "sentiment": {
+      "score": null,
+      "reason": "no_comments"
+    }
+  }
+}
