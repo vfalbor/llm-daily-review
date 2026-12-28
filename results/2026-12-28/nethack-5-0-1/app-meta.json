@@ -1,0 +1,50 @@
+{
+  "app": {
+    "rank": 7,
+    "title": "NetHack 5.0.1",
+    "url": "https://www.nethack.org/common/index.html",
+    "hn_url": "https://news.ycombinator.com/item?id=51084462",
+    "points": 83,
+    "comments": 18,
+    "author": "",
+    "age": "2026-12-28T09:21:31",
+    "scraped_at": "2026-12-28T14:00:02.577Z",
+    "is_reviewable": true,
+    "source_type": "tool",
+    "tool_url": "https://github.com/nethack/nethack",
+    "repo_url": "https://github.com/nethack/nethack",
+    "confidence": 0.95,
+    "domain": "game",
+    "app_type": "game",
+    "description": "Classic roguelike dungeon crawler",
+    "use_modes": [
+      "CLI"
+    ],
+    "similar_tools": [
+      "Rogue",
+      "Crawl",
+      "Dwarf Fortress"
+    ],
+    "proposed_tests": [
+      "Download source from github",
+      "Build executable using autotools",
+      "Run ./nethack with -h flag",
+      "Execute a simple playthrough of 5 turns and verify game state",
+      "Measure build time and binary size"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true
+  },
+  "test_results": {
+    "run_id": "llm-review-1798466423840-y59wv",
+    "log_dir": "/tmp/llm-review-1798466423840-y59wv",
+    "install_success": true,
+    "install_time_s": 11,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 4,
+    "benchmark_notes": "",
+    "error_log": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\nModuleNotFoundError: No module named 'nethack'\n",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nTEST_FAIL:import_module:Command '['/usr/local/bin/python', '-c', 'import nethack']' returned non-zero exit status 1.\nTEST_FAIL:clone_or_editable_install:\n[notice] A new release of pip is available: 25.0.1 -> 26.3.1\n[notice] To update, run: pip install --upgrade pip\nERROR: file:///tmp/nethack_src does not appear to be a Python project: neither 'setup.py' nor 'pyproject.toml' found.\n\nTEST_FAIL:build_executable:autoconf failed\nINSTALL_FAIL:ERROR: unable to select packages:\n  rogue (no such package):\n    required by: world[rogue]\nTEST_FAIL:baseline_rogue:rogue binary not found\nRUN_OK\n"
+  }
+}
