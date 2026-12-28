@@ -1,0 +1,51 @@
+{
+  "app": {
+    "rank": 11,
+    "title": "Fsend – Computer-to-computer file transfer",
+    "url": "https://github.com/polius/fsend",
+    "hn_url": "https://news.ycombinator.com/item?id=51054311",
+    "points": 25,
+    "comments": 14,
+    "author": "",
+    "age": "2026-12-25T21:47:00",
+    "scraped_at": "2026-12-28T14:00:02.581Z",
+    "tool_url": "https://github.com/polius/fsend",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.95,
+    "domain": "devtool",
+    "app_type": "devtool-cli",
+    "description": "A lightweight, secure, peer‑to‑peer file transfer utility that uses a local server and TLS for privacy.",
+    "use_modes": [
+      "CLI"
+    ],
+    "similar_tools": [
+      "scp",
+      "rsync",
+      "sftp",
+      "rclone"
+    ],
+    "proposed_tests": [
+      "Clone repo and build the binary using Cargo",
+      "Run `fsend --help` and verify output contains expected flags",
+      "Start a local server with `fsend serve` and transfer a 10 MB file from a client",
+      "Measure transfer throughput and latency, compare against `scp`",
+      "Test TLS encryption by attempting transfer without `--insecure` flag"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/polius/fsend"
+  },
+  "test_results": {
+    "run_id": "llm-review-1798466455572-x2ken",
+    "log_dir": "/tmp/llm-review-1798466455572-x2ken",
+    "install_success": true,
+    "install_time_s": 15.1,
+    "basic_run_success": false,
+    "tests_passed": 1,
+    "tests_total": 4,
+    "benchmark_notes": "BENCHMARK:install_time_s:6.267\nBENCHMARK:clone_time_s:1.341\nBENCHMARK:build_time_s:0.027\nBENCHMARK:help_time_ms:0.62",
+    "error_log": "Traceback (most recent call last):\n  File \"/app/test.py\", line 87, in <module>\n    server_proc = start_server(port, insecure=False)\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/test.py\", line 76, in start_server\n    return subprocess.Popen(args, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"/usr/local/lib/python3.12/subprocess.py\", line 1955, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nFileNotFoundError: [Errno 2] No such file or directory: '/tmp/fsend_src/target/release/fsend'\n",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nBENCHMARK:install_time_s:6.267\nTEST_PASS:clone_repo\nBENCHMARK:clone_time_s:1.341\nTEST_FAIL:build_binary:CalledProcessError: Command '['cargo', 'build', '--release']' returned non-zero exit status 101.\nBENCHMARK:build_time_s:0.027\nTEST_FAIL:binary_exists:Binary not found at /tmp/fsend_src/target/release/fsend\nTEST_FAIL:help_output:FileNotFoundError: [Errno 2] No such file or directory: '/tmp/fsend_src/target/release/fsend'\nBENCHMARK:help_time_ms:0.62\n"
+  }
+}
