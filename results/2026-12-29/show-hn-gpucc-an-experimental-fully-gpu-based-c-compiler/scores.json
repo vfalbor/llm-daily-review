@@ -1,0 +1,114 @@
+{
+  "app_name": "gpucc",
+  "url": "https://github.com/kklemon/gpucc",
+  "scored_at": "2026-12-29T14:05:45.196Z",
+  "total_score": 53,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "The repository was created 3 days ago and is not a fork, but it replicates existing C compilers on GPU rather than introducing a fundamentally new approach."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded in 13.6 seconds, showing a straightforward setup despite the lack of a PyPI package."
+    },
+    "current_relevance": {
+      "score": 6,
+      "justification": "As a devtool-build targeting GPU‑accelerated compilation, it aligns with current interest in hardware‑accelerated workloads but is less central to mainstream LLM pipelines."
+    },
+    "differentiation": {
+      "score": 4,
+      "justification": "With 296 stars it trails gcc (11,455 stars) and clang (3,301 stars) heavily, and the benchmark output contains only placeholder zeros, offering no measurable advantage."
+    },
+    "community": {
+      "score": 5,
+      "justification": "The project has 296 stars, 1 contributor, and was updated 1 day ago, placing it in the 100–1,000 star range with modest activity."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 4 tests passed (<50%) and although installation succeeded, the lack of passing tests indicates core functionality is not reliably verified."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "The tool is only available as a CLI with an LLVM backend and has no PyPI package, requiring manual glue code for integration."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No information about a wiki, GitHub Pages, or README quality was provided, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 4,
+      "justification": "Created only 3 days ago with 20 forks and 5 open issues, the project is in an early alpha stage."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark output contains only dummy_metric placeholders with zero values, providing no performance evidence."
+    },
+    "hn_sentiment": {
+      "score": 7,
+      "justification": "Comments show enthusiasm for the GPU concept and potential speedups, yet many users criticize the comparison methodology and question the validity of the reported 49x speedup, leading to a generally positive but critically balanced reception."
+    }
+  },
+  "summary": "gpucc is a CUDA‑powered experimental C compiler that translates source code into GPU kernels via a CLI and LLVM backend. It builds on the familiar C compilation workflow but attempts to run the entire compilation on the GPU. The tool is suited for developers experimenting with GPU‑centric build pipelines who need a proof‑of‑concept compiler. Its main strength is the novel GPU‑only compilation concept, while the lack of real benchmarks and limited community adoption are notable drawbacks.",
+  "recommendation": "niche",
+  "app_url": "https://github.com/kklemon/gpucc",
+  "tool_url": "https://github.com/kklemon/gpucc",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51079151",
+  "domain": "devtool",
+  "app_type": "devtool-build",
+  "enriched": {
+    "github": {
+      "stars": 296,
+      "forks": 20,
+      "open_issues": 5,
+      "watchers": 296,
+      "contributors": 1,
+      "license": "MIT",
+      "language": "Cuda",
+      "is_fork": false,
+      "days_since_update": 1,
+      "days_since_created": 3,
+      "has_wiki": false,
+      "has_pages": false,
+      "description": "An experimental fully GPU-based C compiler",
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "gcc",
+        "stars": 11455,
+        "repo": "gcc-mirror/gcc"
+      },
+      {
+        "name": "clang",
+        "stars": 3301,
+        "repo": "wangdoc/clang-tutorial"
+      },
+      {
+        "name": "nvcc",
+        "stars": 271,
+        "repo": "andreinechaev/nvcc4jupyter"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 4,
+    "sentiment": {
+      "score": 7,
+      "positive_signals": [
+        "Innovative GPU-based compilation",
+        "Potential speedup claims",
+        "Interest in future optimization"
+      ],
+      "negative_signals": [
+        "Questionable comparison claims",
+        "Criticism of performance assertions",
+        "Concern over lack of optimization"
+      ],
+      "justification": "Comments show enthusiasm for the GPU concept and potential speedups, yet many users criticize the comparison methodology and question the validity of the reported 49x speedup, leading to a generally positive but critically balanced reception.",
+      "comment_count": 30,
+      "hn_points": 87
+    }
+  }
+}
