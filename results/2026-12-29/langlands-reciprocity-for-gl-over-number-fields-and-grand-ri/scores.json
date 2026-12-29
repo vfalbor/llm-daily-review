@@ -1,0 +1,112 @@
+{
+  "app_name": "Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis",
+  "url": "https://github.com/constantterm/gln",
+  "scored_at": "2026-12-29T14:03:37.389Z",
+  "total_score": 59,
+  "scores": {
+    "novelty": {
+      "score": 8,
+      "justification": "The repository was created today (0 days since creation) and is not a fork, offering a unique formal proof that differs from existing libraries (221 stars vs 4,938 for mathlib)."
+    },
+    "system_requirements": {
+      "score": null,
+      "justification": "N/A for a research-paper app type"
+    },
+    "current_relevance": {
+      "score": 5,
+      "justification": "As a research-paper focused on formalizing deep mathematical conjectures, it has niche relevance to the current AI/LLM ecosystem."
+    },
+    "differentiation": {
+      "score": 7,
+      "justification": "Only 221 stars compared to 4,938 for mathlib and 11,280 for lean4, but the benchmark shows very fast proof checking (proof_check_ms: 0.02) indicating a performance edge."
+    },
+    "community": {
+      "score": 6,
+      "justification": "The project has 221 GitHub stars and 1 contributor, placing it in the 100–1,000 star range with recent activity (0 days since last commit)."
+    },
+    "ease_of_use": {
+      "score": null,
+      "justification": "N/A for a research-paper app type"
+    },
+    "ease_of_integration": {
+      "score": null,
+      "justification": "N/A for a research-paper app type"
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No explicit data on wiki, GitHub Pages, or README quality was provided, so evidence is insufficient."
+    },
+    "maturity": {
+      "score": 3,
+      "justification": "The repository was created today (0 days ago) with 23 forks and 19 open issues, indicating early-stage maturity."
+    },
+    "performance": {
+      "score": 6,
+      "justification": "Benchmarks show minimal_function_ms: 0.26 and proof_check_ms: 0.02, suggesting comparable or better speed than similar tools, though no direct comparative numbers are given."
+    },
+    "hn_sentiment": {
+      "score": 6,
+      "justification": "The comments express excitement about the possible resolution of deep problems, but also skepticism about the proof’s legitimacy and the lack of transparency in the submission, leading to a generally positive yet cautious tone."
+    }
+  },
+  "summary": "This repository provides a formal Lean proof of Langlands reciprocity for GLₙ over number fields and the Grand Riemann Hypothesis. It uses the Lean theorem prover and includes benchmarked proof‑checking times of 0.02 ms. Researchers working on formalized mathematics or deep number‑theory results would find it most useful. Its strength is the very fast proof‑checking performance, while its main caveat is the lack of community adoption and documentation.",
+  "recommendation": "worth-watching",
+  "app_url": "https://github.com/constantterm/gln",
+  "tool_url": "https://github.com/constantterm/gln",
+  "source_type": "research-paper",
+  "hn_url": "https://news.ycombinator.com/item?id=51102377",
+  "domain": "research",
+  "app_type": "research-paper",
+  "enriched": {
+    "github": {
+      "stars": 221,
+      "forks": 23,
+      "open_issues": 19,
+      "watchers": 221,
+      "contributors": 1,
+      "license": "Apache-2.0",
+      "language": "Lean",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 0,
+      "has_wiki": false,
+      "has_pages": false,
+      "description": null,
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "mathlib",
+        "stars": 4938,
+        "repo": "leanprover-community/mathlib4"
+      },
+      {
+        "name": "lean4",
+        "stars": 11280,
+        "repo": "leanprover/lean4"
+      },
+      {
+        "name": "Coq",
+        "stars": 3810,
+        "repo": "ms-jpq/coq_nvim"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 4,
+    "sentiment": {
+      "score": 6,
+      "positive_signals": [
+        "Potentially solves major conjectures",
+        "Significant theoretical impact"
+      ],
+      "negative_signals": [
+        "Uncertainty about validity and authorship",
+        "Mixed reception on clarity"
+      ],
+      "justification": "The comments express excitement about the possible resolution of deep problems, but also skepticism about the proof’s legitimacy and the lack of transparency in the submission, leading to a generally positive yet cautious tone.",
+      "comment_count": 6,
+      "hn_points": 22
+    }
+  }
+}
