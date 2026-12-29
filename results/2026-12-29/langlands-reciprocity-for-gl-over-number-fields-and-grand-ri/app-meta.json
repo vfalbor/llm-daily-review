@@ -1,50 +1,50 @@
 {
   "app": {
-    "rank": 10,
+    "rank": 24,
     "title": "Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis",
     "url": "https://github.com/constantterm/gln",
     "hn_url": "https://news.ycombinator.com/item?id=51102377",
-    "points": 21,
-    "comments": 6,
+    "points": 8,
+    "comments": 1,
     "author": "",
     "age": "2026-12-29T11:58:22",
-    "scraped_at": "2026-12-29T14:00:02.538Z",
+    "scraped_at": "2026-12-29T13:30:09.083Z",
     "tool_url": "https://github.com/constantterm/gln",
-    "source_type": "research-paper",
+    "source_type": "research",
     "is_reviewable": true,
-    "confidence": 0.88,
+    "confidence": 0.6,
     "domain": "research",
     "app_type": "research-paper",
-    "description": "A formal proof assistant repository proving Langlands reciprocity for GL_n over number fields, including formalization of the Grand Riemann Hypothesis.",
+    "description": "GitHub repository containing work/code related to Langlands reciprocity for GL_n over number fields",
     "use_modes": [
-      "Lean",
-      "theorem proving"
+      "CLI",
+      "Library"
     ],
     "similar_tools": [
-      "mathlib",
-      "lean4",
-      "Coq"
+      "SageMath",
+      "PARI/GP",
+      "Magma"
     ],
     "proposed_tests": [
-      "Clone repository and install Lean 4",
-      "Run provided Lean tests to verify proofs",
-      "Check that the main theorems compile and prove",
-      "Benchmark proof checking time against mathlib examples"
+      "Clone repo and inspect README/build instructions",
+      "Install dependencies and run any provided example",
+      "Run provided test suite if present",
+      "Verify example output matches documented claims"
     ],
     "requires_api_key": false,
     "is_open_source": true,
     "repo_url": "https://github.com/constantterm/gln"
   },
   "test_results": {
-    "run_id": "llm-review-1798552933632-394wf",
-    "log_dir": "/tmp/llm-review-1798552933632-394wf",
-    "install_success": true,
-    "install_time_s": 18.8,
-    "basic_run_success": true,
+    "run_id": "llm-review-1798554509023-l2kvb",
+    "log_dir": "/Users/vfalbor/Servidor/datos/llm-daily-review/tmp/llm-review-1798554509023-l2kvb",
+    "install_success": false,
+    "install_time_s": 58,
+    "basic_run_success": false,
     "tests_passed": 0,
-    "tests_total": 4,
-    "benchmark_notes": "BENCHMARK:minimal_function_ms:0.26\nBENCHMARK:proof_check_ms:0.02\nBENCHMARK:vs_mathlib_proof_check_ms:0.000\nBENCHMARK:memory_peak_kb:3960.84",
-    "error_log": "",
-    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nINSTALL_FAIL:git_clone Cloning into '/tmp/gln_repo'...\nfatal: write error: No space left on device\nfatal: fetch-pack: invalid index-pack output\nINSTALL_FAIL:pip_install [Errno 2] No such file or directory: '/tmp/gln_repo'\nTEST_FAIL:minimal_function:No module named 'gln'\nBENCHMARK:minimal_function_ms:0.26\nTEST_SKIP:lean_tests:tests directory not found\nTEST_FAIL:benchmark_proof:example.lean not found\nBENCHMARK:proof_check_ms:0.02\nBENCHMARK:vs_mathlib_proof_check_ms:0.000\nTEST_FAIL:memory_import:No module named 'gln'\nBENCHMARK:memory_peak_kb:3960.84\nRUN_OK\n"
+    "tests_total": 0,
+    "benchmark_notes": "",
+    "error_log": "Traceback (most recent call last):\n  File \"/app/test.py\", line 18, in <module>\n    r=run(['git','clone','--depth','1','https://github.com/constantterm/gln',repo])\n      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/test.py\", line 3, in run\n    return subprocess.run(cmd, capture_output=True, text=True, timeout=180, **kw)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"/usr/local/lib/python3.12/subprocess.py\", line 1955, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nFileNotFoundError: [Errno 2] No such file or directory: 'git'\n",
+    "notes": "INFO:pip gln failed, falling back to git clone\n"
   }
 }
