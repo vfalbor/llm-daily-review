@@ -1,49 +1,49 @@
 {
   "app": {
-    "rank": 19,
+    "rank": 21,
     "title": "Check if Claude Desktop's hidden device check ran on your computer",
     "url": "https://github.com/LayoutXML/Umber-Finch-check",
     "hn_url": "https://news.ycombinator.com/item?id=51093851",
-    "points": 1034,
-    "comments": 346,
+    "points": 1027,
+    "comments": 344,
     "author": "",
     "age": "2026-12-28T20:36:56",
-    "scraped_at": "2026-12-29T14:00:02.544Z",
+    "scraped_at": "2026-12-29T13:30:09.082Z",
     "tool_url": "https://github.com/LayoutXML/Umber-Finch-check",
     "source_type": "tool",
     "is_reviewable": true,
-    "confidence": 0.88,
+    "confidence": 0.85,
     "domain": "security",
     "app_type": "sec-scanner",
-    "description": "A lightweight CLI utility that scans a system to detect whether Claude Desktop performed hidden device checks, helping users verify privacy compliance.",
+    "description": "Tool to check whether Claude Desktop's hidden device check ran on a local computer",
     "use_modes": [
       "CLI"
     ],
     "similar_tools": [
-      "ClamAV",
-      "OSQuery",
-      "Detect‑Device"
+      "sysdig",
+      "Wireshark",
+      "Little Snitch"
     ],
     "proposed_tests": [
-      "Clone the repo and run the default scan on a clean machine, verify no hidden checks reported.",
-      "Run the tool on a system with a known hidden device check installed, confirm detection.",
-      "Measure execution time for 10,000 file system entries to benchmark performance.",
-      "Compare the output format against the expected JSON schema."
+      "Clone repo and inspect README/install instructions",
+      "Run the check tool --help or entry point",
+      "Run the check on a test environment and verify output format",
+      "Verify detection logic against known sample artifacts"
     ],
     "requires_api_key": false,
     "is_open_source": true,
     "repo_url": "https://github.com/LayoutXML/Umber-Finch-check"
   },
   "test_results": {
-    "run_id": "llm-review-1798553019064-s1i63",
-    "log_dir": "/tmp/llm-review-1798553019064-s1i63",
+    "run_id": "llm-review-1798554067616-8f2eo",
+    "log_dir": "/Users/vfalbor/Servidor/datos/llm-daily-review/tmp/llm-review-1798554067616-8f2eo",
     "install_success": true,
-    "install_time_s": 10.9,
+    "install_time_s": 43.4,
     "basic_run_success": true,
-    "tests_passed": 0,
-    "tests_total": 5,
-    "benchmark_notes": "BENCHMARK:osquery_baseline_count:0.0435\nBENCHMARK:osquery_baseline_count_mem_kb:60.23\nBENCHMARK:vs_osquery_count_ratio:1.0000",
+    "tests_passed": 2,
+    "tests_total": 4,
+    "benchmark_notes": "BENCHMARK:clone_time_s:7.336\nBENCHMARK:repo_file_count:4\nBENCHMARK:synthetic_detection_hits:1\nBENCHMARK:baseline_scan_ms:1.03\nBENCHMARK:vs_baseline_scan_ratio:0.0103\nBENCHMARK:total_time_s:12.976",
     "error_log": "",
-    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nINSTALL_OK\nINSTALL_FAIL:umbra-finch-check:both pip and git install failed\nTEST_FAIL:import_module:No module named 'umbra_finch_check'\nTEST_FAIL:default_clean_scan:cannot access free variable 'ufc' where it is not associated with a value in enclosing scope\nTEST_FAIL:detect_hidden_check:cannot access free variable 'ufc' where it is not associated with a value in enclosing scope\nTEST_FAIL:big_scan_10k:cannot access free variable 'ufc' where it is not associated with a value in enclosing scope\nTEST_FAIL:output_schema:No module named 'jsonschema'\nBENCHMARK:osquery_baseline_count:0.0435\nBENCHMARK:osquery_baseline_count_mem_kb:60.23\nBENCHMARK:vs_osquery_count_ratio:1.0000\nRUN_OK\n"
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 28.4 MiB in 51 packages\nINSTALL_OK\nBENCHMARK:clone_time_s:7.336\nBENCHMARK:repo_file_count:4\nTEST_PASS:clone_readme\nTEST_FAIL:help_entry_point:subprocess.run() got multiple values for keyword argument 'timeout'\nTEST_FAIL:run_output_format:subprocess.run() got multiple values for keyword argument 'timeout'\nBENCHMARK:synthetic_detection_hits:1\nBENCHMARK:baseline_scan_ms:1.03\nBENCHMARK:vs_baseline_scan_ratio:0.0103\nTEST_PASS:detection_logic\nBENCHMARK:total_time_s:12.976\nRUN_OK\n"
   }
 }
