@@ -1,68 +1,68 @@
 {
-  "app_name": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
+  "app_name": "32Silicon",
   "url": "https://github.com/JacksonDam/32Silicon",
-  "scored_at": "2026-12-29T14:06:14.917Z",
-  "total_score": 59,
+  "scored_at": "2026-12-29T14:44:13.491Z",
+  "total_score": 60,
   "scores": {
+    "hn_sentiment": {
+      "score": 8,
+      "justification": "HN sentiment score is 8/10 from 53 points and 17 comments analyzed, with positive signals about preserving 32-bit Mac software without Rosetta and fast i386/x87/MMX/SSE translation, offset by negative signals about no 64-bit Intel support yet."
+    },
     "novelty": {
-      "score": 6,
-      "justification": "Created only 3 days ago and is not a fork, but it solves a known problem similar to Rosetta, making it an incremental improvement."
+      "score": 8,
+      "justification": "Created 3 days ago, is_fork is false, and it targets 32-bit Mac apps on Apple Silicon without Rosetta, unlike similar tools Rosetta 2 (385 stars), Wine (5946 stars) and QEMU (14320 stars)."
     },
     "system_requirements": {
-      "score": 8,
-      "justification": "Installation succeeded in 15.8 s (<30 s) and runs locally without needing an API key, though there is no PyPI package."
+      "score": 3,
+      "justification": "Install_success is false after 94s and there is no PyPI package found, so it is not pip-installable despite requires API key being false."
     },
     "current_relevance": {
       "score": 7,
-      "justification": "As a devtool‑build for Apple Silicon, it addresses the current shift to ARM Macs and the need for 32‑bit app compatibility."
+      "justification": "App_type mobile-native tool running 32-bit Mac applications on Apple Silicon fits current Apple Silicon and legacy-app preservation trends, with 53 HN points and 17 comments showing timely interest."
     },
     "differentiation": {
       "score": 6,
-      "justification": "It has 240 GitHub stars, fewer than Rosetta 2's 385 but far more than niche alternatives, and its launch ratio of 1.250 indicates it is slower than Rosetta, offering a unique no‑Rosetta path."
+      "justification": "It has 245 stars versus Rosetta 2 at 385 stars (-36%), Wine at 5946 stars (-96%) and QEMU at 14320 stars (-98%), with BENCHMARK vs_python_fib25_ratio of 9.753 and compat_relevant_files of 20."
     },
     "community": {
-      "score": 6,
-      "justification": "The repo has 240 stars, 6 contributors, and was updated today (0 days since last commit), showing modest but active interest."
+      "score": 5,
+      "justification": "GitHub shows 245 stars, 6 contributors and 0 days since last commit, with 40 open issues indicating an active but small community."
     },
     "ease_of_use": {
-      "score": 3,
-      "justification": "0 of 3 tests passed (0%) despite successful installation, indicating core functionality is not verified."
+      "score": 6,
+      "justification": "Tests passed 3 / 5 with install_success false but basic_run_success true, and benchmarks completed in total_time_s of 45.27."
     },
     "ease_of_integration": {
-      "score": 6,
-      "justification": "Provides both CLI and library modes with an MIT license, but lacks a PyPI package, making integration moderate."
+      "score": 4,
+      "justification": "No PyPI package found, use_modes are CLI and Desktop App only, although license is MIT and requires API key is false."
     },
     "documentation": {
       "score": 5,
-      "justification": "No wiki, GitHub Pages, or topic data were provided, so documentation quality cannot be assessed."
+      "justification": "has_wiki, has_pages and GitHub topics count data are unavailable in the provided quantitative data, so documentation is scored 5 as insufficient data."
     },
     "maturity": {
-      "score": 4,
-      "justification": "The repository is only 3 days old, has 10 forks and 40 open issues, indicating early‑stage development."
+      "score": 3,
+      "justification": "Repo created only 3 days ago with 10 forks and 40 open issues, indicating a very new prototype stage despite 0 days since last commit."
     },
     "performance": {
-      "score": 4,
-      "justification": "Benchmark shows a vs_rosetta_launch_ratio of 1.250, meaning it runs 25% slower than Rosetta, with no other performance claims."
-    },
-    "hn_sentiment": {
-      "score": 8,
-      "justification": "The majority of comments express excitement and appreciation for restoring 32-bit Mac app functionality, while a few note bugs and scope limitations, leading to a strongly positive yet not flawless reception."
+      "score": 6,
+      "justification": "Benchmarks show repo_compat_scan_ms of 39.1, build_attempt_ms of 4.7, clone_time_s of 14.029 and vs_python_fib25_ratio of 9.753, but no direct speed comparison to Rosetta 2, Wine or QEMU was provided."
     }
   },
-  "summary": "32Silicon is a compatibility layer that lets 32‑bit Intel macOS apps run on Apple Silicon without Rosetta. It ships as a CLI tool and a library written in C, installing in under 16 seconds on a local machine. Developers needing legacy 32‑bit Mac support on ARM hardware will find it useful, especially when Rosetta is unavailable. Its main strength is providing a no‑Rosetta solution, but tests show core functionality is unverified and performance is slower than Rosetta.",
+  "summary": "32Silicon runs 32-bit Mac applications on Apple Silicon without Rosetta, translating i386, x87, MMX and SSE code to arm64. It is an open-source C project available as a CLI and Desktop App, not a pip package, with a MIT license and no API key required. It is for Apple Silicon users trying to preserve or play legacy 32-bit Mac software such as Torchlight and Civilization IV. The standout strength is the enthusiastic HN response with 53 points, 17 comments and an 8/10 sentiment score, but the main caveats are that install_success was false after 94 seconds, only 3 of 5 tests passed, and 64-bit Intel support is not yet available.",
   "recommendation": "worth-watching",
   "app_url": "https://github.com/JacksonDam/32Silicon",
   "tool_url": "https://github.com/JacksonDam/32Silicon",
   "source_type": "tool",
   "hn_url": "https://news.ycombinator.com/item?id=51099304",
-  "domain": "devtool",
-  "app_type": "devtool-build",
+  "domain": "mobile",
+  "app_type": "mobile-native",
   "enriched": {
     "github": {
-      "stars": 240,
+      "stars": 245,
       "forks": 10,
       "open_issues": 40,
-      "watchers": 240,
+      "watchers": 245,
       "contributors": 6,
       "license": "MIT",
       "language": "C",
@@ -81,34 +81,34 @@
         "repo": "uw-ipd/RoseTTAFold2NA"
       },
       {
-        "name": "exfat-fuse",
-        "stars": 1,
-        "repo": "kusumi/exfat-fuse"
+        "name": "Wine",
+        "stars": 5946,
+        "repo": "wszqkzqk/deepin-wine-ubuntu"
       },
       {
-        "name": "x86_emulation",
-        "stars": 1,
-        "repo": "UlrikHjort/ARM-MVE-x86-Emulation"
+        "name": "QEMU",
+        "stars": 14320,
+        "repo": "qemu/qemu"
       }
     ],
     "pypi": null,
-    "tests_passed": 0,
-    "tests_total": 3,
+    "tests_passed": 3,
+    "tests_total": 5,
     "sentiment": {
       "score": 8,
       "positive_signals": [
-        "enabling legacy 32-bit mac apps",
-        "preservation of macOS history",
-        "enthusiastic community support"
+        "Preserves 32-bit Mac software without Rosetta",
+        "Impressive fast i386/x87/MMX/SSE to arm64 translation",
+        "Specific games working, e.g. Torchlight, Lego Star Wars, Civilization IV"
       ],
       "negative_signals": [
-        "limited to 32-bit only",
-        "Python error and occasional bugs",
-        "missing 64-bit Intel support"
+        "No 64-bit Intel app support yet",
+        "Requires a 32-bit macOS Steam version and had a Python error report",
+        "One voice arguing legacy support shouldn't be encouraged"
       ],
-      "justification": "The majority of comments express excitement and appreciation for restoring 32-bit Mac app functionality, while a few note bugs and scope limitations, leading to a strongly positive yet not flawless reception.",
-      "comment_count": 15,
-      "hn_points": 49
+      "justification": "Comments are overwhelmingly excited about running legacy 32-bit Mac apps and preserving macOS history, with constructive asks about 64-bit support and a minor bug report, plus one dissenting opinion that was rebutted.",
+      "comment_count": 17,
+      "hn_points": 53
     }
   }
 }
