@@ -1,0 +1,81 @@
+{
+  "app_name": "Time to DeClaude",
+  "url": "https://de-claude.net/",
+  "scored_at": "2026-12-29T14:09:39.225Z",
+  "total_score": 48,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "days_since_created and is_fork are unknown from the provided data, and the description is similar to existing detox and cleanup tools, indicating an incremental rather than first-of-its-kind approach."
+    },
+    "system_requirements": {
+      "score": 2,
+      "justification": "Install success is false after 206.7s, and no PyPI package was found, so it is not pip-installable despite having no API key requirement."
+    },
+    "current_relevance": {
+      "score": 7,
+      "justification": "The devtool-cli type fits current LLM ecosystem concerns, evidenced by 1868 HN points for a tool about removing Claude-related artifacts."
+    },
+    "differentiation": {
+      "score": 4,
+      "justification": "No GitHub stars were detected to compare against similar tools, and no BENCHMARK lines were provided, leaving no quantitative advantage over detox and cleanup tools."
+    },
+    "community": {
+      "score": 6,
+      "justification": "No GitHub stars, contributors, or days_since_update were available, but 1868 HN points and 30 analyzed comments provide a substantial HN proxy signal."
+    },
+    "ease_of_use": {
+      "score": 2,
+      "justification": "Tests passed 0/0, basic run success is false, and install success is false, so core usability could not be verified."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "No PyPI package exists, but the page mentions an API/SDK/webhook and use_modes include Web and CLI, allowing manual integration."
+    },
+    "documentation": {
+      "score": 7,
+      "justification": "The page has a docs/wiki/guide link, examples or demo, and 58491 chars of content, indicating substantive documentation."
+    },
+    "maturity": {
+      "score": 7,
+      "justification": "Detected version is 5.6, which is >=1.0, and a changelog or release notes is present, though forks and open_issues are unavailable."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "No BENCHMARK lines were present in the test output and no performance claims were quantified, so a neutral score is used."
+    },
+    "hn_sentiment": {
+      "score": 3,
+      "justification": "Sentiment is 3/10 from 30 comments despite 1868 HN points; positive signals concern data-training resonance, while negative signals call the site performative vibe-coded slop and repetitive."
+    }
+  },
+  "summary": "DeClaude is a website and CLI-oriented tool for removing Claude-related artifacts from a project or system. It presents itself as an anti-Claude alternative with web and CLI modes, a detected version 5.6, and an API/SDK mention, but it has no PyPI package and no GitHub repository was detected. It is aimed at developers or users wanting to move away from Claude, particularly those concerned about Anthropic data training. Its strength is high visibility with 1868 HN points, but its main caveat is that installation failed after 206.7s with 0 of 0 tests passed and HN sentiment was only 3/10.",
+  "recommendation": "niche",
+  "app_url": "https://de-claude.net/",
+  "tool_url": "https://de-claude.net/",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51093837",
+  "domain": "devtool",
+  "app_type": "devtool-cli",
+  "enriched": {
+    "github": null,
+    "similar_github": [],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 0,
+    "sentiment": {
+      "score": 3,
+      "positive_signals": [
+        "resonance with concerns about Anthropic data training and frontier model deals",
+        "acknowledgment that moving off Claude is easy"
+      ],
+      "negative_signals": [
+        "site dismissed as performative vibe-coded slop, apparently Claude/OpenAI-made",
+        "content seen as repetitive Anthropic news without persuasive argument or honest caveats"
+      ],
+      "justification": "Most comments mock the ironically AI-looking anti-Claude site as slop and performative, with criticism of its design and substance, though some engage substantively with data-training concerns.",
+      "comment_count": 30,
+      "hn_points": 1868
+    }
+  }
+}
