@@ -1,0 +1,124 @@
+{
+  "app_name": "Claymation with Three.js",
+  "url": "https://github.com/fournarin/claymation",
+  "scored_at": "2026-12-29T13:59:03.901Z",
+  "total_score": 55,
+  "scores": {
+    "novelty": {
+      "score": 7,
+      "justification": "Created 18 days ago and is_fork=false, with a claymation-style approach distinct from general engines like Three.js (123,313 stars) and Babylon.js (26,864 stars)."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Install success is true in 36.6s and no API key is required, but there is no PyPI package found so it is not pip-installable."
+    },
+    "current_relevance": {
+      "score": 6,
+      "justification": "As a web-frontend JavaScript Library built on Three.js, it fits current browser-based 3D and creative coding workflows, though it is a niche visual style rather than a core LLM ecosystem tool."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "With 1,661 stars it trails Three.js by 121652 stars (-99%), Babylon.js by 25203 stars (-94%) and PlayCanvas by 15984 stars (-91%), but offers a specific claymation style with baseline_load_ms 47.80."
+    },
+    "community": {
+      "score": 7,
+      "justification": "1,661 stars, 32 contributors and 0 days since last commit indicate active traction, reinforced by 900 HN points."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "Basic run success is true and install_success is true, but tests_passed is 0 / 4, showing core test failures despite installation."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "MIT license with use_modes Web Browser and JavaScript Library support integration, but no PyPI package was found limiting pip-based embedding."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "Documentation data is unavailable in the provided quantitative data: has_wiki, has_pages and GitHub topics count were not provided, so scored 5 as neutral."
+    },
+    "maturity": {
+      "score": 3,
+      "justification": "Repo created only 18 days ago with 100 forks and 27 open issues indicates an early-stage project with limited proven stability."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark data shows baseline_load_ms 47.80 and peak_memory_bytes 335378, but no BENCHMARK comparison advantage versus alternatives was provided, so scored 5 neutral."
+    },
+    "hn_sentiment": {
+      "score": 6,
+      "justification": "Sentiment score is 6/10 from 30 comments on a post with 900 HN points, with positive praise for style and Three.js implementation offset by negative AI slop and uncanny/perfect look concerns."
+    }
+  },
+  "summary": "Claymation with Three.js is a browser-based Three.js project that renders 3D scenes to imitate handmade claymation and stop-motion animation. It runs as a JavaScript library in the web browser, built directly on Three.js rather than requiring a Python package or API key. It is aimed at creative developers and artists who want a distinctive clay-like visual style for interactive 3D work. Its standout strength is strong engagement, with 900 HN points and praise for the Three.js implementation, but 0 of 4 tests passed in container testing and the project is only 18 days old.",
+  "recommendation": "niche",
+  "app_url": "https://github.com/fournarin/claymation",
+  "tool_url": "https://github.com/fournarin/claymation",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51090336",
+  "domain": "web",
+  "app_type": "web-frontend",
+  "enriched": {
+    "github": {
+      "stars": 1661,
+      "forks": 100,
+      "open_issues": 27,
+      "watchers": 1661,
+      "contributors": 32,
+      "license": "MIT",
+      "language": "JavaScript",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 18,
+      "has_wiki": true,
+      "has_pages": true,
+      "description": "Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent.",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "claymation",
+        "codex",
+        "creative-coding",
+        "procedural-animation",
+        "stop-motion",
+        "threejs",
+        "webgl"
+      ]
+    },
+    "similar_github": [
+      {
+        "name": "Three.js",
+        "stars": 123313,
+        "repo": "mrdoob/three.js"
+      },
+      {
+        "name": "Babylon.js",
+        "stars": 26864,
+        "repo": "BabylonJS/Babylon.js"
+      },
+      {
+        "name": "PlayCanvas",
+        "stars": 17645,
+        "repo": "playcanvas/engine"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 4,
+    "sentiment": {
+      "score": 6,
+      "positive_signals": [
+        "Praise for style and Three.js implementation",
+        "Nostalgia and love for claymation/stop-motion",
+        "Excitement to try similar projects"
+      ],
+      "negative_signals": [
+        "AI slop concerns and loss of human heart/craft",
+        "Uncanny/perfect look lacking fingerprints and material imperfections"
+      ],
+      "justification": "High engagement with genuine praise for the visual style and Three.js work, but substantial skepticism that AI generation undermines the handmade nature of claymation and leaves it looking too perfect/uncanny.",
+      "comment_count": 30,
+      "hn_points": 900
+    }
+  }
+}
