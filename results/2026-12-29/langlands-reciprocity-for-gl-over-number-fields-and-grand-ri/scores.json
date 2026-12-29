@@ -1,68 +1,68 @@
 {
   "app_name": "Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis",
   "url": "https://github.com/constantterm/gln",
-  "scored_at": "2026-12-29T14:03:37.389Z",
-  "total_score": 59,
+  "scored_at": "2026-12-29T14:34:49.269Z",
+  "total_score": 52,
   "scores": {
     "novelty": {
-      "score": 8,
-      "justification": "The repository was created today (0 days since creation) and is not a fork, offering a unique formal proof that differs from existing libraries (221 stars vs 4,938 for mathlib)."
+      "score": 7,
+      "justification": "Created 0 days ago and is_fork=false, with a distinctive Langlands/GLn focus versus SageMath with 2688 stars and Magma with 1951 stars."
+    },
+    "hn_sentiment": {
+      "score": null,
+      "justification": "HN sentiment data is unavailable: 0 HN points/comments were provided for sentiment analysis, so no sentiment score can be cited."
     },
     "system_requirements": {
       "score": null,
-      "justification": "N/A for a research-paper app type"
+      "justification": "N/A for research-paper app type; install_success=false and install_time_s=58 do not apply to a paper/repository assessment."
     },
     "current_relevance": {
-      "score": 5,
-      "justification": "As a research-paper focused on formalizing deep mathematical conjectures, it has niche relevance to the current AI/LLM ecosystem."
+      "score": 6,
+      "justification": "App type is research-paper in number theory/Langlands reciprocity, relevant to mathematical research but not a common current LLM workflow; repository has 288 stars."
     },
     "differentiation": {
-      "score": 7,
-      "justification": "Only 221 stars compared to 4,938 for mathlib and 11,280 for lean4, but the benchmark shows very fast proof checking (proof_check_ms: 0.02) indicating a performance edge."
+      "score": 5,
+      "justification": "With 288 stars it is -2400 stars (-89%) versus SageMath and -1663 stars (-85%) versus Magma, but +279 stars (+3100%) versus PARI/GP; no BENCHMARK lines were provided."
     },
     "community": {
-      "score": 6,
-      "justification": "The project has 221 GitHub stars and 1 contributor, placing it in the 100–1,000 star range with recent activity (0 days since last commit)."
+      "score": 4,
+      "justification": "288 stars, 1 contributor, and 22 open issues indicate a small community; days_since_update=0 shows recent activity but only 1 contributor."
     },
     "ease_of_use": {
       "score": null,
-      "justification": "N/A for a research-paper app type"
+      "justification": "N/A for research-paper app type; tests_passed 0/0 and install_success=false do not measure paper usability."
     },
     "ease_of_integration": {
       "score": null,
-      "justification": "N/A for a research-paper app type"
+      "justification": "N/A for research-paper app type; no PyPI package was found and use_modes CLI/Library do not establish pipeline integration for a paper."
     },
     "documentation": {
       "score": 5,
-      "justification": "No explicit data on wiki, GitHub Pages, or README quality was provided, so evidence is insufficient."
+      "justification": "has_wiki, has_pages, and GitHub topics count were not provided in the quantitative data, so documentation quality is scored 5 as insufficient data despite 288 stars."
     },
     "maturity": {
       "score": 3,
-      "justification": "The repository was created today (0 days ago) with 23 forks and 19 open issues, indicating early-stage maturity."
+      "justification": "days_since_created=0, 34 forks, and 22 open issues indicate a very new, prototype-stage repository with no established release history in the data."
     },
     "performance": {
-      "score": 6,
-      "justification": "Benchmarks show minimal_function_ms: 0.26 and proof_check_ms: 0.02, suggesting comparable or better speed than similar tools, though no direct comparative numbers are given."
-    },
-    "hn_sentiment": {
-      "score": 6,
-      "justification": "The comments express excitement about the possible resolution of deep problems, but also skepticism about the proof’s legitimacy and the lack of transparency in the submission, leading to a generally positive yet cautious tone."
+      "score": null,
+      "justification": "N/A for research-paper app type; no BENCHMARK lines were reported in the test results and no paper benchmark results were provided."
     }
   },
-  "summary": "This repository provides a formal Lean proof of Langlands reciprocity for GLₙ over number fields and the Grand Riemann Hypothesis. It uses the Lean theorem prover and includes benchmarked proof‑checking times of 0.02 ms. Researchers working on formalized mathematics or deep number‑theory results would find it most useful. Its strength is the very fast proof‑checking performance, while its main caveat is the lack of community adoption and documentation.",
-  "recommendation": "worth-watching",
+  "summary": "This is a GitHub repository containing work related to Langlands reciprocity for GL_n over number fields and the Grand Riemann Hypothesis, implemented in Lean. It is a research repository rather than a pip-installable tool, with no PyPI package found and installation failing after 58s in testing. It is aimed at researchers working on Langlands programs and formalizing deep number-theoretic results. Its standout signal is recency, with 0 days since creation and 0 days since last commit, alongside 288 stars and 34 forks. Its main caveat is immaturity and concentration, with 1 contributor, 0 of 0 tests run, and no HN sentiment data available.",
+  "recommendation": "niche",
   "app_url": "https://github.com/constantterm/gln",
   "tool_url": "https://github.com/constantterm/gln",
-  "source_type": "research-paper",
+  "source_type": "research",
   "hn_url": "https://news.ycombinator.com/item?id=51102377",
   "domain": "research",
   "app_type": "research-paper",
   "enriched": {
     "github": {
-      "stars": 221,
-      "forks": 23,
-      "open_issues": 19,
-      "watchers": 221,
+      "stars": 288,
+      "forks": 34,
+      "open_issues": 22,
+      "watchers": 288,
       "contributors": 1,
       "license": "Apache-2.0",
       "language": "Lean",
@@ -76,37 +76,27 @@
     },
     "similar_github": [
       {
-        "name": "mathlib",
-        "stars": 4938,
-        "repo": "leanprover-community/mathlib4"
+        "name": "SageMath",
+        "stars": 2688,
+        "repo": "sagemath/sage"
       },
       {
-        "name": "lean4",
-        "stars": 11280,
-        "repo": "leanprover/lean4"
+        "name": "PARI/GP",
+        "stars": 9,
+        "repo": "DavidAyotte/pari-gp-lang"
       },
       {
-        "name": "Coq",
-        "stars": 3810,
-        "repo": "ms-jpq/coq_nvim"
+        "name": "Magma",
+        "stars": 1951,
+        "repo": "microsoft/Magma"
       }
     ],
     "pypi": null,
     "tests_passed": 0,
-    "tests_total": 4,
+    "tests_total": 0,
     "sentiment": {
-      "score": 6,
-      "positive_signals": [
-        "Potentially solves major conjectures",
-        "Significant theoretical impact"
-      ],
-      "negative_signals": [
-        "Uncertainty about validity and authorship",
-        "Mixed reception on clarity"
-      ],
-      "justification": "The comments express excitement about the possible resolution of deep problems, but also skepticism about the proof’s legitimacy and the lack of transparency in the submission, leading to a generally positive yet cautious tone.",
-      "comment_count": 6,
-      "hn_points": 22
+      "score": null,
+      "reason": "no_comments"
     }
   }
 }
