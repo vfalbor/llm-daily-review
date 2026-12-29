@@ -1,0 +1,113 @@
+{
+  "app_name": "Check if Claude Desktop's hidden device check ran on your computer",
+  "url": "https://github.com/LayoutXML/Umber-Finch-check",
+  "scored_at": "2026-12-29T14:04:34.631Z",
+  "total_score": 40,
+  "scores": {
+    "novelty": {
+      "score": 2,
+      "justification": "The repository was created today (0 days since creation) and is not a fork, but it replicates functionality of existing tools like OSQuery and ClamAV, making it a near-duplicate."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded in 10.9 seconds, which is well under the 30‑second threshold, though no PyPI package is available."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "As a sec‑scanner detecting Claude Desktop's hidden device check, it addresses a hot privacy concern in today's LLM ecosystem."
+    },
+    "differentiation": {
+      "score": 3,
+      "justification": "With only 320 GitHub stars compared to OSQuery's 23,928 stars and a benchmark ratio of 1.0 (no speed advantage), it offers little distinction."
+    },
+    "community": {
+      "score": 5,
+      "justification": "The project has 320 stars, 2 contributors, and was updated today, placing it in the 100‑1k star range with modest activity."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 5 tests passed (0%), indicating core functionality is not verified by the test suite."
+    },
+    "ease_of_integration": {
+      "score": 3,
+      "justification": "The tool is CLI‑only, lacks a PyPI package, and provides no API or licensing information, making automation difficult."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No data on wiki, GitHub Pages, or topics was provided, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 4,
+      "justification": "The repository is brand new (0 days old) with 12 forks and 3 open issues, suggesting an early‑stage alpha release."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark output shows a baseline ratio of 1.0, indicating performance comparable to the reference but no measurable advantage."
+    },
+    "hn_sentiment": {
+      "score": 2,
+      "justification": "Comments overwhelmingly criticize Anthropic for installing a hidden device‑check that acts as spyware, lacks opt‑out, and violates privacy expectations, with several users expressing distrust and concern for legal repercussions."
+    }
+  },
+  "summary": "This is a lightweight CLI utility that checks whether Claude Desktop performed hidden device checks on a user's machine, helping verify privacy compliance. It runs locally without requiring an API key and is built in Python with a simple command‑line interface. Security‑conscious users who suspect undisclosed telemetry from Claude Desktop would use it to confirm device‑check activity. While the tool runs quickly (install in ~11 s) and addresses a current privacy concern, it offers little differentiation from established scanners, has minimal community traction, and lacks robust testing and integration features.",
+  "recommendation": "skip",
+  "app_url": "https://github.com/LayoutXML/Umber-Finch-check",
+  "tool_url": "https://github.com/LayoutXML/Umber-Finch-check",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51093851",
+  "domain": "security",
+  "app_type": "sec-scanner",
+  "enriched": {
+    "github": {
+      "stars": 320,
+      "forks": 12,
+      "open_issues": 3,
+      "watchers": 320,
+      "contributors": 2,
+      "license": "none",
+      "language": "Python",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 0,
+      "has_wiki": false,
+      "has_pages": false,
+      "description": "Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed",
+      "topics": [
+        "anthropic",
+        "anthropic-claude",
+        "check",
+        "claude",
+        "finch",
+        "privacy",
+        "umber"
+      ]
+    },
+    "similar_github": [
+      {
+        "name": "ClamAV",
+        "stars": 7940,
+        "repo": "Cisco-Talos/clamav"
+      },
+      {
+        "name": "OSQuery",
+        "stars": 23928,
+        "repo": "osquery/osquery"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 5,
+    "sentiment": {
+      "score": 2,
+      "positive_signals": [],
+      "negative_signals": [
+        "Spyware/hidden monitoring",
+        "No opt‑out/automatic rollout",
+        "Privacy policy breach"
+      ],
+      "justification": "Comments overwhelmingly criticize Anthropic for installing a hidden device‑check that acts as spyware, lacks opt‑out, and violates privacy expectations, with several users expressing distrust and concern for legal repercussions.",
+      "comment_count": 30,
+      "hn_points": 1035
+    }
+  }
+}
