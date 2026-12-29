@@ -1,0 +1,114 @@
+{
+  "app_name": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
+  "url": "https://github.com/JacksonDam/32Silicon",
+  "scored_at": "2026-12-29T14:06:14.917Z",
+  "total_score": 59,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "Created only 3 days ago and is not a fork, but it solves a known problem similar to Rosetta, making it an incremental improvement."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Installation succeeded in 15.8 s (<30 s) and runs locally without needing an API key, though there is no PyPI package."
+    },
+    "current_relevance": {
+      "score": 7,
+      "justification": "As a devtool‑build for Apple Silicon, it addresses the current shift to ARM Macs and the need for 32‑bit app compatibility."
+    },
+    "differentiation": {
+      "score": 6,
+      "justification": "It has 240 GitHub stars, fewer than Rosetta 2's 385 but far more than niche alternatives, and its launch ratio of 1.250 indicates it is slower than Rosetta, offering a unique no‑Rosetta path."
+    },
+    "community": {
+      "score": 6,
+      "justification": "The repo has 240 stars, 6 contributors, and was updated today (0 days since last commit), showing modest but active interest."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 3 tests passed (0%) despite successful installation, indicating core functionality is not verified."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "Provides both CLI and library modes with an MIT license, but lacks a PyPI package, making integration moderate."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No wiki, GitHub Pages, or topic data were provided, so documentation quality cannot be assessed."
+    },
+    "maturity": {
+      "score": 4,
+      "justification": "The repository is only 3 days old, has 10 forks and 40 open issues, indicating early‑stage development."
+    },
+    "performance": {
+      "score": 4,
+      "justification": "Benchmark shows a vs_rosetta_launch_ratio of 1.250, meaning it runs 25% slower than Rosetta, with no other performance claims."
+    },
+    "hn_sentiment": {
+      "score": 8,
+      "justification": "The majority of comments express excitement and appreciation for restoring 32-bit Mac app functionality, while a few note bugs and scope limitations, leading to a strongly positive yet not flawless reception."
+    }
+  },
+  "summary": "32Silicon is a compatibility layer that lets 32‑bit Intel macOS apps run on Apple Silicon without Rosetta. It ships as a CLI tool and a library written in C, installing in under 16 seconds on a local machine. Developers needing legacy 32‑bit Mac support on ARM hardware will find it useful, especially when Rosetta is unavailable. Its main strength is providing a no‑Rosetta solution, but tests show core functionality is unverified and performance is slower than Rosetta.",
+  "recommendation": "worth-watching",
+  "app_url": "https://github.com/JacksonDam/32Silicon",
+  "tool_url": "https://github.com/JacksonDam/32Silicon",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51099304",
+  "domain": "devtool",
+  "app_type": "devtool-build",
+  "enriched": {
+    "github": {
+      "stars": 240,
+      "forks": 10,
+      "open_issues": 40,
+      "watchers": 240,
+      "contributors": 6,
+      "license": "MIT",
+      "language": "C",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 3,
+      "has_wiki": false,
+      "has_pages": false,
+      "description": "Run 32-bit Intel Mac apps and games on Apple silicon, without Rosetta. Custom OpenGL-to-Metal layer. Breakthrough performance and rapidly improving compatibility.",
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "Rosetta 2",
+        "stars": 385,
+        "repo": "uw-ipd/RoseTTAFold2NA"
+      },
+      {
+        "name": "exfat-fuse",
+        "stars": 1,
+        "repo": "kusumi/exfat-fuse"
+      },
+      {
+        "name": "x86_emulation",
+        "stars": 1,
+        "repo": "UlrikHjort/ARM-MVE-x86-Emulation"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 3,
+    "sentiment": {
+      "score": 8,
+      "positive_signals": [
+        "enabling legacy 32-bit mac apps",
+        "preservation of macOS history",
+        "enthusiastic community support"
+      ],
+      "negative_signals": [
+        "limited to 32-bit only",
+        "Python error and occasional bugs",
+        "missing 64-bit Intel support"
+      ],
+      "justification": "The majority of comments express excitement and appreciation for restoring 32-bit Mac app functionality, while a few note bugs and scope limitations, leading to a strongly positive yet not flawless reception.",
+      "comment_count": 15,
+      "hn_points": 49
+    }
+  }
+}
