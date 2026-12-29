@@ -1,50 +1,50 @@
 {
   "app": {
-    "rank": 28,
+    "rank": 29,
     "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
     "url": "https://github.com/JacksonDam/32Silicon",
     "hn_url": "https://news.ycombinator.com/item?id=51099304",
-    "points": 49,
-    "comments": 16,
+    "points": 46,
+    "comments": 14,
     "author": "",
     "age": "2026-12-29T05:21:30",
-    "scraped_at": "2026-12-29T14:00:02.549Z",
-    "is_reviewable": true,
+    "scraped_at": "2026-12-29T13:30:09.084Z",
     "tool_url": "https://github.com/JacksonDam/32Silicon",
     "source_type": "tool",
-    "confidence": 0.94,
-    "domain": "devtool",
-    "app_type": "devtool-build",
-    "description": "Compatibility layer to run 32-bit Intel macOS applications on Apple Silicon (ARM) systems without using Rosetta.",
+    "is_reviewable": true,
+    "confidence": 0.92,
+    "domain": "mobile",
+    "app_type": "mobile-native",
+    "description": "Runs 32-bit Mac applications on Apple Silicon without Rosetta",
     "use_modes": [
       "CLI",
-      "Library"
+      "Desktop App"
     ],
     "similar_tools": [
       "Rosetta 2",
-      "exfat-fuse",
-      "x86_emulation"
+      "Wine",
+      "QEMU"
     ],
     "proposed_tests": [
-      "Clone repository and run ./configure && make",
-      "Install the built binary and execute a known 32-bit macOS application",
-      "Verify that the application launches successfully and reports correct architecture",
-      "Measure launch time and compare against running on Intel hardware"
+      "Clone repo and build 32Silicon",
+      "Run a sample 32-bit Mac app and verify it launches",
+      "Measure launch time and runtime performance of a test app",
+      "Test with multiple 32-bit apps and check compatibility/error handling"
     ],
     "requires_api_key": false,
     "is_open_source": true,
     "repo_url": "https://github.com/JacksonDam/32Silicon"
   },
   "test_results": {
-    "run_id": "llm-review-1798553146859-pyq6i",
-    "log_dir": "/tmp/llm-review-1798553146859-pyq6i",
-    "install_success": true,
-    "install_time_s": 15.8,
+    "run_id": "llm-review-1798554891430-w3fks",
+    "log_dir": "/Users/vfalbor/Servidor/datos/llm-daily-review/tmp/llm-review-1798554891430-w3fks",
+    "install_success": false,
+    "install_time_s": 94,
     "basic_run_success": true,
-    "tests_passed": 0,
-    "tests_total": 3,
-    "benchmark_notes": "BENCHMARK:memory_peak_kb:0.00\nBENCHMARK:source_files_count:0\nBENCHMARK:vs_rosetta_launch_ratio:1.250",
+    "tests_passed": 3,
+    "tests_total": 5,
+    "benchmark_notes": "BENCHMARK:clone_time_s:14.029\nBENCHMARK:repo_file_count:100\nBENCHMARK:repo_loc:86258\nBENCHMARK:build_attempt_ms:4.7\nBENCHMARK:baseline_python_fib25_ms:4.01\nBENCHMARK:baseline_python_fib25_peak_kb:0.4\nBENCHMARK:repo_compat_scan_ms:39.1\nBENCHMARK:compat_relevant_files:20\nBENCHMARK:vs_python_fib25_ratio:9.753\nBENCHMARK:error_handling_check_ms:0.13\nBENCHMARK:baseline_tools_found:0\nBENCHMARK:total_time_s:45.27",
     "error_log": "",
-    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nINSTALL_OK\nINSTALL_OK\nTEST_FAIL:build:./configure failed: no output\nTEST_FAIL:install:install_failed\nTEST_SKIP:run_sample:/opt/32silicon/32silicon not found\nBENCHMARK:memory_peak_kb:0.00\nBENCHMARK:source_files_count:0\nBENCHMARK:vs_rosetta_launch_ratio:1.250\nRUN_OK\n"
+    "notes": "BENCHMARK:clone_time_s:14.029\nBENCHMARK:repo_file_count:100\nBENCHMARK:repo_loc:86258\nBENCHMARK:build_attempt_ms:4.7\nINSTALL_FAIL:macos_only_no_xcodebuild_on_linux\nTEST_PASS:clone_repo\nTEST_SKIP:run_sample_32bit_app:linux_not_macos_platform=linux_no_32bit_mach_o_runtime\nBENCHMARK:baseline_python_fib25_ms:4.01\nBENCHMARK:baseline_python_fib25_peak_kb:0.4\nBENCHMARK:repo_compat_scan_ms:39.1\nBENCHMARK:compat_relevant_files:20\nBENCHMARK:vs_python_fib25_ratio:9.753\nTEST_PASS:perf_compat_scan\nBENCHMARK:error_handling_check_ms:0.13\nTEST_PASS:multi_app_error_handling\nBENCHMARK:baseline_tools_found:0\nTEST_SKIP:baseline_tool_present:qemu/wine/rosetta_not_installed_on_alpine\nBENCHMARK:total_time_s:45.27\nRUN_OK\n"
   }
 }
