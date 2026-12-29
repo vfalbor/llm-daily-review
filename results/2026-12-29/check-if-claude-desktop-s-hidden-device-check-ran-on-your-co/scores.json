@@ -1,56 +1,56 @@
 {
   "app_name": "Check if Claude Desktop's hidden device check ran on your computer",
   "url": "https://github.com/LayoutXML/Umber-Finch-check",
-  "scored_at": "2026-12-29T14:04:34.631Z",
-  "total_score": 40,
+  "scored_at": "2026-12-29T14:28:27.066Z",
+  "total_score": 54,
   "scores": {
     "novelty": {
-      "score": 2,
-      "justification": "The repository was created today (0 days since creation) and is not a fork, but it replicates functionality of existing tools like OSQuery and ClamAV, making it a near-duplicate."
+      "score": 7,
+      "justification": "Repo created 0 days ago, is_fork false, and targets Claude Desktop hidden device check unlike similar tools sysdig (8322 stars) and Wireshark (10740 stars) which are general monitors."
     },
     "system_requirements": {
-      "score": 7,
-      "justification": "Installation succeeded in 10.9 seconds, which is well under the 30‑second threshold, though no PyPI package is available."
+      "score": 5,
+      "justification": "Install success true in 43.4s, but no PyPI package found so not pip-installable and requires git clone (clone_time_s 7.336)."
     },
     "current_relevance": {
       "score": 8,
-      "justification": "As a sec‑scanner detecting Claude Desktop's hidden device check, it addresses a hot privacy concern in today's LLM ecosystem."
+      "justification": "App type sec-scanner for Claude Desktop fits current LLM ecosystem transparency and privacy concerns, with 1044 HN points indicating acute relevance."
     },
     "differentiation": {
-      "score": 3,
-      "justification": "With only 320 GitHub stars compared to OSQuery's 23,928 stars and a benchmark ratio of 1.0 (no speed advantage), it offers little distinction."
+      "score": 6,
+      "justification": "326 stars is -7996 vs sysdig and -10414 vs Wireshark, but only -7 vs Little Snitch (333 stars); BENCHMARK vs_baseline_scan_ratio 0.0103 shows a specific narrow check rather than general monitoring."
     },
     "community": {
       "score": 5,
-      "justification": "The project has 320 stars, 2 contributors, and was updated today, placing it in the 100‑1k star range with modest activity."
+      "justification": "326 GitHub stars and 2 contributors with days_since_update 0 indicates a small but currently active community in the 100-1k star range."
     },
     "ease_of_use": {
-      "score": 3,
-      "justification": "0 of 5 tests passed (0%), indicating core functionality is not verified by the test suite."
+      "score": 5,
+      "justification": "Tests passed 2 / 4 with install_success true and basic_run_success true, so core functionality works but half the tests fail."
     },
     "ease_of_integration": {
       "score": 3,
-      "justification": "The tool is CLI‑only, lacks a PyPI package, and provides no API or licensing information, making automation difficult."
+      "justification": "Use modes CLI only, no PyPI package found, and license none, limiting embedding into pipelines despite no API key required."
     },
     "documentation": {
       "score": 5,
-      "justification": "No data on wiki, GitHub Pages, or topics was provided, so a neutral score is assigned."
+      "justification": "No has_wiki, has_pages, or GitHub topics data provided, and repo_file_count is only 4, so documentation data is unavailable for a firmer score."
     },
     "maturity": {
-      "score": 4,
-      "justification": "The repository is brand new (0 days old) with 12 forks and 3 open issues, suggesting an early‑stage alpha release."
+      "score": 3,
+      "justification": "Days since repo created 0, forks 12, and open_issues 3 indicate a fresh prototype with no established versioning history."
     },
     "performance": {
-      "score": 5,
-      "justification": "Benchmark output shows a baseline ratio of 1.0, indicating performance comparable to the reference but no measurable advantage."
+      "score": 7,
+      "justification": "BENCHMARK baseline_scan_ms 1.03 with vs_baseline_scan_ratio 0.0103 and total_time_s 12.976 indicate a very fast scan relative to baseline."
     },
     "hn_sentiment": {
-      "score": 2,
-      "justification": "Comments overwhelmingly criticize Anthropic for installing a hidden device‑check that acts as spyware, lacks opt‑out, and violates privacy expectations, with several users expressing distrust and concern for legal repercussions."
+      "score": 4,
+      "justification": "Sentiment 4/10 from 30 comments on a 1044-point post; positive signals cite useful detection, while negative signals cite spyware/trojan perception, concealment, encrypted binary, and privacy policy concerns."
     }
   },
-  "summary": "This is a lightweight CLI utility that checks whether Claude Desktop performed hidden device checks on a user's machine, helping verify privacy compliance. It runs locally without requiring an API key and is built in Python with a simple command‑line interface. Security‑conscious users who suspect undisclosed telemetry from Claude Desktop would use it to confirm device‑check activity. While the tool runs quickly (install in ~11 s) and addresses a current privacy concern, it offers little differentiation from established scanners, has minimal community traction, and lacks robust testing and integration features.",
-  "recommendation": "skip",
+  "summary": "This is a small Python CLI that checks whether Claude Desktop's hidden device check ran on a local computer, using synthetic_detection_hits 1 in testing. It is a sec-scanner built for local inspection rather than a general network monitor like sysdig or Wireshark, and it requires no API key. It is aimed at Claude Desktop users and privacy researchers who want to verify hidden telemetry behavior. Its standout strength is a very fast scan with baseline_scan_ms 1.03, but only 2 of 4 tests passed and the repo was created 0 days ago with 2 contributors.",
+  "recommendation": "niche",
   "app_url": "https://github.com/LayoutXML/Umber-Finch-check",
   "tool_url": "https://github.com/LayoutXML/Umber-Finch-check",
   "source_type": "tool",
@@ -59,10 +59,10 @@
   "app_type": "sec-scanner",
   "enriched": {
     "github": {
-      "stars": 320,
+      "stars": 326,
       "forks": 12,
       "open_issues": 3,
-      "watchers": 320,
+      "watchers": 326,
       "contributors": 2,
       "license": "none",
       "language": "Python",
@@ -84,30 +84,38 @@
     },
     "similar_github": [
       {
-        "name": "ClamAV",
-        "stars": 7940,
-        "repo": "Cisco-Talos/clamav"
+        "name": "sysdig",
+        "stars": 8322,
+        "repo": "draios/sysdig"
       },
       {
-        "name": "OSQuery",
-        "stars": 23928,
-        "repo": "osquery/osquery"
+        "name": "Wireshark",
+        "stars": 10740,
+        "repo": "wireshark/wireshark"
+      },
+      {
+        "name": "Little Snitch",
+        "stars": 333,
+        "repo": "fabston/little-snitch-blocklist"
       }
     ],
     "pypi": null,
-    "tests_passed": 0,
-    "tests_total": 5,
+    "tests_passed": 2,
+    "tests_total": 4,
     "sentiment": {
-      "score": 2,
-      "positive_signals": [],
-      "negative_signals": [
-        "Spyware/hidden monitoring",
-        "No opt‑out/automatic rollout",
-        "Privacy policy breach"
+      "score": 4,
+      "positive_signals": [
+        "Useful detection/check for hidden behavior",
+        "Sparked transparency and privacy discussion"
       ],
-      "justification": "Comments overwhelmingly criticize Anthropic for installing a hidden device‑check that acts as spyware, lacks opt‑out, and violates privacy expectations, with several users expressing distrust and concern for legal repercussions.",
+      "negative_signals": [
+        "Perceived spyware/trojan and keystroke reporting",
+        "Concealment, encrypted binary, and no opt-out rollout",
+        "Privacy policy and trust concerns toward Anthropic"
+      ],
+      "justification": "Comments overwhelmingly condemn Claude Desktop's hidden device check as spyware-like, citing concealment, keystroke counts, and privacy violations, with only minority nuance defending it as typical telemetry.",
       "comment_count": 30,
-      "hn_points": 1035
+      "hn_points": 1044
     }
   }
 }
