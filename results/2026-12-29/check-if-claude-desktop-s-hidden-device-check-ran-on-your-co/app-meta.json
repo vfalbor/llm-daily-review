@@ -1,0 +1,49 @@
+{
+  "app": {
+    "rank": 19,
+    "title": "Check if Claude Desktop's hidden device check ran on your computer",
+    "url": "https://github.com/LayoutXML/Umber-Finch-check",
+    "hn_url": "https://news.ycombinator.com/item?id=51093851",
+    "points": 1034,
+    "comments": 346,
+    "author": "",
+    "age": "2026-12-28T20:36:56",
+    "scraped_at": "2026-12-29T14:00:02.544Z",
+    "tool_url": "https://github.com/LayoutXML/Umber-Finch-check",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.88,
+    "domain": "security",
+    "app_type": "sec-scanner",
+    "description": "A lightweight CLI utility that scans a system to detect whether Claude Desktop performed hidden device checks, helping users verify privacy compliance.",
+    "use_modes": [
+      "CLI"
+    ],
+    "similar_tools": [
+      "ClamAV",
+      "OSQuery",
+      "Detect‑Device"
+    ],
+    "proposed_tests": [
+      "Clone the repo and run the default scan on a clean machine, verify no hidden checks reported.",
+      "Run the tool on a system with a known hidden device check installed, confirm detection.",
+      "Measure execution time for 10,000 file system entries to benchmark performance.",
+      "Compare the output format against the expected JSON schema."
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/LayoutXML/Umber-Finch-check"
+  },
+  "test_results": {
+    "run_id": "llm-review-1798553019064-s1i63",
+    "log_dir": "/tmp/llm-review-1798553019064-s1i63",
+    "install_success": true,
+    "install_time_s": 10.9,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 5,
+    "benchmark_notes": "BENCHMARK:osquery_baseline_count:0.0435\nBENCHMARK:osquery_baseline_count_mem_kb:60.23\nBENCHMARK:vs_osquery_count_ratio:1.0000",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nINSTALL_OK\nINSTALL_FAIL:umbra-finch-check:both pip and git install failed\nTEST_FAIL:import_module:No module named 'umbra_finch_check'\nTEST_FAIL:default_clean_scan:cannot access free variable 'ufc' where it is not associated with a value in enclosing scope\nTEST_FAIL:detect_hidden_check:cannot access free variable 'ufc' where it is not associated with a value in enclosing scope\nTEST_FAIL:big_scan_10k:cannot access free variable 'ufc' where it is not associated with a value in enclosing scope\nTEST_FAIL:output_schema:No module named 'jsonschema'\nBENCHMARK:osquery_baseline_count:0.0435\nBENCHMARK:osquery_baseline_count_mem_kb:60.23\nBENCHMARK:vs_osquery_count_ratio:1.0000\nRUN_OK\n"
+  }
+}
