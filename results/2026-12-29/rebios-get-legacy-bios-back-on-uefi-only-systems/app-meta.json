@@ -1,51 +1,50 @@
 {
   "app": {
-    "rank": 8,
+    "rank": 7,
     "title": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
     "url": "https://github.com/ReBIOS-Project/ReBIOS",
     "hn_url": "https://news.ycombinator.com/item?id=51046697",
-    "points": 38,
-    "comments": 3,
+    "points": 47,
+    "comments": 5,
     "author": "",
     "age": "2026-12-25T06:22:06",
-    "scraped_at": "2026-12-29T13:30:09.081Z",
+    "scraped_at": "2026-12-29T14:00:02.536Z",
     "tool_url": "https://github.com/ReBIOS-Project/ReBIOS",
     "source_type": "tool",
     "is_reviewable": true,
-    "confidence": 0.9,
+    "confidence": 0.93,
     "domain": "hardware",
-    "app_type": "hardware-iot",
-    "description": "Project to restore legacy BIOS compatibility on UEFI-only systems",
+    "app_type": "hardware-robotics",
+    "description": "A firmware project that rewrites legacy BIOS for use on modern UEFI-only systems.",
     "use_modes": [
       "CLI",
-      "Firmware"
+      "firmware build",
+      "UEFI integration"
     ],
     "similar_tools": [
-      "SeaBIOS",
       "coreboot",
-      "QEMU",
-      "UEFI CSM"
+      "Libreboot"
     ],
     "proposed_tests": [
-      "Clone repo and inspect build instructions and documentation",
-      "Build ReBIOS for a supported target in a VM/emulator",
-      "Boot a test image with legacy BIOS mode and verify boot sequence",
-      "Compare boot success and timing vs native UEFI boot"
+      "Clone repository and build firmware for a test platform",
+      "Flash firmware to a virtual machine and verify boot",
+      "Run BIOS utilities to ensure compatibility",
+      "Measure firmware size and build time"
     ],
     "requires_api_key": false,
     "is_open_source": true,
     "repo_url": "https://github.com/ReBIOS-Project/ReBIOS"
   },
   "test_results": {
-    "run_id": "llm-review-1798551784611-hkobc",
-    "log_dir": "/Users/vfalbor/Servidor/datos/llm-daily-review/tmp/llm-review-1798551784611-hkobc",
+    "run_id": "llm-review-1798552839368-pm6m1",
+    "log_dir": "/tmp/llm-review-1798552839368-pm6m1",
     "install_success": true,
-    "install_time_s": 137.5,
+    "install_time_s": 21.2,
     "basic_run_success": true,
-    "tests_passed": 4,
-    "tests_total": 4,
-    "benchmark_notes": "BENCHMARK:loc_count:115042\nBENCHMARK:source_files:313\nBENCHMARK:clone_time_s:45.087\nBENCHMARK:languages_detected:9\nBENCHMARK:inspect_time_ms:3.8\nBENCHMARK:qemu_version_ms:26.0\nBENCHMARK:vs_SeaBIOS_qemu_version_ms:16.3\nBENCHMARK:vs_SeaBIOS_repo_probe_ms:5.6",
+    "tests_passed": 2,
+    "tests_total": 5,
+    "benchmark_notes": "BENCHMARK:clone_time_s:1.31\nBENCHMARK:file_count:349\nBENCHMARK:ext__count:18\nBENCHMARK:ext_.svg_count:1\nBENCHMARK:ext_.md_count:1\nBENCHMARK:ext_.ini_count:1\nBENCHMARK:ext_.s_count:10\nBENCHMARK:ext_.asm_count:1\nBENCHMARK:ext_.py_count:6\nBENCHMARK:ext_.h_count:147\nBENCHMARK:ext_.c_count:141\nBENCHMARK:ext_.yml_count:6\nBENCHMARK:ext_.sample_count:13\nBENCHMARK:ext_.0_count:1\nBENCHMARK:ext_.idx_count:1\nBENCHMARK:ext_.rev_count:1\nBENCHMARK:ext_.pack_count:1",
     "error_log": "",
-    "notes": "INSTALL_OK\nBENCHMARK:loc_count:115042\nBENCHMARK:source_files:313\nBENCHMARK:clone_time_s:45.087\nTEST_PASS:clone_and_docs\nBENCHMARK:languages_detected:9\nBENCHMARK:inspect_time_ms:3.8\nTEST_PASS:python_examples\nBENCHMARK:qemu_version_ms:26.0\nTEST_PASS:qemu_emulator\nBENCHMARK:vs_SeaBIOS_qemu_version_ms:16.3\nBENCHMARK:vs_SeaBIOS_repo_probe_ms:5.6\nTEST_PASS:baseline_seabios_compare\nRUN_OK\n"
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nINSTALL_OK\nINSTALL_OK\nINSTALL_OK\nINSTALL_OK\nINSTALL_OK\nINSTALL_OK\nINSTALL_OK\nINSTALL_OK\nTEST_PASS:clone_repo\nBENCHMARK:clone_time_s:1.31\nTEST_PASS:count_files\nBENCHMARK:file_count:349\nBENCHMARK:ext__count:18\nBENCHMARK:ext_.svg_count:1\nBENCHMARK:ext_.md_count:1\nBENCHMARK:ext_.ini_count:1\nBENCHMARK:ext_.s_count:10\nBENCHMARK:ext_.asm_count:1\nBENCHMARK:ext_.py_count:6\nBENCHMARK:ext_.h_count:147\nBENCHMARK:ext_.c_count:141\nBENCHMARK:ext_.yml_count:6\nBENCHMARK:ext_.sample_count:13\nBENCHMARK:ext_.0_count:1\nBENCHMARK:ext_.idx_count:1\nBENCHMARK:ext_.rev_count:1\nBENCHMARK:ext_.pack_count:1\nTEST_SKIP:build_firmware:No Makefile found\nTEST_SKIP:firmware_size:Build not successful\nTEST_FAIL:run_example:insn-mem-table.py:Traceback (most recent call last):\n  File \"/tmp/rebios_test/tools/insn-mem-table.py\", line 1122, in <module>\n    main()\n  File \"/tmp/rebios_test/tools/insn-mem-table.py\", line 1085, in main\n    sdm = sdm_forms(sys.argv[1], problems)\n                    ~~~~~~~~^^^\nIndexError: list index out of range\nRUN_OK\n"
   }
 }
