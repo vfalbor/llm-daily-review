@@ -1,0 +1,51 @@
+{
+  "app": {
+    "rank": 10,
+    "title": "Claymation with Three.js",
+    "url": "https://github.com/fournarin/claymation",
+    "hn_url": "https://news.ycombinator.com/item?id=51090336",
+    "points": 896,
+    "comments": 150,
+    "author": "",
+    "age": "2026-12-28T16:52:49",
+    "scraped_at": "2026-12-29T13:30:09.081Z",
+    "tool_url": "https://github.com/fournarin/claymation",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.78,
+    "domain": "web",
+    "app_type": "web-frontend",
+    "description": "Three.js-based claymation-style 3D rendering/animation project",
+    "use_modes": [
+      "Web Browser",
+      "JavaScript Library"
+    ],
+    "similar_tools": [
+      "Three.js",
+      "Babylon.js",
+      "PlayCanvas",
+      "PixiJS"
+    ],
+    "proposed_tests": [
+      "Clone repo and install dependencies",
+      "Run the demo and verify canvas renders without console errors",
+      "Measure initial load and frame rate in a headless browser",
+      "Modify a scene parameter and verify visual output updates"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/fournarin/claymation"
+  },
+  "test_results": {
+    "run_id": "llm-review-1798552310416-b8yz7",
+    "log_dir": "/Users/vfalbor/Servidor/datos/llm-daily-review/tmp/llm-review-1798552310416-b8yz7",
+    "install_success": true,
+    "install_time_s": 36.6,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 4,
+    "benchmark_notes": "BENCHMARK:install_time_s:18.478\nBENCHMARK:baseline_load_ms:47.80\nBENCHMARK:vs_baseline_load_ms:47.80\nBENCHMARK:peak_memory_bytes:335378",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 28.4 MiB in 51 packages\nINSTALL_OK\nBENCHMARK:install_time_s:18.478\nTEST_FAIL:clone_and_install:subprocess.run() got multiple values for keyword argument 'timeout'\nTEST_FAIL:serve_and_http:\nTEST_FAIL:headless_render:no_js_files\nTEST_FAIL:scene_param_mutation:no_source\nBENCHMARK:baseline_load_ms:47.80\nBENCHMARK:vs_baseline_load_ms:47.80\nBENCHMARK:peak_memory_bytes:335378\nRUN_OK\n"
+  }
+}
