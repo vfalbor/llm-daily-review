@@ -1,0 +1,102 @@
+{
+  "app_name": "ReBIOS",
+  "url": "https://github.com/ReBIOS-Project/ReBIOS",
+  "scored_at": "2026-12-29T14:01:18.484Z",
+  "total_score": 51,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "The repository is 74 days old, is not a fork, and implements a firmware rewrite similar to coreboot and Libreboot, indicating an incremental but not brand‑new approach."
+    },
+    "system_requirements": {
+      "score": 6,
+      "justification": "Installation succeeded in 21.2 s and the project builds from source (no PyPI package), showing moderate setup complexity."
+    },
+    "current_relevance": {
+      "score": 5,
+      "justification": "As a hardware‑firmware tool for legacy BIOS on UEFI‑only systems, it addresses a niche need that is still relevant for certain legacy hardware migrations."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "With 154 GitHub stars it sits between coreboot (2,879 stars) and Libreboot (52 stars); the feature set overlaps existing projects, offering modest distinction."
+    },
+    "community": {
+      "score": 6,
+      "justification": "The repo has 154 stars, 2 contributors, and was updated 16 days ago, indicating a small but active community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "Only 2 of 5 tests passed (40 %) and install succeeded, suggesting core functionality works but many features are broken or missing."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "The project provides a CLI and firmware build workflow but no packaged SDK or API, requiring manual glue code for integration."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No data on wiki, GitHub Pages, or topic tags was provided, so documentation quality cannot be assessed."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "The repository is 74 days old with 11 forks and 26 open issues, indicating early‑stage development and limited stability."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "No benchmark results comparing speed or resource usage were available, so performance is treated as neutral."
+    }
+  },
+  "summary": "ReBIOS is an open‑source firmware project that rebuilds legacy BIOS to run on modern UEFI‑only systems. It compiles from source using a CLI toolchain and targets hardware engineers needing BIOS compatibility. The tool is suited for developers maintaining legacy hardware who can tolerate manual build steps. Its main strength is providing a niche BIOS‑to‑UEFI bridge, while limited test coverage and sparse documentation are notable drawbacks.",
+  "recommendation": "niche",
+  "app_url": "https://github.com/ReBIOS-Project/ReBIOS",
+  "tool_url": "https://github.com/ReBIOS-Project/ReBIOS",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51046697",
+  "domain": "hardware",
+  "app_type": "hardware-robotics",
+  "enriched": {
+    "github": {
+      "stars": 154,
+      "forks": 11,
+      "open_issues": 26,
+      "watchers": 154,
+      "contributors": 2,
+      "license": "GPL-2.0",
+      "language": "C",
+      "is_fork": false,
+      "days_since_update": 16,
+      "days_since_created": 74,
+      "has_wiki": false,
+      "has_pages": false,
+      "description": "Get legacy BIOS back on UEFI only systems!",
+      "topics": [
+        "bios",
+        "csm",
+        "csmwrap",
+        "efi",
+        "legacy-bios",
+        "rebios",
+        "shim",
+        "uefi"
+      ]
+    },
+    "similar_github": [
+      {
+        "name": "coreboot",
+        "stars": 2879,
+        "repo": "coreboot/coreboot"
+      },
+      {
+        "name": "Libreboot",
+        "stars": 52,
+        "repo": "hankbao/libreboot"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 2,
+    "tests_total": 5,
+    "sentiment": {
+      "score": null,
+      "reason": "no_comments"
+    }
+  }
+}
