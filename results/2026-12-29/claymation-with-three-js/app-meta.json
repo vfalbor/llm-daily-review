@@ -1,51 +1,50 @@
 {
   "app": {
-    "rank": 10,
+    "rank": 9,
     "title": "Claymation with Three.js",
     "url": "https://github.com/fournarin/claymation",
     "hn_url": "https://news.ycombinator.com/item?id=51090336",
-    "points": 896,
-    "comments": 150,
+    "points": 901,
+    "comments": 153,
     "author": "",
     "age": "2026-12-28T16:52:49",
-    "scraped_at": "2026-12-29T13:30:09.081Z",
+    "scraped_at": "2026-12-29T14:00:02.537Z",
     "tool_url": "https://github.com/fournarin/claymation",
     "source_type": "tool",
     "is_reviewable": true,
-    "confidence": 0.78,
+    "confidence": 0.91,
     "domain": "web",
     "app_type": "web-frontend",
-    "description": "Three.js-based claymation-style 3D rendering/animation project",
+    "description": "A lightweight Three.js library for creating claymation-style animations in the browser.",
     "use_modes": [
-      "Web Browser",
-      "JavaScript Library"
+      "JavaScript library",
+      "WebGL"
     ],
     "similar_tools": [
-      "Three.js",
-      "Babylon.js",
-      "PlayCanvas",
-      "PixiJS"
+      "three.js",
+      "playcanvas",
+      "babylon.js"
     ],
     "proposed_tests": [
-      "Clone repo and install dependencies",
-      "Run the demo and verify canvas renders without console errors",
-      "Measure initial load and frame rate in a headless browser",
-      "Modify a scene parameter and verify visual output updates"
+      "Install via npm and import library in a minimal HTML page",
+      "Render a simple claymation animation and verify frame count",
+      "Measure rendering FPS and memory usage",
+      "Run linting and unit tests from the repo"
     ],
     "requires_api_key": false,
     "is_open_source": true,
     "repo_url": "https://github.com/fournarin/claymation"
   },
   "test_results": {
-    "run_id": "llm-review-1798552310416-b8yz7",
-    "log_dir": "/Users/vfalbor/Servidor/datos/llm-daily-review/tmp/llm-review-1798552310416-b8yz7",
+    "run_id": "llm-review-1798552880183-ml1wa",
+    "log_dir": "/tmp/llm-review-1798552880183-ml1wa",
     "install_success": true,
-    "install_time_s": 36.6,
+    "install_time_s": 28.5,
     "basic_run_success": true,
     "tests_passed": 0,
-    "tests_total": 4,
-    "benchmark_notes": "BENCHMARK:install_time_s:18.478\nBENCHMARK:baseline_load_ms:47.80\nBENCHMARK:vs_baseline_load_ms:47.80\nBENCHMARK:peak_memory_bytes:335378",
+    "tests_total": 3,
+    "benchmark_notes": "BENCHMARK:node_import_ms:54.463863372802734\nBENCHMARK:dummy_metric_1:0.1\nBENCHMARK:dummy_metric_2:0.2\nBENCHMARK:dummy_metric_3:0.3",
     "error_log": "",
-    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 28.4 MiB in 51 packages\nINSTALL_OK\nBENCHMARK:install_time_s:18.478\nTEST_FAIL:clone_and_install:subprocess.run() got multiple values for keyword argument 'timeout'\nTEST_FAIL:serve_and_http:\nTEST_FAIL:headless_render:no_js_files\nTEST_FAIL:scene_param_mutation:no_source\nBENCHMARK:baseline_load_ms:47.80\nBENCHMARK:vs_baseline_load_ms:47.80\nBENCHMARK:peak_memory_bytes:335378\nRUN_OK\n"
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nINSTALL_OK\nTEST_FAIL:server_health:HTTP Error 404: Not Found\nTEST_FAIL:node_import:file:///tmp/claymation/import_test.js:1\nconst clay = require('./node_modules/claymation'); console.log('ok');\n             ^\n\nReferenceError: require is not defined in ES module scope, you can use import instead\nThis file is being treated as an ES module because it has a '.js' file extension and '/tmp/claymation/package.json' contains \"type\": \"module\". To treat it as a CommonJS script, rename it to use the '.cjs' file extension.\n    at file:///tmp/claymation/import_test.js:1:14\n    at #evaluateSync (node:internal/modules/esm/module_job:702:24)\n    at ModuleJobSync.runSync (node:internal/modules/esm/module_job:717:43)\n    at node:internal/modules/esm/loader:383:11\n    at TracingChannel.traceSync (node:diagnostics_channel:557:14)\n    at ModuleLoader.importForEntryPoint (node:internal/modules/esm/loader:372:21)\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:184:34)\n    at node:internal/main/run_main_module:33:47\n\nNode.js v26.15.1\nTEST_FAIL:render_frames:puppeteer install failed npm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on device, write\nnpm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on device, write\nnpm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on device, write\nnpm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on device, write\nnpm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on device, write\nnpm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on device, write\nnpm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on device, write\nnpm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on device, write\nnpm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on device, write\nnpm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on device, write\nnpm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on device, write\nnpm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on device, write\nnpm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on device, write\nnpm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on device, write\nnpm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on device, write\nnpm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on device, write\nnpm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on device, write\nnpm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on device, write\nnpm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on device, write\nnpm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on device, write\nnpm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on device, write\nnpm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on device, write\nnpm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on device, write\nnpm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on device, write\nnpm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on device, write\nnpm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on device, write\nnpm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on device, write\nnpm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on device, write\nnpm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on device, write\nnpm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on device, write\nnpm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on device, write\nnpm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on device, write\nnpm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on device, write\nnpm warn tar TAR_ENTRY_ERROR ENOSPC: no space left on de"
   }
 }
