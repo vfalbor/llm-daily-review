@@ -1,0 +1,82 @@
+{
+  "app_name": "OpenUncensored: Uncensored AI models on one API",
+  "url": "https://openuncensored.com/",
+  "scored_at": "2026-12-29T13:43:02.445Z",
+  "total_score": 60,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "Days_since_created and is_fork are unavailable, but it aggregates 491 models via OpenRouter rather than introducing a new model approach, indicating an incremental improvement over similar tools OpenRouter, LM Studio, ChatGPT, and Claude."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Install success is true in 15s with install_time_s 2.39 in benchmarks, but there is no PyPI package found and it requires an API key, limiting pip-based accessibility despite the web UI."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "As an llm-assistant / web-app aggregating uncensored LLM models, it fits current LLM ecosystem demand for OpenRouter alternatives and uncensored model access reflected in 475 HN points."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "GitHub stars are unavailable for comparison to OpenRouter and other similar tools, and api_models_ms 260.3 versus baseline_local_filter_ms 1.48 gives a 175.65 ratio showing no speed advantage over local alternatives."
+    },
+    "community": {
+      "score": 6,
+      "justification": "No GitHub repo was detected, so stars, contributors, and days_since_update are unavailable; HN provides 475 points and 30 comments analyzed, indicating traction but skepticism."
+    },
+    "hn_sentiment": {
+      "score": 3,
+      "justification": "Sentiment is 3/10 from 475 HN points and 30 comments analyzed, with positive signals for uncensored demand but negative signals including sketchiness, unsigned Windows exe, no TEE, and possible logging concerns."
+    },
+    "ease_of_use": {
+      "score": 9,
+      "justification": "Tests passed 4 / 4 with install_success true and basic_run_success true, and web_ui_load_ms was 258.2, indicating smooth basic operation in testing."
+    },
+    "ease_of_integration": {
+      "score": 7,
+      "justification": "No PyPI package was found, but use_modes include Web UI and HTTP API and the page has an API/SDK/webhook mention true, with api_models_ms 260.3 measured."
+    },
+    "documentation": {
+      "score": 8,
+      "justification": "Has docs/wiki/guide link true and has examples or demo true, with page content length 126367 chars; has_wiki, has_pages, and GitHub topics count are unavailable because no GitHub repo was detected."
+    },
+    "maturity": {
+      "score": 7,
+      "justification": "Detected version 2.2 indicates release beyond 1.0, but days_since_created, forks count, and open_issues are unavailable, and has changelog or release notes is false."
+    },
+    "performance": {
+      "score": 4,
+      "justification": "Benchmarks show prompt_latency_ms 360.8, api_models_ms 260.3, and memory_peak_kb 6429.8, with vs_python_local_filter_ratio 175.65 versus baseline_local_filter_ms 1.48, indicating slower model discovery than local filtering."
+    }
+  },
+  "summary": "OpenUncensored is a web interface that aggregates 491 uncensored LLM models through one API, presented as an OpenRouter alternative. It works through a Web UI and HTTP API, with a measured prompt latency of 360.8 ms and API model listing time of 260.3 ms, and requires an API key. It is aimed at users who want uncensored model access in a single interface and who may consider self-hosting or steering approaches. Its standout strength is that all 4 of 4 container tests passed with a 258.2 ms UI load, but HN discussion was largely skeptical at 3/10 sentiment, citing an unsigned Windows executable and no TEE or logging guarantees.",
+  "recommendation": "worth-watching",
+  "app_url": "https://openuncensored.com/",
+  "tool_url": "https://openuncensored.com/",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51097527",
+  "domain": "llm-ai",
+  "app_type": "llm-assistant",
+  "enriched": {
+    "github": null,
+    "similar_github": [],
+    "pypi": null,
+    "tests_passed": 4,
+    "tests_total": 4,
+    "sentiment": {
+      "score": 3,
+      "positive_signals": [
+        "Demand for uncensored models and OpenRouter alternatives",
+        "Interest in self-hosting / steering approaches"
+      ],
+      "negative_signals": [
+        "Skepticism project is sketchy and untrusted",
+        "Security concerns: unsigned Windows exe, no TEE, possible logging",
+        "Confusion over what 'uncensored' actually means"
+      ],
+      "justification": "Comments are largely skeptical rather than enthusiastic, calling the service sketchy, flagging the unsigned executable and lack of TEE/log guarantees, and debating definitions of uncensored models with no substantive praise for the project.",
+      "comment_count": 30,
+      "hn_points": 475
+    }
+  }
+}
