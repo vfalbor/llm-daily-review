@@ -1,0 +1,114 @@
+{
+  "app_name": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+  "url": "https://facebookresearch.github.io/DeFormer/",
+  "scored_at": "2026-12-29T14:06:50.106Z",
+  "total_score": 56,
+  "scores": {
+    "novelty": {
+      "score": 7,
+      "justification": "The repo is only 13 days old, is not a fork, and adds the novel ability to separate more than four stems compared to existing tools."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded in 21.6 seconds, but there is no PyPI package, requiring source install."
+    },
+    "current_relevance": {
+      "score": 4,
+      "justification": "As a music source‑separation model (research‑model) it addresses a niche audio task rather than a core LLM workflow."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "With 1,155 stars it trails Spleeter (28,590) and Demucs (10,466), but its >4‑stem capability is a single notable advantage."
+    },
+    "community": {
+      "score": 7,
+      "justification": "The project has 1,155 stars (1k–5k range), 1 contributor and was updated 6 days ago, indicating an active but small community."
+    },
+    "ease_of_use": {
+      "score": 5,
+      "justification": "No tests were defined (0/0), so quantitative QA data is missing despite a successful install."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "The package is not on PyPI but offers a Python API and CLI; license is NOASSERTION, providing modest integration paths."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No explicit wiki, GitHub Pages, or topic counts were provided, and no documentation quality signals were found."
+    },
+    "maturity": {
+      "score": 6,
+      "justification": "The repo is 13 days old, has 108 forks and 6 open issues, suggesting early‑stage but reasonably active development."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Only an install‑time benchmark (4.275 s) is available; no separation speed or resource usage benchmarks were reported."
+    },
+    "hn_sentiment": {
+      "score": 6,
+      "justification": "Comments praise the model’s usefulness for remixing and creative work, but note significant drawbacks such as high memory usage, a fixed stem count, and mixed performance compared to existing tools, leading to an overall moderately positive but cautious assessment."
+    }
+  },
+  "summary": "DeFormer is an open‑source latent‑based model that separates music into more than four instrument stems. It provides a Python API and CLI built on a recent Facebook Research codebase. Researchers and audio engineers needing finer‑grained source separation may find it useful, especially when existing four‑stem tools are insufficient. The standout strength is its extended stem capability, while the main caveat is limited community size and lack of performance benchmarks.",
+  "recommendation": "niche",
+  "app_url": "https://facebookresearch.github.io/DeFormer/",
+  "tool_url": "https://github.com/facebookresearch/DeFormer",
+  "source_type": "research-model",
+  "hn_url": "https://news.ycombinator.com/item?id=51098063",
+  "domain": "research-model",
+  "app_type": "ml-model",
+  "enriched": {
+    "github": {
+      "stars": 1155,
+      "forks": 108,
+      "open_issues": 6,
+      "watchers": 1155,
+      "contributors": 1,
+      "license": "NOASSERTION",
+      "language": "Python",
+      "is_fork": false,
+      "days_since_update": 6,
+      "days_since_created": 13,
+      "has_wiki": false,
+      "has_pages": true,
+      "description": "Music Source Separation",
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "OpenUnmix",
+        "stars": 4,
+        "repo": "demixr/openunmix-torchscript"
+      },
+      {
+        "name": "Spleeter",
+        "stars": 28590,
+        "repo": "deezer/spleeter"
+      },
+      {
+        "name": "Demucs",
+        "stars": 10466,
+        "repo": "facebookresearch/demucs"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 0,
+    "sentiment": {
+      "score": 6,
+      "positive_signals": [
+        "useful for remixing",
+        "potential for creative applications",
+        "better than some existing tools"
+      ],
+      "negative_signals": [
+        "heavy RAM/VRAM requirements",
+        "limited stem count",
+        "performance concerns"
+      ],
+      "justification": "Comments praise the model’s usefulness for remixing and creative work, but note significant drawbacks such as high memory usage, a fixed stem count, and mixed performance compared to existing tools, leading to an overall moderately positive but cautious assessment.",
+      "comment_count": 19,
+      "hn_points": 68
+    }
+  }
+}
