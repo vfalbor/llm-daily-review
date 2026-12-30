@@ -1,0 +1,49 @@
+{
+  "app": {
+    "rank": 9,
+    "title": "Europe's Electricity, Live",
+    "url": "https://380kv.eu/",
+    "hn_url": "https://news.ycombinator.com/item?id=51106419",
+    "points": 802,
+    "comments": 370,
+    "author": "",
+    "age": "2026-12-29T16:56:17",
+    "scraped_at": "2026-12-30T13:30:30.164Z",
+    "tool_url": "https://380kv.eu/",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.78,
+    "domain": "data",
+    "app_type": "data-viz",
+    "description": "Live dashboard visualizing Europe's electricity grid data in real time",
+    "use_modes": [
+      "Web UI"
+    ],
+    "similar_tools": [
+      "ENTSO-E Transparency Platform",
+      "GridStatus",
+      "ElectricityMaps"
+    ],
+    "proposed_tests": [
+      "Load https://380kv.eu/ and verify page renders without errors",
+      "Check live data updates within expected interval",
+      "Verify map/chart displays production mix and prices for multiple European countries",
+      "Test responsiveness on mobile viewport and check data accuracy against a known source"
+    ],
+    "requires_api_key": false,
+    "is_open_source": false,
+    "repo_url": null
+  },
+  "test_results": {
+    "run_id": "llm-review-1798640510165-6gryl",
+    "log_dir": "/Users/vfalbor/Servidor/datos/llm-daily-review/tmp/llm-review-1798640510165-6gryl",
+    "install_success": true,
+    "install_time_s": 140.8,
+    "basic_run_success": true,
+    "tests_passed": 4,
+    "tests_total": 5,
+    "benchmark_notes": "BENCHMARK:page_fetch_ms:2818.7\nBENCHMARK:page_bytes:137126\nBENCHMARK:refetch_ms:2222.5\nBENCHMARK:api_candidates:0\nBENCHMARK:countries_mentioned:12\nBENCHMARK:numeric_tokens:19610\nBENCHMARK:mobile_fetch_ms:1764.2\nBENCHMARK:urllib_fetch_ms:26958.5\nBENCHMARK:memory_kb:146.6\nBENCHMARK:vs_urllib_ratio:0.105\nBENCHMARK:install_time_s:52.5",
+    "error_log": "",
+    "notes": "INSTALL_OK\nBENCHMARK:page_fetch_ms:2818.7\nBENCHMARK:page_bytes:137126\nTEST_PASS:page_renders\nBENCHMARK:refetch_ms:2222.5\nBENCHMARK:api_candidates:0\nTEST_PASS:live_data_updates\nBENCHMARK:countries_mentioned:12\nBENCHMARK:numeric_tokens:19610\nTEST_PASS:map_chart_mix_prices\nTEST_SKIP:accuracy_vs_entsoe:HTTPSConnectionPool(host='www.entsoe.eu', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HT\nBENCHMARK:mobile_fetch_ms:1764.2\nTEST_PASS:mobile_responsive_accuracy\nBENCHMARK:urllib_fetch_ms:26958.5\nBENCHMARK:memory_kb:146.6\nBENCHMARK:vs_urllib_ratio:0.105\nBENCHMARK:install_time_s:52.5\nRUN_OK\n"
+  }
+}
