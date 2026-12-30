@@ -1,0 +1,49 @@
+{
+  "app": {
+    "rank": 30,
+    "title": "An image diffusion model inside a font",
+    "url": "https://glyphs.maxbridgland.com/",
+    "hn_url": "https://news.ycombinator.com/item?id=51099688",
+    "points": 52,
+    "comments": 6,
+    "author": "",
+    "age": "2026-12-29T06:07:01",
+    "scraped_at": "2026-12-30T13:30:30.168Z",
+    "tool_url": "https://glyphs.maxbridgland.com/",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.82,
+    "domain": "llm-ai",
+    "app_type": "multimodal",
+    "description": "Interactive web demo embedding an image diffusion model inside a font/glyphs",
+    "use_modes": [
+      "Web Browser"
+    ],
+    "similar_tools": [
+      "Stable Diffusion",
+      "DALL-E",
+      "WebGPU Diffusion Demos"
+    ],
+    "proposed_tests": [
+      "Load the demo in a browser and generate an image from a glyph/input",
+      "Measure generation latency and output dimensions",
+      "Test multiple distinct inputs for varied, valid image outputs",
+      "Verify model runs client-side via WebAssembly/WebGPU as described"
+    ],
+    "requires_api_key": false,
+    "is_open_source": false,
+    "repo_url": ""
+  },
+  "test_results": {
+    "run_id": "llm-review-1798643576418-50fl2",
+    "log_dir": "/Users/vfalbor/Servidor/datos/llm-daily-review/tmp/llm-review-1798643576418-50fl2",
+    "install_success": false,
+    "install_time_s": 14.6,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 1,
+    "benchmark_notes": "BENCHMARK:install_time_s:0.000",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 28.4 MiB in 51 packages\nINSTALL_FAIL:subprocess.run() got multiple values for keyword argument 'check'\nBENCHMARK:install_time_s:0.000\nTEST_FAIL:deps_import:No module named 'PIL'\nRUN_OK\n"
+  }
+}
