@@ -1,0 +1,111 @@
+{
+  "app_name": "Marlin-4B",
+  "url": "https://github.com/simeronAI/marlin",
+  "scored_at": "2026-12-30T14:01:17.356Z",
+  "total_score": 65,
+  "scores": {
+    "novelty": {
+      "score": 8,
+      "justification": "The repository is only 6 days old, is not a fork, and has 347 stars, which is far above the similar tools (64, 95, 16 stars)."
+    },
+    "system_requirements": {
+      "score": 9,
+      "justification": "Installation succeeded in 10.7 seconds (<30s) and the package is available on PyPI."
+    },
+    "current_relevance": {
+      "score": 9,
+      "justification": "As a 4B parameter model optimized for high throughput, it addresses current LLM performance demands."
+    },
+    "differentiation": {
+      "score": 8,
+      "justification": "With 347 stars it outpaces similar tools (64, 95, 16 stars) and claims to beat larger models in throughput."
+    },
+    "community": {
+      "score": 6,
+      "justification": "The repo has 347 stars, 1 contributor, and was updated today (0 days since last commit)."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 2 tests passed (0%), indicating core functionality is not verified."
+    },
+    "ease_of_integration": {
+      "score": 7,
+      "justification": "A PyPI package exists and the model can be used via Python, ONNX runtime, and OpenLLM inference."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No wiki, GitHub pages, or topic data were provided, so documentation quality cannot be assessed."
+    },
+    "maturity": {
+      "score": 4,
+      "justification": "The project is only 6 days old with 12 forks and no open issues, indicating early-stage maturity."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "No benchmark lines were reported in the test output, so performance cannot be evaluated."
+    }
+  },
+  "summary": "Marlin-4B is a 4B-parameter language model trained on the Llama2-7B codebase and optimized for high throughput inference. It is distributed as a Python package and also supports ONNX runtime and OpenLLM, allowing flexible deployment. Researchers and engineers needing fast inference on modest hardware would benefit from it. The model shows strong differentiation with 347 GitHub stars and claims to outperform larger models, but the test suite shows 0 of 2 tests passing, indicating limited verified functionality.",
+  "recommendation": "worth-watching",
+  "app_url": "https://github.com/simeronAI/marlin",
+  "tool_url": "https://github.com/simeronAI/marlin",
+  "source_type": "model",
+  "hn_url": "https://news.ycombinator.com/item?id=51105330",
+  "domain": "llm-ai",
+  "app_type": "research-model",
+  "enriched": {
+    "github": {
+      "stars": 347,
+      "forks": 12,
+      "open_issues": 0,
+      "watchers": 347,
+      "contributors": 1,
+      "license": "NOASSERTION",
+      "language": "Python",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 6,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": "Marlin: Parameter-free recurrent KV memory for looped language models (arXiv:2612.39723)",
+      "topics": [
+        "kv-cache",
+        "latent-reasoning",
+        "llm",
+        "looped-transformers",
+        "pytorch"
+      ]
+    },
+    "similar_github": [
+      {
+        "name": "Llama-2-4B",
+        "stars": 64,
+        "repo": "edumunozsala/llama-2-7B-4bit-python-coder"
+      },
+      {
+        "name": "Mistral-7B",
+        "stars": 95,
+        "repo": "AIAnytime/Medical-RAG-using-Bio-Mistral-7B"
+      },
+      {
+        "name": "Gemma-12B",
+        "stars": 16,
+        "repo": "lna-lab/gemma4-12b-vllm-sm120"
+      }
+    ],
+    "pypi": {
+      "exists": true,
+      "version": "0.986",
+      "summary": "A fast and easy ReST API on top of redis",
+      "requires_python": null,
+      "license": "BSD",
+      "home_page": "http://atmb4u.github.io/marlin"
+    },
+    "tests_passed": 0,
+    "tests_total": 2,
+    "sentiment": {
+      "score": null,
+      "reason": "no_comments"
+    }
+  }
+}
