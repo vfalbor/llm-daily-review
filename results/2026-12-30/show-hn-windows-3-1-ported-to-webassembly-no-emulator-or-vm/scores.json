@@ -1,0 +1,94 @@
+{
+  "app_name": "Windows 3.1 WebAssembly Port",
+  "url": "https://john-leitch.github.io/win31.html",
+  "scored_at": "2026-12-30T14:02:14.725Z",
+  "total_score": 51,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "Creation date and fork status are not provided, so quantitative novelty evidence is missing."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Install succeeded (true) in 8.4 seconds, which is well under the 30‑second threshold for easy setup."
+    },
+    "current_relevance": {
+      "score": 3,
+      "justification": "The tool is a web‑frontend Windows 3.1 port, which does not address current LLM workflow pain points."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "No star count for this repo; the only comparison data are similar tools with 5 and 55 stars, providing insufficient quantitative differentiation."
+    },
+    "community": {
+      "score": 6,
+      "justification": "HN points are 220, which falls in the 200‑500 range indicating a modest but active community."
+    },
+    "ease_of_use": {
+      "score": 5,
+      "justification": "No tests were defined (0/0), so test‑based usability evidence is unavailable."
+    },
+    "ease_of_integration": {
+      "score": 3,
+      "justification": "The only use mode is Browser; there is no API, SDK, or PyPI package to facilitate integration."
+    },
+    "documentation": {
+      "score": 2,
+      "justification": "No GitHub repository, wiki, or docs site information was found, resulting in minimal documentation evidence."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "With no repo data, HN points of 220 serve as the proxy, placing maturity in the 5‑6 band."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "No benchmark lines were present in the test output, so performance is scored neutrally."
+    },
+    "hn_sentiment": {
+      "score": 8,
+      "justification": "Comments overwhelmingly praise the technical achievement and smoothness, with a few nitpicks about file system, audio, and visual fidelity, leading to a strong but not universal endorsement."
+    }
+  },
+  "summary": "This project is a browser‑only port of Windows 3.1 compiled to WebAssembly, allowing the legacy OS to run natively without an emulator. It is built purely for client‑side execution, leveraging WebAssembly to translate the original binaries into JavaScript‑compatible code. The tool appeals to developers and hobbyists who want to showcase or experiment with classic Windows experiences in a modern web context. Reviewers on Hacker News highlighted its smooth performance and technical cleverness (220 points, sentiment 8/10) but noted issues with file‑system stability and audio fidelity.",
+  "recommendation": "niche",
+  "app_url": "https://john-leitch.github.io/win31.html",
+  "tool_url": "https://github.com/john-leitch/win31",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51104864",
+  "domain": "web",
+  "app_type": "web-frontend",
+  "enriched": {
+    "github": null,
+    "similar_github": [
+      {
+        "name": "DOSBox WASM",
+        "stars": 5,
+        "repo": "kxkx5150/DOSBox-wasm"
+      },
+      {
+        "name": "Wasm-OS",
+        "stars": 55,
+        "repo": "IntegralPilot/wasm_os"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 0,
+    "sentiment": {
+      "score": 8,
+      "positive_signals": [
+        "Impressive port, smooth performance, community interest",
+        "Creative use of WebAssembly, no emulator",
+        "Potential for further development and customization"
+      ],
+      "negative_signals": [
+        "Limited file system stability, audio fidelity concerns",
+        "UI color inaccuracies, lack of some Windows 3.1 features",
+        "Some confusion over implementation details"
+      ],
+      "justification": "Comments overwhelmingly praise the technical achievement and smoothness, with a few nitpicks about file system, audio, and visual fidelity, leading to a strong but not universal endorsement.",
+      "comment_count": 30,
+      "hn_points": 220
+    }
+  }
+}
