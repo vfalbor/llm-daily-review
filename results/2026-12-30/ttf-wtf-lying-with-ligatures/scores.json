@@ -1,0 +1,83 @@
+{
+  "app_name": "ttf.wtf — Lying with Ligatures",
+  "url": "https://ttf.wtf/",
+  "scored_at": "2026-12-30T15:12:54.127Z",
+  "total_score": 56,
+  "scores": {
+    "novelty": {
+      "score": 8,
+      "justification": "No days_since_created or is_fork data was provided, but the ligature-deception proof-of-concept is distinct from similar tools FontForge, WhatTheFont, and Google Fonts Preview, which do not demonstrate text misrepresentation."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "As a web-saas tool it needs no API key and runs in a Web Browser, despite container install_success=false after 198.6s and no PyPI package, because no local install is required."
+    },
+    "current_relevance": {
+      "score": 6,
+      "justification": "The web-saas type fits current browser-based security awareness and LLM-era font rendering discussion, but font ligature deception is a niche concern rather than a common LLM workflow pain point."
+    },
+    "differentiation": {
+      "score": 7,
+      "justification": "No GitHub stars were available to compare with similar tools and no BENCHMARK lines ran, but the interactive deception demo differs clearly from FontForge, WhatTheFont, and Google Fonts Preview."
+    },
+    "community": {
+      "score": 4,
+      "justification": "No GitHub repo was detected, so stars, contributors, and days_since_update are unavailable; HN proxy shows 79 points and 30 comments, in the 50-200 range indicating modest traction."
+    },
+    "ease_of_use": {
+      "score": 2,
+      "justification": "Container results show install_success=false, basic run success=false, and tests_passed 0 / 0, with no specific TEST_PASS or TEST_FAIL names available to support usability."
+    },
+    "ease_of_integration": {
+      "score": 3,
+      "justification": "No PyPI package exists, the page has no API/SDK/webhook mention (false), it is not open source, and use_modes is only Web Browser, limiting integration to manual browser use."
+    },
+    "documentation": {
+      "score": 4,
+      "justification": "No GitHub data for has_wiki, has_pages, or topics was available; web signals show has_docs_link=false, has_examples=true, and content length 2918 chars, indicating a substantive demo but sparse documentation."
+    },
+    "maturity": {
+      "score": 7,
+      "justification": "No GitHub days_since_created, forks, or open_issues data was available; the detected version 2.5 meets the >=1.0 proxy threshold for a score of 7."
+    },
+    "performance": {
+      "score": null,
+      "justification": "N/A for this web-saas demo type: no BENCHMARK lines ran and no page load or response-time performance data was provided."
+    },
+    "hn_sentiment": {
+      "score": 6,
+      "justification": "Sentiment score is 6/10 based on 79 HN points and 30 comments analyzed, with positive signals praising the compelling proof-of-concept demo and negative signals about malicious use and curl|sh concerns."
+    }
+  },
+  "summary": "ttf.wtf is an interactive web tool that demonstrates how font ligatures can make displayed text misrepresent what is actually present. It runs entirely in a Web Browser as a self-contained demo, with no API key, API/SDK, or pip package required. It is aimed at developers, security researchers, and curious readers who want to see a concrete font-rendering deception attack surface. The standout strength is the compelling proof-of-concept that drew 79 HN points and 30 comments, with version 2.5 detected on the page. The main caveat is that container testing failed with install_success=false after 198.6s and 0 of 0 tests passed, and the 2918-character page has examples but no docs link or integration path.",
+  "recommendation": "niche",
+  "app_url": "https://ttf.wtf/",
+  "tool_url": "https://ttf.wtf/",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51073518",
+  "domain": "web",
+  "app_type": "web-saas",
+  "enriched": {
+    "github": null,
+    "similar_github": [],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 0,
+    "sentiment": {
+      "score": 6,
+      "positive_signals": [
+        "Compelling proof-of-concept demo that sparked security discussion",
+        "Positive feature requests and quick author response",
+        "Interesting exploration of font/ligature attack surface"
+      ],
+      "negative_signals": [
+        "Concerns this is malicious and enables deception/spam",
+        "Skepticism about active fonts and potential LLM-generated oversight",
+        "Debate over curl|sh and whether the problem should exist at all"
+      ],
+      "justification": "Comments are engaged and curious, praising the demo as excellent and a fantastic proof-of-concept while raising constructive concerns about malicious use, accessibility, and whether such fonts should be needed at all.",
+      "comment_count": 30,
+      "hn_points": 79
+    }
+  }
+}
