@@ -1,0 +1,114 @@
+{
+  "app_name": "Trapman",
+  "url": "https://github.com/colombo-77/trapman",
+  "scored_at": "2026-12-30T14:03:21.995Z",
+  "total_score": 59,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "Created only 1 day ago and is not a fork, but similar honeypot tools already exist, indicating an incremental improvement."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Install succeeded in 9.6 seconds, well under the 30‑second threshold, and runs locally without an API key."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "As a devtool‑CLI for generating AI attack‑simulation honeypot mazes, it addresses a current pain point in LLM security testing."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "Trapman has 323 GitHub stars versus 711 stars for the closest alternative Honeycomb, and the only benchmark (29.91 ms latency) lacks a comparative baseline."
+    },
+    "community": {
+      "score": 6,
+      "justification": "The repo has 323 stars, only 1 contributor, and was updated today (0 days since last commit)."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "Only 1 of 4 tests passed (25%), indicating core functionality is not reliably demonstrated despite successful installation."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "No PyPI package, but the tool offers a CLI and a Python package source and is released under Apache‑2.0, allowing manual integration."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No explicit data on wiki, GitHub pages, or topic count was provided, so a neutral score is assigned."
+    },
+    "maturity": {
+      "score": 4,
+      "justification": "The repository is only 1 day old, has 30 forks and 5 open issues, indicating early‑stage development."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark shows a health‑check latency of 29.91 ms, but no comparative data against alternatives is available."
+    },
+    "hn_sentiment": {
+      "score": 8,
+      "justification": "Most comments applaud the novel honeypot approach, open‑source stance and automation benefits, while a minority note risks of the tool becoming training material for malicious LLMs."
+    }
+  },
+  "summary": "Trapman is a command‑line tool that creates maze‑like honeypot hosts to simulate AI‑driven attack agents. It runs locally without external APIs and can be invoked via CLI or imported as a Python package from source. Security researchers and developers testing LLM defenses would use it to generate complex attack surfaces. The standout strength is its quick setup (install under 10 s) while the main caveat is limited test coverage, with only 25% of functional tests passing.",
+  "recommendation": "worth-watching",
+  "app_url": "https://github.com/colombo-77/trapman",
+  "tool_url": "https://github.com/colombo-77/trapman",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51102137",
+  "domain": "security",
+  "app_type": "devtool-cli",
+  "enriched": {
+    "github": {
+      "stars": 323,
+      "forks": 30,
+      "open_issues": 5,
+      "watchers": 323,
+      "contributors": 1,
+      "license": "Apache-2.0",
+      "language": "JavaScript",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 1,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": "Endless honeypot maze for AI attack agents",
+      "topics": [
+        "ai-agents",
+        "ai-security",
+        "cyber-deception",
+        "cybersecurity",
+        "deception",
+        "honeynet",
+        "honeypot",
+        "nodejs",
+        "tarpit",
+        "threat-intelligence"
+      ]
+    },
+    "similar_github": [
+      {
+        "name": "Honeycomb",
+        "stars": 711,
+        "repo": "flauwekeul/honeycomb"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 1,
+    "tests_total": 4,
+    "sentiment": {
+      "score": 8,
+      "positive_signals": [
+        "Innovative AI‑driven defense",
+        "Open‑source community support",
+        "Effective resource diversion"
+      ],
+      "negative_signals": [
+        "LLM training risk",
+        "Potential misuse concerns"
+      ],
+      "justification": "Most comments applaud the novel honeypot approach, open‑source stance and automation benefits, while a minority note risks of the tool becoming training material for malicious LLMs.",
+      "comment_count": 30,
+      "hn_points": 151
+    }
+  }
+}
