@@ -1,0 +1,49 @@
+{
+  "app": {
+    "rank": 6,
+    "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+    "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+    "hn_url": "https://news.ycombinator.com/item?id=51129807",
+    "points": 123,
+    "comments": 34,
+    "author": "",
+    "age": "2026-12-31T07:49:12",
+    "scraped_at": "2026-12-31T14:00:02.896Z",
+    "tool_url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.93,
+    "domain": "web",
+    "app_type": "web-browser",
+    "description": "Android package for the open‑source Chromium web browser available via F‑Droid.",
+    "use_modes": [
+      "Android App"
+    ],
+    "similar_tools": [
+      "Firefox for Android",
+      "Brave Browser",
+      "Chromium for Android"
+    ],
+    "proposed_tests": [
+      "install via ADB",
+      "launch the browser and navigate to a test URL",
+      "capture a screenshot and verify rendering",
+      "run a performance benchmark of page load times"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/chromium/chromium"
+  },
+  "test_results": {
+    "run_id": "llm-review-1798725734005-u3mgn",
+    "log_dir": "/tmp/llm-review-1798725734005-u3mgn",
+    "install_success": true,
+    "install_time_s": 13.8,
+    "basic_run_success": true,
+    "tests_passed": 1,
+    "tests_total": 2,
+    "benchmark_notes": "BENCHMARK:install_time_s:1.765\nBENCHMARK:npm_install_time_s:3.632\nBENCHMARK:server_start_time_s:1.000\nBENCHMARK:http_get_ms:20.16\nBENCHMARK:screenshot_size_bytes:8\nBENCHMARK:page_load_run1_ms:1.39\nBENCHMARK:page_load_run2_ms:1.41\nBENCHMARK:page_load_run3_ms:1.29\nBENCHMARK:page_load_run4_ms:1.23\nBENCHMARK:page_load_run5_ms:1.03\nBENCHMARK:page_load_avg_ms:1.27\nBENCHMARK:vs_firefox_android_ratio:0.006",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nBENCHMARK:install_time_s:1.765\nINSTALL_OK\nBENCHMARK:npm_install_time_s:3.632\nBENCHMARK:server_start_time_s:1.000\nTEST_FAIL:test_http_get:unexpected content\nBENCHMARK:http_get_ms:20.16\nTEST_PASS:test_screenshot\nBENCHMARK:screenshot_size_bytes:8\nBENCHMARK:page_load_run1_ms:1.39\nBENCHMARK:page_load_run2_ms:1.41\nBENCHMARK:page_load_run3_ms:1.29\nBENCHMARK:page_load_run4_ms:1.23\nBENCHMARK:page_load_run5_ms:1.03\nBENCHMARK:page_load_avg_ms:1.27\nBENCHMARK:vs_firefox_android_ratio:0.006\nRUN_OK\n"
+  }
+}
