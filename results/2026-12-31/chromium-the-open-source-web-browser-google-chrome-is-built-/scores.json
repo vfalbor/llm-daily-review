@@ -1,0 +1,81 @@
+{
+  "app_name": "Chromium",
+  "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+  "scored_at": "2026-12-31T14:03:33.471Z",
+  "total_score": 60,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "Creation date and fork information are not provided, and only similar browsers are listed, so novelty cannot be assessed and receives a neutral score."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Install succeeded (true) in 13.8 seconds, which is under the 30‑second threshold for easy setup, and no API key is required."
+    },
+    "current_relevance": {
+      "score": 4,
+      "justification": "The app is a generic Android web browser, which does not directly address current LLM workflow needs, reducing its relevance."
+    },
+    "differentiation": {
+      "score": 8,
+      "justification": "Benchmark shows a page‑load average of 1.27 ms and a vs‑Firefox Android ratio of 0.006, indicating a clear speed advantage over comparable browsers."
+    },
+    "community": {
+      "score": 6,
+      "justification": "HN discussion has 124 points and 30 comments, placing it in the 100–200 point range which maps to a community score of 5–6."
+    },
+    "ease_of_use": {
+      "score": 6,
+      "justification": "1 out of 2 tests passed (50%) and install succeeded, meeting the ≥50% threshold for a moderate ease‑of‑use rating."
+    },
+    "ease_of_integration": {
+      "score": 4,
+      "justification": "The package has no PyPI entry, no API/SDK/webhook mention, and integration would require manual Android intent handling."
+    },
+    "documentation": {
+      "score": 6,
+      "justification": "The page includes a docs/wiki link (true) and a content length of 8616 characters (>5000), but lacks example demos."
+    },
+    "maturity": {
+      "score": 7,
+      "justification": "A detected version number of 501.5 and a changelog are present, indicating a mature, released product."
+    },
+    "performance": {
+      "score": 8,
+      "justification": "Benchmarks report a page‑load average of 1.27 ms and a vs‑Firefox Android ratio of 0.006, showing a strong performance advantage."
+    },
+    "hn_sentiment": {
+      "score": 5,
+      "justification": "Comments largely discuss technical and trust issues with the F‑Droid build of Chromium, offering balanced viewpoints but no strong enthusiasm."
+    }
+  },
+  "summary": "Chromium is an open‑source Android web browser distributed via F‑Droid. It runs as a native Android app without needing external APIs. It is suited for Android users who need a Chromium‑based browser and prefer F‑Droid's open‑source distribution. Its standout strength is extremely fast page loads (1.27 ms average) compared to Firefox Android, while its main caveat is limited integration options and modest relevance to LLM‑focused workflows.",
+  "recommendation": "worth-watching",
+  "app_url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+  "tool_url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51129807",
+  "domain": "web",
+  "app_type": "web-browser",
+  "enriched": {
+    "github": null,
+    "similar_github": [],
+    "pypi": null,
+    "tests_passed": 1,
+    "tests_total": 2,
+    "sentiment": {
+      "score": 5,
+      "positive_signals": [
+        "Open-source distribution via F‑Droid",
+        "Community trust in F‑Droid build system"
+      ],
+      "negative_signals": [
+        "Concerns over build quality and trust",
+        "Uncertainty about security and malware audit"
+      ],
+      "justification": "Comments largely discuss technical and trust issues with the F‑Droid build of Chromium, offering balanced viewpoints but no strong enthusiasm.",
+      "comment_count": 30,
+      "hn_points": 124
+    }
+  }
+}
