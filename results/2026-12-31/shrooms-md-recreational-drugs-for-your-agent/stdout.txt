@@ -12,21 +12,22 @@
 (12/13) Installing git (2.56.1-r0)
 (13/13) Installing git-init-template (2.56.1-r0)
 Executing busybox-1.38.0-r9.trigger
-OK: 28.4 MiB in 51 packages
+OK: 26.6 MiB in 51 packages
 INSTALL_OK
-BENCHMARK:clone_time_ms:1456.0
-TEST_PASS:clone_repo
-BENCHMARK:file_count:93
-BENCHMARK:markdown_count:51
-TEST_PASS:file_structure
-BENCHMARK:render_time_ms:64.54
-TEST_PASS:markdown_render
-BENCHMARK:agent_load_latency_ms:0.042
-BENCHMARK:agent_peak_memory_bytes:5228
-TEST_PASS:mock_agent_loading
-BENCHMARK:content_chars:330350
-TEST_PASS:safety_warnings
-BENCHMARK:baseline_plain_read_ms:0.67
-BENCHMARK:vs_plain_markdown_baseline_latency_ms:0.67
-BENCHMARK:install_time_s:3.3
+BENCHMARK:apk_git_install_time_s:0.574
+INSTALL_FAIL:ERROR: Could not find a version that satisfies the requirement shrooms.md (from versions: none)
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+ERROR: No matching distribution found for shrooms.md
+BENCHMARK:pip_install_time_s:1.187
+INSTALL_FAIL:[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+ERROR: file:///tmp/shrooms.md does not appear to be a Python project: neither 'setup.py' nor 'pyproject.toml' found.
+BENCHMARK:git_fallback_install_time_s:1.478
+TEST_SKIP:install_shrooms:Both pip and git fallback failed
+TEST_FAIL:import_shrooms:No module named 'shrooms'
+BENCHMARK:import_time_ms:0.72
+TEST_SKIP:measure_import:Import failed
+BENCHMARK:vs_langchain_latency_ratio:1.000
 RUN_OK
