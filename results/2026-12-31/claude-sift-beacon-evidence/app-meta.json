@@ -4,47 +4,47 @@
     "title": "Claude Sift Beacon Evidence",
     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
     "hn_url": "https://news.ycombinator.com/item?id=51130170",
-    "points": 626,
-    "comments": 226,
+    "points": 691,
+    "comments": 266,
     "author": "",
     "age": "2026-12-31T08:50:46",
-    "scraped_at": "2026-12-31T13:30:03.594Z",
+    "scraped_at": "2026-12-31T14:00:02.892Z",
     "tool_url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
     "source_type": "tool",
     "is_reviewable": true,
-    "confidence": 0.78,
+    "confidence": 0.95,
     "domain": "llm-ai",
-    "app_type": "llm-assistant",
-    "description": "Repository for Claude Sift Beacon Evidence tooling, likely a Claude-related evidence/sifting assistant or utility",
+    "app_type": "llm-evaluation",
+    "description": "A repository containing scripts and datasets for evaluating Claude models against Beacon-style evidence challenges.",
     "use_modes": [
       "CLI",
-      "SDK"
+      "Python library"
     ],
     "similar_tools": [
-      "Claude Code",
-      "GitHub Copilot",
-      "Cursor"
+      "lm-eval-harness",
+      "OpenAI Evaluation",
+      "EvalML"
     ],
     "proposed_tests": [
-      "Clone repo and inspect README for installation instructions",
-      "Install/run the tool and verify --help or main entrypoint executes",
-      "Run a sample evidence/sifting task on fixture data and verify output format",
-      "Measure execution time on a small sample input"
+      "pip install -e .",
+      "run a simple evaluation script against a local mock Claude model",
+      "compare output metrics against baseline scores",
+      "measure total evaluation time for 10 samples"
     ],
     "requires_api_key": true,
     "is_open_source": true,
     "repo_url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
   },
   "test_results": {
-    "run_id": "llm-review-1798724076164-dhx2p",
-    "log_dir": "/Users/vfalbor/Servidor/datos/llm-daily-review/tmp/llm-review-1798724076164-dhx2p",
-    "install_success": false,
-    "install_time_s": 231.4,
-    "basic_run_success": false,
+    "run_id": "llm-review-1798725648436-457bs",
+    "log_dir": "/tmp/llm-review-1798725648436-457bs",
+    "install_success": true,
+    "install_time_s": 9.5,
+    "basic_run_success": true,
     "tests_passed": 0,
-    "tests_total": 0,
-    "benchmark_notes": "",
-    "error_log": "\nTIMEOUT",
-    "notes": ""
+    "tests_total": 3,
+    "benchmark_notes": "BENCHMARK:apk_git_install_time_s:0.643\nBENCHMARK:pip_editable_install_time_s:0.608\nBENCHMARK:pip_editable_install_time_s:0.676\nBENCHMARK:git_clone_and_install_time_s:1.392",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nBENCHMARK:apk_git_install_time_s:0.643\nINSTALL_FAIL:pip install -e . error: [notice] A new release of pip is available: 25.0.1 -> 26.3.1\n[notice] To update, run: pip install --upgrade pip\nERROR: file:/// does not appear to be a Python project: neither 'setup.py' nor 'pyproject.toml' found.\nBENCHMARK:pip_editable_install_time_s:0.608\nINSTALL_FAIL:pip install -e . error: [notice] A new release of pip is available: 25.0.1 -> 26.3.1\n[notice] To update, run: pip install --upgrade pip\nERROR: file:///claude-sift-beacon-evidence does not appear to be a Python project: neither 'setup.py' nor 'pyproject.toml' found.\nBENCHMARK:pip_editable_install_time_s:0.676\nBENCHMARK:git_clone_and_install_time_s:1.392\nTEST_FAIL:import_claude_sift_beacon_evidence:No module named 'claude_sift_beacon_evidence'\nTEST_SKIP:evaluation:import failed\nTEST_FAIL:compare_vs_baseline:Unknown format code 'f' for object of type 'str'\nRUN_OK\n"
   }
 }
