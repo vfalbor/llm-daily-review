@@ -1,0 +1,15 @@
+  * If you need ICU with non-English locales and legacy charset support, install
+  * package icu-data-full.
+ERROR: Could not find a version that satisfies the requirement picgrep (from versions: none)
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+ERROR: No matching distribution found for picgrep
+Traceback (most recent call last):
+  File "/app/test.py", line 78, in <module>
+    installed = install_pip('picgrep')
+                ^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/test.py", line 44, in install_pip
+    reason = (res.stderr if res else "unknown error").strip().replace('\n', ' ')
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'strip'
