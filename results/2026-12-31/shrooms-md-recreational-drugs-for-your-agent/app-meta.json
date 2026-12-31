@@ -1,50 +1,51 @@
 {
   "app": {
-    "rank": 14,
+    "rank": 17,
     "title": "Shrooms.md – recreational drugs for your agent",
     "url": "https://github.com/xraymemory/shrooms.md",
     "hn_url": "https://news.ycombinator.com/item?id=51120843",
-    "points": 630,
-    "comments": 178,
+    "points": 636,
+    "comments": 179,
     "author": "",
     "age": "2026-12-30T16:34:35",
-    "scraped_at": "2026-12-31T13:30:03.598Z",
+    "scraped_at": "2026-12-31T14:00:02.900Z",
     "tool_url": "https://github.com/xraymemory/shrooms.md",
     "source_type": "tool",
     "is_reviewable": true,
-    "confidence": 0.78,
+    "confidence": 0.89,
     "domain": "llm-ai",
-    "app_type": "prompt-tool",
-    "description": "GitHub project providing shrooms.md content intended to alter or influence AI agent behavior",
+    "app_type": "llm-assistant",
+    "description": "A lightweight library that augments LLM agents with a simple, declarative \"recreational drugs\" metaphor to experiment with agent behaviors and policies.",
     "use_modes": [
-      "Markdown",
-      "GitHub"
+      "Python package",
+      "CLI wrapper",
+      "SDK"
     ],
     "similar_tools": [
-      "Prompt libraries",
-      "Agent instruction files",
-      "System prompt templates"
+      "LangChain",
+      "CrewAI",
+      "OpenAssistant"
     ],
     "proposed_tests": [
-      "Clone repository and inspect file structure and documentation",
-      "Validate markdown files render and contain expected instructions",
-      "Test agent loading of shrooms.md and verify behavioral change with a mock agent prompt",
-      "Check for safety warnings and configuration examples"
+      "pip install shrooms.md",
+      "import shrooms.md and create a basic agent",
+      "run a simple prompt through the agent and verify output",
+      "measure latency of a single step execution"
     ],
     "requires_api_key": false,
     "is_open_source": true,
     "repo_url": "https://github.com/xraymemory/shrooms.md"
   },
   "test_results": {
-    "run_id": "llm-review-1798725373899-d5zr5",
-    "log_dir": "/Users/vfalbor/Servidor/datos/llm-daily-review/tmp/llm-review-1798725373899-d5zr5",
+    "run_id": "llm-review-1798725909109-d30v5",
+    "log_dir": "/tmp/llm-review-1798725909109-d30v5",
     "install_success": true,
-    "install_time_s": 16.4,
+    "install_time_s": 9.7,
     "basic_run_success": true,
-    "tests_passed": 5,
-    "tests_total": 5,
-    "benchmark_notes": "BENCHMARK:clone_time_ms:1456.0\nBENCHMARK:file_count:93\nBENCHMARK:markdown_count:51\nBENCHMARK:render_time_ms:64.54\nBENCHMARK:agent_load_latency_ms:0.042\nBENCHMARK:agent_peak_memory_bytes:5228\nBENCHMARK:content_chars:330350\nBENCHMARK:baseline_plain_read_ms:0.67\nBENCHMARK:vs_plain_markdown_baseline_latency_ms:0.67\nBENCHMARK:install_time_s:3.3",
+    "tests_passed": 0,
+    "tests_total": 3,
+    "benchmark_notes": "BENCHMARK:apk_git_install_time_s:0.574\nBENCHMARK:pip_install_time_s:1.187\nBENCHMARK:git_fallback_install_time_s:1.478\nBENCHMARK:import_time_ms:0.72\nBENCHMARK:vs_langchain_latency_ratio:1.000",
     "error_log": "",
-    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 28.4 MiB in 51 packages\nINSTALL_OK\nBENCHMARK:clone_time_ms:1456.0\nTEST_PASS:clone_repo\nBENCHMARK:file_count:93\nBENCHMARK:markdown_count:51\nTEST_PASS:file_structure\nBENCHMARK:render_time_ms:64.54\nTEST_PASS:markdown_render\nBENCHMARK:agent_load_latency_ms:0.042\nBENCHMARK:agent_peak_memory_bytes:5228\nTEST_PASS:mock_agent_loading\nBENCHMARK:content_chars:330350\nTEST_PASS:safety_warnings\nBENCHMARK:baseline_plain_read_ms:0.67\nBENCHMARK:vs_plain_markdown_baseline_latency_ms:0.67\nBENCHMARK:install_time_s:3.3\nRUN_OK\n"
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nBENCHMARK:apk_git_install_time_s:0.574\nINSTALL_FAIL:ERROR: Could not find a version that satisfies the requirement shrooms.md (from versions: none)\n\n[notice] A new release of pip is available: 25.0.1 -> 26.3.1\n[notice] To update, run: pip install --upgrade pip\nERROR: No matching distribution found for shrooms.md\nBENCHMARK:pip_install_time_s:1.187\nINSTALL_FAIL:[notice] A new release of pip is available: 25.0.1 -> 26.3.1\n[notice] To update, run: pip install --upgrade pip\nERROR: file:///tmp/shrooms.md does not appear to be a Python project: neither 'setup.py' nor 'pyproject.toml' found.\nBENCHMARK:git_fallback_install_time_s:1.478\nTEST_SKIP:install_shrooms:Both pip and git fallback failed\nTEST_FAIL:import_shrooms:No module named 'shrooms'\nBENCHMARK:import_time_ms:0.72\nTEST_SKIP:measure_import:Import failed\nBENCHMARK:vs_langchain_latency_ratio:1.000\nRUN_OK\n"
   }
 }
