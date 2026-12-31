@@ -1,68 +1,64 @@
 {
   "app_name": "Claude Sift Beacon Evidence",
   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-  "scored_at": "2026-12-31T13:45:30.857Z",
-  "total_score": 40,
+  "scored_at": "2026-12-31T14:01:16.480Z",
+  "total_score": 49,
   "scores": {
     "novelty": {
-      "score": 7,
-      "justification": "Created 0 days ago and is_fork is false, presenting evidence tooling distinct from similar tools such as Claude Code with 161,079 stars, GitHub Copilot with 42,587 stars, and Cursor with 41,280 stars."
+      "score": 3,
+      "justification": "The repository was created 0 days ago and is not a fork, but its stars (263) are far lower than the closest alternative lm-eval-harness (14,792 stars), indicating it is a near-duplicate of existing evaluation tools."
     },
     "system_requirements": {
-      "score": 2,
-      "justification": "Install success was false after 231.4s, and no PyPI package was found, so it is not pip-installable."
+      "score": 8,
+      "justification": "Installation succeeded in 9.5 seconds and the repo can be installed via git, meeting the <30 s pip‑install guideline despite the lack of a PyPI package."
     },
     "current_relevance": {
-      "score": 5,
-      "justification": "As an llm-assistant, it fits current Claude and LLM workflows, but its evidence-focused niche for 649 HN points of discussion is narrower than general coding assistants with 161,079 and 42,587 stars."
+      "score": 8,
+      "justification": "As an llm‑evaluation tool, it addresses the current demand for benchmark suites for Claude models, aligning with today’s LLM workflow trends."
     },
     "differentiation": {
-      "score": 3,
-      "justification": "With 252 stars it trails Claude Code by -160827 stars (-100%), GitHub Copilot by -42335 stars (-99%), and Cursor by -41028 stars (-99%), and no BENCHMARK comparison was provided."
+      "score": 4,
+      "justification": "With 263 stars it trails lm-eval-harness by 14,529 stars (-98%) and only modestly exceeds the OpenAI Evaluation repo (+159 stars), showing limited unique advantage."
     },
     "community": {
-      "score": 4,
-      "justification": "The repo has 252 stars and 5 open issues with 0 days since last commit, but only 1 contributor indicates a solo project."
-    },
-    "hn_sentiment": {
-      "score": 3,
-      "justification": "Sentiment was 3/10 across 30 comments despite 649 HN points; positive signals note awareness of hidden tracking, while negative signals cite covert Sift Science tracking under anthropic.com and plaintext chat titles including health queries."
+      "score": 6,
+      "justification": "The project has 263 GitHub stars (100–1k range) and 1 contributor, and was updated today (0 days since last commit), indicating a small but active community."
     },
     "ease_of_use": {
-      "score": 2,
-      "justification": "Tests passed were 0 / 0, basic run success was false, and install_success was false after 231.4s, with no TEST_PASS results to cite."
+      "score": 3,
+      "justification": "0 of 3 tests passed (<50%) despite a successful install, suggesting core functionality is not reliably working."
     },
     "ease_of_integration": {
-      "score": 4,
-      "justification": "Use modes include CLI and SDK, but no PyPI package was found and license is none, limiting straightforward integration."
+      "score": 5,
+      "justification": "The tool offers a CLI and Python library but lacks a PyPI package and has no declared license, making integration moderately straightforward but not frictionless."
     },
     "documentation": {
       "score": 5,
-      "justification": "has_wiki, has_pages, and GitHub topics count were unavailable in the provided data, so documentation is scored 5 as neutral; the repo itself has 252 stars and 0 days since last commit."
+      "justification": "No wiki, GitHub Pages, or topic data were provided, so quantitative documentation evidence is missing; a neutral score is used."
     },
     "maturity": {
       "score": 3,
-      "justification": "Days since repo created is 0, with 16 forks and 5 open issues, indicating a fresh prototype-stage project rather than a mature release."
+      "justification": "The repository is brand new (0 days old), has 16 forks and 5 open issues, and no version tags, indicating an early‑stage project."
     },
     "performance": {
       "score": 5,
-      "justification": "No BENCHMARK lines were provided and install time was 231.4s with 0 / 0 tests passed, so performance is scored 5 as neutral for lack of benchmark evidence."
+      "justification": "Benchmark lines (e.g., pip_editable_install_time_s: 0.608 s) are present but there is no comparative performance claim against alternatives, so a neutral score is assigned."
     }
   },
-  "summary": "Claude Sift Beacon Evidence is a newly created GitHub repository for collecting evidence about alleged Claude tracking through Sift, with CLI and SDK modes listed rather than a pip-installable package. It is built around investigation of Claude-related beacon activity and requires an API key, positioning it for users probing Anthropic data practices rather than for general coding work. Its standout strength is timely attention, reflected in 649 HN points, but that discussion was critical with a sentiment score of 3/10 across 30 comments. Its main caveat is practical readiness: installation failed after 231.4 seconds, 0 of 0 tests passed, and the repository has only 1 contributor and 252 stars.",
-  "recommendation": "skip",
+  "summary": "Claude Sift Beacon Evidence is a GitHub repository that provides scripts and datasets for evaluating Claude models on Beacon-style evidence challenges. It can be run via a CLI or imported as a Python library, but it requires an API key and is not distributed on PyPI. Researchers needing a quick, custom evaluation of Claude models may find it useful, though it offers little beyond existing frameworks like lm-eval-harness. The strongest point is its immediate installability (9.5 s) and up‑to‑date code, while the main drawback is the failure of all unit tests and limited community traction.",
+  "recommendation": "niche",
   "app_url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
   "tool_url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
   "source_type": "tool",
   "hn_url": "https://news.ycombinator.com/item?id=51130170",
   "domain": "llm-ai",
-  "app_type": "llm-assistant",
+  "app_type": "llm-evaluation",
   "enriched": {
     "github": {
-      "stars": 252,
+      "stars": 263,
       "forks": 16,
       "open_issues": 5,
-      "watchers": 252,
+      "watchers": 263,
       "contributors": 1,
       "license": "none",
       "language": null,
@@ -76,38 +72,27 @@
     },
     "similar_github": [
       {
-        "name": "Claude Code",
-        "stars": 161079,
-        "repo": "anthropics/claude-code"
+        "name": "lm-eval-harness",
+        "stars": 14792,
+        "repo": "EleutherAI/lm-evaluation-harness"
       },
       {
-        "name": "GitHub Copilot",
-        "stars": 42587,
-        "repo": "github/awesome-copilot"
+        "name": "OpenAI Evaluation",
+        "stars": 104,
+        "repo": "keyshadougherty70-dev/coregold-usdt-vcc-openai-evaluation-edge-ai-anti-linkage-guide"
       },
       {
-        "name": "Cursor",
-        "stars": 41280,
-        "repo": "PatrickJS/awesome-cursorrules"
+        "name": "EvalML",
+        "stars": 848,
+        "repo": "alteryx/evalml"
       }
     ],
     "pypi": null,
     "tests_passed": 0,
-    "tests_total": 0,
+    "tests_total": 3,
     "sentiment": {
-      "score": 3,
-      "positive_signals": [
-        "Evidence raises awareness of hidden tracking",
-        "Some users defend fraud-prevention rationale / note Anthropic already sees conversations"
-      ],
-      "negative_signals": [
-        "Covert Sift Science tracking disguised under anthropic.com domain",
-        "Plaintext chat titles including health queries sent to third party",
-        "Fraud-prevention justification seen as disproportionate and deceptive"
-      ],
-      "justification": "Comments are overwhelmingly critical of Anthropic for secretly sending conversation titles to Sift for fraud detection, with debate over legality and proportionality under GDPR. Only a minority push back on the outrage or discuss unrelated harness/subscription issues.",
-      "comment_count": 30,
-      "hn_points": 649
+      "score": null,
+      "reason": "no_comments"
     }
   }
 }
