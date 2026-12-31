@@ -1,51 +1,51 @@
 {
   "app": {
-    "rank": 9,
+    "rank": 10,
     "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
     "url": "https://github.com/sunmodza/picgrep",
     "hn_url": "https://news.ycombinator.com/item?id=51129845",
-    "points": 87,
-    "comments": 15,
+    "points": 100,
+    "comments": 20,
     "author": "",
     "age": "2026-12-31T07:55:34",
-    "scraped_at": "2026-12-31T13:30:03.597Z",
+    "scraped_at": "2026-12-31T14:00:02.898Z",
     "tool_url": "https://github.com/sunmodza/picgrep",
     "source_type": "tool",
     "is_reviewable": true,
-    "confidence": 0.95,
+    "confidence": 0.94,
     "domain": "devtool",
     "app_type": "devtool-cli",
-    "description": "ripgrep-like CLI for searching images with boolean queries, OCR, and CLIP-based semantic search",
+    "description": "A command‑line utility inspired by ripgrep that searches image metadata, performs OCR and CLIP embeddings to find similar images.",
     "use_modes": [
       "CLI"
     ],
     "similar_tools": [
       "ripgrep",
-      "fd",
-      "ExifTool",
-      "Chips-OCR"
+      "rg",
+      "fzf",
+      "tesseract",
+      "clip"
     ],
     "proposed_tests": [
-      "Clone repo and install/build picgrep, run --help",
-      "Create a test directory with sample images and run a simple filename/content query",
-      "Run a CLIP semantic query such as 'cat on sofa' and verify relevant matches are returned",
-      "Run an OCR query and a negated query like -dog and verify filtering behavior",
-      "Measure search latency over 100 sample images"
+      "pip install picgrep",
+      "run `picgrep --help` and verify output",
+      "search a small image folder for a known image and check results",
+      "measure execution time for a 10‑image set"
     ],
     "requires_api_key": false,
     "is_open_source": true,
     "repo_url": "https://github.com/sunmodza/picgrep"
   },
   "test_results": {
-    "run_id": "llm-review-1798724737601-kf4nm",
-    "log_dir": "/Users/vfalbor/Servidor/datos/llm-daily-review/tmp/llm-review-1798724737601-kf4nm",
-    "install_success": false,
-    "install_time_s": 177.6,
-    "basic_run_success": true,
+    "run_id": "llm-review-1798725839193-8hsdw",
+    "log_dir": "/tmp/llm-review-1798725839193-8hsdw",
+    "install_success": true,
+    "install_time_s": 15.5,
+    "basic_run_success": false,
     "tests_passed": 0,
-    "tests_total": 4,
-    "benchmark_notes": "BENCHMARK:install_time_s:161.45\nBENCHMARK:clone_and_build_s:66.09",
-    "error_log": "",
-    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 28.4 MiB in 51 packages\nAPK_DONE\nCloning into 'picgrep'...\nfatal: unable to access 'https://github.com/sunmodza/picgrep.git/': Send failure: Broken pipe\n\nINSTALL_FAIL:build_not_produced_bin\nBENCHMARK:install_time_s:161.45\nBENCHMARK:clone_and_build_s:66.09\nTEST_FAIL:help:no binary\nSAMPLES: ['bulk_019.png', 'bulk_018.png', 'bulk_017.png', 'bulk_016.png', 'bulk_015.png', 'bulk_014.png', 'bulk_013.png', 'bulk_012.png', 'bulk_011.png', 'bulk_010.png', 'bulk_009.png', 'bulk_008.png', 'bulk_007.png', 'bulk_006.png', 'bulk_005.png', 'bulk_004.png', 'bulk_003.png', 'bulk_002.png', 'bulk_001.png', 'bulk_000.png', 'bird_tree.png', 'cat_portrait.png', 'dog_in_yard.png', 'cat_on_sofa.png']\nTEST_FAIL:filename_content_query:no binary\nTEST_FAIL:clip_and_negated_query:no binary\nTEST_FAIL:latency_100_images:no binary\nRUN_OK\n"
+    "tests_total": 0,
+    "benchmark_notes": "BENCHMARK:install_time_s:1.260",
+    "error_log": "  * If you need ICU with non-English locales and legacy charset support, install\n  * package icu-data-full.\nERROR: Could not find a version that satisfies the requirement picgrep (from versions: none)\n\n[notice] A new release of pip is available: 25.0.1 -> 26.3.1\n[notice] To update, run: pip install --upgrade pip\nERROR: No matching distribution found for picgrep\nTraceback (most recent call last):\n  File \"/app/test.py\", line 78, in <module>\n    installed = install_pip('picgrep')\n                ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/test.py\", line 44, in install_pip\n    reason = (res.stderr if res else \"unknown error\").strip().replace('\\n', ' ')\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAttributeError: 'NoneType' object has no attribute 'strip'\n",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\n( 1/10) Installing libgcc (15.2.0-r9)\n( 2/10) Installing libstdc++ (15.2.0-r9)\n( 3/10) Installing ada-libs (4.1.1-r0)\n( 4/10) Installing hdrhistogram-c (0.12.1-r0)\n( 5/10) Installing icu-data-en (78.3-r0)\n  Executing icu-data-en-78.3-r0.post-install\n( 6/10) Installing icu-libs (78.3-r0)\n( 7/10) Installing llhttp (9.4.4-r0)\n( 8/10) Installing simdjson (5.2.0-r0)\n( 9/10) Installing simdutf (9.4.0-r0)\n(10/10) Installing nodejs (26.15.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 97.7 MiB in 61 packages\nINSTALL_OK\n(1/1) Installing npm (12.2.3-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 106.1 MiB in 62 packages\nINSTALL_OK\nOK: 106.1 MiB in 62 packages\nINSTALL_OK\n( 1/18) Upgrading musl (1.2.6-r7 -> 1.2.6-r9)\n( 2/18) Installing jansson (2.15.1-r0)\n( 3/18) Installing binutils (2.45.1-r1)\n( 4/18) Installing libgcc-static (15.2.0-r9)\n( 5/18) Installing libgomp (15.2.0-r9)\n( 6/18) Installing libatomic (15.2.0-r9)\n( 7/18) Installing gmp (6.3.0-r4)\n( 8/18) Installing isl26 (0.26-r2)\n( 9/18) Installing mpfr4 (4.2.2-r0)\n(10/18) Installing mpc1 (1.3.1-r1)\n(11/18) Installing gcc (15.2.0-r9)\n(12/18) Installing musl-dev (1.2.6-r9)\n(13/18) Installing libxml2 (2.13.9-r5)\n(14/18) Installing llvm23-libs (23.1.6-r0)\n(15/18) Installing scudo-malloc (23.1.6-r0)\n(16/18) Installing rust (1.100.1-r0)\n(17/18) Installing libssh2 (1.11.1-r4)\n(18/18) Installing cargo (1.100.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 711.7 MiB in 79 packages\nINSTALL_OK\nOK: 711.7 MiB in 79 packages\nINSTALL_OK\nBENCHMARK:install_time_s:1.260\n"
   }
 }
