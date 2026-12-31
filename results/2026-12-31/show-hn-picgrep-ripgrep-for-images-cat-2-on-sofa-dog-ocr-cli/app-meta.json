@@ -1,0 +1,51 @@
+{
+  "app": {
+    "rank": 9,
+    "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+    "url": "https://github.com/sunmodza/picgrep",
+    "hn_url": "https://news.ycombinator.com/item?id=51129845",
+    "points": 87,
+    "comments": 15,
+    "author": "",
+    "age": "2026-12-31T07:55:34",
+    "scraped_at": "2026-12-31T13:30:03.597Z",
+    "tool_url": "https://github.com/sunmodza/picgrep",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.95,
+    "domain": "devtool",
+    "app_type": "devtool-cli",
+    "description": "ripgrep-like CLI for searching images with boolean queries, OCR, and CLIP-based semantic search",
+    "use_modes": [
+      "CLI"
+    ],
+    "similar_tools": [
+      "ripgrep",
+      "fd",
+      "ExifTool",
+      "Chips-OCR"
+    ],
+    "proposed_tests": [
+      "Clone repo and install/build picgrep, run --help",
+      "Create a test directory with sample images and run a simple filename/content query",
+      "Run a CLIP semantic query such as 'cat on sofa' and verify relevant matches are returned",
+      "Run an OCR query and a negated query like -dog and verify filtering behavior",
+      "Measure search latency over 100 sample images"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/sunmodza/picgrep"
+  },
+  "test_results": {
+    "run_id": "llm-review-1798724737601-kf4nm",
+    "log_dir": "/Users/vfalbor/Servidor/datos/llm-daily-review/tmp/llm-review-1798724737601-kf4nm",
+    "install_success": false,
+    "install_time_s": 177.6,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 4,
+    "benchmark_notes": "BENCHMARK:install_time_s:161.45\nBENCHMARK:clone_and_build_s:66.09",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 28.4 MiB in 51 packages\nAPK_DONE\nCloning into 'picgrep'...\nfatal: unable to access 'https://github.com/sunmodza/picgrep.git/': Send failure: Broken pipe\n\nINSTALL_FAIL:build_not_produced_bin\nBENCHMARK:install_time_s:161.45\nBENCHMARK:clone_and_build_s:66.09\nTEST_FAIL:help:no binary\nSAMPLES: ['bulk_019.png', 'bulk_018.png', 'bulk_017.png', 'bulk_016.png', 'bulk_015.png', 'bulk_014.png', 'bulk_013.png', 'bulk_012.png', 'bulk_011.png', 'bulk_010.png', 'bulk_009.png', 'bulk_008.png', 'bulk_007.png', 'bulk_006.png', 'bulk_005.png', 'bulk_004.png', 'bulk_003.png', 'bulk_002.png', 'bulk_001.png', 'bulk_000.png', 'bird_tree.png', 'cat_portrait.png', 'dog_in_yard.png', 'cat_on_sofa.png']\nTEST_FAIL:filename_content_query:no binary\nTEST_FAIL:clip_and_negated_query:no binary\nTEST_FAIL:latency_100_images:no binary\nRUN_OK\n"
+  }
+}
