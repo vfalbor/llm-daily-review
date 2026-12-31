@@ -1,0 +1,49 @@
+{
+  "app": {
+    "rank": 5,
+    "title": "9,502 programming languages in one self-reproducing loop",
+    "url": "https://ghuntley.com/quine/",
+    "hn_url": "https://news.ycombinator.com/item?id=51132740",
+    "points": 6,
+    "comments": 0,
+    "author": "",
+    "age": "2026-12-31T13:55:13",
+    "scraped_at": "2026-12-31T14:00:02.895Z",
+    "tool_url": "https://ghuntley.com/quine/",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.9,
+    "domain": "language",
+    "app_type": "lang-runtime",
+    "description": "A self-reproducing program that prints 9,502 programming language implementations in a single loop.",
+    "use_modes": [
+      "CLI"
+    ],
+    "similar_tools": [
+      "quine",
+      "quine-bot",
+      "self-reproducing-code"
+    ],
+    "proposed_tests": [
+      "download the source archive",
+      "run the binary and verify output contains language names",
+      "measure execution time and memory usage",
+      "compare against a baseline quine implementation"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://ghuntley.com/quine/"
+  },
+  "test_results": {
+    "run_id": "llm-review-1798725678057-nahu8",
+    "log_dir": "/tmp/llm-review-1798725678057-nahu8",
+    "install_success": true,
+    "install_time_s": 16.5,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 3,
+    "benchmark_notes": "BENCHMARK:install_time_s:8.297\nBENCHMARK:vs_python_quine_time_ratio:inf\nBENCHMARK:vs_python_quine_mem_ratio:inf",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nBENCHMARK:install_time_s:8.297\nTEST_FAIL:git_clone:Cloning into '/tmp/quine_src'...\nfatal: could not read Username for 'https://github.com': No such device or address\nTEST_FAIL:build:No known build method succeeded\nTEST_FAIL:run_binary:Executable not found\nBENCHMARK:vs_python_quine_time_ratio:inf\nBENCHMARK:vs_python_quine_mem_ratio:inf\nRUN_OK\n"
+  }
+}
