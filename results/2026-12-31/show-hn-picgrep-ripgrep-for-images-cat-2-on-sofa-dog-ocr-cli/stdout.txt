@@ -12,17 +12,48 @@
 (12/13) Installing git (2.56.1-r0)
 (13/13) Installing git-init-template (2.56.1-r0)
 Executing busybox-1.38.0-r9.trigger
-OK: 28.4 MiB in 51 packages
-APK_DONE
-Cloning into 'picgrep'...
-fatal: unable to access 'https://github.com/sunmodza/picgrep.git/': Send failure: Broken pipe
-
-INSTALL_FAIL:build_not_produced_bin
-BENCHMARK:install_time_s:161.45
-BENCHMARK:clone_and_build_s:66.09
-TEST_FAIL:help:no binary
-SAMPLES: ['bulk_019.png', 'bulk_018.png', 'bulk_017.png', 'bulk_016.png', 'bulk_015.png', 'bulk_014.png', 'bulk_013.png', 'bulk_012.png', 'bulk_011.png', 'bulk_010.png', 'bulk_009.png', 'bulk_008.png', 'bulk_007.png', 'bulk_006.png', 'bulk_005.png', 'bulk_004.png', 'bulk_003.png', 'bulk_002.png', 'bulk_001.png', 'bulk_000.png', 'bird_tree.png', 'cat_portrait.png', 'dog_in_yard.png', 'cat_on_sofa.png']
-TEST_FAIL:filename_content_query:no binary
-TEST_FAIL:clip_and_negated_query:no binary
-TEST_FAIL:latency_100_images:no binary
-RUN_OK
+OK: 26.6 MiB in 51 packages
+( 1/10) Installing libgcc (15.2.0-r9)
+( 2/10) Installing libstdc++ (15.2.0-r9)
+( 3/10) Installing ada-libs (4.1.1-r0)
+( 4/10) Installing hdrhistogram-c (0.12.1-r0)
+( 5/10) Installing icu-data-en (78.3-r0)
+  Executing icu-data-en-78.3-r0.post-install
+( 6/10) Installing icu-libs (78.3-r0)
+( 7/10) Installing llhttp (9.4.4-r0)
+( 8/10) Installing simdjson (5.2.0-r0)
+( 9/10) Installing simdutf (9.4.0-r0)
+(10/10) Installing nodejs (26.15.1-r0)
+Executing busybox-1.38.0-r9.trigger
+OK: 97.7 MiB in 61 packages
+INSTALL_OK
+(1/1) Installing npm (12.2.3-r0)
+Executing busybox-1.38.0-r9.trigger
+OK: 106.1 MiB in 62 packages
+INSTALL_OK
+OK: 106.1 MiB in 62 packages
+INSTALL_OK
+( 1/18) Upgrading musl (1.2.6-r7 -> 1.2.6-r9)
+( 2/18) Installing jansson (2.15.1-r0)
+( 3/18) Installing binutils (2.45.1-r1)
+( 4/18) Installing libgcc-static (15.2.0-r9)
+( 5/18) Installing libgomp (15.2.0-r9)
+( 6/18) Installing libatomic (15.2.0-r9)
+( 7/18) Installing gmp (6.3.0-r4)
+( 8/18) Installing isl26 (0.26-r2)
+( 9/18) Installing mpfr4 (4.2.2-r0)
+(10/18) Installing mpc1 (1.3.1-r1)
+(11/18) Installing gcc (15.2.0-r9)
+(12/18) Installing musl-dev (1.2.6-r9)
+(13/18) Installing libxml2 (2.13.9-r5)
+(14/18) Installing llvm23-libs (23.1.6-r0)
+(15/18) Installing scudo-malloc (23.1.6-r0)
+(16/18) Installing rust (1.100.1-r0)
+(17/18) Installing libssh2 (1.11.1-r4)
+(18/18) Installing cargo (1.100.1-r0)
+Executing busybox-1.38.0-r9.trigger
+OK: 711.7 MiB in 79 packages
+INSTALL_OK
+OK: 711.7 MiB in 79 packages
+INSTALL_OK
+BENCHMARK:install_time_s:1.260
