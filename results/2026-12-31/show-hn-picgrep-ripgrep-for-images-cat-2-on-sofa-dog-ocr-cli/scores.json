@@ -1,0 +1,135 @@
+{
+  "app_name": "Picgrep",
+  "url": "https://github.com/sunmodza/picgrep",
+  "scored_at": "2026-12-31T13:56:12.204Z",
+  "total_score": 50,
+  "scores": {
+    "hn_sentiment": {
+      "score": 6,
+      "justification": "Sentiment score is 6/10 from 97 HN points and 20 comments analyzed. Positive signals include praised human-friendly ripgrep-like syntax and caching/token savings, while negative signals cite unproven scalability for millions of images and skepticism about engagement."
+    },
+    "novelty": {
+      "score": 7,
+      "justification": "Created 1 day ago and is_fork is false, applying ripgrep-like boolean queries, OCR, and CLIP semantic search to images unlike ripgrep (71,431 stars) or fd (45,697 stars), which do not offer image semantic search."
+    },
+    "system_requirements": {
+      "score": 3,
+      "justification": "Install_success is false after 177.6s, install_time_s was 161.45, and no PyPI package was found, so it is not pip-installable despite basic_run_success being true."
+    },
+    "current_relevance": {
+      "score": 7,
+      "justification": "As a devtool-cli, it fits current LLM/agent workflows through CLIP semantic search, OCR, and reported incremental caching and agent/token savings, relevant to local image retrieval for developers."
+    },
+    "differentiation": {
+      "score": 6,
+      "justification": "With 143 stars it is -71,288 stars (-100%) vs ripgrep (71,431) and -5,364 stars (-97%) vs ExifTool (5,507), but its boolean image query with OCR and CLIP differs from those tools and no BENCHMARK speed advantage was reported (clone_and_build_s 66.09)."
+    },
+    "community": {
+      "score": 4,
+      "justification": "GitHub shows 143 stars, 3 contributors, and 0 days since last commit, indicating a very new, small community, supplemented by 97 HN points and 20 comments."
+    },
+    "ease_of_use": {
+      "score": 2,
+      "justification": "Tests passed 0 / 4 despite install_success being false and basic_run_success being true, indicating core test failures and a difficult install taking 177.6s."
+    },
+    "ease_of_integration": {
+      "score": 3,
+      "justification": "Use modes are CLI only, no PyPI package exists, and license is MIT, so integration requires CLI automation rather than an SDK, API, or pip installation."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "has_wiki, has_pages, and GitHub topics count were unavailable in the provided data, so documentation is scored 5 as neutral per the insufficient-data rule."
+    },
+    "maturity": {
+      "score": 3,
+      "justification": "Days since repo created is 1, with only 3 forks and 0 open issues, indicating a pre-alpha prototype stage despite a 0-day-old last commit."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "No BENCHMARK performance lines were reported; only install_time_s 161.45 and clone_and_build_s 66.09 were measured, so performance is scored 5 neutrally."
+    }
+  },
+  "summary": "Picgrep is a Rust CLI that searches image collections with ripgrep-like boolean queries such as cat{2} on sofa -dog, combining OCR and CLIP-based semantic search. It runs locally as a CLI, not as a Python SDK or API, and does not require an API key. It is aimed at developers and agent workflows that need to find images by content or text without manually browsing files. Its standout strength is the intuitive query syntax praised in HN discussion, with 97 points and 20 comments, but its main caveat is that install failed after 177.6 seconds and 0 of 4 tests passed in container testing.",
+  "recommendation": "niche",
+  "app_url": "https://github.com/sunmodza/picgrep",
+  "tool_url": "https://github.com/sunmodza/picgrep",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51129845",
+  "domain": "devtool",
+  "app_type": "devtool-cli",
+  "enriched": {
+    "github": {
+      "stars": 143,
+      "forks": 3,
+      "open_issues": 0,
+      "watchers": 143,
+      "contributors": 3,
+      "license": "MIT",
+      "language": "Rust",
+      "is_fork": false,
+      "days_since_update": 0,
+      "days_since_created": 1,
+      "has_wiki": true,
+      "has_pages": true,
+      "description": "Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents.",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "clip",
+        "computer-vision",
+        "dataset-curation",
+        "developer-tools",
+        "gemini-cli-extension",
+        "grep",
+        "image-search",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "ocr",
+        "onnx",
+        "playwright",
+        "rust",
+        "semantic-search",
+        "yolo"
+      ]
+    },
+    "similar_github": [
+      {
+        "name": "ripgrep",
+        "stars": 71431,
+        "repo": "BurntSushi/ripgrep"
+      },
+      {
+        "name": "fd",
+        "stars": 45697,
+        "repo": "sharkdp/fd"
+      },
+      {
+        "name": "ExifTool",
+        "stars": 5507,
+        "repo": "exiftool/exiftool"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 4,
+    "sentiment": {
+      "score": 6,
+      "positive_signals": [
+        "Human-friendly query syntax praised",
+        "Starred and excited interest in use cases",
+        "Incremental caching and agent/token savings"
+      ],
+      "negative_signals": [
+        "Scalability unproven for millions of images",
+        "Skepticism about bot-like engagement and upvotes",
+        "Missing models and no burst-shot grouping"
+      ],
+      "justification": "Most commenters praise the intuitive ripgrep-like syntax and star the project, but there is skepticism about large-library performance and a minority accusing comments/upvotes of being bot-driven.",
+      "comment_count": 20,
+      "hn_points": 97
+    }
+  }
+}
