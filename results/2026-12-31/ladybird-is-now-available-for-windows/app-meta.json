@@ -1,0 +1,49 @@
+{
+  "app": {
+    "rank": 8,
+    "title": "Ladybird is now available for Windows",
+    "url": "https://ladybird.org/posts/windows-alpha/",
+    "hn_url": "https://news.ycombinator.com/item?id=51120999",
+    "points": 1214,
+    "comments": 560,
+    "author": "",
+    "age": "2026-12-30T16:50:14",
+    "scraped_at": "2026-12-31T14:00:02.897Z",
+    "tool_url": "https://ladybird.org",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.9,
+    "domain": "other",
+    "app_type": "desktop-app",
+    "description": "Ladybird is a lightweight EPUB reader that now has a Windows binary release.",
+    "use_modes": [
+      "Windows App"
+    ],
+    "similar_tools": [
+      "Calibre",
+      "SumatraPDF",
+      "FBReader"
+    ],
+    "proposed_tests": [
+      "download the Windows installer",
+      "install and launch the app",
+      "open a test EPUB file and verify rendering",
+      "run a basic performance test for open/close times"
+    ],
+    "requires_api_key": false,
+    "is_open_source": false,
+    "repo_url": "https://github.com/ladybird-reader/ladybird"
+  },
+  "test_results": {
+    "run_id": "llm-review-1798725814898-asmbi",
+    "log_dir": "/tmp/llm-review-1798725814898-asmbi",
+    "install_success": false,
+    "install_time_s": 10.9,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 3,
+    "benchmark_notes": "BENCHMARK:apk_install_git_s:0.524\nBENCHMARK:apk_install_python3-dev_s:1.474\nBENCHMARK:pip_install_ladybird_s:0.922\nBENCHMARK:vs_calibre_open_epub_ratio:0.000\nBENCHMARK:file_count:42890\nBENCHMARK:process_mem_mb:unavailable",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nBENCHMARK:apk_install_git_s:0.524\nBENCHMARK:apk_install_python3-dev_s:1.474\nBENCHMARK:pip_install_ladybird_s:0.922\nTEST_FAIL:import_ladybird:No module named 'ladybird'\nTEST_FAIL:import_ladybird:module not importable\nTEST_SKIP:open_epub:module not available\nBENCHMARK:vs_calibre_open_epub_ratio:0.000\nBENCHMARK:file_count:42890\nBENCHMARK:process_mem_mb:unavailable\nRUN_OK\n"
+  }
+}
