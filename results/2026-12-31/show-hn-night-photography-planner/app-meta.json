@@ -1,50 +1,49 @@
 {
   "app": {
-    "rank": 20,
+    "rank": 19,
     "title": "Show HN: Night Photography Planner",
     "url": "https://starposure.com/",
     "hn_url": "https://news.ycombinator.com/item?id=51102057",
-    "points": 33,
+    "points": 32,
     "comments": 4,
     "author": "",
     "age": "2026-12-29T11:21:28",
-    "scraped_at": "2026-12-31T14:00:02.901Z",
+    "scraped_at": "2026-12-31T13:30:03.599Z",
     "tool_url": "https://starposure.com/",
-    "source_type": "app",
+    "source_type": "tool",
     "is_reviewable": true,
-    "confidence": 0.75,
-    "domain": "web-saas",
+    "confidence": 0.88,
+    "domain": "web",
     "app_type": "web-saas",
-    "description": "A web-based planner that helps photographers schedule shoots, manage locations, and track gear, integrating with calendar services and image metadata.",
+    "description": "Web app to plan night photography, likely using astronomy, moon phase and location data for exposure planning",
     "use_modes": [
-      "Web UI",
-      "REST API"
+      "Web Browser"
     ],
     "similar_tools": [
-      "Planoly",
-      "CoSchedule",
-      "Calendly"
+      "PhotoPills",
+      "PlanIt Photography",
+      "The Photographers' Ephemeris"
     ],
     "proposed_tests": [
-      "Access the homepage and verify response code 200",
-      "Create a free account via the sign-up flow",
-      "Schedule a sample shoot and check if calendar sync works",
-      "Measure page load time and compare with baseline"
+      "Open starposure.com and verify planner loads",
+      "Enter a location and date and verify night sky / moon data appears",
+      "Calculate an exposure plan and verify output values are plausible",
+      "Test on mobile viewport for usability and layout"
     ],
     "requires_api_key": false,
     "is_open_source": false,
     "repo_url": null
   },
   "test_results": {
-    "run_id": "llm-review-1798725973545-pwj0h",
-    "log_dir": "/tmp/llm-review-1798725973545-pwj0h",
+    "run_id": "llm-review-1798725698291-olfex",
+    "log_dir": "/Users/vfalbor/Servidor/datos/llm-daily-review/tmp/llm-review-1798725698291-olfex",
     "install_success": true,
-    "install_time_s": 14.8,
+    "install_time_s": 152,
     "basic_run_success": true,
-    "tests_passed": 1,
-    "tests_total": 4,
-    "benchmark_notes": "BENCHMARK:install_time_s:1.446\nBENCHMARK:git_clone_time_s:0.275\nBENCHMARK:npm_install_time_s:0.829\nBENCHMARK:homepage_load_ms:29\nBENCHMARK:vs_planoly_homepage_load_ms_ratio:0.08",
+    "tests_passed": 4,
+    "tests_total": 5,
+    "benchmark_notes": "BENCHMARK:install_time_s:45.37\nBENCHMARK:homepage_latency_ms:175.9\nBENCHMARK:homepage_bytes:1215\nBENCHMARK:vs_baseline_example_latency_ms:175.9\nBENCHMARK:peak_memory_kb:330.0",
     "error_log": "",
-    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nBENCHMARK:install_time_s:1.446\nINSTALL_FAIL:git clone failed Cloning into '/tmp/starposure_src'...\nfatal: could not read Username for 'https://github.com': No such device or address\nBENCHMARK:git_clone_time_s:0.275\nINSTALL_FAIL:npm install failed npm error code ENOENT\nnpm error syscall open\nnpm error path /tmp/starposure_src/package.json\nnpm error errno -2\nnpm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/tmp/starposure_src/package.json'\nnpm error enoent This is related to npm not being able to find a file.\nnpm error enoent\nnpm error A complete log of this run can be found in: /root/.npm/_logs/2026-12-31T14_06_32_097Z-debug-0.log\nBENCHMARK:npm_install_time_s:0.829\nINSTALL_FAIL:failed to start server\nBENCHMARK:homepage_load_ms:29\nTEST_PASS:homepage\nTEST_FAIL:signup:HTTP 404\nTEST_FAIL:schedule:HTTP 404\nTEST_FAIL:health:HTTP Error 404: Not Found\nBENCHMARK:vs_planoly_homepage_load_ms_ratio:0.08\nRUN_OK\n"
+    "notes": "INSTALL_OK\nBENCHMARK:install_time_s:45.37\nTEST_PASS:planner_loads\nTEST_PASS:location_date_data\nTEST_PASS:exposure_plan_plausible\nINFO:mobile_viewport_meta=True\nTEST_PASS:mobile_viewport\nBENCHMARK:homepage_latency_ms:175.9\nBENCHMARK:homepage_bytes:1215\nBENCHMARK:vs_baseline_example_latency_ms:175.9\nTEST_SKIP:benchmark_latency:<urlopen error [Errno -3] Try again>\nBENCHMARK:peak_memory_kb:330.0\nRUN_OK\n"
   }
 }
