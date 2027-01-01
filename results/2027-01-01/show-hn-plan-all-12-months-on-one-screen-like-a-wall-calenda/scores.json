@@ -1,0 +1,114 @@
+{
+  "app_name": "Cadence",
+  "url": "https://github.com/ianchitdas/Cadence",
+  "scored_at": "2027-01-01T14:03:17.460Z",
+  "total_score": 54,
+  "scores": {
+    "novelty": {
+      "score": 3,
+      "justification": "Created 1 day ago, not a fork, and has only 17 stars versus similar tools with over 2,000 stars, indicating it is a near-duplicate of existing calendar apps."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Installation succeeded in 26 seconds (under 30 s) and the repo is installable via npm despite lacking a PyPI package."
+    },
+    "current_relevance": {
+      "score": 6,
+      "justification": "As a devtool-editor web UI for yearly planning, it addresses a useful workflow but does not target the most pressing LLM‑related tasks today."
+    },
+    "differentiation": {
+      "score": 6,
+      "justification": "It has far fewer stars (17) than Google/Outlook Calendar integrations (2,167 each) but shows a latency ratio of 0.06 versus Google Calendar, indicating a speed advantage."
+    },
+    "community": {
+      "score": 5,
+      "justification": "The GitHub repo has 17 stars, 1 contributor, and was updated 1 day ago, placing it in the 100–1,000 star, small‑community bracket."
+    },
+    "ease_of_use": {
+      "score": 6,
+      "justification": "2 out of 3 tests passed (66%), and installation succeeded, demonstrating core functionality works with minor friction."
+    },
+    "ease_of_integration": {
+      "score": 4,
+      "justification": "The tool offers only a Web UI, has no API, and no PyPI package; integration therefore requires manual interaction."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No explicit data on wiki, GitHub pages, or topic tags was provided, so a neutral score of 5 is assigned."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "The repository is 1 day old, has 2 forks and 1 open issue, indicating an early‑alpha stage."
+    },
+    "performance": {
+      "score": 9,
+      "justification": "Benchmark shows query latency of 6.96 ms and a latency ratio of 0.06 compared to Google Calendar, a >15× speed improvement."
+    },
+    "hn_sentiment": {
+      "score": 4,
+      "justification": "Most comments express skepticism about its usefulness, integration, and scope, while a few note its simplicity and personal appeal, leading to a mildly negative overall sentiment."
+    }
+  },
+  "summary": "Cadence is a web application that shows an entire year’s calendar on a single screen with drag‑and‑drop scheduling. It runs locally in the browser without requiring an API key and is built with TypeScript/NPM. It is suited for users who want a simple, scroll‑free yearly view for personal planning. Its standout strength is extremely low query latency (6.96 ms, 0.06× Google Calendar), while its main caveat is limited integration options and a very small community (17 stars, 1 contributor).",
+  "recommendation": "niche",
+  "app_url": "https://github.com/ianchitdas/Cadence",
+  "tool_url": "https://github.com/ianchitdas/Cadence",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51145206",
+  "domain": "devtool",
+  "app_type": "devtool-editor",
+  "enriched": {
+    "github": {
+      "stars": 17,
+      "forks": 2,
+      "open_issues": 1,
+      "watchers": 17,
+      "contributors": 1,
+      "license": "MIT",
+      "language": "TypeScript",
+      "is_fork": false,
+      "days_since_update": 1,
+      "days_since_created": 1,
+      "has_wiki": true,
+      "has_pages": false,
+      "description": "Cadence is a local Windows year planner. January through December share one continuous, 31-column wall grid that fits the window without scrolling.",
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "Google Calendar",
+        "stars": 2167,
+        "repo": "phw198/OutlookGoogleCalendarSync"
+      },
+      {
+        "name": "Outlook Calendar",
+        "stars": 2167,
+        "repo": "phw198/OutlookGoogleCalendarSync"
+      },
+      {
+        "name": "Trello Timeline",
+        "stars": 0,
+        "repo": "kirillstrelkov/trello-timeline"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 2,
+    "tests_total": 3,
+    "sentiment": {
+      "score": 4,
+      "positive_signals": [
+        "simple design",
+        "personal use",
+        "potential export"
+      ],
+      "negative_signals": [
+        "lack of integration",
+        "limited scope",
+        "comparison to other tools"
+      ],
+      "justification": "Most comments express skepticism about its usefulness, integration, and scope, while a few note its simplicity and personal appeal, leading to a mildly negative overall sentiment.",
+      "comment_count": 12,
+      "hn_points": 26
+    }
+  }
+}
