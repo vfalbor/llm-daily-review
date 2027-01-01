@@ -1,0 +1,83 @@
+{
+  "app_name": "River-1-Base: 2.66T-parameter open-weight model",
+  "url": "https://river.ai/river-1-base",
+  "scored_at": "2027-01-01T14:01:05.885Z",
+  "total_score": 53,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "No creation date or fork information is available, and no star count is provided, so novelty cannot be quantified."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded (true) in 8.5 seconds, which is well under the 30‑second threshold for easy setup, despite the lack of a PyPI package."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "As an open‑weight llm-model of 2.66 T parameters, it aligns with current interest in large foundation models for LLM workflows."
+    },
+    "differentiation": {
+      "score": 4,
+      "justification": "No star or benchmark data is available for River‑1‑Base, while similar tools have tens of thousands of stars (e.g., LLaMA 3 with 29,099 stars), indicating limited differentiating evidence."
+    },
+    "community": {
+      "score": 5,
+      "justification": "No GitHub repository or HN sentiment data was found, leaving community health unknown."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 1 tests passed (0%) and only basic run succeeded, placing functional coverage below the 50% threshold."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "The tool offers a Python API and a CLI inference server (use_modes), providing reasonable integration paths despite the absence of a PyPI package."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No repository metadata such as wiki or GitHub Pages is available, and no documentation quality assessment could be performed."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "Without repository data (creation date, forks, or issue counts) the maturity level cannot be determined."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "No benchmark lines were reported in the test output, so performance cannot be evaluated."
+    }
+  },
+  "summary": "River-1-Base is a 2.66‑trillion‑parameter open‑weight language model released by River AI. It can be accessed via a Python API or a CLI inference server, but it is not distributed through PyPI. The model targets researchers and developers needing a very large open model, offering size as its primary advantage while lacking public benchmarks or extensive community signals. Installation is quick (8.5 s) and succeeds, yet functional testing shows 0 % pass rate, and documentation and community metrics are unavailable.",
+  "recommendation": "niche",
+  "app_url": "https://river.ai/river-1-base",
+  "tool_url": "https://github.com/riverai/river-1-base",
+  "source_type": "model",
+  "hn_url": "https://news.ycombinator.com/item?id=51136885",
+  "domain": "llm-ai",
+  "app_type": "llm-model",
+  "enriched": {
+    "github": null,
+    "similar_github": [
+      {
+        "name": "LLaMA 3",
+        "stars": 29099,
+        "repo": "meta-llama/llama3"
+      },
+      {
+        "name": "Mistral 7B",
+        "stars": 95,
+        "repo": "AIAnytime/Medical-RAG-using-Bio-Mistral-7B"
+      },
+      {
+        "name": "Gemma 7B",
+        "stars": 99,
+        "repo": "TeluguLLMLabs/Indic-gemma-7b-Navarasa"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 1,
+    "sentiment": {
+      "score": null,
+      "reason": "no_comments"
+    }
+  }
+}
