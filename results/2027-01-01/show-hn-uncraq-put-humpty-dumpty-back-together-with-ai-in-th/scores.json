@@ -1,0 +1,79 @@
+{
+  "app_name": "Uncraq",
+  "url": "https://omalled.com/projects/apps/uncraq/",
+  "scored_at": "2027-01-01T14:03:42.963Z",
+  "total_score": 45,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "No data on creation date or fork status and only generic similarity to DALL‑E Mini, so evidence is insufficient."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Installation succeeded (true) in 9.5 seconds, which is under the 30‑second threshold for easy setup."
+    },
+    "current_relevance": {
+      "score": 7,
+      "justification": "As a devtool‑frontend that runs AI image reconstruction in the browser, it matches current interest in lightweight, client‑side generative models."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "No star counts or benchmark comparisons are available, so only a neutral score can be given."
+    },
+    "community": {
+      "score": 2,
+      "justification": "No GitHub repository is detected; HN points are only 31, which falls in the <50 range indicating a very small community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 2 tests passed (<50%), indicating core functionality is not reliably demonstrated."
+    },
+    "ease_of_integration": {
+      "score": 2,
+      "justification": "The tool only offers a Web UI, has no PyPI package, and provides no API, making integration difficult."
+    },
+    "documentation": {
+      "score": 2,
+      "justification": "No GitHub wiki/pages data and no explicit documentation signals from the website; absence of docs suggests minimal documentation."
+    },
+    "maturity": {
+      "score": 3,
+      "justification": "Without repository metadata, the only signal is the low HN engagement (31 points) and no version information, leading to a low maturity rating."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Only an install_time_s of 0.609 is reported; no comparative benchmark data are available, so a neutral score is assigned."
+    },
+    "hn_sentiment": {
+      "score": 6,
+      "justification": "The two comments are enthusiastic, praising the model’s fidelity, website clarity, and the use of small models to mitigate deepfake concerns; no significant criticism is present, but with only a few comments, overall sentiment is moderately positive."
+    }
+  },
+  "summary": "Uncraq is a browser‑based tool that uses a lightweight AI model and WebGPU to stitch together fragmented images of Humpty Dumpty. It runs entirely in the client via a Web UI and does not require any API key. The tool is aimed at developers or hobbyists who need quick, on‑device image reconstruction without server costs. While the installation is fast and the concept is relevant, the project lacks community traction, documentation, and integration options, and its test suite shows no functional passes.",
+  "recommendation": "niche",
+  "app_url": "https://omalled.com/projects/apps/uncraq/",
+  "tool_url": "https://github.com/omalled/uncraq",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51096951",
+  "domain": "devtool",
+  "app_type": "devtool-frontend",
+  "enriched": {
+    "github": null,
+    "similar_github": [],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 2,
+    "sentiment": {
+      "score": 6,
+      "positive_signals": [
+        "cool AI art restoration",
+        "clear website",
+        "small models reduce deepfake risk"
+      ],
+      "negative_signals": [],
+      "justification": "The two comments are enthusiastic, praising the model’s fidelity, website clarity, and the use of small models to mitigate deepfake concerns; no significant criticism is present, but with only a few comments, overall sentiment is moderately positive.",
+      "comment_count": 3,
+      "hn_points": 31
+    }
+  }
+}
