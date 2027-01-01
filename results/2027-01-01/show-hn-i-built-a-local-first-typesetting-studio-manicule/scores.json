@@ -1,0 +1,100 @@
+{
+  "app_name": "Manicule",
+  "url": "https://vnymay.github.io/Manicule/",
+  "scored_at": "2027-01-01T14:02:37.809Z",
+  "total_score": 48,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "Created 23 days ago, not a fork, and similar tools have thousands of stars, indicating only incremental improvement."
+    },
+    "system_requirements": {
+      "score": 9,
+      "justification": "Install succeeded in 18.7 s (under 30 s) and a PyPI package exists, requiring no API key."
+    },
+    "current_relevance": {
+      "score": 5,
+      "justification": "As a devtool-editor for typesetting, it has moderate relevance to current LLM workflows but is not core to them."
+    },
+    "differentiation": {
+      "score": 3,
+      "justification": "Manicule has only 3 GitHub stars versus 3,791 for Scribble and 18,464 for Overleaf, and its import benchmark ratio of 0.833 shows it is slower than Scribble."
+    },
+    "community": {
+      "score": 3,
+      "justification": "GitHub shows 3 stars, 1 contributor, and the last commit was 7 days ago, indicating a very small community."
+    },
+    "ease_of_use": {
+      "score": 5,
+      "justification": "No test suite was executed (0 / 0 tests), so quantitative evidence for ease of use is missing."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "The project is on PyPI (v0.2.40) and offers a CLI and Web UI, but lacks a formal API, giving moderate integration capability."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No wiki, GitHub pages, or topic metadata were provided, so documentation quality cannot be assessed."
+    },
+    "maturity": {
+      "score": 4,
+      "justification": "The repository is 23 days old, has 1 fork and 0 open issues, indicating early-stage maturity."
+    },
+    "performance": {
+      "score": 4,
+      "justification": "Import time is 499.69 ms and the vs_scribble ratio of 0.833 shows slower performance compared to Scribble."
+    }
+  },
+  "summary": "Manicule is a local‑first, web‑based typesetting studio that lets users create printable documents with rich formatting via a Web UI and a CLI preview mode. It is built as a JavaScript project packaged on PyPI and runs entirely in the browser without needing an API key. The tool targets users who want an offline, editor‑style experience for document layout, competing with online editors like Overleaf. It is very lightweight to install (under 20 s) but has minimal community adoption and slower performance than established alternatives.",
+  "recommendation": "skip",
+  "app_url": "https://vnymay.github.io/Manicule/",
+  "tool_url": "https://github.com/vnymay/Manicule",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51145721",
+  "domain": "devtool",
+  "app_type": "devtool-editor",
+  "enriched": {
+    "github": {
+      "stars": 3,
+      "forks": 1,
+      "open_issues": 0,
+      "watchers": 3,
+      "contributors": 1,
+      "license": "MIT",
+      "language": "JavaScript",
+      "is_fork": false,
+      "days_since_update": 7,
+      "days_since_created": 23,
+      "has_wiki": true,
+      "has_pages": true,
+      "description": "Just write, it formats itself. Essays, reports, papers, letters and worksheets as print-ready PDFs.",
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "Scribble",
+        "stars": 3791,
+        "repo": "scribbletune/scribbletune"
+      },
+      {
+        "name": "Overleaf",
+        "stars": 18464,
+        "repo": "overleaf/overleaf"
+      }
+    ],
+    "pypi": {
+      "exists": true,
+      "version": "0.2.40",
+      "summary": "Self-hosted document search and answers, with citations that resolve.",
+      "requires_python": ">=3.14",
+      "license": null,
+      "home_page": null
+    },
+    "tests_passed": 0,
+    "tests_total": 0,
+    "sentiment": {
+      "score": null,
+      "reason": "no_comments"
+    }
+  }
+}
