@@ -1,0 +1,102 @@
+{
+  "app_name": "Espix: A small Unix-like operating system for the ESP32",
+  "url": "https://github.com/RoanBrand/espix",
+  "scored_at": "2027-01-01T14:02:00.245Z",
+  "total_score": 50,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "Created 133 days ago and is not a fork, but similar OS projects exist with far higher star counts, indicating an incremental improvement."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Installation succeeded in 10.8 seconds, meeting the <30 s threshold, and no API key is required despite lacking a PyPI package."
+    },
+    "current_relevance": {
+      "score": 5,
+      "justification": "As an embedded OS for ESP32 it addresses a niche hardware need, which is less aligned with today’s dominant LLM workflow trends."
+    },
+    "differentiation": {
+      "score": 3,
+      "justification": "Espix has 256 stars versus thousands for Zephyr (17 k), FreeRTOS (8 k) and ESP-IDF (19 k), showing minimal advantage over established alternatives."
+    },
+    "community": {
+      "score": 6,
+      "justification": "The repository has 256 stars, 1 contributor and was updated 1 day ago, placing it in the 100–1 k star range with recent activity."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 2 tests passed (<50%) despite a successful basic run, indicating core functionality is not reliably verified."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "No PyPI package is available, but the project offers a CLI, firmware flashing and an SDK under an MIT license, requiring manual glue code."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No explicit data on wiki or GitHub Pages was provided, so documentation quality cannot be assessed beyond the basic repository README."
+    },
+    "maturity": {
+      "score": 6,
+      "justification": "The repo is 133 days old with 21 forks and only 4 open issues, indicating a moderately mature project but still early in its lifecycle."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark lines are present (e.g., apk_git_install_s:0.498) but no comparative data against alternatives, so performance cannot be judged."
+    },
+    "hn_sentiment": {
+      "score": null,
+      "justification": "No Hacker News sentiment or comment data available."
+    }
+  },
+  "summary": "Espix is a lightweight Unix-like operating system that runs on ESP32 microcontrollers, providing a POSIX-compatible environment. It is built in C and distributed via source code with a CLI, firmware flashing tool, and SDK, but lacks a PyPI package. The OS targets embedded developers who need a small POSIX layer on ESP32, offering a modest feature set compared to larger RTOSes. Its main strength is recent activity and MIT licensing, while its limited community size and lack of clear performance advantages are notable drawbacks.",
+  "recommendation": "skip",
+  "app_url": "https://github.com/RoanBrand/espix",
+  "tool_url": "https://github.com/RoanBrand/espix",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51128948",
+  "domain": "hardware-iot",
+  "app_type": "os",
+  "enriched": {
+    "github": {
+      "stars": 256,
+      "forks": 21,
+      "open_issues": 4,
+      "watchers": 256,
+      "contributors": 1,
+      "license": "MIT",
+      "language": "C",
+      "is_fork": false,
+      "days_since_update": 1,
+      "days_since_created": 133,
+      "has_wiki": true,
+      "has_pages": true,
+      "description": "A Unix(-like) kernel/runtime environment for ESP32, built on ESP-IDF.",
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "Zephyr RTOS",
+        "stars": 17465,
+        "repo": "zephyrproject-rtos/zephyr"
+      },
+      {
+        "name": "FreeRTOS",
+        "stars": 8093,
+        "repo": "FreeRTOS/FreeRTOS"
+      },
+      {
+        "name": "ESP-IDF",
+        "stars": 19904,
+        "repo": "espressif/esp-idf"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 2,
+    "sentiment": {
+      "score": null,
+      "reason": "no_comments"
+    }
+  }
+}
