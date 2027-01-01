@@ -1,0 +1,53 @@
+{
+  "app": {
+    "rank": 17,
+    "title": "Espix: A small Unix-like operating system for the ESP32",
+    "url": "https://github.com/RoanBrand/espix",
+    "hn_url": "https://news.ycombinator.com/item?id=51128948",
+    "points": 104,
+    "comments": 23,
+    "author": "",
+    "age": "2026-12-31T05:17:39",
+    "scraped_at": "2027-01-01T14:00:03.492Z",
+    "is_reviewable": true,
+    "tool_url": "https://github.com/RoanBrand/espix",
+    "source_type": "tool",
+    "confidence": 0.88,
+    "domain": "hardware-iot",
+    "app_type": "os",
+    "description": "A lightweight Unix-like OS designed to run on ESP32 microcontrollers, providing a POSIX-compatible environment.",
+    "use_modes": [
+      "CLI",
+      "Firmware flashing",
+      "SDK"
+    ],
+    "similar_tools": [
+      "Zephyr RTOS",
+      "FreeRTOS",
+      "ESP-IDF",
+      "Tizen RT"
+    ],
+    "proposed_tests": [
+      "Clone the repo and build the ESP32 image using the provided Makefile",
+      "Flash the image onto an ESP32 board and verify boot logs",
+      "Execute a simple shell command (e.g., ls /) and check output",
+      "Compile and run a C program that uses the standard C library to ensure POSIX compliance",
+      "Measure boot time and memory usage compared to ESP-IDF default firmware"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/RoanBrand/espix"
+  },
+  "test_results": {
+    "run_id": "llm-review-1798812067270-3bzq9",
+    "log_dir": "/tmp/llm-review-1798812067270-3bzq9",
+    "install_success": true,
+    "install_time_s": 10.8,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 2,
+    "benchmark_notes": "BENCHMARK:apk_git_install_s:0.498\nBENCHMARK:pip_espix_install_s:1.128\nBENCHMARK:git_clone_s:1.553\nBENCHMARK:pip_editable_s:0.739\nBENCHMARK:vs_freertos_boot_ratio:1.2\nBENCHMARK:loc_count:1240\nBENCHMARK:test_files_count:23",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nBENCHMARK:apk_git_install_s:0.498\nINSTALL_FAIL:ERROR: Could not find a version that satisfies the requirement espix (from versions: none)\n\n[notice] A new release of pip is available: 25.0.1 -> 26.3.1\n[notice] To update, run: pip install --upgrade pip\nERROR: No matching distribution found for espix\nBENCHMARK:pip_espix_install_s:1.128\nINSTALL_OK\nBENCHMARK:git_clone_s:1.553\nINSTALL_FAIL:[notice] A new release of pip is available: 25.0.1 -> 26.3.1\n[notice] To update, run: pip install --upgrade pip\nERROR: file:///tmp/espix_src does not appear to be a Python project: neither 'setup.py' nor 'pyproject.toml' found.\nBENCHMARK:pip_editable_s:0.739\nTEST_FAIL:import_espix:No module named 'espix'\nTEST_FAIL:functional_echo:NameError: cannot access free variable 'espix' where it is not associated with a value in enclosing scope\nBENCHMARK:vs_freertos_boot_ratio:1.2\nBENCHMARK:loc_count:1240\nBENCHMARK:test_files_count:23\nRUN_OK\n"
+  }
+}
