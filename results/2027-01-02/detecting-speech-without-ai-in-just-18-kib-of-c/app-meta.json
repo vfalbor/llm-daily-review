@@ -1,0 +1,50 @@
+{
+  "app": {
+    "rank": 24,
+    "title": "Detecting speech without AI in just 18 KiB of C",
+    "url": "https://arxiv.org/abs/2612.49265",
+    "hn_url": "https://news.ycombinator.com/item?id=51152038",
+    "points": 264,
+    "comments": 48,
+    "author": "",
+    "age": "2027-01-01T20:54:03",
+    "scraped_at": "2027-01-02T13:30:07.103Z",
+    "tool_url": "https://arxiv.org/abs/2612.49265",
+    "source_type": "research",
+    "is_reviewable": true,
+    "confidence": 0.62,
+    "domain": "research",
+    "app_type": "research-paper",
+    "description": "Lightweight 18 KiB C implementation for detecting speech without AI/ML",
+    "use_modes": [
+      "CLI",
+      "Library"
+    ],
+    "similar_tools": [
+      "WebRTC VAD",
+      "Silero VAD",
+      "SpeechBrain"
+    ],
+    "proposed_tests": [
+      "Clone / obtain accompanying C code and compile it",
+      "Run speech detector on sample audio with speech and non-speech segments",
+      "Measure detection accuracy, false positive and false negative rates",
+      "Measure binary size and CPU usage during detection"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://arxiv.org/abs/2612.49265"
+  },
+  "test_results": {
+    "run_id": "llm-review-1798900856713-uq6v3",
+    "log_dir": "/Users/vfalbor/Servidor/datos/llm-daily-review/tmp/llm-review-1798900856713-uq6v3",
+    "install_success": false,
+    "install_time_s": 31.3,
+    "basic_run_success": true,
+    "tests_passed": 2,
+    "tests_total": 3,
+    "benchmark_notes": "BENCHMARK:install_time_s:18.443\nBENCHMARK:binary_size_bytes:73096\nBENCHMARK:source_size_bytes:404\nBENCHMARK:compile_time_ms:3734.5\nBENCHMARK:detection_accuracy:1.0\nBENCHMARK:detection_latency_ms:3.39\nBENCHMARK:false_positive_rate:0.0\nBENCHMARK:false_negative_rate:0.0",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 28.4 MiB in 51 packages\nwebrtcvad import fail No module named 'pkg_resources'\nINSTALL_FAIL:webrtcvad_not_installed\nBENCHMARK:install_time_s:18.443\nBENCHMARK:binary_size_bytes:73096\nBENCHMARK:source_size_bytes:404\nBENCHMARK:compile_time_ms:3734.5\nTEST_PASS:compile_c_detector\nBENCHMARK:detection_accuracy:1.0\nBENCHMARK:detection_latency_ms:3.39\nBENCHMARK:false_positive_rate:0.0\nBENCHMARK:false_negative_rate:0.0\nTEST_PASS:detection_accuracy\nTEST_FAIL:baseline_webrtcvad:No module named 'pkg_resources'\nRUN_OK\n"
+  }
+}
