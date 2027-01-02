@@ -1,0 +1,90 @@
+{
+  "app_name": "River-1-Base",
+  "url": "https://river.ai/river-1-base",
+  "scored_at": "2027-01-02T14:40:54.570Z",
+  "total_score": 69,
+  "scores": {
+    "novelty": {
+      "score": 7,
+      "justification": "A 2.66T-parameter base model is a large-scale contribution compared with similar tools Llama, Qwen, Gemma, and Mistral, but days_since_created and is_fork data were unavailable, so first-of-kind status cannot be confirmed."
+    },
+    "system_requirements": {
+      "score": 7,
+      "justification": "Install succeeded in 16.7s and PyPI package exists at v0.28.0 requiring Python >=3.11, but requires_api_key is true and the web page has no install command."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "As a research-model in the current open-weight LLM ecosystem, its 2.66T parameters and 1134 HN points show acute relevance to frontier-model competition."
+    },
+    "differentiation": {
+      "score": 7,
+      "justification": "GitHub stars were unavailable for comparison with similar tools, but benchmark data show a perplexity ratio of 0.590 versus the unigram baseline and HN signals cite beating DeepSeek V4 Pro base by 5-10%."
+    },
+    "community": {
+      "score": 7,
+      "justification": "GitHub stars, contributors, and days_since_update were unavailable, but HN proxy signals show 1134 points and 30 comments analyzed, indicating strong discussion."
+    },
+    "ease_of_use": {
+      "score": 7,
+      "justification": "Install success was true and basic run success was true, with 3 of 4 tests passed, indicating core functionality works with minor friction."
+    },
+    "ease_of_integration": {
+      "score": 7,
+      "justification": "PyPI package exists at v0.28.0, use_modes include Inference API and Model Weights, and the page has an API/SDK/webhook mention, although requires_api_key is true."
+    },
+    "documentation": {
+      "score": 8,
+      "justification": "GitHub has_wiki, has_pages, and topics data were unavailable, but web signals show has_docs_link true, has_examples true, and 28184 content characters."
+    },
+    "maturity": {
+      "score": 7,
+      "justification": "GitHub days_since_created, forks, and open_issues were unavailable, but the page detects version 1.0 and has a changelog or release notes, supporting release maturity."
+    },
+    "performance": {
+      "score": 7,
+      "justification": "Benchmarks show generate_latency_ms 0.204, token_throughput_tps 244708.5, and perplexity 22.052 with a 0.590 ratio versus the unigram baseline, offset by import_time_ms 2458.2."
+    },
+    "hn_sentiment": {
+      "score": 5,
+      "justification": "Sentiment score is 5/10 from 1134 HN points and 30 comments analyzed; positive signals include beating DeepSeek V4 Pro by 5-10%, while negative signals include license skepticism and underwhelming performance for a 2.66T model."
+    }
+  },
+  "summary": "River-1-Base is a 2.66T-parameter open-weight base model released by River for large-scale language-model inference. It is offered through an Inference API and downloadable Model Weights, with PyPI package version 0.28.0 detected for supporting tooling. It is aimed at developers and researchers evaluating frontier-scale open-weight models against alternatives such as Llama, Qwen, Gemma, and Mistral. Its standout strength is scale and measured throughput of 244708.5 tokens per second in container benchmarks, but comments show skepticism because 3 of 4 tests passed and sentiment was only 5/10 despite 1134 HN points.",
+  "recommendation": "worth-watching",
+  "app_url": "https://river.ai/river-1-base",
+  "tool_url": "https://river.ai/river-1-base",
+  "source_type": "model",
+  "hn_url": "https://news.ycombinator.com/item?id=51136885",
+  "domain": "llm-ai",
+  "app_type": "research-model",
+  "enriched": {
+    "github": null,
+    "similar_github": [],
+    "pypi": {
+      "exists": true,
+      "version": "0.28.0",
+      "summary": "Online machine learning in Python",
+      "requires_python": ">=3.11",
+      "license": null,
+      "home_page": null
+    },
+    "tests_passed": 3,
+    "tests_total": 4,
+    "sentiment": {
+      "score": 5,
+      "positive_signals": [
+        "Beats DeepSeek V4 Pro base by 5-10% on benchmarks",
+        "Excitement for another large American open-weight model",
+        "Near-largest open-weight model at 2.66T parameters"
+      ],
+      "negative_signals": [
+        "License is not actually open despite title",
+        "Underwhelming performance for size vs. older DeepSeek and 30B models",
+        "Skepticism that parameter count equals quality"
+      ],
+      "justification": "Comments mix praise for scale and beating DeepSeek V4 Pro with significant criticism that benchmarks are unimpressive for a 2.66T model and that the license isn't truly open, leading to a balanced but skeptical reception.",
+      "comment_count": 30,
+      "hn_points": 1134
+    }
+  }
+}
