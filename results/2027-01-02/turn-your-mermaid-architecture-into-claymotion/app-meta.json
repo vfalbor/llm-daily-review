@@ -1,0 +1,51 @@
+{
+  "app": {
+    "rank": 25,
+    "title": "Turn your Mermaid architecture into claymotion",
+    "url": "https://suvirbhargav.github.io/claymaid/",
+    "hn_url": "https://news.ycombinator.com/item?id=51130128",
+    "points": 166,
+    "comments": 17,
+    "author": "",
+    "age": "2026-12-31T08:43:21",
+    "scraped_at": "2027-01-02T14:00:02.729Z",
+    "tool_url": "https://github.com/suvi-arch/claymaid",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.8,
+    "domain": "devtool",
+    "app_type": "devtool-codegen",
+    "description": "A CLI that converts Mermaid diagrams into Claymotion code for interactive 3D visualizations.",
+    "use_modes": [
+      "CLI",
+      "Node.js API"
+    ],
+    "similar_tools": [
+      "mermaid2svg",
+      "diagram-to-canvas",
+      "PlantUML"
+    ],
+    "proposed_tests": [
+      "npm install -g claymaid",
+      "claymaid --help",
+      "claymaid convert example.mmd -o example.clay",
+      "Run a quick preview with claymotion serve",
+      "Verify that the output HTML renders correctly in headless Chrome"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/suvi-arch/claymaid"
+  },
+  "test_results": {
+    "run_id": "llm-review-1798898680690-dkfek",
+    "log_dir": "/tmp/llm-review-1798898680690-dkfek",
+    "install_success": false,
+    "install_time_s": 8.4,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 3,
+    "benchmark_notes": "BENCHMARK:vs_mermaid2svg_ratio:skip - baseline missing",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nOK: 26.6 MiB in 51 packages\nERROR: Could not find a version that satisfies the requirement claymaid (from versions: none)\n\n[notice] A new release of pip is available: 25.0.1 -> 26.3.1\n[notice] To update, run: pip install --upgrade pip\nERROR: No matching distribution found for claymaid\nINSTALL_FAIL:pip claymaid - \nCloning into '/tmp/claymaid_src'...\nfatal: could not read Username for 'https://github.com': No such device or address\nINSTALL_FAIL:git clone https://github.com/suvi-arch/claymaid.git - \nINSTALL_FAIL:clone fallback\nTEST_FAIL:help:[Errno 2] No such file or directory: 'claymaid'\nTEST_FAIL:convert:[Errno 2] No such file or directory: 'claymaid'\nTEST_FAIL:test_preview:Traceback (most recent call last): |   File \"/app/test.py\", line 162, in main |     test() |   File \"/app/test.py\", line 106, in test_preview |     proc = subprocess.Popen( |            ^^^^^^^^^^^^^^^^^ |   File \"/usr/local/lib/python3.12/subprocess.py\", line 1026, in __init__ |     self._execute_child(args, executable, preexec_fn, close_fds, |   File \"/usr/local/lib/python3.12/subprocess.py\", line 1955, in _execute_child |     raise child_exception_type(errno_num, err_msg, err_filename) | FileNotFoundError: [Errno 2] No such file or directory: 'claymaid' | \nBENCHMARK:vs_mermaid2svg_ratio:skip - baseline missing\nRUN_OK\n"
+  }
+}
