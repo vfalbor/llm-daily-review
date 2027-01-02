@@ -1,94 +1,82 @@
 {
   "app_name": "OoOpsie",
   "url": "https://ooopsie.dev/",
-  "scored_at": "2027-01-02T14:04:39.221Z",
-  "total_score": 45,
+  "scored_at": "2027-01-02T14:26:33.075Z",
+  "total_score": 61,
   "scores": {
     "novelty": {
-      "score": 5,
-      "justification": "Creation date and fork status are not provided, so novelty cannot be assessed and receives a neutral score."
+      "score": 7,
+      "justification": "Days_since_created and is_fork were not provided, but it presents an interactive out-of-order pipeline explorer distinct from the 4 similar tools listed: CPUlator, Mars MIPS Simulator, Intel SDE, and Gem5."
     },
     "system_requirements": {
-      "score": 2,
-      "justification": "Install failed (install_success false) and the tool is not available on PyPI, indicating a difficult setup."
+      "score": 7,
+      "justification": "Install success was true in 15.8s and basic run success was true, but no PyPI package was found, so it is not pip-installable."
     },
     "current_relevance": {
-      "score": 4,
-      "justification": "The app is a devtool‑cli for pipeline simulation, which is not a core need in today's LLM workflow landscape."
+      "score": 6,
+      "justification": "As a devtool-debug web app, it fits current developer education and CPU/debug workflows, but it is niche compared to general LLM ecosystem tools; install_time_s was 15.8s."
     },
     "differentiation": {
-      "score": 3,
-      "justification": "No star count is available for OoOpsie, while similar tools have 649 and 137 stars, showing limited advantage."
+      "score": 6,
+      "justification": "No GitHub stars were detected to compare with similar tools, but benchmarks show vs_inorder_latency_ratio of 1.185 and interaction_sim_ms of 0.041, indicating a distinct interactive simulation focus."
     },
     "community": {
       "score": 6,
-      "justification": "HN points are 265, placing the project in the 200–500 range which maps to a community score of 5–6."
+      "justification": "No GitHub repo, stars, contributors count, or days_since_update were detected, but HN proxy signals show 266 points and 30 comments analyzed."
     },
     "ease_of_use": {
-      "score": 3,
-      "justification": "0 of 2 tests passed and the basic run failed, indicating less than 50% of functionality works."
+      "score": 5,
+      "justification": "Tests passed 2 / 4 with install_success true and basic run success true, indicating core functionality works but half the tests failed."
     },
     "ease_of_integration": {
-      "score": 5,
-      "justification": "The tool has no PyPI package and offers only CLI/Web UI modes with no documented API, giving a neutral integration score."
+      "score": 4,
+      "justification": "No PyPI package was found and use_modes list only Web App, although the page has an API/SDK/webhook mention true and the app is not open source."
     },
     "documentation": {
-      "score": 2,
-      "justification": "No GitHub repository or web documentation signals were found, resulting in sparse documentation."
+      "score": 7,
+      "justification": "Has docs/wiki/guide link true and has examples or demo true, with page content length of 54375 chars; has_wiki, has_pages, and GitHub topics count were unavailable because no GitHub repo was detected."
     },
     "maturity": {
-      "score": 5,
-      "justification": "Without repository metadata, the 265 HN points provide a moderate maturity indication in the 200–500 range."
+      "score": 7,
+      "justification": "Detected version is 11.5, which is >= 1.0, with 266 HN points; days_since_created, forks count, and open_issues were unavailable and has changelog or release notes was false."
     },
     "performance": {
-      "score": 5,
-      "justification": "Benchmark reported install_time_s:1.341 but no comparative data, so a neutral performance score is assigned."
+      "score": 6,
+      "justification": "Benchmarks show page_load_ms of 525.9, html_bytes of 140656, vs_baseline_inorder_ms of 0.049, and interaction_sim_ms of 0.041, but no comparative benchmark advantage over similar tools was provided."
     },
     "hn_sentiment": {
-      "score": 7,
-      "justification": "Comments praise the interactive out-of-order simulator for education and performance insights, but criticize its UI, prose quality, and reliance on AI-generated code, indicating a generally positive reception with constructive criticism."
+      "score": 6,
+      "justification": "Sentiment score is 6/10 from 266 HN points and 30 comments analyzed, with positive signals about interactive CPU visualization and praise for Spectre/Meltdown programs, but negative signals about AI-generated prose, UI polish, and accuracy questions."
     }
   },
-  "summary": "OoOpsie is a command‑line simulator for out‑of‑order CPU pipelines with an accompanying web explorer. It runs locally via CLI and offers a web UI for visualizing execution states. It is suited for educators or low‑level performance analysts who need an interactive pipeline model, but the install fails, documentation is minimal, and the UI is criticized. Its main strength is the novel interactive visualization, while the lack of a stable install and sparse community support are major drawbacks.",
-  "recommendation": "skip",
+  "summary": "OoOpsie is an interactive web simulator and explorer for out-of-order CPU pipeline execution, letting users watch code run out of order rather than only reading textbook diagrams. It runs as a web app at ooopsie.dev with no API key required and no PyPI package, using a browser-based simulation rather than a local install. It is for developers and learners investigating CPU execution, branch prediction, and microarchitecture behavior, including Spectre and Meltdown-style examples. Its standout strength is the engaging interactive visualization, reflected in 266 HN points and a 6/10 sentiment score, but its main caveat is rough execution: only 2 of 4 tests passed and commenters criticized AI-generated prose and overlapping UI elements.",
+  "recommendation": "worth-watching",
   "app_url": "https://ooopsie.dev/",
-  "tool_url": "https://github.com/ooopsie/ooopsie",
+  "tool_url": null,
   "source_type": "tool",
   "hn_url": "https://news.ycombinator.com/item?id=51146566",
   "domain": "devtool",
-  "app_type": "devtool-cli",
+  "app_type": "devtool-debug",
   "enriched": {
     "github": null,
-    "similar_github": [
-      {
-        "name": "SimPy",
-        "stars": 649,
-        "repo": "tmhedberg/SimpylFold"
-      },
-      {
-        "name": "Pypeline",
-        "stars": 137,
-        "repo": "the-anylogic-company/AnyLogic-Pypeline"
-      }
-    ],
+    "similar_github": [],
     "pypi": null,
-    "tests_passed": 0,
-    "tests_total": 2,
+    "tests_passed": 2,
+    "tests_total": 4,
     "sentiment": {
-      "score": 7,
+      "score": 6,
       "positive_signals": [
-        "cool visualization and learning tool",
-        "author reputation and transparency",
-        "useful for performance analysis"
+        "Excitement and praise for interactive CPU visualization and learning value",
+        "Positive response to Spectre/Meltdown programs and author Matt Godbolt's credibility",
+        "Appreciation for disclosing estimates vs. reverse-engineered data"
       ],
       "negative_signals": [
-        "sloppy UI and prose",
-        "concerns about AI-generated content",
-        "some technical inaccuracies"
+        "Criticism of AI-generated 'slop' prose and UI polish / overlapping elements",
+        "Questions about accuracy of branch prediction and microarchitecture modeling"
       ],
-      "justification": "Comments praise the interactive out-of-order simulator for education and performance insights, but criticize its UI, prose quality, and reliance on AI-generated code, indicating a generally positive reception with constructive criticism.",
+      "justification": "Many commenters call it 'really really cool' and valuable for learning out-of-order execution, but a significant thread criticizes the AI-written prose and rough UI, making reception generally positive with notable reservations.",
       "comment_count": 30,
-      "hn_points": 265
+      "hn_points": 266
     }
   }
 }
