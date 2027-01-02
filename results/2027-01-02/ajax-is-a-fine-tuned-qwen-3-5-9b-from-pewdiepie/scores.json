@@ -1,0 +1,83 @@
+{
+  "app_name": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+  "url": "https://data.pewdiepie.com/",
+  "scored_at": "2027-01-02T13:58:05.253Z",
+  "total_score": 55,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "Days since created and is_fork were not provided, but it is a fine-tune of Qwen 3.5 9B rather than a new architecture, with similar tools listed as Qwen 3.5 9B, Llama 3, and Mistral Small."
+    },
+    "system_requirements": {
+      "score": 5,
+      "justification": "Install succeeded (install_success true) but took 55.5s, and no PyPI package was found so it is not pip-installable despite requires API key being false."
+    },
+    "current_relevance": {
+      "score": 7,
+      "justification": "App type is research-model based on Qwen 3.5 9B, a current LLM generation, with 2 use modes: Local Inference and API."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "No GitHub stars were detected to compare with similar tools Qwen 3.5 9B, Llama 3, and Mistral Small, and benchmarks show only import_time_ms 519.9 and tokenizer_load_ms 4557.9 with no comparative advantage."
+    },
+    "community": {
+      "score": 4,
+      "justification": "No GitHub repo was detected, so stars, contributors, and days_since_update are unavailable; HN proxy shows 117 points and 30 comments, in the 50-200 range."
+    },
+    "ease_of_use": {
+      "score": 5,
+      "justification": "Tests passed 2 / 4 (50%) with install_success true and basic_run_success true, indicating core functionality works with friction."
+    },
+    "ease_of_integration": {
+      "score": 4,
+      "justification": "No PyPI package was found, the page has API/SDK/webhook mention false, and although use_modes include Local Inference and API, no install command was present on the page."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "Has docs/wiki/guide link false, has examples false, and no GitHub has_wiki, has_pages, or topics data; page content length 17869 chars indicates substantive content but no dedicated docs."
+    },
+    "maturity": {
+      "score": 7,
+      "justification": "No GitHub days_since_created, forks, or open_issues data, but detected version 1.6 is >= 1.0, supporting a score of 7 under the no-GitHub proxy rule."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmarks ran with import_time_ms 519.9, tokenizer_load_ms 4557.9, model_max_length 131072, and long_input_tokens 5001, but no comparison to similar tools was provided."
+    },
+    "hn_sentiment": {
+      "score": 6,
+      "justification": "Sentiment score 6/10 with 117 HN points and 30 comments analyzed; positive signals include praise for technical knowledge and interest in AMD/Vulkan use, while negative signals include distillation/ToS concerns and skepticism about influencer-driven AI."
+    }
+  },
+  "summary": "Ajax is a fine-tuned Qwen 3.5 9B model released by PewDiePie, intended for local inference and API use. It is built on Qwen 3.5 9B rather than being a new model architecture, with a detected version of 1.6 and a maximum model length of 131072 tokens. It is for users interested in a celebrity-associated fine-tune of a current open model who want to try local or API inference of Qwen 3.5 9B. Its standout strength is that it installed successfully and passed 2 of 4 tests, with HN discussion reaching 117 points and 30 comments, but the main caveats are no PyPI package or GitHub repo detected, no docs or examples found on the page, and only 50% of tests passing.",
+  "recommendation": "niche",
+  "app_url": "https://data.pewdiepie.com/",
+  "tool_url": "https://data.pewdiepie.com/",
+  "source_type": "model",
+  "hn_url": "https://news.ycombinator.com/item?id=51159124",
+  "domain": "llm-ai",
+  "app_type": "research-model",
+  "enriched": {
+    "github": null,
+    "similar_github": [],
+    "pypi": null,
+    "tests_passed": 2,
+    "tests_total": 4,
+    "sentiment": {
+      "score": 6,
+      "positive_signals": [
+        "Praise for Pewdiepie's technical knowledge on LLM fine-tuning",
+        "Interest in model availability and AMD/Vulkan use",
+        "Humorous, light-hearted reception to celebrity model"
+      ],
+      "negative_signals": [
+        "Concerns about distilling from OpenAI and ToS bans",
+        "Annoyance over generic / shadowed model naming",
+        "Skepticism about influencer-driven AI trend"
+      ],
+      "justification": "Comments are mostly amused and curious, with praise for Pewdiepie's technical explanation and questions about running the model, though some raise distillation, naming, and influencer-trend concerns.",
+      "comment_count": 30,
+      "hn_points": 117
+    }
+  }
+}
