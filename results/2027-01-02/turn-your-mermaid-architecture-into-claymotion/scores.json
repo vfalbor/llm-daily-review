@@ -1,0 +1,94 @@
+{
+  "app_name": "claymaid",
+  "url": "https://suvirbhargav.github.io/claymaid/",
+  "scored_at": "2027-01-02T14:05:00.569Z",
+  "total_score": 45,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "No creation date or fork information is available, so the novelty cannot be determined from the data."
+    },
+    "system_requirements": {
+      "score": 2,
+      "justification": "Install failed (install_success false) and there is no PyPI package, indicating a broken or very hard setup."
+    },
+    "current_relevance": {
+      "score": 5,
+      "justification": "The tool is a devtool-codegen for diagram conversion, but the data does not show how it aligns with current LLM workflow trends."
+    },
+    "differentiation": {
+      "score": 4,
+      "justification": "Similar tools have 6 stars (mermaid2svg) and 13,501 stars (PlantUML); claymaid has no reported stars, giving it limited advantage beyond the unique Claymotion output."
+    },
+    "community": {
+      "score": 2,
+      "justification": "No GitHub repository was detected, so there are no stars, contributors, or recent activity to indicate a community."
+    },
+    "ease_of_use": {
+      "score": 1,
+      "justification": "Zero of three tests passed (0/3) and installation failed, showing the tool is not usable out of the box."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "The tool offers a CLI and a Node.js API (use_modes), but lacks a PyPI package or clear licensing information, leaving integration details uncertain."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No data on wiki, GitHub pages, or topic tags was provided, so documentation quality cannot be assessed."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "Without repository metadata (creation date, forks, issues), maturity cannot be evaluated from the available information."
+    },
+    "performance": {
+      "score": 3,
+      "justification": "No benchmark data ran and no performance claims are present, so an average baseline score is assigned."
+    },
+    "hn_sentiment": {
+      "score": 8,
+      "justification": "The majority of comments praise the tool for enhancing diagrams and presentations, with several users expressing excitement and appreciation for its visual appeal, while a few notes mention performance issues and vague criticisms of its playful nature."
+    }
+  },
+  "summary": "claymaid is a CLI tool that converts Mermaid diagrams into Claymotion code for interactive 3D visualizations. It can be invoked from the command line or via a Node.js API, but it is not available as a pip package. The tool targets developers who need to turn static architecture diagrams into animated presentations, offering a unique output format not found in mermaid2svg or PlantUML. While the visual results are praised, the installation fails and no tests pass, and the project lacks community activity and documentation, limiting its practical usefulness.",
+  "recommendation": "niche",
+  "app_url": "https://suvirbhargav.github.io/claymaid/",
+  "tool_url": "https://github.com/suvi-arch/claymaid",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51130128",
+  "domain": "devtool",
+  "app_type": "devtool-codegen",
+  "enriched": {
+    "github": null,
+    "similar_github": [
+      {
+        "name": "mermaid2svg",
+        "stars": 6,
+        "repo": "invakid404/mermaid2svg"
+      },
+      {
+        "name": "PlantUML",
+        "stars": 13501,
+        "repo": "plantuml/plantuml"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 3,
+    "sentiment": {
+      "score": 8,
+      "positive_signals": [
+        "useful for diagrams",
+        "appealing visual presentation",
+        "widely appreciated"
+      ],
+      "negative_signals": [
+        "performance on older GPUs",
+        "slow load times",
+        "unclear fun intent"
+      ],
+      "justification": "The majority of comments praise the tool for enhancing diagrams and presentations, with several users expressing excitement and appreciation for its visual appeal, while a few notes mention performance issues and vague criticisms of its playful nature.",
+      "comment_count": 17,
+      "hn_points": 167
+    }
+  }
+}
