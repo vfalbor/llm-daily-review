@@ -12,34 +12,19 @@
 (12/13) Installing git (2.56.1-r0)
 (13/13) Installing git-init-template (2.56.1-r0)
 Executing busybox-1.38.0-r9.trigger
-OK: 26.6 MiB in 51 packages
+OK: 28.4 MiB in 51 packages
+BENCHMARK:install_time_s:36.176
 INSTALL_OK
-BENCHMARK:install_time_s:0.62
-INSTALL_FAIL:ERROR: Could not find a version that satisfies the requirement trellis-3 (from versions: none)
-
-[notice] A new release of pip is available: 25.0.1 -> 26.3.1
-[notice] To update, run: pip install --upgrade pip
-ERROR: No matching distribution found for trellis-3
-BENCHMARK:pip_install_time_s:0.96
-INSTALL_OK
-BENCHMARK:git_clone_time_s:1.26
-INSTALL_FAIL:[notice] A new release of pip is available: 25.0.1 -> 26.3.1
-[notice] To update, run: pip install --upgrade pip
-ERROR: file:///tmp/trellis3 does not appear to be a Python project: neither 'setup.py' nor 'pyproject.toml' found.
-BENCHMARK:pip_editable_time_s:0.69
-TEST_FAIL:import:No module named 'trellis'
-BENCHMARK:import_time_ms:0.8
-TEST_FAIL:hello_world:[Errno 2] No such file or directory: 'trellis'
-BENCHMARK:hello_world_ms:2.0
-TEST_FAIL:cpu_task:[Errno 2] No such file or directory: 'trellis'
-BENCHMARK:cpu_task_ms:0.9
-TEST_FAIL:cpu_task:[Errno 2] No such file or directory: 'trellis'
-BENCHMARK:cpu_task_ms:0.9
-TEST_FAIL:cpu_task:[Errno 2] No such file or directory: 'trellis'
-BENCHMARK:cpu_task_ms:0.9
-TEST_FAIL:scaling:No speedup observed
-BENCHMARK:scaling_total_ms:1.9
-TEST_FAIL:cpu_task:[Errno 2] No such file or directory: 'trellis'
-BENCHMARK:cpu_task_ms:0.9
-BENCHMARK:vs_ray_cpu_task_ratio:0.00
+BENCHMARK:clone_time_s:2.521
+BENCHMARK:repo_top_level_files:14
+TEST_PASS:clone_and_install
+BENCHMARK:pip_install_repo_time_s:0.155
+BENCHMARK:import_time_ms:0.5
+TEST_FAIL:import_trellis:import trellis failed (likely GPU/deps/model weights required): No module named 'trellis'
+TEST_FAIL:mesh_output_format:'Scene' object has no attribute 'vertices'
+BENCHMARK:generation_latency_trimesh_ms:0.718
+BENCHMARK:generation_latency_numpy_baseline_ms:0.005
+BENCHMARK:vs_python_trimesh_icosphere_ratio:143.089
+BENCHMARK:vs_python_trimesh_icosphere_ms:0.718
+TEST_SKIP:generation_latency_compare:TRELLIS GPU/model weights unavailable in container; measured trimesh vs numpy baseline instead
 RUN_OK
