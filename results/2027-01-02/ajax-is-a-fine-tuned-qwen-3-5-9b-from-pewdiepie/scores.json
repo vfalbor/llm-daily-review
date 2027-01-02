@@ -1,56 +1,56 @@
 {
-  "app_name": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+  "app_name": "Ajax",
   "url": "https://data.pewdiepie.com/",
-  "scored_at": "2027-01-02T13:58:05.253Z",
-  "total_score": 55,
+  "scored_at": "2027-01-02T14:02:17.715Z",
+  "total_score": 64,
   "scores": {
     "novelty": {
-      "score": 6,
-      "justification": "Days since created and is_fork were not provided, but it is a fine-tune of Qwen 3.5 9B rather than a new architecture, with similar tools listed as Qwen 3.5 9B, Llama 3, and Mistral Small."
+      "score": 5,
+      "justification": "No creation date or fork information is provided, so novelty cannot be measured beyond being a fine‑tuned model."
     },
     "system_requirements": {
-      "score": 5,
-      "justification": "Install succeeded (install_success true) but took 55.5s, and no PyPI package was found so it is not pip-installable despite requires API key being false."
+      "score": 6,
+      "justification": "Installation succeeded (true) but took 50.2 s, exceeding the <30 s ideal, and there is no PyPI package."
     },
     "current_relevance": {
-      "score": 7,
-      "justification": "App type is research-model based on Qwen 3.5 9B, a current LLM generation, with 2 use modes: Local Inference and API."
+      "score": 8,
+      "justification": "As a research‑model fine‑tuned Qwen 3.5, it aligns with current LLM workflows that rely on HuggingFace Transformers."
     },
     "differentiation": {
-      "score": 5,
-      "justification": "No GitHub stars were detected to compare with similar tools Qwen 3.5 9B, Llama 3, and Mistral Small, and benchmarks show only import_time_ms 519.9 and tokenizer_load_ms 4557.9 with no comparative advantage."
+      "score": 7,
+      "justification": "Benchmark shows a latency ratio of 0.833 versus the base Qwen 3.5 9B, indicating roughly 17 % faster inference."
     },
     "community": {
-      "score": 4,
-      "justification": "No GitHub repo was detected, so stars, contributors, and days_since_update are unavailable; HN proxy shows 117 points and 30 comments, in the 50-200 range."
+      "score": 6,
+      "justification": "No GitHub data, but Hacker News points are 119 with 30 comments, placing it in the 100–200 range."
     },
     "ease_of_use": {
-      "score": 5,
-      "justification": "Tests passed 2 / 4 (50%) with install_success true and basic_run_success true, indicating core functionality works with friction."
+      "score": 3,
+      "justification": "0 of 2 tests passed (0 %), though the install succeeded."
     },
     "ease_of_integration": {
-      "score": 4,
-      "justification": "No PyPI package was found, the page has API/SDK/webhook mention false, and although use_modes include Local Inference and API, no install command was present on the page."
+      "score": 7,
+      "justification": "The model can be used via HuggingFace Transformers, ONNX Runtime, and DeepSpeed despite lacking a PyPI package."
     },
     "documentation": {
       "score": 5,
-      "justification": "Has docs/wiki/guide link false, has examples false, and no GitHub has_wiki, has_pages, or topics data; page content length 17869 chars indicates substantive content but no dedicated docs."
+      "justification": "No docs or wiki links are present, but the page content length is 17 869 characters (>5 000), indicating substantive information."
     },
     "maturity": {
       "score": 7,
-      "justification": "No GitHub days_since_created, forks, or open_issues data, but detected version 1.6 is >= 1.0, supporting a score of 7 under the no-GitHub proxy rule."
+      "justification": "A version number of 1.6 is detected, suggesting a released, stable iteration, though no changelog or repo is available."
     },
     "performance": {
-      "score": 5,
-      "justification": "Benchmarks ran with import_time_ms 519.9, tokenizer_load_ms 4557.9, model_max_length 131072, and long_input_tokens 5001, but no comparison to similar tools was provided."
+      "score": 6,
+      "justification": "Import time is 1540 ms and latency ratio 0.833, showing comparable performance with a modest speed advantage."
     },
     "hn_sentiment": {
-      "score": 6,
-      "justification": "Sentiment score 6/10 with 117 HN points and 30 comments analyzed; positive signals include praise for technical knowledge and interest in AMD/Vulkan use, while negative signals include distillation/ToS concerns and skepticism about influencer-driven AI."
+      "score": 8,
+      "justification": "The comments are largely playful and supportive, with users joking about finetuning and AI influencers. Few mention potential negative impacts, resulting in a positive overall tone."
     }
   },
-  "summary": "Ajax is a fine-tuned Qwen 3.5 9B model released by PewDiePie, intended for local inference and API use. It is built on Qwen 3.5 9B rather than being a new model architecture, with a detected version of 1.6 and a maximum model length of 131072 tokens. It is for users interested in a celebrity-associated fine-tune of a current open model who want to try local or API inference of Qwen 3.5 9B. Its standout strength is that it installed successfully and passed 2 of 4 tests, with HN discussion reaching 117 points and 30 comments, but the main caveats are no PyPI package or GitHub repo detected, no docs or examples found on the page, and only 50% of tests passing.",
-  "recommendation": "niche",
+  "summary": "Ajax is a 9‑billion‑parameter fine‑tuned Qwen 3.5 model released by PewDiePie and usable through HuggingFace, ONNX, or DeepSpeed. It runs locally without an API key and provides a modest speed gain (latency ratio 0.833) over the base model. Researchers or developers needing a ready‑made, slightly faster Qwen variant will find it useful, especially given the available integration modes. The main strengths are its ready‑to‑download model and documented version 1.6, while the lack of tests passing, missing package distribution, and sparse documentation are notable drawbacks.",
+  "recommendation": "worth-watching",
   "app_url": "https://data.pewdiepie.com/",
   "tool_url": "https://data.pewdiepie.com/",
   "source_type": "model",
@@ -61,23 +61,21 @@
     "github": null,
     "similar_github": [],
     "pypi": null,
-    "tests_passed": 2,
-    "tests_total": 4,
+    "tests_passed": 0,
+    "tests_total": 2,
     "sentiment": {
-      "score": 6,
+      "score": 8,
       "positive_signals": [
-        "Praise for Pewdiepie's technical knowledge on LLM fine-tuning",
-        "Interest in model availability and AMD/Vulkan use",
-        "Humorous, light-hearted reception to celebrity model"
+        "lighthearted community engagement",
+        "appreciation of technical aspects",
+        "interest in AI influencer trends"
       ],
       "negative_signals": [
-        "Concerns about distilling from OpenAI and ToS bans",
-        "Annoyance over generic / shadowed model naming",
-        "Skepticism about influencer-driven AI trend"
+        "concerns about AI replacing human influencers"
       ],
-      "justification": "Comments are mostly amused and curious, with praise for Pewdiepie's technical explanation and questions about running the model, though some raise distillation, naming, and influencer-trend concerns.",
+      "justification": "The comments are largely playful and supportive, with users joking about finetuning and AI influencers. Few mention potential negative impacts, resulting in a positive overall tone.",
       "comment_count": 30,
-      "hn_points": 117
+      "hn_points": 119
     }
   }
 }
