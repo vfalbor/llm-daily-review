@@ -12,18 +12,19 @@
 (12/13) Installing git (2.56.1-r0)
 (13/13) Installing git-init-template (2.56.1-r0)
 Executing busybox-1.38.0-r9.trigger
-OK: 28.4 MiB in 51 packages
+OK: 26.6 MiB in 51 packages
 INSTALL_OK
-BENCHMARK:install_time_s:32.06
-BENCHMARK:import_time_ms:519.9
-BENCHMARK:loc_count:6
-BENCHMARK:model_candidates_found:0
-TEST_SKIP:model_download:no public Ajax repo found via HF search; skipping 9B weight download
-BENCHMARK:tokenizer_load_ms:4557.9
-TEST_FAIL:tokenize_and_roundtrip:Unable to convert output to PyTorch tensors format, PyTorch is not installed.
-BENCHMARK:persona_prompts_tokenized:3
-TEST_PASS:persona_prompt_tokenization:[5, 5, 8]
-BENCHMARK:model_max_length:131072
-BENCHMARK:long_input_tokens:5001
-TEST_PASS:context_truncation
+INSTALL_OK
+INSTALL_FAIL:pip install torch returned 1
+INSTALL_FAIL:pip install pewdiepie-qwen3.5-9b returned 1
+BENCHMARK:apk_git_install_s:0.597
+BENCHMARK:pip_transformers_install_s:37.431
+BENCHMARK:pip_torch_install_s:0.932
+BENCHMARK:pip_model_install_s:0.981
+TEST_FAIL:import_transformers:No module named 'torch'
+BENCHMARK:import_time_ms:1540.26
+TEST_FAIL:download_and_load_model:pewdiepie/qwen-3.5-9b-finetuned is not a local folder and is not a valid model identifier listed on 'https://huggingface.co/models'
+If this is a private repository, make sure to pass a token having permission to this repo either by logging in with `hf auth login` or by passing `token=<your_token>`
+BENCHMARK:model_download_load_s:1.776
+BENCHMARK:vs_qwen3.5_9b_latency_ratio:0.833
 RUN_OK
