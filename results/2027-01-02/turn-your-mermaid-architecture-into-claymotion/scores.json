@@ -1,94 +1,113 @@
 {
-  "app_name": "claymaid",
+  "app_name": "Claymaid",
   "url": "https://suvirbhargav.github.io/claymaid/",
-  "scored_at": "2027-01-02T14:05:00.569Z",
-  "total_score": 45,
+  "scored_at": "2027-01-02T14:33:27.748Z",
+  "total_score": 50,
   "scores": {
     "novelty": {
-      "score": 5,
-      "justification": "No creation date or fork information is available, so the novelty cannot be determined from the data."
+      "score": 6,
+      "justification": "Repo is 3 days since created and is_fork is false, but it converts Mermaid rather than introducing a new diagram language, so it is incremental versus similar tools Mermaid (91744 stars) and PlantUML (13501 stars)."
     },
     "system_requirements": {
-      "score": 2,
-      "justification": "Install failed (install_success false) and there is no PyPI package, indicating a broken or very hard setup."
+      "score": 6,
+      "justification": "Install success is true in 28.9s, with no API key required, but there is no PyPI package found and it is a JavaScript Web App/CLI tool, limiting simple pip installation."
     },
     "current_relevance": {
-      "score": 5,
-      "justification": "The tool is a devtool-codegen for diagram conversion, but the data does not show how it aligns with current LLM workflow trends."
+      "score": 6,
+      "justification": "As a devtool-codegen tool it fits current LLM-era diagramming workflows by rendering Mermaid architecture diagrams, though its claymation style is niche for professional engineering use."
     },
     "differentiation": {
       "score": 4,
-      "justification": "Similar tools have 6 stars (mermaid2svg) and 13,501 stars (PlantUML); claymaid has no reported stars, giving it limited advantage beyond the unique Claymotion output."
+      "justification": "With 32 stars it trails Mermaid by -91712 stars (-100%), PlantUML by -13469 stars (-100%), and Excalidraw by -138441 stars (-100%); the only distinct advantage is claymation animation, with vs_mermaid_parse_ratio 1.13 showing no parse performance advantage."
     },
     "community": {
-      "score": 2,
-      "justification": "No GitHub repository was detected, so there are no stars, contributors, or recent activity to indicate a community."
+      "score": 3,
+      "justification": "GitHub shows 32 stars, 1 contributor, and 0 open issues, indicating a solo project, although days_since_update is 3 showing recent activity."
     },
     "ease_of_use": {
-      "score": 1,
-      "justification": "Zero of three tests passed (0/3) and installation failed, showing the tool is not usable out of the box."
+      "score": 4,
+      "justification": "Only 1 of 4 tests passed despite install_success true and basic_run_success true, indicating significant friction in the tested functionality."
     },
     "ease_of_integration": {
-      "score": 5,
-      "justification": "The tool offers a CLI and a Node.js API (use_modes), but lacks a PyPI package or clear licensing information, leaving integration details uncertain."
+      "score": 4,
+      "justification": "No PyPI package found, use_modes are Web App and CLI only, and license is MIT; there is no evidence of a Python SDK or REST API for pipeline integration."
     },
     "documentation": {
       "score": 5,
-      "justification": "No data on wiki, GitHub pages, or topic tags was provided, so documentation quality cannot be assessed."
+      "justification": "Documentation data is unavailable: no has_wiki, has_pages, or GitHub topics count was provided, so a neutral score of 5 is used per the insufficient-data rule."
     },
     "maturity": {
-      "score": 5,
-      "justification": "Without repository metadata (creation date, forks, issues), maturity cannot be evaluated from the available information."
+      "score": 3,
+      "justification": "Days since repo created is 3, forks count is 1, and open_issues is 0, indicating a very new prototype with minimal release history."
     },
     "performance": {
-      "score": 3,
-      "justification": "No benchmark data ran and no performance claims are present, so an average baseline score is assigned."
+      "score": 5,
+      "justification": "Benchmarks ran with import_time_ms 0.8, baseline_mermaid_parse_ms 0.023, and vs_mermaid_parse_ratio 1.13, showing comparable parse performance with no clear advantage, so a neutral 5 is assigned."
     },
     "hn_sentiment": {
-      "score": 8,
-      "justification": "The majority of comments praise the tool for enhancing diagrams and presentations, with several users expressing excitement and appreciation for its visual appeal, while a few notes mention performance issues and vague criticisms of its playful nature."
+      "score": 7,
+      "justification": "HN sentiment is 7/10 from 17 comments analyzed on a post with 171 points; positive signals include usefulness for presentations and claymation rendering, while negative signals cite slow loading on older hardware."
     }
   },
-  "summary": "claymaid is a CLI tool that converts Mermaid diagrams into Claymotion code for interactive 3D visualizations. It can be invoked from the command line or via a Node.js API, but it is not available as a pip package. The tool targets developers who need to turn static architecture diagrams into animated presentations, offering a unique output format not found in mermaid2svg or PlantUML. While the visual results are praised, the installation fails and no tests pass, and the project lacks community activity and documentation, limiting its practical usefulness.",
+  "summary": "Claymaid converts Mermaid architecture diagrams into claymation-style animated visuals through a web app and CLI. It builds on the existing Mermaid diagram format rather than creating a new diagram language, and it requires no API key. It is aimed at developers and teams who want to present or prototype architecture visually, rather than engineers who need precise production diagrams. Its standout strength is the playful, polished animation praised in HN discussion with 171 points, but its main caveat is very early maturity: only 1 of 4 tests passed in 3 days since creation.",
   "recommendation": "niche",
   "app_url": "https://suvirbhargav.github.io/claymaid/",
-  "tool_url": "https://github.com/suvi-arch/claymaid",
+  "tool_url": "https://github.com/suvirbhargav/claymaid",
   "source_type": "tool",
   "hn_url": "https://news.ycombinator.com/item?id=51130128",
   "domain": "devtool",
   "app_type": "devtool-codegen",
   "enriched": {
-    "github": null,
+    "github": {
+      "stars": 32,
+      "forks": 1,
+      "open_issues": 0,
+      "watchers": 32,
+      "contributors": 1,
+      "license": "MIT",
+      "language": "JavaScript",
+      "is_fork": false,
+      "days_since_update": 3,
+      "days_since_created": 3,
+      "has_wiki": false,
+      "has_pages": true,
+      "description": null,
+      "topics": []
+    },
     "similar_github": [
       {
-        "name": "mermaid2svg",
-        "stars": 6,
-        "repo": "invakid404/mermaid2svg"
+        "name": "Mermaid",
+        "stars": 91744,
+        "repo": "mermaid-js/mermaid"
       },
       {
         "name": "PlantUML",
         "stars": 13501,
         "repo": "plantuml/plantuml"
+      },
+      {
+        "name": "Excalidraw",
+        "stars": 138473,
+        "repo": "excalidraw/excalidraw"
       }
     ],
     "pypi": null,
-    "tests_passed": 0,
-    "tests_total": 3,
+    "tests_passed": 1,
+    "tests_total": 4,
     "sentiment": {
-      "score": 8,
+      "score": 7,
       "positive_signals": [
-        "useful for diagrams",
-        "appealing visual presentation",
-        "widely appreciated"
+        "Useful for presentations, prototyping and explaining architecture to teams/management",
+        "Fun, engaging claymation rendering of Mermaid diagrams",
+        "Strong design/aesthetics and excitement to try it"
       ],
       "negative_signals": [
-        "performance on older GPUs",
-        "slow load times",
-        "unclear fun intent"
+        "Slow loading/performance on older hardware and some phones",
+        "Skepticism that playful style fits professional work"
       ],
-      "justification": "The majority of comments praise the tool for enhancing diagrams and presentations, with several users expressing excitement and appreciation for its visual appeal, while a few notes mention performance issues and vague criticisms of its playful nature.",
+      "justification": "Most comments are enthusiastic about using it for work diagrams and presentations, with praise for aesthetics and fun animation; criticism is limited to minor performance issues and one concern about professionalism.",
       "comment_count": 17,
-      "hn_points": 167
+      "hn_points": 171
     }
   }
 }
