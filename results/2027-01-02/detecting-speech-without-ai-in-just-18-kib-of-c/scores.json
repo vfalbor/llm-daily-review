@@ -1,0 +1,83 @@
+{
+  "app_name": "code-vad: Explainable Pure-Code Streaming Voice Activity Detection in 18 KiB of C99",
+  "url": "https://arxiv.org/abs/2612.49265",
+  "scored_at": "2027-01-02T14:47:38.304Z",
+  "total_score": 73,
+  "scores": {
+    "novelty": {
+      "score": 8,
+      "justification": "A pure-C, non-neural VAD in 18 KiB (binary_size_bytes 73096) differs from similar tools WebRTC VAD, Silero VAD, and SpeechBrain; days_since_created and is_fork were not provided in the data."
+    },
+    "system_requirements": {
+      "score": null,
+      "justification": "N/A for this app type: research-paper is read, not installed, despite install_success false and install_time_s 31.3 in the container probe."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "The research-paper addresses current LLM/voice ecosystem needs for privacy-preserving, low-resource voice activity detection without ML, as reflected in 271 HN points."
+    },
+    "differentiation": {
+      "score": 8,
+      "justification": "No GitHub stars were available for comparison to WebRTC VAD, Silero VAD, or SpeechBrain, but benchmarks show detection_accuracy 1.0 and detection_latency_ms 3.39 versus ML-based alternatives."
+    },
+    "community": {
+      "score": 6,
+      "justification": "No GitHub repo was detected, so contributors and days_since_update are unavailable; HN proxy shows 271 points and 30 comments analyzed."
+    },
+    "ease_of_use": {
+      "score": null,
+      "justification": "N/A for this app type: research-paper is read, not installed or run, despite tests_passed 2 / 3 in the container probe."
+    },
+    "ease_of_integration": {
+      "score": null,
+      "justification": "N/A for this app type: research-paper has no pipeline integration path, despite listed use_modes CLI and Library and no PyPI package found."
+    },
+    "documentation": {
+      "score": 6,
+      "justification": "No GitHub data for has_wiki, has_pages, or topics count; web signals show has docs/wiki/guide link true, has examples true, and content_length 5462 chars."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "No GitHub data for days_since_created, forks, or open_issues; HN points 271 fall in the 100-300 proxy range and no stable release version was detected."
+    },
+    "performance": {
+      "score": 9,
+      "justification": "Benchmarks report detection_accuracy 1.0, detection_latency_ms 3.39, false_positive_rate 0.0, and false_negative_rate 0.0 with compile_time_ms 3734.5."
+    },
+    "hn_sentiment": {
+      "score": 7,
+      "justification": "Sentiment score is 7/10 from 271 HN points and 30 comments, with positive signals about 18 KiB pure-C VAD and privacy, offset by negative signals criticizing the abstract and explainability claims."
+    }
+  },
+  "summary": "This is a research paper and accompanying C99 implementation, code-vad, that detects speech without AI or ML using explainable heuristics in just 18 KiB of code. It runs as a lightweight pure-code streaming voice activity detector, presented as an alternative to opaque neural models such as Silero VAD for embedded and privacy-sensitive voice devices. It is aimed at developers building local voice interfaces who need tiny, inspectable, low-latency detection without an API key or model weights. Its standout strength is measured performance, with detection_accuracy 1.0 and detection_latency_ms 3.39, but its main caveat is maturity and clarity: there is no GitHub repo or PyPI package detected and commenters questioned the abstract and practical use beyond a proof of concept.",
+  "recommendation": "worth-watching",
+  "app_url": "https://arxiv.org/abs/2612.49265",
+  "tool_url": "https://arxiv.org/abs/2612.49265",
+  "source_type": "research",
+  "hn_url": "https://news.ycombinator.com/item?id=51152038",
+  "domain": "research",
+  "app_type": "research-paper",
+  "enriched": {
+    "github": null,
+    "similar_github": [],
+    "pypi": null,
+    "tests_passed": 2,
+    "tests_total": 3,
+    "sentiment": {
+      "score": 7,
+      "positive_signals": [
+        "Impressive 18 KiB pure-C VAD with competitive benchmarks vs Silero",
+        "Privacy and explainability benefit over opaque ML for voice devices",
+        "Author engaged, expanded scope to 6 voice tasks including AEC and end-of-turn"
+      ],
+      "negative_signals": [
+        "Abstract criticized as AI slop / poorly written",
+        "Explainability of heuristic model questioned",
+        "Unclear practical use vs proof of concept"
+      ],
+      "justification": "Comments are largely enthusiastic about the tiny, non-neural implementation and privacy benefits, with author responses addressing scope and benchmarks, though some criticize the paper's abstract and debate explainability claims.",
+      "comment_count": 30,
+      "hn_points": 271
+    }
+  }
+}
