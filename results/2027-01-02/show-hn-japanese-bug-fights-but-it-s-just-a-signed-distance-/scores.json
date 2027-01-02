@@ -1,0 +1,75 @@
+{
+  "app_name": "Japanese Bug Fights SDF Demo",
+  "url": "https://hellojomp.com/sdf/",
+  "scored_at": "2027-01-02T14:20:02.048Z",
+  "total_score": 48,
+  "scores": {
+    "hn_sentiment": {
+      "score": 5,
+      "justification": "HN sentiment score is 5/10 with 15 points and 2 comments analyzed; the summary states only 2 comments were found, giving insufficient positive or negative signals for meaningful sentiment analysis."
+    },
+    "novelty": {
+      "score": 6,
+      "justification": "No GitHub data provides days_since_created or is_fork status, but the description uses a signed distance field for Japanese Bug Fights, a distinct approach versus the listed similar tools Shadertoy, three.js, and WebGL demos."
+    },
+    "system_requirements": {
+      "score": 8,
+      "justification": "Install success is true and it is a Web App requiring no API key, although install_time_s was 98.7s and no PyPI package was found."
+    },
+    "current_relevance": {
+      "score": 4,
+      "justification": "The app_type is web-frontend and source type is tool, a graphics demo rather than an LLM workflow tool, giving limited fit with current LLM ecosystem trends despite its interactive WebGL relevance."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "No GitHub stars are available to compare with similar tools Shadertoy, three.js, and WebGL demos, and no BENCHMARK comparison against those tools was provided."
+    },
+    "community": {
+      "score": 2,
+      "justification": "No GitHub repo was detected, so stars, contributors count, and days_since_update are unavailable; HN evidence is only 15 points with 2 comments."
+    },
+    "ease_of_use": {
+      "score": 4,
+      "justification": "Only 2/6 tests passed despite install_success true and basic run success true, indicating core functionality runs but most tests fail."
+    },
+    "ease_of_integration": {
+      "score": 3,
+      "justification": "No PyPI package was found, use_modes is only Web App, the page has no API/SDK/webhook mention, and is_open_source is false."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "GitHub has_wiki, has_pages, and topics data are unavailable, but page content length is 9351 chars, while has docs/wiki/guide link is false and has examples or demo is false."
+    },
+    "maturity": {
+      "score": 3,
+      "justification": "No GitHub data provides days_since_created, forks count, or open_issues, no version was detected, and there is no changelog or release notes, consistent with a fresh demo."
+    },
+    "performance": {
+      "score": 7,
+      "justification": "Benchmarks show page_load_ms 376.6, second_load_ms 192.1, headless_render_ms 53.1, and page_bytes 14618, indicating reasonably fast loading for a small web demo."
+    }
+  },
+  "summary": "This is an interactive web demo that renders Japanese Bug Fights using a signed distance field instead of conventional sprite or mesh animation. It runs as a browser Web App at hellojomp.com/sdf/, requiring no API key and no pip installation. It is aimed at graphics developers and curious viewers who want to see an SDF-based rendering approach in real time. Its page loads in 376.6 ms and reloads in 192.1 ms, but only 2 of 6 tests passed and there is no GitHub repo, PyPI package, documentation link, or detected version.",
+  "recommendation": "niche",
+  "app_url": "https://hellojomp.com/sdf/",
+  "tool_url": null,
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51120015",
+  "domain": "web",
+  "app_type": "web-frontend",
+  "enriched": {
+    "github": null,
+    "similar_github": [],
+    "pypi": null,
+    "tests_passed": 2,
+    "tests_total": 6,
+    "sentiment": {
+      "score": 5,
+      "positive_signals": [],
+      "negative_signals": [],
+      "justification": "Only 2 comment(s) found — insufficient for meaningful sentiment analysis, defaulting to neutral.",
+      "comment_count": 2,
+      "hn_points": 15
+    }
+  }
+}
