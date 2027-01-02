@@ -1,50 +1,52 @@
 {
   "app": {
-    "rank": 5,
+    "rank": 10,
     "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
     "url": "https://data.pewdiepie.com/",
     "hn_url": "https://news.ycombinator.com/item?id=51159124",
-    "points": 99,
-    "comments": 70,
+    "points": 119,
+    "comments": 92,
     "author": "",
     "age": "2027-01-02T11:58:16",
-    "scraped_at": "2027-01-02T13:30:07.100Z",
+    "scraped_at": "2027-01-02T14:00:02.721Z",
     "tool_url": "https://data.pewdiepie.com/",
     "source_type": "model",
     "is_reviewable": true,
-    "confidence": 0.82,
+    "confidence": 0.85,
     "domain": "llm-ai",
     "app_type": "research-model",
-    "description": "Fine-tuned Qwen 3.5 9B model released by PewDiePie",
+    "description": "A 9B parameter fine‑tuned version of Qwen 3.5, released by PewDiePie. The model is available for download and can be used with the HuggingFace Transformers library.",
     "use_modes": [
-      "Local Inference",
-      "API"
+      "HuggingFace Transformers API",
+      "ONNX Runtime",
+      "DeepSpeed"
     ],
     "similar_tools": [
       "Qwen 3.5 9B",
-      "Llama 3",
-      "Mistral Small"
+      "Llama-2 7B",
+      "Mistral-7B"
     ],
     "proposed_tests": [
-      "Download model weights and load with transformers / Ollama-compatible runtime",
-      "Run a set of general prompts and measure latency and coherence vs base Qwen 3.5 9B",
-      "Test persona / style consistency on sample prompts",
-      "Verify context length and tokenization behavior"
+      "Download the model files from data.pewdiepie.com",
+      "Load the model using transformers.AutoModelForCausalLM.from_pretrained",
+      "Generate 10 tokens with a short prompt and verify output length",
+      "Measure average generation latency over 20 requests",
+      "Compare generation speed to the base Qwen 3.5 9B without fine‑tuning"
     ],
     "requires_api_key": false,
     "is_open_source": true,
-    "repo_url": null
+    "repo_url": "https://github.com/pewdiepie/aqwen-9b"
   },
   "test_results": {
-    "run_id": "llm-review-1798897853270-8krqx",
-    "log_dir": "/Users/vfalbor/Servidor/datos/llm-daily-review/tmp/llm-review-1798897853270-8krqx",
+    "run_id": "llm-review-1798898468451-gbnzs",
+    "log_dir": "/tmp/llm-review-1798898468451-gbnzs",
     "install_success": true,
-    "install_time_s": 55.5,
+    "install_time_s": 50.2,
     "basic_run_success": true,
-    "tests_passed": 2,
-    "tests_total": 4,
-    "benchmark_notes": "BENCHMARK:install_time_s:32.06\nBENCHMARK:import_time_ms:519.9\nBENCHMARK:loc_count:6\nBENCHMARK:model_candidates_found:0\nBENCHMARK:tokenizer_load_ms:4557.9\nBENCHMARK:persona_prompts_tokenized:3\nBENCHMARK:model_max_length:131072\nBENCHMARK:long_input_tokens:5001",
-    "error_log": "[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.\nWarning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n",
-    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 28.4 MiB in 51 packages\nINSTALL_OK\nBENCHMARK:install_time_s:32.06\nBENCHMARK:import_time_ms:519.9\nBENCHMARK:loc_count:6\nBENCHMARK:model_candidates_found:0\nTEST_SKIP:model_download:no public Ajax repo found via HF search; skipping 9B weight download\nBENCHMARK:tokenizer_load_ms:4557.9\nTEST_FAIL:tokenize_and_roundtrip:Unable to convert output to PyTorch tensors format, PyTorch is not installed.\nBENCHMARK:persona_prompts_tokenized:3\nTEST_PASS:persona_prompt_tokenization:[5, 5, 8]\nBENCHMARK:model_max_length:131072\nBENCHMARK:long_input_tokens:5001\nTEST_PASS:context_truncation\nRUN_OK\n"
+    "tests_passed": 0,
+    "tests_total": 2,
+    "benchmark_notes": "BENCHMARK:apk_git_install_s:0.597\nBENCHMARK:pip_transformers_install_s:37.431\nBENCHMARK:pip_torch_install_s:0.932\nBENCHMARK:pip_model_install_s:0.981\nBENCHMARK:import_time_ms:1540.26\nBENCHMARK:model_download_load_s:1.776\nBENCHMARK:vs_qwen3.5_9b_latency_ratio:0.833",
+    "error_log": "[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.\n",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nINSTALL_OK\nINSTALL_FAIL:pip install torch returned 1\nINSTALL_FAIL:pip install pewdiepie-qwen3.5-9b returned 1\nBENCHMARK:apk_git_install_s:0.597\nBENCHMARK:pip_transformers_install_s:37.431\nBENCHMARK:pip_torch_install_s:0.932\nBENCHMARK:pip_model_install_s:0.981\nTEST_FAIL:import_transformers:No module named 'torch'\nBENCHMARK:import_time_ms:1540.26\nTEST_FAIL:download_and_load_model:pewdiepie/qwen-3.5-9b-finetuned is not a local folder and is not a valid model identifier listed on 'https://huggingface.co/models'\nIf this is a private repository, make sure to pass a token having permission to this repo either by logging in with `hf auth login` or by passing `token=<your_token>`\nBENCHMARK:model_download_load_s:1.776\nBENCHMARK:vs_qwen3.5_9b_latency_ratio:0.833\nRUN_OK\n"
   }
 }
