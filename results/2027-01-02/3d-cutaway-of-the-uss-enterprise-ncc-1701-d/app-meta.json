@@ -1,0 +1,49 @@
+{
+  "app": {
+    "rank": 3,
+    "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+    "url": "https://42-decks.vercel.app/",
+    "hn_url": "https://news.ycombinator.com/item?id=51159201",
+    "points": 24,
+    "comments": 6,
+    "author": "",
+    "age": "2027-01-02T12:08:03",
+    "scraped_at": "2027-01-02T13:30:07.100Z",
+    "tool_url": "https://42-decks.vercel.app/",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.78,
+    "domain": "web",
+    "app_type": "web-frontend",
+    "description": "Interactive 3D cutaway visualization of the USS Enterprise NCC-1701-D in the browser",
+    "use_modes": [
+      "Web Browser"
+    ],
+    "similar_tools": [
+      "Three.js viewers",
+      "Sketchfab",
+      " Babylon.js"
+    ],
+    "proposed_tests": [
+      "Load the site and verify the 3D scene renders without errors",
+      "Navigate / rotate the cutaway view and verify decks are selectable",
+      "Check performance / frame rate on desktop and mobile viewports",
+      "Verify all interactive layers load correctly"
+    ],
+    "requires_api_key": false,
+    "is_open_source": false,
+    "repo_url": null
+  },
+  "test_results": {
+    "run_id": "llm-review-1798897009997-v9gcf",
+    "log_dir": "/Users/vfalbor/Servidor/datos/llm-daily-review/tmp/llm-review-1798897009997-v9gcf",
+    "install_success": true,
+    "install_time_s": 26.7,
+    "basic_run_success": true,
+    "tests_passed": 4,
+    "tests_total": 4,
+    "benchmark_notes": "BENCHMARK:site_load_ms:247.20\nBENCHMARK:site_size_bytes:1744\nBENCHMARK:install_time_s:11.29\nBENCHMARK:js_assets_found:1\nBENCHMARK:html_keyword_chars:342244\nBENCHMARK:desktop_load_ms:237.95\nBENCHMARK:mobile_load_ms:287.44\nBENCHMARK:mobile_vs_desktop_ratio:1.2079\nBENCHMARK:subresources_ok:5/5\nBENCHMARK:baseline_threejs_load_ms:3494.43\nBENCHMARK:vs_threejs_load_ratio:0.0768\nBENCHMARK:vs_threejs_load_ms_diff:-3226.05\nBENCHMARK:peak_memory_kb:6706.7",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 28.4 MiB in 51 packages\nINSTALL_OK\nTEST_PASS:site_loads\nBENCHMARK:site_load_ms:247.20\nBENCHMARK:site_size_bytes:1744\nBENCHMARK:install_time_s:11.29\nTEST_PASS:scene_and_decks\nBENCHMARK:js_assets_found:1\nBENCHMARK:html_keyword_chars:342244\nBENCHMARK:desktop_load_ms:237.95\nBENCHMARK:mobile_load_ms:287.44\nBENCHMARK:mobile_vs_desktop_ratio:1.2079\nTEST_PASS:performance_viewports\nBENCHMARK:subresources_ok:5/5\nBENCHMARK:baseline_threejs_load_ms:3494.43\nBENCHMARK:vs_threejs_load_ratio:0.0768\nBENCHMARK:vs_threejs_load_ms_diff:-3226.05\nBENCHMARK:peak_memory_kb:6706.7\nTEST_PASS:layers_load\nRUN_OK\n"
+  }
+}
