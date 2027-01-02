@@ -12,20 +12,19 @@
 (12/13) Installing git (2.56.1-r0)
 (13/13) Installing git-init-template (2.56.1-r0)
 Executing busybox-1.38.0-r9.trigger
-OK: 26.6 MiB in 51 packages
-OK: 26.6 MiB in 51 packages
-ERROR: Could not find a version that satisfies the requirement claymaid (from versions: none)
-
-[notice] A new release of pip is available: 25.0.1 -> 26.3.1
-[notice] To update, run: pip install --upgrade pip
-ERROR: No matching distribution found for claymaid
-INSTALL_FAIL:pip claymaid - 
-Cloning into '/tmp/claymaid_src'...
-fatal: could not read Username for 'https://github.com': No such device or address
-INSTALL_FAIL:git clone https://github.com/suvi-arch/claymaid.git - 
-INSTALL_FAIL:clone fallback
-TEST_FAIL:help:[Errno 2] No such file or directory: 'claymaid'
-TEST_FAIL:convert:[Errno 2] No such file or directory: 'claymaid'
-TEST_FAIL:test_preview:Traceback (most recent call last): |   File "/app/test.py", line 162, in main |     test() |   File "/app/test.py", line 106, in test_preview |     proc = subprocess.Popen( |            ^^^^^^^^^^^^^^^^^ |   File "/usr/local/lib/python3.12/subprocess.py", line 1026, in __init__ |     self._execute_child(args, executable, preexec_fn, close_fds, |   File "/usr/local/lib/python3.12/subprocess.py", line 1955, in _execute_child |     raise child_exception_type(errno_num, err_msg, err_filename) | FileNotFoundError: [Errno 2] No such file or directory: 'claymaid' | 
-BENCHMARK:vs_mermaid2svg_ratio:skip - baseline missing
+OK: 28.4 MiB in 51 packages
+INSTALL_OK
+BENCHMARK:install_time_s:20.04
+BENCHMARK:import_time_ms:0.8
+BENCHMARK:loc_count:63
+BENCHMARK:repo_files_count:86
+TEST_FAIL:convert_sample:claymaid not importable: No module named 'claymaid'
+BENCHMARK:convert_sample_ms:0.0
+TEST_FAIL:animation_output:claymaid not importable: No module named 'claymaid'
+TEST_PASS:invalid_handling:raised_ImportError
+TEST_FAIL:perf_20_nodes:claymaid not importable: No module named 'claymaid'
+BENCHMARK:convert_20_nodes_ms:0.0
+BENCHMARK:peak_memory_kb:0.8
+BENCHMARK:baseline_mermaid_parse_ms:0.023
+BENCHMARK:vs_mermaid_parse_ratio:1.13
 RUN_OK
