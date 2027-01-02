@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/app/test.py", line 14, in <module>
+    r=run(['git','clone','--depth','1','https://github.com/virgilvox/starcraft-ghost-restored','/tmp/ghost'], timeout=180)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/test.py", line 2, in run
+    def run(cmd, **k): return subprocess.run(cmd, shell=isinstance(cmd,str), capture_output=True, text=True, timeout=300, **k)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: subprocess.run() got multiple values for keyword argument 'timeout'
