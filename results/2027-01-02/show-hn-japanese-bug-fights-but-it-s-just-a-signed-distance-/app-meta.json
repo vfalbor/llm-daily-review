@@ -1,0 +1,48 @@
+{
+  "app": {
+    "rank": 15,
+    "title": "Show HN: Japanese Bug Fights but it's just a signed distance field",
+    "url": "https://hellojomp.com/sdf/",
+    "hn_url": "https://news.ycombinator.com/item?id=51120015",
+    "points": 9,
+    "comments": 2,
+    "author": "",
+    "age": "2026-12-30T15:30:57",
+    "scraped_at": "2027-01-02T13:30:07.102Z",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.68,
+    "domain": "web",
+    "app_type": "web-frontend",
+    "description": "Interactive web demo rendering Japanese Bug Fights using a signed distance field",
+    "use_modes": [
+      "Web App"
+    ],
+    "similar_tools": [
+      "Shadertoy",
+      "three.js",
+      "WebGL demos"
+    ],
+    "proposed_tests": [
+      "Load the demo in a headless browser and verify it renders without errors",
+      "Interact with controls and verify the SDF visualization updates",
+      "Measure initial load and frame rate in the browser",
+      "Resize viewport and verify rendering remains correct"
+    ],
+    "requires_api_key": false,
+    "is_open_source": false,
+    "repo_url": null
+  },
+  "test_results": {
+    "run_id": "llm-review-1798899176382-qksl9",
+    "log_dir": "/Users/vfalbor/Servidor/datos/llm-daily-review/tmp/llm-review-1798899176382-qksl9",
+    "install_success": true,
+    "install_time_s": 98.7,
+    "basic_run_success": true,
+    "tests_passed": 2,
+    "tests_total": 6,
+    "benchmark_notes": "BENCHMARK:install_time_s:82.41\nBENCHMARK:page_load_ms:376.6\nBENCHMARK:page_bytes:14618\nBENCHMARK:headless_render_ms:53.1\nBENCHMARK:screenshot_bytes:0\nBENCHMARK:resize_small_ms:27.0\nBENCHMARK:resize_large_ms:20.0\nBENCHMARK:second_load_ms:192.1",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 28.4 MiB in 51 packages\nINSTALL_OK\nBENCHMARK:install_time_s:82.41\nBENCHMARK:page_load_ms:376.6\nBENCHMARK:page_bytes:14618\nTEST_PASS:load_demo_http\nTEST_SKIP:vs_shadertoy:HTTP Error 403: Forbidden\nBENCHMARK:headless_render_ms:53.1\nBENCHMARK:screenshot_bytes:0\nTEST_FAIL:headless_renders_no_errors:size=0 canvas=False fatal=False\nBENCHMARK:resize_small_ms:27.0\nBENCHMARK:resize_large_ms:20.0\nTEST_FAIL:resize_viewport:s1=0 s2=0 hash_diff=False\nTEST_FAIL:controls_dom_intact:no_canvas_after_resize\nBENCHMARK:second_load_ms:192.1\nTEST_PASS:load_performance\nRUN_OK\n"
+  }
+}
