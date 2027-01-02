@@ -1,0 +1,98 @@
+{
+  "app_name": "TRELLIS.3",
+  "url": "https://microsoft.github.io/TRELLIS.3/",
+  "scored_at": "2027-01-02T14:03:17.295Z",
+  "total_score": 56,
+  "scores": {
+    "novelty": {
+      "score": 6,
+      "justification": "Created 39 days ago and is not a fork, but similar mature tools (Ray, Dask, Spark) exist, indicating an incremental improvement."
+    },
+    "system_requirements": {
+      "score": 6,
+      "justification": "Installation succeeded in 10.8 seconds but there is no PyPI package, requiring source install which adds moderate complexity."
+    },
+    "current_relevance": {
+      "score": 8,
+      "justification": "As an infra-queue tool it aligns with current LLM workflows that need parallel data processing."
+    },
+    "differentiation": {
+      "score": 5,
+      "justification": "The repo has 1,194 stars versus Ray's 124,379, Dask's 13,989, and Spark's 44,888, showing limited advantage; no benchmark superiority is reported."
+    },
+    "community": {
+      "score": 7,
+      "justification": "The project has 1,194 stars (1k‑5k range) and 1 contributor, with the last commit 2 days ago, indicating an active but modest community."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 7 tests passed (<50%) despite successful installation, indicating core functionality is not reliably verified."
+    },
+    "ease_of_integration": {
+      "score": 6,
+      "justification": "Provides both a CLI and a Python API and is MIT‑licensed, but lacks a PyPI package, requiring manual installation."
+    },
+    "documentation": {
+      "score": 5,
+      "justification": "No data on wiki, GitHub Pages, or topic count was provided, so evidence is insufficient for a higher score."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "The repository is 39 days old with 57 forks and 8 open issues, suggesting early‑stage but some interest."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmarks report import time of 0.8 ms and other micro‑benchmarks, but no comparative data to similar frameworks is available."
+    }
+  },
+  "summary": "TRELLIS.3 is a lightweight distributed computing framework that offers a simple Python API and CLI for orchestrating parallel tasks. It runs locally without needing an API key and is built in Python, targeting developers who need a minimal infra‑queue solution. It is best suited for teams looking for a small‑footprint alternative to heavyweight systems like Ray or Spark. While its installation is straightforward and it shows modest community activity, it currently lacks extensive tests and comparative performance data.",
+  "recommendation": "niche",
+  "app_url": "https://microsoft.github.io/TRELLIS.3/",
+  "tool_url": "https://github.com/microsoft/TRELLIS.3",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51148915",
+  "domain": "infrastructure",
+  "app_type": "infra-queue",
+  "enriched": {
+    "github": {
+      "stars": 1194,
+      "forks": 57,
+      "open_issues": 8,
+      "watchers": 1194,
+      "contributors": 1,
+      "license": "MIT",
+      "language": "Python",
+      "is_fork": false,
+      "days_since_update": 2,
+      "days_since_created": 39,
+      "has_wiki": true,
+      "has_pages": true,
+      "description": null,
+      "topics": []
+    },
+    "similar_github": [
+      {
+        "name": "Ray",
+        "stars": 124379,
+        "repo": "2dust/v2rayN"
+      },
+      {
+        "name": "Dask",
+        "stars": 13989,
+        "repo": "dask/dask"
+      },
+      {
+        "name": "Apache Spark",
+        "stars": 44888,
+        "repo": "apache/spark"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 7,
+    "sentiment": {
+      "score": null,
+      "reason": "no_comments"
+    }
+  }
+}
