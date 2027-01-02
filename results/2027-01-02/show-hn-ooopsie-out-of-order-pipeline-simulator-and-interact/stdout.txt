@@ -12,9 +12,16 @@
 (12/13) Installing git (2.56.1-r0)
 (13/13) Installing git-init-template (2.56.1-r0)
 Executing busybox-1.38.0-r9.trigger
-OK: 26.6 MiB in 51 packages
-INSTALL_FAIL:npm install failed, trying source build
-INSTALL_FAIL:git clone failed
-BENCHMARK:install_time_s:1.341
-TEST_FAIL:help_output:Help output missing or command failed
-TEST_FAIL:simulate_example:Simulation failed
+OK: 28.4 MiB in 51 packages
+INSTALL_OK
+BENCHMARK:install_time_s:2.208
+BENCHMARK:page_load_ms:525.9
+BENCHMARK:html_bytes:140656
+TEST_PASS:render_headless_fetch
+TEST_FAIL:pipeline_stages_advance:{'cycles': 2, 'issued': 5, 'stalls': 0, 'throughput': 2.5}
+TEST_FAIL:instruction_mix_throughput_stalls:({'cycles': 4, 'issued': 8, 'stalls': 0, 'throughput': 2.0}, {'cycles': 4, 'issued': 8, 'stalls': 0, 'throughput': 2.0})
+BENCHMARK:vs_inorder_latency_ratio:1.185
+BENCHMARK:vs_baseline_inorder_ms:0.049
+BENCHMARK:interaction_sim_ms:0.041
+TEST_PASS:interaction_latency_vs_baseline
+RUN_OK
