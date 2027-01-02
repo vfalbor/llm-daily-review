@@ -1,0 +1,29 @@
+( 1/13) Installing brotli-libs (1.2.1-r0)
+( 2/13) Installing c-ares (1.34.9-r0)
+( 3/13) Installing libunistring (1.4.2-r0)
+( 4/13) Installing libidn2 (2.3.8-r0)
+( 5/13) Installing nghttp2-libs (1.71.0-r0)
+( 6/13) Installing libpsl (0.21.5-r3)
+( 7/13) Installing zstd-libs (1.6.0-r1)
+( 8/13) Installing libcurl (8.24.0-r0)
+( 9/13) Installing curl (8.24.0-r0)
+(10/13) Installing libexpat (2.11.0-r0)
+(11/13) Installing pcre2 (10.49-r0)
+(12/13) Installing git (2.56.1-r0)
+(13/13) Installing git-init-template (2.56.1-r0)
+Executing busybox-1.38.0-r9.trigger
+OK: 28.4 MiB in 51 packages
+INSTALL_OK
+BENCHMARK:install_time_s:32.06
+BENCHMARK:import_time_ms:519.9
+BENCHMARK:loc_count:6
+BENCHMARK:model_candidates_found:0
+TEST_SKIP:model_download:no public Ajax repo found via HF search; skipping 9B weight download
+BENCHMARK:tokenizer_load_ms:4557.9
+TEST_FAIL:tokenize_and_roundtrip:Unable to convert output to PyTorch tensors format, PyTorch is not installed.
+BENCHMARK:persona_prompts_tokenized:3
+TEST_PASS:persona_prompt_tokenization:[5, 5, 8]
+BENCHMARK:model_max_length:131072
+BENCHMARK:long_input_tokens:5001
+TEST_PASS:context_truncation
+RUN_OK
