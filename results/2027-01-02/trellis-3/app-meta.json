@@ -1,0 +1,50 @@
+{
+  "app": {
+    "rank": 14,
+    "title": "TRELLIS.3",
+    "url": "https://microsoft.github.io/TRELLIS.3/",
+    "hn_url": "https://news.ycombinator.com/item?id=51148915",
+    "points": 837,
+    "comments": 257,
+    "author": "",
+    "age": "2027-01-01T17:06:58",
+    "scraped_at": "2027-01-02T14:00:02.723Z",
+    "tool_url": "https://github.com/microsoft/TRELLIS.3",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.85,
+    "domain": "infrastructure",
+    "app_type": "infra-queue",
+    "description": "A lightweight, distributed computing framework designed for parallel data processing, offering a simple Python API and CLI for task orchestration.",
+    "use_modes": [
+      "CLI",
+      "Python API"
+    ],
+    "similar_tools": [
+      "Ray",
+      "Dask",
+      "Apache Spark"
+    ],
+    "proposed_tests": [
+      "Install the package via pip and import TRELLIS.3",
+      "Run the built-in hello-world distributed example and verify output",
+      "Measure the time to distribute and complete a CPU-bound task across multiple workers",
+      "Test scaling by adding additional worker nodes and comparing throughput"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/microsoft/TRELLIS.3"
+  },
+  "test_results": {
+    "run_id": "llm-review-1798898539157-mspcr",
+    "log_dir": "/tmp/llm-review-1798898539157-mspcr",
+    "install_success": true,
+    "install_time_s": 10.8,
+    "basic_run_success": true,
+    "tests_passed": 0,
+    "tests_total": 7,
+    "benchmark_notes": "BENCHMARK:install_time_s:0.62\nBENCHMARK:pip_install_time_s:0.96\nBENCHMARK:git_clone_time_s:1.26\nBENCHMARK:pip_editable_time_s:0.69\nBENCHMARK:import_time_ms:0.8\nBENCHMARK:hello_world_ms:2.0\nBENCHMARK:cpu_task_ms:0.9\nBENCHMARK:cpu_task_ms:0.9\nBENCHMARK:cpu_task_ms:0.9\nBENCHMARK:scaling_total_ms:1.9\nBENCHMARK:cpu_task_ms:0.9\nBENCHMARK:vs_ray_cpu_task_ratio:0.00",
+    "error_log": "",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 26.6 MiB in 51 packages\nINSTALL_OK\nBENCHMARK:install_time_s:0.62\nINSTALL_FAIL:ERROR: Could not find a version that satisfies the requirement trellis-3 (from versions: none)\n\n[notice] A new release of pip is available: 25.0.1 -> 26.3.1\n[notice] To update, run: pip install --upgrade pip\nERROR: No matching distribution found for trellis-3\nBENCHMARK:pip_install_time_s:0.96\nINSTALL_OK\nBENCHMARK:git_clone_time_s:1.26\nINSTALL_FAIL:[notice] A new release of pip is available: 25.0.1 -> 26.3.1\n[notice] To update, run: pip install --upgrade pip\nERROR: file:///tmp/trellis3 does not appear to be a Python project: neither 'setup.py' nor 'pyproject.toml' found.\nBENCHMARK:pip_editable_time_s:0.69\nTEST_FAIL:import:No module named 'trellis'\nBENCHMARK:import_time_ms:0.8\nTEST_FAIL:hello_world:[Errno 2] No such file or directory: 'trellis'\nBENCHMARK:hello_world_ms:2.0\nTEST_FAIL:cpu_task:[Errno 2] No such file or directory: 'trellis'\nBENCHMARK:cpu_task_ms:0.9\nTEST_FAIL:cpu_task:[Errno 2] No such file or directory: 'trellis'\nBENCHMARK:cpu_task_ms:0.9\nTEST_FAIL:cpu_task:[Errno 2] No such file or directory: 'trellis'\nBENCHMARK:cpu_task_ms:0.9\nTEST_FAIL:scaling:No speedup observed\nBENCHMARK:scaling_total_ms:1.9\nTEST_FAIL:cpu_task:[Errno 2] No such file or directory: 'trellis'\nBENCHMARK:cpu_task_ms:0.9\nBENCHMARK:vs_ray_cpu_task_ratio:0.00\nRUN_OK\n"
+  }
+}
