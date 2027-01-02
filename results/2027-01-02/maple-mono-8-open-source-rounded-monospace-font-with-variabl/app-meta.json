@@ -1,0 +1,51 @@
+{
+  "app": {
+    "rank": 4,
+    "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+    "url": "https://font.subf.dev/?v=8",
+    "hn_url": "https://news.ycombinator.com/item?id=51157653",
+    "points": 140,
+    "comments": 42,
+    "author": "",
+    "age": "2027-01-02T08:15:53",
+    "scraped_at": "2027-01-02T13:30:07.100Z",
+    "tool_url": "https://github.com/subframe7536/maple-font",
+    "source_type": "tool",
+    "is_reviewable": true,
+    "confidence": 0.85,
+    "domain": "other",
+    "app_type": "web-frontend",
+    "description": "Open-source rounded monospace variable font with variable weight",
+    "use_modes": [
+      "Web Font",
+      "Desktop Font Install"
+    ],
+    "similar_tools": [
+      "JetBrains Mono",
+      "Fira Code",
+      "IBM Plex Mono",
+      "Victor Mono"
+    ],
+    "proposed_tests": [
+      "Download / install the font files and verify they load in a browser and OS",
+      "Render sample text at multiple variable weights and verify weight axis works",
+      "Check character coverage for basic Latin, punctuation and programming symbols",
+      "Compare legibility / rendering at common code editor sizes vs JetBrains Mono"
+    ],
+    "requires_api_key": false,
+    "is_open_source": true,
+    "repo_url": "https://github.com/subframe7536/maple-font"
+  },
+  "test_results": {
+    "run_id": "llm-review-1798897465354-0ykch",
+    "log_dir": "/Users/vfalbor/Servidor/datos/llm-daily-review/tmp/llm-review-1798897465354-0ykch",
+    "install_success": true,
+    "install_time_s": 31.5,
+    "basic_run_success": true,
+    "tests_passed": 3,
+    "tests_total": 4,
+    "benchmark_notes": "BENCHMARK:install_time_s:15.49\nBENCHMARK:font_files_found:10\nBENCHMARK:font_load_ms:4.3\nBENCHMARK:variable_axes:1\nBENCHMARK:glyph_count:1964\nBENCHMARK:missing_coverage_chars:0",
+    "error_log": "  * If you need ICU with non-English locales and legacy charset support, install\n  * package icu-data-full.\nWARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.\n\n[notice] A new release of pip is available: 25.0.1 -> 26.3.1\n[notice] To update, run: pip install --upgrade pip\nCloning into '/tmp/maple-font'...\n",
+    "notes": "( 1/13) Installing brotli-libs (1.2.1-r0)\n( 2/13) Installing c-ares (1.34.9-r0)\n( 3/13) Installing libunistring (1.4.2-r0)\n( 4/13) Installing libidn2 (2.3.8-r0)\n( 5/13) Installing nghttp2-libs (1.71.0-r0)\n( 6/13) Installing libpsl (0.21.5-r3)\n( 7/13) Installing zstd-libs (1.6.0-r1)\n( 8/13) Installing libcurl (8.24.0-r0)\n( 9/13) Installing curl (8.24.0-r0)\n(10/13) Installing libexpat (2.11.0-r0)\n(11/13) Installing pcre2 (10.49-r0)\n(12/13) Installing git (2.56.1-r0)\n(13/13) Installing git-init-template (2.56.1-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 28.4 MiB in 51 packages\n( 1/11) Installing libgcc (15.2.0-r9)\n( 2/11) Installing libstdc++ (15.2.0-r9)\n( 3/11) Installing ada-libs (4.1.1-r0)\n( 4/11) Installing hdrhistogram-c (0.12.1-r0)\n( 5/11) Installing icu-data-en (78.3-r0)\n  Executing icu-data-en-78.3-r0.post-install\n( 6/11) Installing icu-libs (78.3-r0)\n( 7/11) Installing llhttp (9.4.4-r0)\n( 8/11) Installing simdjson (5.2.0-r0)\n( 9/11) Installing simdutf (9.4.0-r0)\n(10/11) Installing nodejs (26.15.1-r0)\n(11/11) Installing npm (12.2.3-r0)\nExecuting busybox-1.38.0-r9.trigger\nOK: 104.4 MiB in 62 packages\nINSTALL_OK\nINSTALL_OK\nBENCHMARK:install_time_s:15.49\nBENCHMARK:font_files_found:10\nfont: /tmp/maple-font/woff2/variable/MapleMono[wght]-VF.woff2 184372\nBENCHMARK:font_load_ms:4.3\nTEST_PASS:font_download_load:MapleMono[wght]-VF.woff2\nBENCHMARK:variable_axes:1\nTEST_PASS:variable_weight:[('wght', 100.0, 800.0)]\nBENCHMARK:glyph_count:1964\nBENCHMARK:missing_coverage_chars:0\nTEST_PASS:character_coverage\nTEST_FAIL:legibility_vs_jetbrains_mono:HTTP Error 404: Not Found\nRUN_OK\n"
+  }
+}
