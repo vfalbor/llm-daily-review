@@ -1,0 +1,94 @@
+{
+  "app_name": "OoOpsie",
+  "url": "https://ooopsie.dev/",
+  "scored_at": "2027-01-02T14:04:39.221Z",
+  "total_score": 45,
+  "scores": {
+    "novelty": {
+      "score": 5,
+      "justification": "Creation date and fork status are not provided, so novelty cannot be assessed and receives a neutral score."
+    },
+    "system_requirements": {
+      "score": 2,
+      "justification": "Install failed (install_success false) and the tool is not available on PyPI, indicating a difficult setup."
+    },
+    "current_relevance": {
+      "score": 4,
+      "justification": "The app is a devtool‑cli for pipeline simulation, which is not a core need in today's LLM workflow landscape."
+    },
+    "differentiation": {
+      "score": 3,
+      "justification": "No star count is available for OoOpsie, while similar tools have 649 and 137 stars, showing limited advantage."
+    },
+    "community": {
+      "score": 6,
+      "justification": "HN points are 265, placing the project in the 200–500 range which maps to a community score of 5–6."
+    },
+    "ease_of_use": {
+      "score": 3,
+      "justification": "0 of 2 tests passed and the basic run failed, indicating less than 50% of functionality works."
+    },
+    "ease_of_integration": {
+      "score": 5,
+      "justification": "The tool has no PyPI package and offers only CLI/Web UI modes with no documented API, giving a neutral integration score."
+    },
+    "documentation": {
+      "score": 2,
+      "justification": "No GitHub repository or web documentation signals were found, resulting in sparse documentation."
+    },
+    "maturity": {
+      "score": 5,
+      "justification": "Without repository metadata, the 265 HN points provide a moderate maturity indication in the 200–500 range."
+    },
+    "performance": {
+      "score": 5,
+      "justification": "Benchmark reported install_time_s:1.341 but no comparative data, so a neutral performance score is assigned."
+    },
+    "hn_sentiment": {
+      "score": 7,
+      "justification": "Comments praise the interactive out-of-order simulator for education and performance insights, but criticize its UI, prose quality, and reliance on AI-generated code, indicating a generally positive reception with constructive criticism."
+    }
+  },
+  "summary": "OoOpsie is a command‑line simulator for out‑of‑order CPU pipelines with an accompanying web explorer. It runs locally via CLI and offers a web UI for visualizing execution states. It is suited for educators or low‑level performance analysts who need an interactive pipeline model, but the install fails, documentation is minimal, and the UI is criticized. Its main strength is the novel interactive visualization, while the lack of a stable install and sparse community support are major drawbacks.",
+  "recommendation": "skip",
+  "app_url": "https://ooopsie.dev/",
+  "tool_url": "https://github.com/ooopsie/ooopsie",
+  "source_type": "tool",
+  "hn_url": "https://news.ycombinator.com/item?id=51146566",
+  "domain": "devtool",
+  "app_type": "devtool-cli",
+  "enriched": {
+    "github": null,
+    "similar_github": [
+      {
+        "name": "SimPy",
+        "stars": 649,
+        "repo": "tmhedberg/SimpylFold"
+      },
+      {
+        "name": "Pypeline",
+        "stars": 137,
+        "repo": "the-anylogic-company/AnyLogic-Pypeline"
+      }
+    ],
+    "pypi": null,
+    "tests_passed": 0,
+    "tests_total": 2,
+    "sentiment": {
+      "score": 7,
+      "positive_signals": [
+        "cool visualization and learning tool",
+        "author reputation and transparency",
+        "useful for performance analysis"
+      ],
+      "negative_signals": [
+        "sloppy UI and prose",
+        "concerns about AI-generated content",
+        "some technical inaccuracies"
+      ],
+      "justification": "Comments praise the interactive out-of-order simulator for education and performance insights, but criticize its UI, prose quality, and reliance on AI-generated code, indicating a generally positive reception with constructive criticism.",
+      "comment_count": 30,
+      "hn_points": 265
+    }
+  }
+}
